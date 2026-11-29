@@ -211,7 +211,7 @@ La convention de Washington du 18 mars 1965, qui institue le CIRDI, ne donne pas
 
 Les deux affaires que les fiches lisent portent sur des mesures d'un État, non sur une décision locale. La sentence Rockhopper c. Italie, rendue au titre du traité sur la Charte de l'énergie à propos d'une loi italienne de 2015 qui interdisait la production en mer à une certaine distance des côtes, a été annulée en entier le 2 juin 2025, et un nouvel examen est pendant ; aucun paiement n'est établi (TR-1, TR-2). La sentence Total S.A. c. Argentine, rendue au titre de l'accord de 1991, condamne l'Argentine sur le seul article 3 (traitement juste et équitable), notamment pour des pertes dans l'exploration et l'exploitation d'hydrocarbures ; la demande d'annulation de l'Argentine a été rejetée, et le paiement n'est pas établi (TR-3).
 
-Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche suit l'engagement ; intitulé exact du texte ; nature ; ce qu'il fait au recours de l'État hôte et de ses juges ; qui l'a porté ; à qui il profite ; source primaire ; état de certitude, l'un de six — fait documenté, allégation d'une partie, conclusion d'un tribunal, inférence, position normative, point non établi —, écrit en toutes lettres. Deux lignes suivent : ce que la pièce dit contre l'usage qui en est fait, et ce qui manque. Les appels [Sn] renvoient aux pièces de l'en-tête.
+Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche suit l'engagement ; intitulé exact du texte ; nature ; ce qu'il fait au recours de l'État hôte et de ses juges ; qui l'a porté ; à qui il profite ; source primaire ; état de certitude, l'un de six — fait documenté, allégation d'une partie, conclusion d'un tribunal, inférence, position normative, point non établi —, écrit en toutes lettres. Deux lignes suivent : ce que la pièce dit contre l'usage qui en est fait, et ce qui manque. Les appels [Sn] renvoient aux pièces de l'en-tête. Les conditions, les réserves et les bornes de chaque texte sont dans les fiches ; les formules de cette ouverture et du résumé ne les reprennent pas toutes.
 
 ## Fiche TR-1 — le consentement inconditionnel à l'arbitrage entre un investisseur et un État, article 26 du traité sur la Charte de l'énergie
 
@@ -225,7 +225,9 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    provenance ou à destination de pays tiers à l'Union européenne » [S1], non les
    relations intra-européennes : même avis, ligne « contre ») ; Union
    européenne (traité entré en vigueur pour elle le 16 avril 1998 ; retrait
-   effectif le 28 juin 2025 : page du Secrétariat, « entered into force on
+   effectif le 28 juin 2025 : page du Secrétariat, dont la mention de mise à
+   jour porte le 31 juillet 2015 alors qu'elle rapporte la notification de
+   2024 et son effet de 2025, « entered into force on
    16 April 1998 », « notification of withdrawal on 27 June 2024 (effective on
    28 June 2025) ») [S4] ;
    d'autres parties contractantes restent liées ; l'Italie, défenderesse de la
@@ -233,7 +235,7 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    (nouvel examen enregistré au CIRDI le 19 septembre 2025) [S5], mais son statut
    actuel de partie contractante n'est pas lu (point non établi).
 2. **Intitulé exact** : traité sur la Charte de l'énergie, « fait à Lisbonne
-   le 17 décembre 1994 », article 26 « Règlement des différends entre un
+   le 17 décembre 1994 » [S9], article 26 « Règlement des différends entre un
    investisseur et une partie contractante » (partie V), avec l'article 13
    « Expropriation » (partie III), l'article 47 « Retrait » et l'annexe ID.
    Texte lu dans deux publications : le livret du Secrétariat de la Charte
@@ -275,13 +277,16 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    tribunal ad hoc selon le règlement de la CNUDCI, ou l'Institut d'arbitrage
    de la Chambre de commerce de Stockholm (paragraphe 4) [S6]. Le tribunal « statue
    sur les questions litigieuses conformément au présent traité et aux règles
-   et principes applicables de droit international » (paragraphe 6) [S6], non selon
-   le droit de l'État hôte. « Les sentences arbitrales, qui peuvent inclure
+   et principes applicables de droit international » (paragraphe 6) [S6] ; ce
+   paragraphe ne nomme pas le droit de l'État hôte, sans dire pour autant que
+   le tribunal ne l'examine jamais. « Les sentences arbitrales, qui peuvent inclure
    l'attribution d'intérêts, sont définitives et obligatoires pour les parties
    au différend. » « Chaque partie contractante exécute ces sentences sans
    retard et prend des mesures en vue de leur exécution effective dans sa
-   zone. » (paragraphe 8) [S6]. Les juges de l'État hôte ne connaissent donc du
-   fond du différend que si l'investisseur les choisit ; ils retrouvent la
+   zone. » (paragraphe 8) [S6]. Pour le différend que définit le paragraphe 1,
+   celui qui porte sur un manquement allégué à une obligation de la partie III
+   du traité, les juges de l'État hôte ne connaissent donc du fond que si
+   l'investisseur les choisit ; ils retrouvent la
    sentence, le cas échéant, au stade de son contrôle ou de son exécution
    (ligne « contre » : recours en annulation de l'article 1520 du code de
    procédure civile dans l'affaire Komstroy, porté devant les juges français
@@ -300,7 +305,9 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    dans la liste de l'annexe ID (vingt-quatre noms, dont « Communautés
    européennes » et « Italie ») [S6], de sorte que, à la lecture de cette liste, un
    investisseur pouvait saisir l'arbitrage contre la France après avoir saisi
-   ses juges (inférence tirée de l'absence d'un nom dans une liste).
+   ses juges (inférence tirée de l'absence d'un nom dans une liste) ; les
+   Communautés européennes figurent dans cette liste, et la fiche ne tranche
+   pas ce que cette inscription emporte pour la France.
 5. **Qui l'a porté** : le traité est ouvert « à Lisbonne, du 17 décembre 1994
    au 16 juin 1995, à la signature des Etats et des organisations
    d'intégration économique régionale qui ont signé la Charte » (article 38) [S6] ;
@@ -335,7 +342,9 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    juge hors de l'État hôte et peuvent obtenir une sentence « définitive et
    obligatoire » (paragraphe 8) [S6] ; sentence rendue, sentence dont l'exécution
    est suspendue, sentence annulée, nouvel examen et paiement sont des états
-   distincts, et la seule sentence lue n'a passé que le premier. Pièce lue : la
+   distincts ; la seule sentence lue a été rendue, suspendue dans son
+   exécution, puis annulée, et un nouvel examen est pendant ; aucune pièce
+   lue n'en établit le paiement. Pièce lue : la
    sentence Rockhopper Italia S.p.A., Rockhopper Mediterranean Ltd et
    Rockhopper Exploration Plc c. République italienne, affaire CIRDI
    n° ARB/17/14, « Subject of Dispute: Oil and gas exploration and production »,
@@ -353,7 +362,11 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    expropriate the Claimants' investment) » et « Orders the Respondent to pay
    compensation to the Claimants in the amount of EUR 184,000,000.00 (pre-tax)
    and EUR 6,675,391 for decommissioning costs », avec intérêts « at EURIBOR
-   +4% compounded annually from 29 January 2016 » et « GBP 3,500,000.00 by way
+   +4% compounded annually from 29 January 2016 », sauf pendant les quatre
+   mois qui suivent la date de la sentence, où aucun intérêt ne court
+   (point 4), le paiement aux demanderesses de 80 % de la part dépensée de
+   leurs avances au CIRDI, soit 301 284,18 dollars des États-Unis (point 6),
+   et « GBP 3,500,000.00 by way
    of costs » [S12]. Conclusion d'un tribunal arbitral, non d'un juge de l'État. Le
    bénéfice n'est pas acquis : l'exécution de la sentence a été provisoirement
    suspendue dès l'enregistrement de la demande d'annulation de l'Italie
@@ -361,8 +374,9 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'État dont la fiche su
    enforcement of the award »), suspension continuée (« April 24, 2023 ») puis
    terminée (« July 10, 2023 », page du CIRDI) [S5] ; la sentence a été annulée en
    entier le 2 juin 2025 et Rockhopper doit rembourser à l'Italie « US$
-   359,992.72 » de frais de la procédure d'annulation (décision, paragraphe
-   435, point 3) [S13] ; un nouvel examen est pendant ; aucun paiement n'est établi
+   359,992.72 » de frais de la procédure d'annulation, chaque partie en
+   portant la moitié et l'Italie les ayant tous avancés (décision, paragraphe
+   435, points 2 et 3) [S13] ; un nouvel examen est pendant ; aucun paiement n'est établi
    (champ 8). Aucune autre sentence n'est lue ; qu'une sentence ait été rendue
    contre la France au titre de l'article 26 est un point non établi (aucun
    registre consulté).
@@ -562,7 +576,10 @@ des procédures d'arbitrage intra-UE » ; « l'article 47, paragraphe 3, du trai
 sur la charte de l'énergie ne saurait s'étendre, et ne saurait avoir été
 étendu, à de telles procédures ») [S14], puis l'accord signé à Bruxelles le 18 février
 2026, entré en vigueur le 11 juillet 2026 selon le décret n° 2026-896 qui le
-publie en France [S15] (article 2, paragraphe 3 : « l'article 26 du traité sur la
+publie en France [S15], date d'entrée en vigueur de l'accord que son article 6,
+paragraphe 2, reporte, pour chaque partie qui le ratifie, l'approuve ou
+l'accepte plus tard, à trente jours civils après le dépôt de son instrument
+(article 2, paragraphe 3 : « l'article 26 du traité sur la
 Charte de l'énergie ne s'applique pas en tant que fondement à des procédures
 d'arbitrage intra-UE et l'article 47, paragraphe 3, du traité sur la Charte de
 l'énergie ne produit pas d'effets juridiques dans les relations intra-UE ») [S15] ;
@@ -627,6 +644,12 @@ touchant l'extraction ou l'énergie fossile, lue dans son texte ; la
 publication au Journal officiel de l'Union de l'accord du 18 février 2026 et
 de la déclaration du 26 juin 2024 (JO L, 2024/2121, 6 août 2024), lues ici
 dans leur reproduction par le Journal officiel de la République française.
+Questions que le chapitre ne traite pas : ce que l'accord du 18 février 2026
+et l'avis français valent devant un tribunal arbitral et pour les parties
+qui ne les ont pas conclus ; si une condamnation à payer empêche la décision
+publique ou la renchérit seulement, et si un effet dissuasif est établi ;
+ce que l'inscription des Communautés européennes à l'annexe ID emporte pour
+la France.
 
 ## Fiche TR-2 — le consentement écrit et irrévocable à la compétence du CIRDI, la sentence obligatoire sans autre recours que ceux de la convention, et sa reconnaissance comme un jugement définitif : convention de Washington du 18 mars 1965, articles 25 à 27 et 52 à 55
 
@@ -732,7 +755,9 @@ les articles et le préambule cités (comparaison par script, champ 7) [S17].
    énumérés (« vice dans la constitution du Tribunal », « excès de pouvoir
    manifeste du Tribunal », « corruption d'un membre du Tribunal »,
    « inobservation grave d'une règle fondamentale de procédure », « défaut de
-   motifs »), dans les 120 jours de la sentence sauf corruption ; le Président
+   motifs »), dans les 120 jours de la sentence ou, pour la corruption, dans
+   les 120 jours de sa découverte et, en tout cas, dans les trois ans de la
+   sentence ; le Président
    nomme « un Comité ad hoc de trois membres » parmi la liste des arbitres,
    dont aucun ne peut avoir été membre du Tribunal qui a rendu la sentence,
    avoir la nationalité de l'un de ses membres ou de l'un des États en cause,
@@ -1031,8 +1056,10 @@ les articles et le préambule cités (comparaison par script, champ 7) [S17].
    l'édition du CIRDI ; point non établi pour qui a déposé le projet de loi
    d'autorisation, pour le contenu de ses rapports et de ses débats et pour
    les votes des deux assemblées, pour
-   les actes de la France, autres que le traité sur la Charte de l'énergie,
-   qui portent un consentement à la compétence du Centre, pour
+   les actes de la France qui portent un consentement à la compétence du
+   Centre, autres que le traité sur la Charte de l'énergie et que l'accord
+   entre la France et l'Argentine du 3 juillet 1991, que la fiche TR-3 lit,
+   pour
    le statut de la France après le 9 juin 2020, pour l'autorité que la France
    a désignée au titre de l'article 54, alinéa 2, pour le droit français de
    l'immunité d'exécution auquel renvoie l'article 55, pour toute sentence du
@@ -1156,7 +1183,11 @@ relatif aux instances d'arbitrage (Règlement d'arbitrage) » et dit que « Les
 récents amendements aux Règlements du CIRDI adoptés par le Conseil
 administratif sont entrés en vigueur le 10 avril 2006 » (introduction) [S17] ; que
 ce règlement soit celui de l'affaire est une inférence ; la pièce est au
-dossier, ce règlement n'y est pas lu.
+dossier, ce règlement n'y est pas lu. Questions que le chapitre ne traite
+pas : ce que les juges d'un État membre de l'Union font d'une sentence du
+CIRDI rendue entre un investisseur de l'Union et un État membre ; le sort
+d'une offre de consentement que l'investisseur n'a pas encore acceptée
+quand l'État se retire.
 
 ## Fiche TR-3 — le consentement de chaque État, donné d'avance, à l'arbitrage international au choix de l'investisseur, et la protection des investissements quinze ans après la fin de l'accord : accord entre la France et l'Argentine du 3 juillet 1991 sur l'encouragement et la protection réciproques des investissements, articles 1er, 3, 5, 8 et 13
 
@@ -1339,8 +1370,9 @@ qui en porte le texte cité.
    différends résultant de certaines catégories d'investissements, tandis
    que l'investisseur pourrait donner son consentement en acceptant l'offre
    par écrit » (paragraphe 24, TR-2) [S16] ; « consentement donné d'avance » et
-   « offre acceptée par la demande » sont deux noms de cette même lecture,
-   qu'aucune pièce lue n'applique à l'accord (inférence).
+   « offre acceptée par la demande », mots de ce chapitre et non d'une pièce,
+   sont deux noms de cette même lecture, qu'aucune pièce lue n'applique à
+   l'accord (inférence).
    « L'organe d'arbitrage statuera sur la base des dispositions du présent
    accord, du droit de la Partie contractante partie au différend », y compris
    ses règles de conflit de lois, des accords particuliers conclus au sujet de
@@ -1394,8 +1426,12 @@ qui en porte le texte cité.
    allégation de Total, note 308) ; elle ne
    dit rien du jugement argentin lui-même au-delà de ce qui est cité. Pour la
    voie du
-   CIRDI, les recours sont ceux des articles 52 à 54 de la convention
-   (TR-2). Pour les deux autres voies, aucun des règlements lus ne désigne
+   CIRDI, la convention ouvre l'interprétation (article 50), la révision
+   (article 51) et l'annulation (article 52) ; l'article 53 pose que la
+   sentence est obligatoire et n'est l'objet d'aucun recours hors de ceux que
+   la convention prévoit, et l'article 54 règle sa reconnaissance et son
+   exécution, qui ne sont pas des recours (TR-2). Pour les deux autres voies,
+   aucun des règlements lus ne désigne
    les juges devant lesquels la sentence se conteste ou s'exécute ; tous
    trois réservent en revanche le recours à un juge pour les mesures
    provisoires : « Les parties peuvent demander à toute autorité judiciaire
@@ -1592,6 +1628,12 @@ qui en porte le texte cité.
    supplied in the spot market by HPDA and Central Puerto and the conversion
    of such receivables into shares in new generators under the FONINVEMEM
    scheme » (paragraphe 107, citant le paragraphe 346 de cette décision) [S23] ;
+   le tribunal tient la perte due à la conversion forcée des créances en
+   actions du FONINVEMEM pour sans incidence, en fin de compte, sur le calcul
+   du dommage, dans l'une et l'autre des deux méthodes d'évaluation soumises
+   par Total ; il relève que Total n'a inclus dans aucune des deux un montant
+   distinct pour ce dommage, dont elle a pourtant soumis un calcul séparé
+   (paragraphe 118) [S23] ;
    « (C) Compensation for losses in Hydrocarbons Exploration and
    Exploitation (Oil and Gas) », qui porte quatre postes : « Retroactive
    Elimination of the Tierra del Fuego Tax Exemption », mesure prise « by way
@@ -1617,7 +1659,8 @@ qui en porte le texte cité.
    1 January 2007. » (gaz, 2004-2006) et « US$2.4 million, plus interest as
    of 1 January 2007. » (exportations de gaz) ; sous (A), « US$80.3 million
    plus interest as of 1 July 2002, for losses related to Total’s stake in
-   TGN » et « US$4.9 million » pour ses droits d'opérateur technique de
+   TGN » et « US$4.9 million », plus les intérêts à compter du 1er mars
+   2006, pour ses droits d'opérateur technique de
    TGN ; sous (B), « US$123.3 million, plus interest as of 1 January 2007,
    for losses related to Total’s stake in Central Puerto and HPDA. » ;
    « For a total amount of US$269,928,000 before interest. » [S23].
@@ -1717,7 +1760,7 @@ qui en porte le texte cité.
      unique, date, signatures, travaux préparatoires et note, sur la couche
      de texte et sur l'image de la page. La loi ne porte pas le texte de
      l'accord : « Il sera publié ultérieurement au Journal officiel de la
-     République française. » Le reste du numéro n'est pas lu ;
+     République française. » [S31] Le reste du numéro n'est pas lu ;
    - notice de la base des traités, réponse de l'interface de la base
      (https://basedoc.diplomatie.gouv.fr/api/explore/v2.1/catalog/datasets/basedoc_tra_doc_traites_accords_france/records,
      filtre `doc_ref="TRA19910196"`), pièce
@@ -1999,4 +2042,11 @@ en existe ; l'édition du règlement du
 Mécanisme supplémentaire du CIRDI en vigueur en 1993 et 1994, la convention
 de New York de 1958 et le droit d'un siège d'arbitrage, qui disent devant
 quels juges se conteste ou s'exécute une sentence rendue hors de la
-convention CIRDI.
+convention CIRDI. Questions que le chapitre ne
+traite pas : ce que vaut la clause d'option de l'article 8, paragraphe 2,
+quand la demande interne est portée par une filiale et la demande
+d'arbitrage par l'actionnaire ; la demande d'un actionnaire indirect pour
+le dommage d'une société locale ; les règles qui attribuent à l'État l'acte
+d'une collectivité ; le contenu de l'obligation de traitement juste et
+équitable de l'article 3, la décision sur la responsabilité n'étant pas
+lue.
