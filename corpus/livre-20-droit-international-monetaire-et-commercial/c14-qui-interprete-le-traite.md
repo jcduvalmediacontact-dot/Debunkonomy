@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-07
+revision_de_fond: 2026-11-28
 autorite: preparatoire
 citable: false
 regime: conception
@@ -107,8 +107,8 @@ renvois: [L7.C07, L7.C13, L7.C14, L7.C19, L11.C19, L11.C25, L20.C01, L20.C03, L2
 
 ::etat:: **Annotation portée à la clôture de la passe 1 du Livre 6.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::hypothese:: **Le degré supérieur est documenté, et il ne suffit pas** [L6.C06]. Ce chapitre tient l'absence de juge extérieur pour le maillon manquant. **Dans l'affaire ogiek, une juridiction extérieure existe** : elle a jugé au fond en 2017, chiffré les réparations en 2022, ordonné délimitation et titrage, **puis constaté formellement l'inexécution le 4 décembre 2025** — et la décision de conformité n'a d'autre contenu **qu'une nouvelle injonction.** Rien d'exécuté au 30 août 2026.
+::hypothese:: **Le degré supérieur est documenté, et il ne suffit pas** [L6.C06]. Ce chapitre tient l'absence de juge extérieur pour le maillon manquant. **Dans l'affaire ogiek, une juridiction extérieure existe** : elle a jugé au fond en 2017, chiffré les réparations en 2022, ordonné délimitation et titrage, **puis constaté le 4 décembre 2025 que l'exécution de l'arrêt de 2017 reste partielle et qu'aucun ordre de 2022 n'est tenu pour exécuté** — et la décision de conformité n'a d'autre contenu **qu'une nouvelle injonction.**
 
-::hypothese:: **Le juge n'était pas le maillon manquant.** Trois cas du Livre 6 le montrent, et **l'objet manquant est le même dans deux d'entre eux : la délimitation foncière.** Un droit sur un territoire dont les limites ne sont pas tracées **n'a pas d'assiette, et aucune juridiction ne trace de limites à la place d'un État.**
+::hypothese:: **Le juge n'était pas le seul maillon manquant.** Le cas ogiek le montre (L6.C06 § 6, chapitre en brouillon, ses sources à `ouverte`) ; L6.C09 § 7 ne peut pas dire si le cas Saramaka le rejoint, aucune pièce lue ne disant ce qui a été exécuté de l'arrêt (chapitre en brouillon, ses sources à `ouverte`), et **l'objet ordonné est le même dans les deux : la délimitation foncière.** Un droit sur un territoire dont les limites ne sont pas tracées **n'a pas d'assiette, et aucune juridiction ne trace de limites à la place d'un État.**
 
-::etat:: **UN QUATRIÈME CAS DIFFÈRE ET IL FAUT LE DISTINGUER** [L6.C13] : dix ans entre les faits et un jugement de responsabilité, plus de six cent mille demandeurs, **aucun montant fixé**, la phase du préjudice individuel n'étant pas attendue avant 2029 selon le défendeur. **Ni inexécution ni mauvaise volonté : la durée propre d'une procédure de masse. Un droit lent produit le même résultat qu'un droit inexécuté.**
+::etat:: **UN QUATRIÈME CAS DIFFÈRE ET IL FAUT LE DISTINGUER** [L6.C13] : dix ans entre les faits et un jugement de responsabilité, plus de six cent mille demandeurs, **aucune réparation chiffrée par le juge anglais**. **Ni inexécution ni mauvaise volonté constatée ; et la durée ne tient pas à la seule taille de la procédure : les contestations de compétence y ont leur part. Un droit lent peut produire, en hypothèse, le même résultat qu'un droit inexécuté.**

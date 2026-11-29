@@ -575,32 +575,34 @@ livres:
     methode: "protocole propre — protocole éditorial, versions maîtresses, dossier de recherche, archives"
     architecture: "Valider définitivement les épisodes 12 à 21."
     note: >
+      Note datée : elle décrit le livre tel qu'il était à la première passe, le 2026-09-07 ; les chapitres L6.C01 à L6.C13 ont été requalifiés depuis, sur leurs pièces quand ils en déclarent ; en cas d'écart, les chapitres font foi sur ce qu'ils établissent, et le plan directeur de l'auteur sur le sens et l'ordre du livre.
       PASSE 1 OUVERTE LE 2026-09-06 : QUATRE CHAPITRES, ET LA SITUATION EST
       INÉDITE DANS LE CORPUS. La matière arrive AVEC SON PROPRE APPAREIL DE
       CONTRÔLE — protocole éditorial v06, registre transversal v04 (quarante-
       six entrées), checklists en fichiers séparés, état de clôture de
       session. 771 368 caractères copiés depuis le Drive.
-      CET APPAREIL EST PLUS STRICT QUE CELUI DU CORPUS SUR TROIS POINTS, et
+      CET APPAREIL PORTE TROIS POINTS QUE LA CONVENTION DU CORPUS N'A PAS, et
       les quatre chapitres écrits sont ceux qui les versent. (1) LA DISCIPLINE
       DES CINQ DONNÉES (A.1) : pour toute affaire, distinguer le montant
       réclamé, accordé, les intérêts, l'état des recours et la somme
       effectivement payée — « le récit ne doit jamais fondre ces cinq strates
-      en un chiffre unique ». LE CORPUS NE DÉTIENT AUCUN CHIFFRE CONFORME :
-      ses grandeurs sont toutes en valeur unique. (2) SIX ÉTATS DE CERTITUDE
+      en un chiffre unique ». (2) SIX ÉTATS DE CERTITUDE
       AU LIEU DE TROIS (B.1) — fait documenté, allégation d'une partie,
       conclusion d'un tribunal, inférence de l'auteur, position normative,
       plus LE POINT NON ÉTABLI : « ne jamais le convertir en négation [...]
       une étude associative ou un article général ne peuvent jamais établir
-      une exhaustivité négative ». LE CORPUS CONFOND INFÉRENCE ET POSITION
-      NORMATIVE sous `::hypothese::` — or un verdict porte sur des inférences,
-      jamais sur des positions normatives. (3) DATATION OBLIGATOIRE des
+      une exhaustivité négative ». L6.C03 en tire, en hypothèse, qu'un verdict
+      porte sur des inférences, jamais sur des positions normatives. (3) DATATION OBLIGATOIRE des
       données évolutives, « actuellement » et « à ce jour » proscrits.
-      RÉSULTAT LE PLUS IMPORTANT POUR TOUT LE CORPUS (L6.C04) : l'état de
+      L6.C04 pose deux règles de méthode de l'auteur et rapporte, en hypothèse,
+      des sortes d'erreurs, sans en donner de compte ; ce qui suit est ce que
+      l'auteur rapporte, que le corpus n'a pas refait : l'état de
       clôture recense TREIZE FAITS JURIDIQUES ÉTABLIS FAUX dans les rapports
       de défrichage commandés à des modèles externes — décision de justice
       inexistante, SENS DE TROIS ARRÊTS INVERSÉ, étude ministérielle fabriquée
       à partir de billets de blog commerciaux, procédure infructueuse racontée
-      comme aboutie, quatre erreurs sur une seule ligne. Trois traits communs :
+      comme aboutie, quatre erreurs sur une seule ligne. Trois traits communs,
+      si le relevé est exact :
       ce ne sont pas des approximations mais DES OBJETS CONSTRUITS ; elles
       portent sur CE QUI REND UN FAIT CITABLE (numéro, juridiction, année,
       partie, article, sens, issue) ; AUCUNE N'EST DÉTECTABLE PAR LA LECTURE.
@@ -649,8 +651,9 @@ livres:
       n'avait AUCUN TEXTE EN VIGUEUR pour la copropriété intergénérationnelle
       ni pour la valorisation à bénéficiaire nommé. L'art. 3 § 3 confirme au
       mot près inaliénabilité, indivisibilité, inusucapibilité et destination
-      perpétuelle — avec le verbe « RESTA » : la loi ne crée pas le régime,
-      elle constate qu'il continue. MAIS LE CONSOLIDÉ PORTE UNE MISE À JOUR
+      perpétuelle — avec le verbe « RESTA » : pour les terres collectives, la
+      loi ne crée pas le régime, elle constate qu'il continue ; pour les terres
+      privées, la Cour juge l'inaliénabilité nouvelle. MAIS LE CONSOLIDÉ PORTE UNE MISE À JOUR
       QUE LE REGISTRE NE PORTAIT PAS : la Cour constitutionnelle, ARRÊT
       N° 119 DES 11 MAI-15 JUIN 2023, a déclaré L'ILLÉGITIMITÉ
       CONSTITUTIONNELLE DE L'ART. 3 § 3 « nella parte in cui [...] non
@@ -660,8 +663,7 @@ livres:
       2023, ET LA COUR A RETRANCHÉ. RÈGLE DE RÉDACTION DU REGISTRE, PORTÉE
       ET MESURÉE PAR LE CHAPITRE : « un commun opposable est un commun qui
       pèse sur des propriétaires réels » — et c'est LÀ QU'IL SERA ATTAQUÉ,
-      le régime ayant tenu sur les biens publics et collectifs et cédé en six
-      ans sur les biens privés. CE QUI A SURVIVÉ EST D'UNE AUTRE NATURE, et
+      le régime ayant tenu sur les biens publics et collectifs. CE QUI A SURVIVÉ EST D'UNE AUTRE NATURE, et
       c'est le résultat principal du chapitre : la contrainte PAYSAGÈRE de
       l'art. 3 § 6, due à UN AUTRE CODE, « è mantenuto sulle terre ANCHE IN
       CASO DI LIQUIDAZIONE DEGLI USI CIVICI ». UNE SANCTUARISATION TIENT SI
@@ -673,58 +675,61 @@ livres:
       contrainte paysagère MAINTENUE sur les terres libérées. (63) Ogiek : violé jugé en
       2017, réparations chiffrées en 2022, et la première décision de
       conformité du 4 décembre 2025 constate QU'AUCUNE SOMME N'A ÉTÉ VERSÉE
-      ET QU'AUCUNE DÉLIMITATION N'A ÉTÉ OPÉRÉE — rien d'exécuté au
-      30 août 2026. RÈGLE TIRÉE DES TROIS : un commun tient s'il PÈSE SUR UN
-      TITULAIRE IDENTIFIÉ et si L'INACTION JOUE POUR LUI ; le cas qui a la
-      meilleure déclaration et la plus haute juridiction n'a ni l'une ni
-      l'autre. Symétrie relevée avec L11.C29 : là, une dérogation qui expire
+      ET QU'AUCUNE DÉLIMITATION N'A ÉTÉ OPÉRÉE — exécution de l'arrêt de 2017
+      partielle, aucun ordre de 2022 tenu pour exécuté au 4 décembre 2025.
+      EN HYPOTHÈSE, TIRÉE DES DEUX CAS EUROPÉENS : deux propriétés paraissent
+      les faire tenir, que l'inaction de la commune joue pour le droit, et
+      qu'un droit d'usage suive la terre et s'impose à tout propriétaire ; le
+      cas africain montre que le rang de la juridiction qui reconnaît un droit
+      ne suffit pas à le faire tenir. Symétrie relevée avec L11.C29 : là, une dérogation qui expire
       laisse le défaut se rétablir par l'inaction ; ici, un droit qui ne
       s'éteint que par acte fait subsister le commun par l'inaction.
-      AUCUN DES DEUX AUTRES TEXTES N'A ÉTÉ LU — le registre le déclare pour
-      chacun.
       L6.C07, LE MÊME JOUR, INSTRUIT TROIS TECHNIQUES D'ATTACHEMENT D'UNE
       CHARGE ÉCOLOGIQUE À UN SOL, SÉPARÉES PAR UNE SEULE QUESTION : QUI PEUT
       LA REFUSER. (49) L'OBLIGATION RÉELLE ENVIRONNEMENTALE est l'instrument
       que le corpus cherchait — art. L. 132-3 du code de l'environnement,
-      acte authentique, jusqu'à quatre-vingt-dix-neuf ans, CHARGE ATTACHÉE AU
-      BIEN QUI PERDURE EN CAS DE CHANGEMENT DE PROPRIÉTAIRE. SON PRIX EST
+      jusqu'à quatre-vingt-dix-neuf ans, CHARGE QUI PÈSE AUSSI SUR LES
+      PROPRIÉTAIRES ULTÉRIEURS DU BIEN. SON PRIX SERAIT
       MONÉTAIRE, ET LE REGISTRE L'ÉNONCE EN RÈGLE DE RÉDACTION : « l'engagement
       écologique durable est SUBORDONNÉ À L'AUTORISATION DU CRÉANCIER, lequel
       n'a pas intérêt à y consentir puisque LA CHARGE DÉPRÉCIE L'ASSIETTE DE SA
-      SÛRETÉ ». APPLICATION DE L1.C07 ET L1.C09 QU'AUCUN DES DEUX N'AVAIT VUE :
-      le créancier ne décide pas seulement de ce qui se finance, IL DÉCIDE DE CE
+      SÛRETÉ ». APPLICATION DE L1.C07 ET L1.C09, EN HYPOTHÈSE :
+      le créancier ne déciderait pas seulement de ce qui se finance, IL DÉCIDERAIT DE CE
       QUI PEUT ÊTRE PROTÉGÉ. RÈGLE DE CONCEPTION TIRÉE DE LA COMPARAISON DES
       DEUX TIERS : le preneur à bail rural, à qui la loi a écrit une procédure,
       détient un veto BORNÉ (deux mois, silence valant acceptation, refus
-      motivé) ; le créancier, sur lequel la loi s'est tue, détient un veto SANS
-      LIMITE. UNE PROCÉDURE ÉCRITE BORNE UN VETO ; UN SILENCE DE LA LOI LE REND
-      ILLIMITÉ — symétrie de L11.C29 sur les dérogations. RÉSERVE FORTE, portée
+      motivé) ; le créancier, sur lequel la loi s'est tue, détiendrait, si la
+      pratique notariale était établie, un veto SANS
+      LIMITE. UNE PROCÉDURE ÉCRITE BORNE UN VETO ; UN SILENCE DE LA LOI PEUT LE
+      RENDRE ILLIMITÉ — symétrie de L11.C29 sur les dérogations. RÉSERVE FORTE, portée
       par le registre : le verrou du créancier est une PRATIQUE NOTARIALE, NON
       UNE RÈGLE LÉGALE EXPLICITE, et aucune décision judiciaire n'a tranché ;
       si un juge jugeait le contraire, la conclusion tomberait. (46) LE BAIL
       RÉEL D'ADAPTATION À L'ÉROSION CÔTIÈRE est LE SEUL INSTRUMENT DU CORPUS
-      DONT LE TERME EST ÉCRIT PAR UNE VARIABLE PHYSIQUE : durée fixée « en
+      DONT LE TERME EST ÉCRIT PAR UNE VARIABLE PHYSIQUE : durée fixée en
       fonction de l'état des connaissances quant à l'évolution prévisible du
-      recul du trait de côte », résiliation DE PLEIN DROIT au constat que la
-      sécurité des personnes ne peut plus être assurée, renaturation finale aux
-      frais du preneur, ordre public déclaré — ET IL NE DEMANDE L'ACCORD DE
-      PERSONNE. Son objet est pourtant UN RETRAIT, non une conservation : le
+      recul du trait de côte, résiliation DE PLEIN DROIT au constat que la
+      sécurité des personnes ne peut plus être assurée, renaturation finale
+      faite par le bailleur et payée d'avance dans le prix, ordre public
+      déclaré — ET IL NE PASSE PAR AUCUN CONSENTEMENT PRIVÉ AJOUTÉ SUR UN BIEN
+      GREVÉ. Son objet est pourtant UN RETRAIT, non une conservation : le
       droit français sait écrire une extinction datée mieux qu'une protection
       perpétuelle, et c'est l'inverse du besoin du dispositif. (45) LE SIGNAL —
       le Conseil constitutionnel a jugé en 2018 que l'absence d'expropriation
-      ne porte pas atteinte à la propriété, l'expropriation ayant « pour objet
-      principal de priver le propriétaire de son bien ». RAPPROCHÉ DE L'ARRÊT
+      ne porte pas atteinte à la propriété, l'expropriation ayant pour objet
+      principal de priver le propriétaire de son bien. RAPPROCHÉ DE L'ARRÊT
       ITALIEN DE 2023 : DEUX ORDRES JURIDIQUES, UN MÊME PARTAGE — le contrôle
-      mord sur l'acte qui impose une charge, non sur le fait qui détruit. UN
-      MÉCANISME QUI LAISSE FAIRE EST CONSTITUTIONNELLEMENT PLUS TRANQUILLE
+      mord sur l'acte qui prive, non sur le fait qui détruit, dans la mesure
+      où la décision lue l'établit, qui ne juge pas les mesures de police. UN
+      MÉCANISME QUI LAISSE FAIRE EST, PAR CETTE VOIE, CONSTITUTIONNELLEMENT PLUS TRANQUILLE
       QU'UN MÉCANISME QUI CONTRAINT.
       L6.C08 INSTRUIT LE SOUS-SOL, ET C'EST LÀ QUE TOUT CE QUI PRÉCÈDE CESSE
       DE MORDRE. (51) Le droit minier français DÉTACHE le sous-sol du sol :
       les substances de mine sont concédables par l'État indépendamment de la
-      propriété du sol, et LE PROPRIÉTAIRE N'A AUCUN DROIT D'OPPOSITION à la
-      délivrance d'un titre ni à l'ouverture de travaux. LA CHARGE ATTACHÉE AU
-      BIEN DE L6.C07 NE DESCEND PAS SOUS LA SURFACE — et le mécanisme est
-      général : DÉFINIR UN PÉRIMÈTRE SUFFIT À NEUTRALISER UNE TECHNIQUE DE
+      propriété du sol, et, DANS LES ARTICLES LUS, LE PROPRIÉTAIRE N'A AUCUN
+      POUVOIR D'EMPÊCHER la concession. LA CHARGE ATTACHÉE AU
+      BIEN DE L6.C07 NE DESCEND PAS SOUS LA SURFACE — et le mécanisme pourrait
+      être général : DÉFINIR UN PÉRIMÈTRE POURRAIT SUFFIRE À NEUTRALISER UNE TECHNIQUE DE
       COMMUN FONDÉE SUR LA PROPRIÉTÉ, SANS RIEN ABROGER. Le corpus ne peut pas
       dire si la redevance tréfoncière compense, faute de la connaître.
       (52) LA TECHNIQUE DE FERMETURE QUE L11 CHERCHAIT EXISTE, ET ELLE A PASSÉ
@@ -733,65 +738,66 @@ livres:
       PUBLIC MAJEUR, et cette reconnaissance « ne peut être contestée qu'à
       l'occasion d'un recours dirigé contre le décret, DONT ELLE EST
       DIVISIBLE ». Conformité le 5 mars 2025 (n° 2024-1126 QPC), application
-      par le Conseil d'État le 30 septembre 2025 (n° 497567, Lebon) en
-      CONTRÔLE NORMAL. SUR TROIS CONDITIONS CUMULATIVES ELLE N'EN FERME QU'UNE,
+      par le Conseil d'État le 30 septembre 2025 (n° 497567, Lebon).
+      SUR TROIS CONDITIONS CUMULATIVES ELLE N'EN FERME QU'UNE,
       ET C'EST LA CONDITION NORMATIVE : les deux conditions factuelles —
       absence de solution alternative, état de conservation des espèces —
       restent contestables projet par projet. C'EST LE PARTAGE QUE L11 N'AVAIT
-      PAS SU ÉCRIRE : une valeur normative contestable UNE FOIS, à une date,
+      PAS SU ÉCRIRE : une valeur normative contestable
       contre l'acte qui la pose. LE CORPUS DIT CE QU'IL EN COÛTE : la technique
-      a été construite POUR ACCÉLÉRER UNE EXTRACTION, dans une loi dite
-      d'industrie verte, et son premier cas d'application est une mine. Forme
+      vient d'une loi dite d'industrie verte, ses deux premiers bénéficiaires
+      sont des usines photovoltaïques, et un instrument qui ferme une question
+      normative sert celui qui tient le décret. Forme
       tenue pour transposable, NON PRÉSENTÉE COMME UNE CONQUÊTE.
       (50) GRANT TOWNSHIP — l'ordonnance communale reconnaissant des droits aux
-      écosystèmes a été invalidée en 2015 SUR LA COMPÉTENCE, non sur le fond :
-      trois motifs de droit de l'État de Pennsylvanie, « LES MOTIFS NE SONT PAS
-      CONSTITUTIONNELS », et la même décision juge que la loi pétrolière NE
-      PRÉEMPTAIT PAS l'ordonnance. FAIT LE PLUS LOURD : dans cette procédure,
+      écosystèmes a perdu six dispositions en 2015, sur quatre chefs de droit
+      de l'État de Pennsylvanie, dont le dépassement de compétence ; les griefs
+      tirés de la Constitution fédérale, réservés en 2015, ont été accueillis
+      sur trois points en 2017 ; le moyen tiré de la loi pétrolière a été
+      écarté sans examen. FAIT LE PLUS LOURD : dans cette procédure,
       l'intervention de l'association pétrolière A ÉTÉ ADMISE et celle formée
-      AU NOM DE L'ÉCOSYSTÈME REFUSÉE. C'EST P17 DANS SA FORME LA PLUS DURE, et
-      elle corrige L6.C05 : un porteur s'est présenté, il a été écarté. Le
-      cercle est visible — l'entité ne peut pas défendre en justice l'acte qui
-      lui donne qualité pour agir.
-      RÈGLE DU CHAPITRE : LA QUESTION N'EST JAMAIS SI UN ÉCOSYSTÈME PEUT AVOIR
-      DES DROITS, MAIS QUEL NIVEAU A COMPÉTENCE POUR LES LUI DONNER. Les trois
-      régimes qui tiennent ont été posés au niveau compétent (lois nationales
-      italienne et néo-zélandaise, décret d'État) ; celui qui est tombé a été
-      posé en dessous. CONTRAINTE NOUVELLE SUR LA POLYCENTRICITÉ, juridique
+      AU NOM DE L'ÉCOSYSTÈME REFUSÉE. C'EST P17 DANS SA FORME LA PLUS DURE :
+      un porteur s'est présenté, il a été écarté.
+      RÈGLE DU CHAPITRE, QUI RESTE UNE HYPOTHÈSE : LA QUESTION N'EST PAS SI UN ÉCOSYSTÈME PEUT AVOIR
+      DES DROITS, MAIS QUEL NIVEAU A COMPÉTENCE POUR LES LUI DONNER. Les deux
+      régimes qui tiendraient ont été posés au niveau compétent (lois nationales
+      italienne et néo-zélandaise) ; le décret français a tenu, mais il sert un
+      projet, non un écosystème ; celui qui est tombé a été posé en dessous, et
+      la compétence est l'un de ses motifs de chute, non le seul. CONTRAINTE NOUVELLE SUR LA POLYCENTRICITÉ, juridique
       celle-là, qui s'ajoute à la contrainte économique de L11.C16 : l'échelon
-      local peut constater et administrer, IL NE PEUT PAS CRÉER LE TITRE. Et
-      réciproque de L20.C12 : CE QUE LE TRAITÉ NE POSE PAS LUI-MÊME, AUCUN
-      ÉCHELON INFÉRIEUR NE LE POSERA VALABLEMENT À SA PLACE.
-      SÉQUENCE POSTÉRIEURE À 2015 NON EMPLOYÉE — le registre la qualifie de
-      fait rapporté sur sources partisanes, à recouper. AUCUN DES TEXTES DE CE
-      CHAPITRE N'A ÉTÉ LU, tous publics et gratuits.
+      local peut constater et administrer, IL NE PEUT PAS CRÉER LE TITRE, en
+      hypothèse et sur un seul cas lu. Et
+      réciproque de L20.C12, en choix de conception : CE QUE LE TRAITÉ NE POSE
+      PAS LUI-MÊME, LE DISPOSITIF NE COMPTE PAS QU'UN ÉCHELON INFÉRIEUR LE POSE
+      VALABLEMENT À SA PLACE.
+      SÉQUENCE POSTÉRIEURE À 2015 DEVANT LES JURIDICTIONS DE PENNSYLVANIE NON
+      EMPLOYÉE — le registre la qualifie de
+      fait rapporté sur sources partisanes, à recouper.
       CORROBORATION RELEVÉE APRÈS COUP, sur le texte complet de l'entrée 59 :
       l'arrêt n° 113 de 2018 de la Cour constitutionnelle italienne retient que
       « LA NATURE RÉELLE DU DROIT CIVIQUE RATTACHE LA MATIÈRE À L'ORDRE CIVIL,
-      COMPÉTENCE EXCLUSIVE DE L'ÉTAT ». C'est la règle de L6.C08 dite par un
-      quatrième ordre juridique : la région ne peut pas légiférer sur le
-      commun, l'État seul le peut. L'entrée 59 portait par ailleurs l'alinéa 6
+      COMPÉTENCE EXCLUSIVE DE L'ÉTAT ». L'entrée 59 portait par ailleurs l'alinéa 6
       sur la contrainte paysagère, que L6.C06 a établi sur le texte de la loi.
       L6.C09, LE MÊME JOUR, MET EN REGARD DEUX INSTRUMENTS QUI ÉCHOUENT DE DEUX
       FAÇONS OPPOSÉES. (56) LE TRAITÉ DE L'OMPI DU 24 MAI 2024 crée une
-      obligation de divulgation d'origine au bénéfice d'un peuple ou d'une
-      communauté identifiée — SEUL BÉNÉFICIAIRE NON ÉTATIQUE NOMMÉ QUE LE
-      CORPUS TIENNE — puis lui retire ses remèdes. QUATRE LIMITES, énoncées
+      obligation de divulgation d'origine, qui oblige à nommer le peuple ou la
+      communauté qui a fourni le savoir sans rien lui donner, et protège le
+      brevet délivré contre le seul défaut de
+      divulgation. QUATRE LIMITES, énoncées
       ensemble comme le registre l'exige : pas de vérification imposée aux
-      offices ; rectification préalable hors fraude ; AUCUNE INVALIDATION DU
-      BREVET NI AUCUN REMÈDE AYANT CET EFFET ; non-rétroactivité. Il N'EST PAS
-      EN VIGUEUR : quinze ratifications requises, deux instruments déposés au
-      début de 2026, après vingt-cinq ans de négociation et une adoption PAR
-      CONSENSUS. RÉSULTAT PRINCIPAL — LE DÉSARMEMENT EST À TROIS ÉTAGES, à
+      offices ; rectification préalable, dont une Partie peut exclure la
+      fraude ; AUCUNE RÉVOCATION, INVALIDATION NI INOPPOSABILITÉ DU BREVET
+      DÉLIVRÉ AU SEUL MOTIF DU DÉFAUT ; non-rétroactivité.
+      RÉSULTAT PRINCIPAL — LE DÉSARMEMENT EST À TROIS ÉTAGES, à
       trois endroits différents du texte : déclencheur resserré par DEUX
-      CONDITIONS CUMULATIVES ; constatation neutralisée ; remède exclu par une
-      clause RÉDIGÉE PAR L'EFFET, qui ferme d'avance les remèdes non encore
-      imaginés — inverse exact de ce que L11.C29 réclame. LE CORPUS S'EN FAIT
+      CONDITIONS CUMULATIVES ; constatation neutralisée ; remède exclu sur le
+      seul brevet délivré. LE CORPUS S'EN FAIT
       UN TEST CONTRE LUI-MÊME, versé au registre de falsification (F8).
       (57) LA GRADATION INTERAMÉRICAINE apporte à L11.C24 une option de
-      conception non considérée : UN SEUIL DÉFINI PAR SA CONSÉQUENCE —
-      consentement requis lorsque le projet est « susceptible de mettre en
-      péril la subsistance physique, culturelle ou économique » — QUI NE SE
+      conception non considérée : UN SEUIL DÉFINI PAR SA CONSÉQUENCE — une
+      limite absolue, qui interdit toute restriction mettant en danger la
+      survie du peuple (§ 128), le consentement se déclenchant, lui, par la
+      taille du projet et l'ampleur de son impact (§ 134) — QUI NE SE
       CONTOURNE PAS PAR LE FRACTIONNEMENT, puisque c'est l'effet qui le
       déclenche. COÛT NOMMÉ : la mesure passe à l'amont, d'où l'exigence
       d'ÉTUDES D'IMPACT PRÉALABLES, qu'il faut que quelqu'un paie et qu'un
@@ -801,46 +807,47 @@ livres:
       concerné. RÉSERVE : l'obligation est CONSTRUITE PAR INTERPRÉTATION, à
       partir d'un droit de propriété et d'instruments non opposables au
       défendeur ; ce qu'un juge a déduit, un autre peut le déduire autrement.
-      TROISIÈME CAS D'INEXÉCUTION DU LIVRE, et l'objet manquant est le même que
-      dans le premier : LA DÉLIMITATION FONCIÈRE. Un droit sur un territoire
+      EXÉCUTION NON ÉTABLIE ; l'objet ordonné est le même que dans l'affaire
+      Ogiek : LA DÉLIMITATION FONCIÈRE. Un droit sur un territoire
       sans limites tracées n'a pas d'assiette, et aucune juridiction ne trace
       de limites à la place d'un État.
-      L6.C10 RÉUNIT DEUX DÉCISIONS PUBLIQUES QUI PLACENT QUELQUE CHOSE
-      AU-DESSUS DU SIGNAL DE PRIX, À DEUX NIVEAUX. (47) Le 31 janvier 2020
-      (n° 2019-823 QPC), la protection de l'environnement PASSE DE BUT
-      D'INTÉRÊT GÉNÉRAL — qui justifie une atteinte à la liberté d'entreprendre
-      — À OBJECTIF DE VALEUR CONSTITUTIONNELLE, QUI ENTRE DANS LA BALANCE À
-      ÉGALITÉ DE RANG ; l'antériorité de 2013 (n° 2013-346 QPC) est datée, et
-      L'APPORT EST CE PASSAGE. C'EST UN DÉPLACEMENT DE LA CHARGE, NON UN
-      RENFORCEMENT DU DEGRÉ — et c'est, en droit national, l'égalisation de
-      rang dont L20.C03 avait établi qu'elle était le verrou réel au niveau
-      européen. PORTÉE NON MESURÉE : aucune décision d'application n'est
+      L6.C10 RÉUNIT DEUX DÉCISIONS PUBLIQUES QUI, SELON LA LECTURE DE
+      L'AUTEUR, PLACENT QUELQUE CHOSE À CÔTÉ DU SIGNAL DE PRIX, À DEUX NIVEAUX.
+      (47) Le 31 janvier 2020 (n° 2019-823 QPC), la protection de
+      l'environnement PASSE DE BUT D'INTÉRÊT GÉNÉRAL — qui justifie une
+      atteinte à la liberté d'entreprendre — À OBJECTIF DE VALEUR
+      CONSTITUTIONNELLE, que le législateur concilie avec la liberté
+      d'entreprendre ; la décision de 2013 (n° 2013-346 QPC) n'est ni la seule
+      antériorité ni la dernière. Le rapprochement avec ce que L20.C03 tient du
+      mandat européen de la banque centrale reste une hypothèse. PORTÉE NON MESURÉE : aucune décision d'application n'est
       ouverte. La même décision juge que LE LÉGISLATEUR PEUT TENIR COMPTE DES
       EFFETS PORTÉS À L'ENVIRONNEMENT À L'ÉTRANGER par des activités exercées
       en France — appui que le corpus n'avait pas — MAIS LA LIMITE EST NETTE :
       l'énoncé regarde au-delà de la frontière la conséquence d'un acte
       accompli EN DEÇÀ, non l'inverse, DONC LE CAS DE L'AJUSTEMENT AUX
       FRONTIÈRES N'EST PAS COUVERT.
-      (48) Depuis la loi du 13 juillet 1982, le régime des catastrophes
-      naturelles repose sur une SURPRIME UNIFORME NON INDEXÉE SUR LE RISQUE,
-      réassurée publiquement : UN PRIX QUE LA LOI EMPÊCHE DÉLIBÉRÉMENT DE
-      SIGNALER, inverse exact de ce que le dispositif construit. D'OÙ UNE
-      CONTRAINTE CONTRE LE CORPUS, JAMAIS FORMULÉE, VERSÉE EN ARBITRAGE A34 :
+      (48) Dans le régime des catastrophes naturelles, le code des assurances
+      fait fixer par l'État le taux de la surprime, un par catégorie de
+      contrat, et la caisse centrale de réassurance réassure avec la garantie
+      de l'État : CETTE PART DU PRIX NE SIGNALE PAS LE RISQUE, inverse de ce
+      que le dispositif construit. D'OÙ UNE
+      CONTRAINTE CONTRE LE CORPUS, VERSÉE EN ARBITRAGE A34, QUE L1.C21 ET
+      L11.C24 FORMULENT DÉJÀ :
       un barème qui fait dire au prix la vérité écologique EXCLUT CEUX QUI NE
-      PEUVENT PAS LA PAYER, et L1.C21 comme L11.C24 raisonnent sur
-      l'orientation des comportements, JAMAIS SUR LES AGENTS QUE LE SIGNAL
-      EXCLUT. Le droit français a tranché ce dilemme en 1982, dans l'autre
-      sens, et PAR LA LOI. L'ACPR projette à 2050 une multiplication par cinq
-      des zones touchées et des primes en hausse jusqu'à 200 % : la
+      PEUVENT PAS LA PAYER. Le code des assurances tranche ce dilemme dans l'autre sens.
+      L'encadré des chiffres clés de l'ACPR donne une sinistralité multipliée
+      par deux à cinq dans les départements les plus touchés et des primes en
+      hausse de 130 à 200 % sur trente ans : la
       mutualisation tient tant que la part exposée reste minoritaire, et son
       déplacement NE DÉRÈGLE PAS LE BARÈME, IL DÉPLACE LA FRONTIÈRE ENTRE CEUX
       QUI PAIENT POUR LES AUTRES ET CEUX POUR QUI L'ON PAIE.
       PATRON DE MÉTHODE TENU POUR TRANSPOSABLE À TOUT LE CORPUS, tiré de la
       règle de rédaction la plus exigeante du registre : le corpus n'écrit pas
       que des biens sont devenus inassurables en France ; il écrit que l'accès
-      formel est maintenu selon le seul relevé disponible, QUE CE RELEVÉ EXCLUT
-      DE SON PÉRIMÈTRE LES PRIX ET LES FRANCHISES, et que c'est par les prix et
-      les franchises que l'inassurabilité se manifeste. UNE MESURE QUI CONCLUT
+      formel est maintenu selon le relevé de l'Observatoire de l'assurabilité
+      des risques naturels, qui n'est pas le seul, QUE CE RELEVÉ
+      EXCLUT DE SON PÉRIMÈTRE LES PRIX DES CONTRATS ET LA SURPRIME, et que c'est par les prix et
+      les franchises que l'inassurabilité se manifesterait. UNE MESURE QUI CONCLUT
       QUE LE SYSTÈME FONCTIONNE SE LIT D'ABORD SUR SON PÉRIMÈTRE DÉCLARÉ, ET LA
       DÉMONSTRATION NE CONSISTE PAS À CONTREDIRE LE RELEVÉ MAIS À NOMMER CE
       QU'IL NE REGARDE PAS. Le chiffre de 1,7 million de personnes sans
@@ -874,8 +881,8 @@ livres:
       l'est pas ») et son effet non voulu : faire du périmètre communal la seule
       échelle possible du commun, alors qu'un pâturage, un versant ou un bassin
       n'ont aucune raison d'épouser les limites administratives — C'EST LA
-      CONTRAINTE DE POLYCENTRICITÉ DE L6.C08 PRISE PAR L'AUTRE BOUT, ET MIEUX
-      DITE.
+      CONTRAINTE DE POLYCENTRICITÉ QUE L6.C08 TIENT EN HYPOTHÈSE, SUR UN SEUL
+      CAS, PRISE PAR L'AUTRE BOUT, ET MIEUX DITE.
       CE QUE LE CORPUS AVAIT ET QUE L'ÉPISODE N'A PAS : l'ARRÊT N° 119 DE 2023,
       que l'épisode décrit encore comme « un débat jurisprudentiel nourri » ;
       l'article 43 de la Constitution ; « ordinamento giuridico primario »,
@@ -888,17 +895,17 @@ livres:
       L6.C05 n'avait pas : (1) LA REPRÉSENTATION D'UNE ENTITÉ NATURELLE EST UNE
       ATTRIBUTION D'INTENTION — « un fleuve ne veut rien ; son représentant
       décide de ce qu'il aurait voulu » ; (2) les faits de Te Urewera, plus
-      lourds que le résumé : 29 refuges incendiés fin 2022, DIX DE PLUS APRÈS
-      L'INJONCTION, condamnation du 14 décembre 2023 atteignant aussi LA
-      DIRECTRICE GÉNÉRALE DU DÉPARTEMENT DE LA CONSERVATION, appel retiré sans
-      commentaire ; (3) trois architectures — gouvernance conjointe, commission
+      lourds que le résumé : 29 refuges incendiés fin 2022, AU MOINS DIX
+      AUTRES ENSUITE, PAR DES INCONNUS, jugement du 14 décembre 2023 disant
+      que le conseil, l'entité tribale et l'État ont agi illégalement, la
+      réparation restant à fixer ; (3) trois architectures — gouvernance conjointe, commission
       paritaire, tuteur administratif — et AUCUNE ACTION DE L'ORGANE INSTITUÉ
       CONTRE L'ÉTAT INSTITUTEUR IDENTIFIÉE, les trois constats étant au SIXIÈME
       ÉTAT ; (4) LE MIROIR, que le corpus n'avait nulle part : le modèle indien
-      SUSPENDU LE 7 JUILLET 2017 SUR POURVOI DE L'ÉTAT LUI-MÊME, au motif que la
-      personnalité expose les gardiens à répondre DES DOMMAGES CAUSÉS PAR LE
-      FLEUVE. LE CORPUS TRAITE LA PERSONNALITÉ COMME UNE CAPACITÉ ET N'A JAMAIS
-      EXAMINÉ LE VERSANT PASSIF. S'y ajoute la distinction représentant /
+      SUSPENDU LE 7 JUILLET 2017, sur une requête de l'État aux fins
+      d'autorisation d'appel, sans motif écrit. L6.C05 § 2 EXAMINE DÉSORMAIS
+      QUI RÉPOND DES DOMMAGES QUE CAUSE UNE ENTITÉ NATURELLE DOTÉE DE LA
+      PERSONNALITÉ. S'y ajoute la distinction représentant /
       DEMANDEUR HABILITÉ : le premier trahit, le second s'abstient, et rien ne
       sanctionne celui qui, ayant qualité pour agir, choisit de ne pas agir.
       DEUX CORRECTIONS APPORTÉES À C11 LE JOUR MÊME, SUR RELECTURE
@@ -911,8 +918,8 @@ livres:
       que le juge ne peut pas faire, c'est arbitrer sur le silence de
       l'instrument. (b) L'IMPOSSIBILITÉ STRUCTURELLE POUR UN ORGANE COMPRENANT
       L'ÉTAT D'AGIR CONTRE LUI N'EST PAS DÉMONTRÉE : c'est une INFÉRENCE de
-      l'auteur, appuyée sur deux prémisses non vérifiées — le vote par consensus
-      et l'absence de règle de déport — et la preuve disponible n'est qu'une
+      l'auteur, appuyée sur une prémisse non vérifiée — l'absence de règle de
+      déport — et la preuve disponible n'est qu'une
       NON-IDENTIFICATION datée. La réserve rend le résultat plus utile : si
       l'obstacle tient à la règle de décision, IL SE LÈVE PAR LA RÈGLE DE
       DÉCISION — déport obligatoire des membres publics quand l'action vise
@@ -925,8 +932,8 @@ livres:
       RÉSISTE À UN RAPPORT DE FORCES QUI CHANGE existe, elle est documentée, ET
       ELLE PROTÈGE LES INVESTISSEMENTS — art. 47 § 3 du traité sur la Charte de
       l'énergie, VINGT ANS de protection des investissements antérieurs après
-      le retrait. Ratifier prend des mois, sortir pleinement peut prendre vingt
-      ans. UN MÉCANISME QUI REND UNE DÉCISION RÉSISTANTE À SA RÉVISION EST
+      le retrait. De la notification à l'extinction complète, sortir prend
+      vingt et un ans au moins. UN MÉCANISME QUI REND UNE DÉCISION RÉSISTANTE À SA RÉVISION EST
       INDIFFÉRENT AU SENS DE CETTE DÉCISION : L7.C13 ne peut pas demander une
       sanctuarisation sans écrire qu'elle armera aussi ceux qui viendront
       après. DEUXIÈME OCCURRENCE DE LA MÊME SYMÉTRIE après la technique de
@@ -935,29 +942,30 @@ livres:
       SIENNE. Aucun ne porte de valeur propre.
       RÉSULTAT MONÉTAIRE QUE LE CORPUS N'AVAIT NULLE PART : une créance née
       d'une politique écologique DEVIENT UN ACTIF FINANCIER AVANT D'ÊTRE UN
-      DROIT ACQUIS — droits économiques monétisés, avance versée contre tranches
+      DROIT ACQUIS — participation à ses produits financée, avance versée contre tranches
       conditionnelles, risque d'annulation assuré. CE QUI DEVIENT FINANÇABLE EST
       LE LITIGE LUI-MÊME, et sa valeur suit la probabilité que l'État perde.
-      C'est L1.C09 sur un objet que ce chapitre n'avait pas prévu.
+      L1.C09 § 6 nomme cette application et ne la compte pas comme une règle.
       QUATRE GRANDEURS PORTÉES SOUS LES QUALIFICATIONS QUE LE REGISTRE IMPOSE :
-      162 affaires CONNUES au 1er décembre 2023, sans édition postérieure, les
+      162 affaires CONNUES au 1er décembre 2023, le corpus n'en tenant pas
+      d'édition postérieure, les
       parties n'étant pas tenues de notifier — plancher dont l'écart au réel
-      est inconnu ; l'exposition modélisée (523,5 Md€ à court terme, 1 300 Md€
-      en 2050, ~42 % sur les contribuables) qualifiée d'INFÉRENCE et JAMAIS
-      PRÉSENTÉE COMME UNE FACTURE ; la sentence Rockhopper de 190 M€ ANNULÉE
-      INTÉGRALEMENT le 2 juin 2025 sur motif de procédure — le cas le plus cité
-      n'a pas été payé ; et 331,8 M€ versés par DÉCISION ADMINISTRATIVE INTERNE
-      hors de tout arbitrage (318,3 + 13,5, sans addition), PREMIÈRE SATISFACTION
-      DE LA DISCIPLINE DES CINQ DONNÉES DE L6.C02 DANS LE LIVRE. L'effet du
-      mécanisme précède sa mise en œuvre, et un compte des sentences ne le
-      mesure pas.
+      est inconnu ; le coût potentiel pour les contribuables chiffré par un
+      rapport (523,5 Md€, 1 300 Md€
+      en 2050, dont ~42 % pour les contribuables européens) tenu pour une
+      estimation conditionnelle et JAMAIS
+      PRÉSENTÉ COMME UNE FACTURE ; la sentence Rockhopper d'environ 190 M€
+      ANNULÉE — le cas le plus cité
+      n'a pas été payé ; et 331,8 M€ accordés sous condition suspensive, non
+      encore versés, par DÉCISION ADMINISTRATIVE INTERNE
+      hors de tout arbitrage (318,3 + 13,5, sans addition).
       NON ÉTABLI ET PORTÉ COMME TEL : l'épisode 01 avance que l'autocensure
       préventive pèse plus lourd que les condamnations. C'EST UNE INFÉRENCE DE
       L'AUTEUR ; le corpus ne tient aucune mesure ni aucune méthode, et ne
       convertit pas ce point non établi en négation.
       F4 ÉTENDU (et non F9 créé) : l'arbitrage d'investissement n'apparaissait
       NULLE PART dans falsification.md — vérifié avant d'affirmer, après
-      l'incident du même jour sur L11.C10. Recoupe directement L1.C18 § 2 : Équateur 2008,
+      l'incident du même jour sur L11.C10. Recoupe directement L1.C18 § 1 : Équateur 2008,
       Atrato 2016, Te Awa Tupua 2017. C'est le livre qui doit établir ce que
       L1.C18 ne fait qu'énoncer — et le seul qui puisse porter l'obstacle des
       traités relevé en L1.C18 § 6, si l'on ne lui donne pas de livre propre.
@@ -2189,7 +2197,7 @@ livres:
       est un commun est ce qui l'empêche d'être l'actif de quiconque, et
       réguler ne vaut pas contrôler. Neuvième condition de falsification F9
       posée en conséquence, portant sur le titre et non sur la mesure, avec sa
-      sortie nommée - droit réel inhérent de L6.C06 couplé à la valorisation à
+      sortie nommée - le droit qui a les traits de la réalité, que lit L6.C06, couplé à la valorisation à
       bénéficiaire nommé de L11.C16 - dont le corpus tient les deux moitiés et
       pas le lien. La question léguée est de DROIT DES BIENS et non de
       statistique, et elle est adressée au Livre 6.
@@ -3343,7 +3351,7 @@ livres:
       COMME TELLE.
       TROISIEME ACQUIS, DEFAVORABLE : la verification auto-administree est LE
       POINT COMMUN DE TOUS LES INSTRUMENTS INSTRUITS -- celui-ci, la perception
-      nationale de L11.C21, le traite desarme de L6.C09. Dans les trois cas,
+      nationale de L11.C21, le traite de L6.C09, desarme pour le brevet delivre. Dans les trois cas,
       CELUI QUI DOIT APPLIQUER EST CELUI QUI DECLARE. Le corpus n'a jamais
       rencontre un instrument ou UN TIERS verifie, sauf l'ajustement aux
       frontieres de L20.C20 -- et son dispositif repose sur une qualification

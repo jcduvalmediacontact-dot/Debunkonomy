@@ -97,7 +97,7 @@ renvois: [L1.C09, L1.C18, L1.C20, L1.C29, L5.C02, L5.C08, L6.C06, L6.C08, L11.C1
 
 ::hypothese:: **Le corpus borne cette condition, et la borne est ce qui la rend testable.** **F9 ne dit pas qu'un commun ne peut pas être valorisé** — L11.C16 tient une valorisation à bénéficiaire nommé en droit positif. **Elle ne dit pas que la reconnaissance soit impossible** — elle dit qu'elle exige **un titre**, et que le corpus n'en tient aucun au bénéfice de l'émetteur.
 
-::etat:: **La sortie est nommée, et le corpus tient ses deux moitiés sans le lien.** **L6.C06** : un droit réel inhérent qui **suit le fonds**, opposable **erga omnes**, survivant à la vente forcée — **c'est une capacité de restreindre.** **L11.C16** : une valorisation à **bénéficiaire nommé**, distinct de l'État, sur un patrimoine qualifié de **copropriété intergénérationnelle**.
+::etat:: **La sortie est nommée, et le corpus tient ses deux moitiés sans le lien.** **L6.C06** : un droit qui a les traits de la réalité et qui **suit le fonds**, opposable **erga omnes**, survivant à la vente forcée — **c'est une capacité de restreindre.** **L11.C16** : une valorisation à **bénéficiaire nommé**, distinct de l'État, sur un patrimoine qualifié de **copropriété intergénérationnelle**.
 
 ::etat:: **Ce qui manque est le rattachement** : le titulaire y est la collectivité des ayants droit, l'émetteur est une institution tierce, **et aucune source ne relie les deux.** **F9 se lève par un montage juridique, non par une meilleure statistique.**
 
@@ -117,7 +117,7 @@ renvois: [L1.C09, L1.C18, L1.C20, L1.C29, L5.C02, L5.C08, L6.C06, L6.C08, L11.C1
 
 ::hypothese:: **Les trois conditions d'A30 n'ont pas le même sort.** **L'applicabilité n'a pas avancé.** **La mesure échoue par la structure de l'instrument.** **Et le contrôle a changé de nature : il n'est plus une question de vérification mais une exclusion inscrite dans la définition de l'actif** — la capacité d'exclure distingue l'actif du bien public, **et réguler ne vaut pas contrôler.**
 
-::hypothese:: **F2 ne couvre pas cela, et le test est simple : à mesure parfaite, deux obstacles subsistent** — la valeur serait libellée dans les prix du régime contesté, et la ressource resterait exclue de la définition de l'actif. **Le corpus propose donc F9, portant sur LE TITRE et non sur la mesure**, avec sa sortie nommée : un droit réel inhérent qui suit le fonds, couplé à une valorisation à bénéficiaire nommé. **Le corpus tient les deux moitiés et pas le lien.**
+::hypothese:: **F2 ne couvre pas cela, et le test est simple : à mesure parfaite, deux obstacles subsistent** — la valeur serait libellée dans les prix du régime contesté, et la ressource resterait exclue de la définition de l'actif. **Le corpus propose donc F9, portant sur LE TITRE et non sur la mesure**, avec sa sortie nommée : un droit qui a les traits de la réalité et qui suit le fonds, couplé à une valorisation à bénéficiaire nommé. **Le corpus tient les deux moitiés et pas le lien.**
 
 ::etat:: **La question que ce livre lègue n'est pas comptable** : **à quel titre une institution émettrice serait-elle titulaire d'un droit réel sur un fonds qu'elle ne possède pas.** **Elle est adressée au Livre 6 autant qu'à celui-ci, et F9 se lève par un montage juridique, non par une meilleure statistique.**
 

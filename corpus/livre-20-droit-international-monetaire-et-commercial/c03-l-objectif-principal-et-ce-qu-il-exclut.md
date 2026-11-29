@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-10-01
+revision_de_fond: 2026-11-28
 autorite: preparatoire
 citable: false
 regime: conception
@@ -100,9 +100,9 @@ renvois: [L1.C01, L1.C18, L1.C20, L7.C03, L8.C12, L8.C34, L11.C16, L20.C01, L20.
 
 ::etat:: **Annotation portée à la clôture de la passe 1 du Livre 6.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **L'égalisation de rang que ce chapitre déclare manquante existe en droit national, et elle est datée** [L6.C10]. **Conseil constitutionnel, n° 2019-823 QPC du 31 janvier 2020, texte lu le 2026-09-07** : la protection de l'environnement, « patrimoine commun des êtres humains », **constitue un objectif de valeur constitutionnelle**, et « il appartient au législateur d'assurer la conciliation de ces objectifs avec l'exercice de la liberté d'entreprendre ». **Antériorité datée de 2013**, où elle n'était qu'un *but d'intérêt général*.
+::etat:: **L6.C10 rapporte, en hypothèse, un rapprochement que l'auteur fait entre ce chapitre et une décision de droit national, et elle est datée** [L6.C10]. **Conseil constitutionnel, n° 2019-823 QPC du 31 janvier 2020, texte lu le 2026-09-07** : la protection de l'environnement, « patrimoine commun des êtres humains », **constitue un objectif de valeur constitutionnelle**, et il appartient au législateur de concilier ces objectifs avec l'exercice de la liberté d'entreprendre. **La décision de 2013 en est une antériorité, ni la seule ni la dernière**, où elle n'était qu'un *but d'intérêt général*.
 
-::hypothese:: **L'apport est ce passage, et c'est un déplacement de la CHARGE, non un renforcement du DEGRÉ.** Un but d'intérêt général excuse une atteinte ; un objectif de valeur constitutionnelle **entre dans la balance à égalité de rang.**
+::hypothese:: **L'apport est ce passage, et c'est un déplacement de la CHARGE, non un renforcement du DEGRÉ.** Un but d'intérêt général excuse une atteinte ; un objectif de valeur constitutionnelle **entre dans la balance.**
 
 ::etat:: **MAIS L'INTENSITÉ DU CONTRÔLE EST RESTREINTE, et le corpus le porte** : le Conseil ne pèse pas lui-même, il vérifie que la conciliation « **n'est pas manifestement déséquilibrée** ».
 

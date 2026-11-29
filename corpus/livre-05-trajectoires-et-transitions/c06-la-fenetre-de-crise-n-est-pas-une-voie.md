@@ -27,6 +27,11 @@ sources_primaires:
     nature: donnees
     reference: "**L6.C10**, sur des sources institutionnelles nommées. **L'exercice de résistance climatique de l'Autorité de contrôle prudentiel et de résolution, publié en décembre 2024**, projette à **2050** une **multiplication par cinq des zones touchées** et une **hausse des primes pouvant atteindre deux cents pour cent**. **RÈGLE DE RÉDACTION DU REGISTRE, respectée ici** : ne jamais écrire que des biens sont devenus inassurables ; écrire que l'accès formel est maintenu selon le seul relevé disponible, **que ce relevé exclut de son périmètre les prix et les franchises, et que c'est par les prix et les franchises que l'inassurabilité se manifeste**"
     etat_lecture: a_requalifier
+  # 2026-11-29 : les chiffres, la date de publication et le seul relevé que cette entrée prête à L6.C10 n'y sont plus ; son texte est
+  # gardé tel que le manifeste le fixe. L6.C10 § 4 (l. 161) lit un rapport sans date de publication sur sa couverture ni dans les pages
+  # lues, dont l'encadré des chiffres clés, sans nommer de scénario, donne une sinistralité multipliée par deux à cinq dans les
+  # départements les plus touchés et des primes en hausse de 130 à 200 % sur trente ans ; § 5 (l. 177) dit que le relevé de l'Observatoire
+  # n'est pas le seul.
 verifications_en_attente:
   # 2026-10-02, CORRECTION DE FOND, sur l'ordre 18 de l'ordre du jour (Fable, 2026-10-01, 21 h 10, sur le mot de l'auteur « OK ! et Donne tes consignes à Opus stp ») :
   # propagation de quatrième rang (renvois qui font tenir à leur cible ce qu'elle ne tient pas ou plus) : au § 2, la lecture en deux ruptures de la chronologie 1971-1976 était donnée pour établie par L3.C03 ; L3.C03 établit la chronologie et tient la lecture en hypothèse (§ 2, § 6).
@@ -98,7 +103,7 @@ renvois: [L1.C25, L3.C03, L3.C04, L5.C01, L5.C02, L5.C03, L6.C10]
 
 ::etat:: **La contrainte exige d'exposer les coûts humains** [S2]. **Le corpus n'a pas de méthode pour estimer les coûts d'une rupture monétaire**, et il refuse d'improviser.
 
-::etat:: **Ce qu'il tient est d'un autre ordre, et il le présente comme tel** [S4]. L'autorité prudentielle française projette à 2050 **une multiplication par cinq des zones touchées** et **une hausse des primes pouvant atteindre deux cents pour cent**. **Et la règle de rédaction est respectée** : le corpus n'écrit pas que des biens sont devenus inassurables ; il écrit que l'accès formel est maintenu selon le seul relevé disponible, **que ce relevé exclut prix et franchises, et que c'est par les prix et les franchises que l'inassurabilité se manifeste.**
+::etat:: **Ce qu'il tient est d'un autre ordre, et il le présente comme tel** [S4]. L'autorité prudentielle française donne, dans l'encadré de ses chiffres clés et sans nommer de scénario, **une sinistralité multipliée par deux à cinq dans les départements les plus touchés** et **des primes en hausse de 130 à 200 % sur trente ans**. **Et la règle de rédaction est respectée** : le corpus n'écrit pas que des biens sont devenus inassurables ; il écrit que l'accès formel est maintenu selon le relevé de l'Observatoire, qui n'est pas le seul, **que ce relevé exclut prix et franchises, et que c'est par les prix et les franchises que l'inassurabilité se manifeste.**
 
 ::hypothese:: **Le corpus relève pourquoi cet exemple est le bon, et il l'est pour une raison de forme.** **Ce n'est pas une catastrophe, c'est un resserrement** — daté, chiffré, produit par une autorité, et qui s'exprime en prix plutôt qu'en effondrement. **C'est exactement le registre que la contrainte de rédaction impose**, et c'est aussi, vraisemblablement, la forme que prend une dégradation réelle.
 

@@ -23,6 +23,10 @@ sources_primaires:
     nature: theorie
     reference: "**Le corpus lui-même.** **L11.C06** : « la carte des classes est **la carte des substitutions praticables** ». **L6.C08** : le droit minier **détache le sous-sol du sol** — les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire n'a **aucun droit d'opposition** ; « définir un périmètre suffit à neutraliser une technique de commun fondée sur la propriété, **sans rien abroger** ». **ARBITRAGE A34, du 2026-09-07** : « un barème qui fait dire au prix la vérité écologique **exclut ceux qui ne peuvent pas la payer** », et l'exclusion est maximale **là où le signal doit être le plus fort** ; asymétrie relevée et inexpliquée — **le demurrage a un seuil d'exemption indexé, le reflux transactionnel n'en a aucun**"
     etat_lecture: a_requalifier
+  # 2026-11-29 : ce que cette entrée prête à L6.C08 sur la concession et le périmètre n'y est plus dit ainsi ; son texte est gardé tel
+  # que le manifeste le fixe. L6.C08 § 1 (l. 158 à 164) tient que la concession, accordée par décret, crée un droit distinct de la
+  # surface, et que dans les articles lus le propriétaire n'a aucun pouvoir de l'empêcher, constat qui ne repose que sur leur silence ;
+  # § 6 (l. 226) tient, en hypothèse et sans pièce au-delà de la concession de mine, que définir un périmètre pourrait suffire.
 verifications_en_attente:
   # 2026-10-01, CORRECTION ÉDITORIALE, sans changement de fond, sur la transmission de Fable inscrite à l'ordre du jour le 2026-10-01 à 20 h 21, au titre de l'ordre 8, avant le dossier d'audit :
   # une espace avant un point, laissée par la correction de troisième rang du même jour (`0c096b2f`), est retirée.
@@ -79,7 +83,7 @@ renvois: [L1.C06, L1.C21, L5.C01, L6.C08, L11.C06, L11.C10, L11.C13]
 
 ## 3. Deux contraintes établies ailleurs, jamais rapportées à la transition
 
-::etat:: **La première vient de L6.C08** [S3]. Le droit minier **détache le sous-sol du sol** : les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire n'a **aucun droit d'opposition.** Et le mécanisme est général — **« définir un périmètre suffit à neutraliser une technique fondée sur la propriété, sans rien abroger ».**
+::etat:: **La première vient de L6.C08** [S3]. Le droit minier **détache le sous-sol du sol** : les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire n'a, dans les articles lus, **aucun pouvoir d'empêcher la concession.** Et le mécanisme pourrait être général — **« définir un périmètre pourrait suffire à neutraliser une technique de commun fondée sur la propriété, sans rien abroger ».**
 
 ::hypothese:: **Le corpus enregistre ce que cela fait à la transition sectorielle, et il ne l'avait pas rapporté.** Un barème qui frappe l'acquisition d'un actif **frappe le propriétaire de cet actif** ; **il ne frappe pas celui qui exploite un sous-sol dont la concession lui vient de l'État.** **Le secteur extractif est donc, sur ce point précis, hors de portée de l'instrument** — et c'est celui dont la transition importe le plus.
 
@@ -121,7 +125,7 @@ renvois: [L1.C06, L1.C21, L5.C01, L6.C08, L11.C06, L11.C10, L11.C13]
 
 ::etat:: **Mais il fournit autre chose, et cela frappe la thèse de ce chapitre** [L18.C04]. « To stay below a 2 °C temperature rise by 2050, we will need **over three billion tonnes of ENERGY TRANSITION MINERALS AND METALS** for wind power, solar and more. »
 
-::hypothese:: **Le corpus enregistre le couplage avec L6.C08, et il aggrave le défaut nommé ici.** **La trajectoire est indexée sur la disponibilité du substitut ; le substitut est fait de minéraux et de métaux ; ceux-ci viennent du sous-sol ; et le droit minier détache le sous-sol du sol, le propriétaire n'ayant aucun droit d'opposition.** **Le substitut vient donc du lieu exact où un barème adossé à la propriété ne mord pas.**
+::hypothese:: **Le corpus enregistre le couplage avec L6.C08, et il aggrave le défaut nommé ici.** **La trajectoire est indexée sur la disponibilité du substitut ; le substitut est fait de minéraux et de métaux ; ceux-ci viennent du sous-sol ; et le droit minier détache le sous-sol du sol, le propriétaire n'ayant, dans les articles lus, aucun pouvoir d'empêcher la concession.** **Le substitut vient donc du lieu exact où un barème adossé à la propriété ne mord pas.**
 
 ::hypothese:: **La conséquence est circulaire et elle dépasse ce que ce chapitre avait nommé.** Il soutenait que l'indexation « exempte par construction les secteurs les plus verrouillés » ; **le corpus ajoute que LE DÉVERROUILLAGE LUI-MÊME PASSE PAR UN SECTEUR EXEMPTÉ.** **Ce n'est plus seulement que le signal ne monte pas là où il faudrait : c'est que la condition de sa montée se produit hors de sa portée.**
 

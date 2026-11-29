@@ -28,7 +28,7 @@ sources_primaires:
     reference: "J.-C. Duval, *L'économie de l'équilibre*, chapitre 9 — la fonction attribuée à la fonte sur les acquisitions d'actifs : « **La fuite vers les actifs spéculatifs ou polluants est interceptée par le premier ressort**, puisque la fonte transactionnelle s'applique également à l'acquisition d'actifs : acheter un bien à fort impact pour échapper au demurrage entraîne **une perte immédiate et bien supérieure**. Il ne reste donc qu'une issue : les actifs réels domestiques à faible impact. » **OUVERT le 2026-09-06.** Et l'arbitrage A32 du même jour, qui fait de ce mécanisme LE CONTRÔLE DES CAPITAUX du dispositif"
     etat_lecture: a_requalifier
 verifications_en_attente:
-  # ── Application de la règle L6.C02 : dire ce que le chiffre mesure ────────
+  # ── Application du principe de L6.C02 § 4 : dire ce que le chiffre mesure ────────
   # Les trois pourcentages ci-dessous mesurent UNE BAISSE DE VOLUME
   # INTERQUOTIDIEN relative à deux groupes de contrôle, sur des actions
   # d'un seul pays, cotées sur une seule place, sous un taux de 0,2 %.
@@ -64,7 +64,7 @@ renvois: [L1.C19, L1.C21, L2.C13, L2.C16, L6.C02, L11.C02, L11.C05, L11.C09, L11
 
 ::etat:: **La méthode isole l'effet** [S1] : différence de différences, avec **deux groupes de contrôle** — les petites sociétés françaises, et les sociétés étrangères cotées sur la même place. Les auteurs notent que la littérature antérieure « ne peut pas isoler l'effet de la taxe des autres évolutions économiques de la même période », et que le seuil du milliard leur fournit cette coupure.
 
-::etat:: **Le corpus applique ici la règle qu'il vient d'adopter en L6.C02, et il dit ce que les chiffres mesurent.** Ils mesurent **une baisse de volume interquotidien**, relative à deux groupes de contrôle, sur les actions d'un seul pays, sous un taux unique de 0,2 %. **Ils ne mesurent ni un rendement fiscal, ni une évasion, ni un déplacement vers d'autres instruments.**
+::etat:: **Le corpus applique ici le principe que L6.C02 § 4 propose, en hypothèse, d'appliquer à toute grandeur, et il dit ce que les chiffres mesurent.** Ils mesurent **une baisse de volume interquotidien**, relative à deux groupes de contrôle, sur les actions d'un seul pays, sous un taux unique de 0,2 %. **Ils ne mesurent ni un rendement fiscal, ni une évasion, ni un déplacement vers d'autres instruments.**
 
 ## 2. Les résultats, dans les deux sens
 

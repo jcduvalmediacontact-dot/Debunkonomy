@@ -108,10 +108,10 @@ renvois: [L1.C17, L1.C22, L7.C05, L7.C13, L11.C16, L20.C01, L20.C11, L20.C17, L2
 
 ::etat:: **Annotation portée à la clôture de la passe 1 du Livre 6.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **Le manque que ce chapitre déclarait est comblé** [L6.C06] — il ne généralise plus depuis un seul cas minéral. **Trois autres régimes entrent au corpus**, dont un ouvert sur son texte : la **loi italienne n° 168 du 20 novembre 2017**, consolidé lu le 2026-09-07.
+::etat:: **Le manque que ce chapitre déclarait n'est comblé qu'à la mesure de trois cas de nature différente** [L6.C06] — il ne généralise plus depuis un seul cas minéral. **Trois autres régimes entrent au corpus**, tous lus sur leurs pièces, dont la **loi italienne n° 168 du 20 novembre 2017**, consolidé lu le 2026-09-07.
 
-::etat:: **La catégorie juridique cherchée existe et elle est plus complète que celle de 1982** : article 3 § 3, « inalienabilità, indivisibilità, inusucapibilità e perpetua destinazione agro-silvo-pastorale », **avec le verbe *resta*** — la loi ne crée pas le régime, elle constate qu'il continue. Six catégories de terres, **plus les corps d'eau.**
+::etat:: **La catégorie juridique cherchée existe et elle est plus complète que celle de 1982** : article 3 § 3, « inalienabilità, indivisibilità, inusucapibilità e perpetua destinazione agro-silvo-pastorale », **avec le verbe *resta*** — pour les terres collectives, on peut y lire que le régime continue ; pour les terres privées, la Cour juge l'inaliénabilité nouvelle. Six catégories de terres, **plus les corps d'eau.**
 
 ::hypothese:: **Mais ce n'est pas l'inaliénabilité qui la fait tenir**, et la Cour constitutionnelle l'a jugé en 2023 en la retranchant pour les terres privées **parce qu'elle ne servait à rien** : les usages civiques ont **l'inhérence, le *ius sequelae* et l'opposabilité *erga omnes***, suivent le fonds quel qu'en soit le propriétaire, **survivent à la vente forcée et s'imposent sans formalité de publicité.**
 
-::hypothese:: **Règle qui remplace celle du bloc : un commun tient non parce qu'on interdit de vendre, mais parce qu'un droit réel inhérent suit le fonds.** Et **une servitude n'est pas un commun** — « le commun attache un droit d'usage à une appartenance ; la servitude attache une charge à un fonds ; l'un crée des sujets, l'autre grève des objets ».
+::hypothese:: **Règle qui remplace celle du bloc : un commun tient non parce qu'on interdit de vendre, mais parce qu'un droit qui a les traits de la réalité suit le fonds.** Et **une servitude n'est pas un commun** — L6.C06 § 7 distingue un droit d'usage attaché à une appartenance et une charge attachée à un fonds.

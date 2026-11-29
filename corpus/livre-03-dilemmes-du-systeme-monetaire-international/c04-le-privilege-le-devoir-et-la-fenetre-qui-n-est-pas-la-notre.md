@@ -155,7 +155,7 @@ renvois: [L1.C22, L1.C24, L1.C25, L1.C26, L3.C01, L3.C02, L3.C03, L11.C16]
 
 ::hypothese:: **Et c'est la réponse à la question que la section 3 posait.** Le livre demandait « ce qui, dans le dispositif, changerait cela ». **La réponse n'est pas compétitive et ne pouvait pas l'être : la fenêtre multipolaire ouvre sur un système qui garde le défaut que le corpus existe pour traiter.** **Ne pas concourir dans cette catégorie n'est pas une faiblesse à corriger — c'est la position.**
 
-::etat:: **Une quatrième affirmation de l'auteur est enregistrée SANS être convertie en résultat** [S6] : « la position des créanciers est de saccager les communs au nom de leur rente ». **Le corpus la qualifie de POSITION NORMATIVE au sens de L6.C03, non d'inférence** — et L6.C02 a établi qu'un verdict porte sur des inférences, jamais sur des positions normatives. **Ce que le corpus en retient et peut instruire : les créanciers agissent pour préserver leur rente, et cette rente est adossée à la croissance de l'économie émettrice.**
+::etat:: **Une quatrième affirmation de l'auteur est enregistrée SANS être convertie en résultat** [S6] : « la position des créanciers est de saccager les communs au nom de leur rente ». **Le corpus la qualifie de POSITION NORMATIVE au sens de L6.C03, non d'inférence** — et L6.C03 § 5 tient, en hypothèse, qu'un verdict porte sur des inférences, jamais sur des positions normatives (chapitre sans source). **Ce que le corpus en retient et peut instruire : les créanciers agissent pour préserver leur rente, et cette rente est adossée à la croissance de l'économie émettrice.**
 
 ## 5. Ce que le chapitre ne peut pas établir
 

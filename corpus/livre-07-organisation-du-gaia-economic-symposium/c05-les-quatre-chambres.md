@@ -151,6 +151,6 @@ renvois: [L1.C18, L1.C27, L7.C01, L7.C02, L7.C03, L7.C04, L11.C11, L11.C13, L11.
 
 ::etat:: **Le motif est tiré du trilemme, énoncé pour un État** : le contrôle des capitaux n'est pas un choix de conception de l'institution mais **une obligation pesant sur chaque membre, laquelle se vérifie chez lui et non au centre.** **Une région est le niveau où cette vérification est possible, parce que les voisins en subissent les effets.**
 
-::etat:: **Cela s'accorde avec L6.C08** : l'échelon local peut **constater et administrer**, il ne peut pas **créer le titre.** **Déduction du corpus, appuyée par aucune source.**
+::etat:: **Cela s'accorde avec L6.C08**, en hypothèse, sur un seul cas : l'échelon local peut **constater et administrer**, il ne peut pas **créer le titre.** **Déduction du corpus, appuyée par aucune source.**
 
 ::hypothese:: **Conséquence pour ce chapitre, non instruite ici.** **Si la vérification est régionale, la structure des chambres n'épuise pas la question de la compétence** : il manque un échelon qui ne délibère pas mais constate. **Le corpus n'a pas décidé si cet échelon est une chambre, un organe subordonné, ou une fonction déléguée aux membres.**

@@ -165,7 +165,7 @@ renvois: [L1.C17, L1.C18, L6.C06, L6.C12, L7.C01, L7.C12, L7.C13, L7.C19, L7.C20
 
 ::etat:: **La question de la technique qui résiste est reprise par L6.C12, en brouillon**, sur le traité sur la Charte de l'énergie : sa clause de survie protège l'investissement au-delà du retrait. Les durées et les conditions sont lues là-bas.
 
-::hypothese:: **Pourquoi celle-là tient, et ce que la clause de 1982 enseigne.** La première version de cette annotation écrivait que les trois verrous de 1982 relevaient d'un texte unique et sont tombés ensemble ; ils ne sont pas tombés dans leur lettre, et c'est le régime qu'ils ne nommaient pas qui a été réécrit. L6.C06, en brouillon, tient que la technique qui survit est celle dont les verrous ne relèvent pas du même texte.
+::hypothese:: **Pourquoi celle-là tient, et ce que la clause de 1982 enseigne.** La première version de cette annotation écrivait que les trois verrous de 1982 relevaient d'un texte unique et sont tombés ensemble ; ils ne sont pas tombés dans leur lettre, et c'est le régime qu'ils ne nommaient pas qui a été réécrit. L6.C06, en brouillon, y lit une piste, en hypothèse : la technique qui survit serait celle dont les verrous ne relèvent pas du même texte.
 
 ::hypothese:: **Et le coût est à assumer** : un mécanisme qui rend une décision résistante à sa révision est indifférent au sens de cette décision. Il protège le passé contre l'avenir, quel que soit le passé.
 

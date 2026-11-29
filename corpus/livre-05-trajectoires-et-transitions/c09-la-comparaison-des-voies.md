@@ -90,7 +90,7 @@ renvois: [L1.C20, L1.C27, L3.C05, L3.C09, L5.C01, L5.C02, L5.C03, L5.C04, L5.C05
 
 ::hypothese:: **L'héritage, en revanche, est précis et il ne vaut que pour le premier chemin.** L5.C04 a établi que le mode d'échec de la voie multilatérale n'est pas le blocage mais **le désarmement** : « l'adversaire ne s'oppose pas au texte : il en négocie les remèdes ». **Appliqué à une base juridique d'infrastructure, cela donne un texte qui reconnaît le rail et lui retire ses remèdes** — **c'est-à-dire un rail qui paraît opposable et ne l'est pas.**
 
-::hypothese:: **Le corpus enregistre que c'est le pire des cas possibles pour cette voie, parce qu'il est indiscernable du bon.** **Une base juridique refusée arrête le projet ; une base juridique désarmée le laisse avancer et coûter.** **L6.C09 avait établi qu'une obligation privée de remèdes produit le même résultat que son absence** — avec, en plus, la croyance qu'elle existe.
+::hypothese:: **Le corpus enregistre que c'est le pire des cas possibles pour cette voie, parce qu'il est indiscernable du bon.** **Une base juridique refusée arrête le projet ; une base juridique désarmée le laisse avancer et coûter.** **L6.C09 tient, en hypothèse, qu'une obligation dont le manquement n'emporte aucune conséquence sur le droit acquis est désarmée pour ce droit** — avec, en plus, la croyance qu'elle existe.
 
 ::hypothese:: **Et la parade est du côté du second chemin, ce que le corpus ne peut pas trancher.** Une opposabilité acquise juridiction par juridiction **échoue de façon visible** : une juridiction manquante se constate. **Le second chemin est peut-être plus lent et il est certainement plus lisible** — mais le corpus n'a instruit ni sa durée, ni son coût, ni un seul cas.
 

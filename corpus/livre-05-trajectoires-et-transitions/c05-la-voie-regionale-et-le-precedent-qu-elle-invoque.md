@@ -22,6 +22,10 @@ sources_primaires:
   # 2026-10-01 : la première phrase de cette entrée est périmée, son texte étant gardé tel que le manifeste le fixe.
   # L11.C16 § 5, repris le 30 septembre, a retiré l'interdiction de la polycentricité sur D2, et rend « inherently weak »
   # au résumé de la série, non au corps du texte d'Ostrom. Le § 3 et le résumé sont corrigés.
+  # 2026-11-29 : L6.C08 ne tient plus sans borne la contrainte que cette entrée lui prête, et la seconde formule n'y est plus. L6.C08 § 5
+  # tient, en hypothèse et sur le seul cas lu d'une commune de Pennsylvanie, que l'échelon local ne peut pas créer le titre (l. 218),
+  # et dit autrement la seconde, dont il fait, pour le traité, un choix de conception de l'auteur, suggéré par ce cas et non établi
+  # par lui (l. 220).
   - ref: S3
     nature: theorie
     reference: "**L3.C02**, sur le trilemme : il est **énoncé pour UN ÉTAT**, de sorte que « le contrôle des capitaux n'est pas un choix de conception de l'institution **mais une obligation pesant sur chaque participant** ». **L3.C09** : le dispositif **s'ajoute** au système existant. **L5.C03** : l'adhésion ne demandant aucun renoncement, **la menace tarifaire perd son fait générateur**, mais le passager clandestin **devient une question d'intérêt à entrer** — « pourquoi maintenant plutôt que plus tard »"
@@ -80,7 +84,7 @@ renvois: [L1.C18, L3.C02, L3.C06, L3.C09, L5.C01, L5.C03, L5.C04, L6.C08, L11.C1
 
 ::hypothese:: **Le corpus propose que la contradiction se lève par une distinction qu'il n'avait pas faite : entre FIXER une valeur et VÉRIFIER qu'elle est appliquée.** **La fixation reste centrale** — la décision de l'auteur que L1.C18 § 3, vérifié, rapporte la confie à l'Assemblée des Communs ; ce paragraphe écrivait que L11.C16 l'établit et que le résultat de Mundell l'impose, ce que L11.C16 § 5 ne tient plus. **La vérification gagne à être régionale**, pour la raison de la section précédente.
 
-::hypothese:: **Et cela s'accorde avec ce que L6.C08 a établi en droit** [S2] : **« l'échelon local peut constater et administrer, il ne peut pas créer le titre »**, et « ce que le traité ne pose pas lui-même, aucun échelon inférieur ne le posera valablement à sa place ». **Constater et administrer, c'est exactement vérifier.**
+::hypothese:: **Et cela s'accorde avec ce que L6.C08 tient en hypothèse, sur un seul cas** [S2] : **l'échelon local peut constater et administrer, il ne peut pas créer le titre.** **Constater et administrer, c'est exactement vérifier.**
 
 ::etat:: **Le corpus signale que cette résolution est une déduction, tirée de trois de ses résultats, et qu'aucune source ne l'appuie.** Elle porte sur une articulation — régional vers mondial — **dont il n'a jamais examiné un seul cas.**
 
@@ -106,7 +110,7 @@ renvois: [L1.C18, L3.C02, L3.C06, L3.C09, L5.C01, L5.C03, L5.C04, L6.C08, L11.C1
 
 ::hypothese:: **Elle possède pourtant une propriété qu'aucune autre n'a, et le corpus l'établit depuis ses propres résultats.** Le trilemme étant énoncé pour un État, **le contrôle des capitaux se vérifie chez chaque membre** — et **une région est le niveau où cette vérification est possible, parce que les voisins en subissent les effets.** **La proximité n'est pas un accessoire de cette voie : c'est son instrument.**
 
-::hypothese:: **Elle lève une contradiction interne du corpus par une distinction qu'il n'avait pas faite : FIXER une valeur reste central, VÉRIFIER qu'elle est appliquée gagne à être régional.** Ce qui s'accorde avec L6.C08 — **l'échelon local peut constater et administrer, il ne peut pas créer le titre.** **Déduction du corpus, appuyée par aucune source.**
+::hypothese:: **Elle lève une contradiction interne du corpus par une distinction qu'il n'avait pas faite : FIXER une valeur reste central, VÉRIFIER qu'elle est appliquée gagne à être régional.** Ce qui s'accorde avec L6.C08, en hypothèse, sur un seul cas — **l'échelon local peut constater et administrer, il ne peut pas créer le titre.** **Déduction du corpus, appuyée par aucune source.**
 
 ::hypothese:: **Le premier entrant est un collectif déjà constitué**, ce qui la distingue de la coalition ; **et le seuil d'activation y est plus vite atteint**, le commerce intra-régional étant la part la plus dense des échanges.
 

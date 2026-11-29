@@ -160,7 +160,7 @@ renvois: [L1.C02, L1.C09, L1.C25, L6.C01, L6.C02, L6.C03, L6.C06, L6.C08, L7.C13
 
 ::hypothese:: **L7.C13, en brouillon, tient la sanctuarisation juridique pour la condition sine qua non du dispositif.** Le corpus doit donc écrire ce que cette condition coûte : un mécanisme qui rend une décision résistante à sa révision est indifférent au sens de la décision. Orienté dans un sens, il protège un régime écologique contre un revirement ; orienté dans l'autre, il protège un actif contre une politique écologique — et c'est le second usage qui est documenté.
 
-::hypothese:: **C'est la deuxième fois que le livre rencontre cette symétrie.** L6.C08, en brouillon, tient que la technique française de fermeture d'un terme normatif a été construite pour accélérer une extraction. **Les deux outils que le corpus voudrait reprendre existent, fonctionnent, et servent aujourd'hui la direction inverse de la sienne** ; aucun ne porte de valeur propre, et un dispositif qui s'en dote arme aussi ceux qui viendront après lui. L11.C29, en brouillon, pose la même chose sur les dérogations : ce qui n'expire pas s'installe.
+::hypothese:: **C'est la deuxième fois que le livre rencontre cette symétrie.** L6.C08, en brouillon, tient que la technique française de fermeture d'un terme normatif sert celui qui tient le décret. **Les deux outils que le corpus voudrait reprendre existent, fonctionnent, et servent aujourd'hui la direction inverse de la sienne** ; aucun ne porte de valeur propre, et un dispositif qui s'en dote arme aussi ceux qui viendront après lui. L11.C29, en brouillon, pose la même chose sur les dérogations : ce qui n'expire pas s'installe.
 
 ## 3. Le volume, et le mot que le Secrétariat impose
 

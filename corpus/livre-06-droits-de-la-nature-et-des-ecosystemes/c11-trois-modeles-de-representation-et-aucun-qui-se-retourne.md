@@ -176,7 +176,7 @@ renvois: [L6.C03, L6.C05, L6.C06, L6.C08, L6.C09, L7.C05, L20.C11, L20.C15]
 
 ::hypothese:: **Le chapitre rapproche ce constat de L20.C11 et de L20.C15, sur un autre objet.** L20.C15 § 3 tient, en hypothèse, que la protection statutaire d'un agent est dirigée vers l'extérieur par construction ; L20.C11 § 3 tient, en hypothèse, qu'une immunité protège contre les États et non contre l'employeur (deux chapitres en brouillon, leurs sources toutes à `a_requalifier` au 2026-11-26). **Ici, la représentation d'un milieu est dirigée vers l'extérieur et laisse l'instituteur hors d'atteinte de l'organe institué** : à Te Urewera, l'État a été jugé avoir agi illégalement, mais sur l'action d'un particulier, non de l'organe (par. 108 et page de titre) [S10]. Deux dispositifs sans rapport, le même angle mort ; à Te Urewera, il tient à la composition de l'organe et à sa règle de vote ; ailleurs, aucune pièce lue ne dit à quoi il tient.
 
-::etat:: **Les trois constats restent des non-identifications.** Le corpus n'écrit pas qu'aucun organe n'a jamais agi : il écrit qu'aucune action n'apparaît dans les pièces lues. C'est la règle que L6.C03 § 1 appelle le sixième état (chapitre en brouillon, ses sources toutes à `a_requalifier` au 2026-11-26).
+::etat:: **Les trois constats restent des non-identifications.** Le corpus n'écrit pas qu'aucun organe n'a jamais agi : il écrit qu'aucune action n'apparaît dans les pièces lues. C'est la règle que L6.C03 § 1 appelle le sixième état (chapitre en brouillon, sans source).
 
 ## 4. Ce que l'ordonnance indienne n'écrit pas, et qui répond des dommages
 

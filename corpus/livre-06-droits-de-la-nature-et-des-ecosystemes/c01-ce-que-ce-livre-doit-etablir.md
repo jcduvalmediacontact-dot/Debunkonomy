@@ -13,7 +13,7 @@ regime: conception
 sources_primaires: []
 verifications_en_attente:
   - "Aucune source : le chapitre ne déclare aucune source primaire. Ce qu'il dit du reste du corpus tient aux chapitres qu'il nomme, dans l'état de lecture qu'ils ont là-bas ; les règles de méthode qu'il pose tiennent à l'auteur, non à une pièce lue."
-  - "Deux des quatre règles de méthode sont instruites ailleurs, par L6.C02 et L6.C03, deux brouillons dont les sources ne sont pas requalifiées. La règle de datation et celle sur les tribunaux arbitraux ne sont instruites par aucun des chapitres que celui-ci nomme."
+  - "Deux des quatre règles de méthode sont instruites ailleurs, par L6.C02 et L6.C03, deux brouillons qui ne déclarent aucune source. La règle de datation et celle sur les tribunaux arbitraux ne sont instruites par aucun des chapitres que celui-ci nomme."
   - "La comparaison des résultats d'exécution des tutelles néo-zélandaise et colombienne, que L1.C18 laisse au Livre 6, n'est pas faite ici."
   - "Des trois cas que L1.C18 énonce, la Constitution de l'Équateur n'est lue dans aucun chapitre du Livre 6."
   - "Ce que le chapitre rapporte de L20.C17 sur la clause de 1982 est une hypothèse de ce chapitre-là ; elle n'est pas refaite ici."
@@ -34,13 +34,13 @@ renvois: [L1.C18, L6.C02, L6.C03, L6.C11, L6.C12, L7.C13, L20.C01, L20.C16, L20.
 
 ::norme:: Règle de méthode de l'auteur pour le Livre 6 : pour toute affaire contentieuse, distinguer le montant réclamé, le montant accordé, les intérêts, l'état des recours et la somme effectivement payée, sans jamais réduire ces cinq données à un seul montant.
 
-::etat:: L6.C02 instruit cette règle et l'énonce en son § 1. L6.C02 est un brouillon non citable, dont les sources ne sont pas requalifiées.
+::etat:: L6.C02 instruit cette règle et l'énonce en son § 1. L6.C02 est un brouillon non citable, qui ne déclare aucune source.
 
 ::etat:: La convention du corpus, `corpus/convention.md`, n'a aucune règle de ce genre : ni son § 4, qui règle l'en-tête d'un chapitre, ni son § 10, qui règle la rédaction, ne demandent de distinguer ces cinq données.
 
 ::norme:: Règle de méthode de l'auteur pour le Livre 6 : distinguer six états de certitude, le fait documenté, l'allégation d'une partie, la conclusion d'un tribunal, l'inférence de l'auteur, la position normative, et un sixième état, le point non établi.
 
-::etat:: L6.C03 instruit cette règle et l'énonce en son § 1. L6.C03 est un brouillon non citable, dont les sources ne sont pas requalifiées.
+::etat:: L6.C03 instruit cette règle et l'énonce en son § 1. L6.C03 est un brouillon non citable, qui ne déclare aucune source.
 
 ::etat:: La convention du corpus n'a que trois marques de régime, `::etat::`, `::hypothese::` et `::norme::` (§ 8).
 
@@ -86,7 +86,7 @@ renvois: [L1.C18, L6.C02, L6.C03, L6.C11, L6.C12, L7.C13, L20.C01, L20.C16, L20.
 
 ## 6. Ce que ce chapitre n'établit pas
 
-::etat:: Le chapitre ne déclare aucune source primaire. Les règles de méthode qu'il pose sont celles de l'auteur ; deux d'entre elles sont instruites par L6.C02 et L6.C03, brouillons dont les sources ne sont pas requalifiées, et les deux autres ne le sont par aucun des chapitres qu'il nomme.
+::etat:: Le chapitre ne déclare aucune source primaire. Les règles de méthode qu'il pose sont celles de l'auteur ; deux d'entre elles sont instruites par L6.C02 et L6.C03, brouillons qui ne déclarent aucune source, et les deux autres ne le sont par aucun des chapitres qu'il nomme.
 
 ::etat:: Il ne fait pas la comparaison des résultats d'exécution des deux tutelles que L1.C18 laisse au Livre 6, et il ne refait pas l'hypothèse de L20.C17 sur la clause de 1982.
 

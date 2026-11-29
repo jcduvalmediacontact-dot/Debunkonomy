@@ -128,7 +128,7 @@ renvois: [L6.C06, L11.C13, L11.C16, L11.C25, L13.C01, L14.C01, L18.C06, L22.C03]
 
 ::hypothese:: **F9 est donc restreint à son terrain, qui est comptable.** **Le dispositif peut qualifier sans posséder ; il ne peut pas COMPTABILISER sans contrôler.** **Et c'est exactement la tenaille de L18.C01 : l'activité est qualifiable, et le transfert reste une charge.**
 
-::etat:: **Le corpus relève que L6.C06 tenait la solution la plus forte — un droit réel inhérent, opposable à tous, survivant à la vente forcée — et que le droit positif de la qualification se contente de la plus faible : un contrat.** **Cet écart doit être versé à L11.C16 et au Livre 6 : la voie contractuelle est ouverte, elle est moins protectrice, et elle est suffisante pour qualifier.**
+::etat:: **Le corpus relève que L6.C06 tenait la solution la plus forte — un droit qui a les traits de la réalité, opposable à tous, survivant à la vente forcée — et que le droit positif de la qualification se contente de la plus faible : un contrat.** **Cet écart doit être versé à L11.C16 et au Livre 6 : la voie contractuelle est ouverte, elle est moins protectrice, et elle est suffisante pour qualifier.**
 
 ## 6. Ce que le dossier coûte, et le corpus ne l'a jamais compté
 

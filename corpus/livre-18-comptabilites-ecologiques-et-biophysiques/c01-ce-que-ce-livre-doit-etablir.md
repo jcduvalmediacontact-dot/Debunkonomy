@@ -116,23 +116,23 @@ renvois: [L1.C09, L1.C29, L5.C02, L5.C09, L5.C10, L6.C08, L6.C09, L6.C13, L11.C1
 
 ::hypothese:: **Et la conséquence est cumulative, ce qui la rend différente d'une objection ponctuelle.** Une entité qui transfère sans recevoir **voit son actif net diminuer du montant transféré, à chaque opération.** **Une émission régénérative qui ne réunit pas les conditions de l'actif n'est pas neutre au bilan de son émetteur : elle l'appauvrit dans ses comptes**, quel que soit l'effet écologique obtenu.
 
-## 4. La question comptable se résout en droit des biens, et le Livre 6 a déjà répondu
+## 4. La question comptable se résout en droit des biens, et le Livre 6 y a répondu en partie
 
 ::etat:: **Le cadre conceptuel énumère quatre indicateurs de contrôle** [S1] : la **propriété juridique** ; l'**accès à la ressource, ou la capacité d'en refuser ou d'en restreindre l'accès** ; les **moyens de s'assurer que la ressource sert les objectifs de l'entité** ; et l'existence d'un **droit opposable** (« enforceable right ») au potentiel de service. La norme précise qu'ils **ne sont pas déterminants à eux seuls.**
 
-::hypothese:: **Le corpus enregistre que ces quatre indicateurs sont exactement les objets que la passe 1 du Livre 6 a instruits, et qu'elle les a instruits défavorablement.**
+::hypothese:: **Le corpus enregistre que ces quatre indicateurs sont exactement les objets que la passe 1 du Livre 6 a instruits, et que ce que le Livre 6 en tient leur est défavorable, en partie en hypothèse.**
 
 ::etat:: **Propriété juridique** — la ressource régénérée se trouve sur le territoire d'un tiers, et **le dispositif n'en est propriétaire d'aucune.** Constat déjà porté à A30.
 
-::etat:: **Capacité de refuser ou de restreindre l'accès** — **L6.C08** a établi que le droit minier détache le sous-sol du sol : les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire **n'a aucun droit d'opposition**. **Là où l'accès est le plus décisif, même le propriétaire réel ne peut pas le refuser.**
+::etat:: **Capacité de refuser ou de restreindre l'accès** — **L6.C08** a établi que le droit minier détache le sous-sol du sol : les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire **n'a, dans les articles lus, aucun pouvoir d'empêcher la concession**. **Là où l'accès est le plus décisif, même le propriétaire réel ne peut pas le refuser.**
 
-::etat:: **Moyens de s'assurer de l'usage** — **L6.C09** a établi qu'une obligation privée de ses remèdes produit le même résultat que son absence. **L6.C13** a instruit un régime de responsabilité créé puis retiré.
+::etat:: **Moyens de s'assurer de l'usage** — **L6.C09** tient, en hypothèse, qu'une obligation dont le manquement n'emporte aucune conséquence sur le droit acquis est désarmée pour ce droit. **L6.C13** a instruit un régime de responsabilité créé puis retiré.
 
 ::etat:: **Droit opposable au potentiel de service** — **c'est le même résultat**, et c'est celui que F8 a érigé en test le 2026-09-07.
 
-::hypothese:: **Le corpus enregistre donc que les trois conditions de la reconnaissance ne sont pas trois questions comptables mais une question comptable et deux questions de droit**, et que **le Livre 6 a répondu aux secondes avant que ce livre ne les pose.** **Ce n'est pas une coïncidence favorable : c'est la raison pour laquelle A30 restait ouvert.**
+::hypothese:: **Le corpus enregistre donc que les trois conditions de la reconnaissance ne sont pas trois questions comptables mais une question comptable et deux questions de droit**, et que **le Livre 6 a répondu aux secondes avant que ce livre ne les pose** ; cette conclusion repose en partie sur des hypothèses du Livre 6 (L6.C09 § 4). **Ce n'est pas une coïncidence favorable : c'est la raison pour laquelle A30 restait ouvert.**
 
-::hypothese:: **Une sortie existe et le corpus la nomme sans la tenir.** **L6.C06 a établi qu'un commun ne tient pas parce qu'on interdit de vendre, mais parce qu'un DROIT RÉEL INHÉRENT SUIT LE FONDS.** **Un droit réel inhérent, opposable erga omnes, est un candidat au quatrième indicateur** — « enforceable right to service potential ». **Il n'établit ni la propriété, ni la mesure**, et **le corpus n'a aucune source rattachant une telle charge à une entité émettrice tierce.**
+::hypothese:: **Une sortie existe et le corpus la nomme sans la tenir.** **L6.C06 tient, en hypothèse, qu'un commun ne tient pas parce qu'on interdit de vendre, mais parce qu'un DROIT QUI A LES TRAITS DE LA RÉALITÉ SUIT LE FONDS.** **Un droit qui a les traits de la réalité, opposable erga omnes, est un candidat au quatrième indicateur** — « enforceable right to service potential ». **Il n'établit ni la propriété, ni la mesure**, et **le corpus n'a aucune source rattachant une telle charge à une entité émettrice tierce.**
 
 ## 5. Le versant du reporting, et il converge avec le versant normatif
 
@@ -164,9 +164,9 @@ renvois: [L1.C09, L1.C29, L5.C02, L5.C09, L5.C10, L6.C08, L6.C09, L6.C13, L11.C1
 
 ::hypothese:: **Ce qui s'applique alors est IPSAS 48, non instruite jusqu'ici, et elle décrit littéralement l'opération du dispositif** — fournir un actif à une autre entité **sans rien recevoir en retour.** **Les deux branches de son § 18 donnent une CHARGE**, mesurée à la valeur comptable des ressources transférées. **Le § 18 ne règle que la date, jamais la nature. Le repli n'est pas l'annexe, c'est le compte de résultat** — et l'effet est cumulatif.
 
-::hypothese:: **Les trois conditions de la reconnaissance ne sont pas trois questions comptables mais une question comptable et deux questions de droit**, et **la passe 1 du Livre 6 y a déjà répondu défavorablement** : le sous-sol se détache du sol et le propriétaire n'a aucun droit d'opposition ; une obligation privée de remèdes vaut son absence ; un régime de responsabilité a été créé puis retiré. **Les quatre indicateurs du § 5.12 sont contredits un par un.**
+::hypothese:: **Les trois conditions de la reconnaissance ne sont pas trois questions comptables mais une question comptable et deux questions de droit**, et **le Livre 6 y répond défavorablement, en partie en hypothèse** : le sous-sol se détache du sol et, dans les articles lus, le propriétaire n'a aucun pouvoir d'empêcher la concession ; une obligation dont le manquement n'emporte aucune conséquence sur le droit acquis est désarmée pour ce droit ; un régime de responsabilité a été créé puis retiré. **Les quatre indicateurs du § 5.12 sont contredits un par un.**
 
-::hypothese:: **Une sortie est nommée sans être tenue** : le droit réel inhérent qui suit le fonds, établi en L6.C06, **est un candidat au quatrième indicateur.** Il n'établit ni la propriété, ni la mesure, **et aucune source ne le rattache à une entité émettrice tierce.**
+::hypothese:: **Une sortie est nommée sans être tenue** : le droit qui a les traits de la réalité et suit le fonds, établi en L6.C06, **est un candidat au quatrième indicateur.** Il n'établit ni la propriété, ni la mesure, **et aucune source ne le rattache à une entité émettrice tierce.**
 
 ::etat:: **La CSRD confirme le versant du reporting et converge** : double matérialité posée en termes opérants, objectifs absolus, alignement 1,5 °C — **et information logée dans le rapport de gestion, sous assurance LIMITÉE, expressément EXCLUE de l'opinion d'audit sur les comptes.** **Deux systèmes normatifs indépendants ont choisi de publier plutôt que de reconnaître.**
 

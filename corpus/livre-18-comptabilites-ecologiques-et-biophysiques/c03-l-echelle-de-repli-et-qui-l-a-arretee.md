@@ -69,7 +69,7 @@ renvois: [L1.C09, L1.C15, L1.C29, L6.C09, L11.C29, L18.C01, L18.C02, L20.C02]
 
 ::etat:: **§ 2** [S1] : « The reporting of information in accordance with this RPG **represents good practice**. An entity reporting long-term fiscal sustainability information **is ENCOURAGED to follow this RPG**. **Compliance with this RPG is not REQUIRED** in order for an entity to assert that its financial statements comply with IPSAS. »
 
-::hypothese:: **Le corpus enregistre qu'un instrument dont le respect n'est pas requis ne contraint personne**, et qu'il tombe sous les deux premiers étages du test F8 sans qu'il faille rien démontrer : **la vérification n'est imposée à personne, et le manquement n'emporte aucune conséquence.** **La différence avec le traité instruit par L6.C09 est qu'ici rien n'est dissimulé** : l'instrument déclare son caractère facultatif dans son deuxième paragraphe.
+::hypothese:: **Le corpus enregistre qu'un instrument dont le respect n'est pas requis ne contraint personne**, et qu'il tombe sous les deux derniers étages du test F8 sans qu'il faille rien démontrer : **la vérification n'est imposée à personne, et le manquement n'emporte aucune conséquence.** **La différence avec le traité instruit par L6.C09 est qu'ici rien n'est dissimulé** : l'instrument déclare son caractère facultatif dans son deuxième paragraphe.
 
 ## 3. Le fait qui porte le chapitre : le normalisateur a renoncé, et on lui a demandé de renoncer
 

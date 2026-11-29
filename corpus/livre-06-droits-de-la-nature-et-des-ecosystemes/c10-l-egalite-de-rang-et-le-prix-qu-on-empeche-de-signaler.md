@@ -180,7 +180,7 @@ renvois: [L1.C06, L1.C21, L6.C02, L6.C03, L6.C06, L6.C07, L11.C24, L20.C03, L20.
 
 ::hypothese:: **Le chapitre tient cette règle pour un patron de méthode transposable à tout le corpus.** Une mesure institutionnelle qui conclut que le système fonctionne **se lit d'abord sur son périmètre déclaré** ; lorsque ce périmètre exclut la variable par laquelle la défaillance se manifesterait, **la mesure n'est pas fausse et elle n'établit pas ce qu'on lui fait dire.** **La démonstration ne consiste pas à contredire le relevé mais à nommer ce qu'il ne regarde pas** — et à lire aussi ce qu'il dit ailleurs, comme ici le coût de la prime.
 
-::etat:: **Un chiffre reste sans source.** Le chiffre d'environ 1,7 million de personnes sans assurance habitation, soit 2,5 % des occupants de résidences principales, n'est porté par aucune des pièces lues ; le chapitre ne l'emploie pas et n'en tire aucune négation, selon la règle que L6.C03 § 1 tient pour le point non établi (sources à `a_requalifier`).
+::etat:: **Un chiffre reste sans source.** Le chiffre d'environ 1,7 million de personnes sans assurance habitation, soit 2,5 % des occupants de résidences principales, n'est porté par aucune des pièces lues ; le chapitre ne l'emploie pas et n'en tire aucune négation, selon la règle que L6.C03 § 1 tient pour le point non établi (chapitre sans source).
 
 ## 6. Portée
 

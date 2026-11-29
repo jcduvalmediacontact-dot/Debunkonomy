@@ -187,7 +187,7 @@ renvois: [L1.C26, L1.C27, L11.C04, L11.C05, L11.C06, L11.C09, L11.C13, L11.C16, 
 
 ::etat:: **LA LIMITE EST NETTE ET LE CORPUS LA PORTE** : l'énoncé regarde au-delà de la frontière **la conséquence d'un acte accompli EN DEÇÀ** — il ne dit rien de l'inverse. **Le cas de l'ajustement aux frontières, qui vise un acte accompli à l'étranger, n'est pas couvert.**
 
-::hypothese:: **Une option de conception non considérée par ce chapitre** [L6.C09] : **le seuil défini par sa CONSÉQUENCE** et non par une quantité mesurée. La Cour interaméricaine exige le **consentement**, et non la simple consultation, lorsqu'un projet est « susceptible de mettre en péril la subsistance physique, culturelle ou économique » d'une communauté. **Un tel seuil ne se contourne pas par le fractionnement, puisque c'est l'effet qui le déclenche.**
+::hypothese:: **Une option de conception non considérée par ce chapitre** [L6.C09] : **le seuil défini par sa CONSÉQUENCE** et non par une quantité mesurée. La Cour interaméricaine exige le **consentement**, et non la simple consultation, pour les projets de grande envergure à impact majeur sur le territoire d'un peuple, et elle interdit, comme limite absolue, toute restriction qui mettrait en danger sa survie. **Un tel seuil ne se contourne pas par le fractionnement, puisque c'est l'effet qui le déclenche.**
 
 ::hypothese:: **COÛT NOMMÉ** : la mesure passe à l'amont, d'où l'exigence d'**études d'impact préalables** — qu'il faut que quelqu'un paie et qu'un tiers croie.
 

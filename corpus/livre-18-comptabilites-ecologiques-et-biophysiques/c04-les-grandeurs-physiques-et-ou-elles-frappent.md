@@ -27,6 +27,10 @@ sources_primaires:
     nature: theorie
     reference: "**Le corpus lui-même.** **L6.C08** : le droit minier **détache le sous-sol du sol** — les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire **n'a aucun droit d'opposition** ; « définir un périmètre suffit à neutraliser une technique de commun fondée sur la propriété, **sans rien abroger** ». **L5.C08** : la trajectoire est **indexée sur la disponibilité effective du substitut**, et elle **« exempte par construction les secteurs les plus verrouillés »** ; le chapitre déclarait en outre qu'**aucune donnée sectorielle n'était tenue** et que le *Global Resources Outlook 2024*, acquis le jour même, **n'était pas instruit**. **L11.C10** : même indexation, coût structurel"
     etat_lecture: a_requalifier
+  # 2026-11-29 : ce que cette entrée prête à L6.C08 sur la concession et le périmètre n'y est plus dit ainsi ; son texte est gardé tel
+  # que le manifeste le fixe. L6.C08 § 1 (l. 158 à 164) tient que la concession, accordée par décret, crée un droit distinct de la
+  # surface, et que dans les articles lus le propriétaire n'a aucun pouvoir de l'empêcher, constat qui ne repose que sur leur silence ;
+  # § 6 (l. 226) tient, en hypothèse et sans pièce au-delà de la concession de mine, que définir un périmètre pourrait suffire.
 verifications_en_attente:
   - "LES CHIFFRES SONT REPRIS DES MESSAGES CLÉS ET DU RÉSUMÉ, NON DES CHAPITRES
      DE MÉTHODE. Le corpus n'a instruit ni le modèle, ni les bases de données de
@@ -64,7 +68,7 @@ renvois: [L1.C02, L1.C03, L1.C04, L5.C08, L6.C08, L11.C10, L11.C24, L18.C01, L18
 
 ::etat:: **Le rapport chiffre le besoin matériel de la transition elle-même** [S2] : « To stay below a 2 °C temperature rise by 2050, we will need **over three billion tonnes of energy transition minerals and metals** for wind power, solar and more. »
 
-::etat:: **Et L6.C08 a établi où se trouvent ces matières en droit** [S4] : le droit minier **détache le sous-sol du sol.** Les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire **n'a aucun droit d'opposition.**
+::etat:: **Et L6.C08 a établi où se trouvent ces matières en droit** [S4] : le droit minier **détache le sous-sol du sol.** Les substances de mine sont concédables par l'État **indépendamment de la propriété du sol**, et le propriétaire **n'a, dans les articles lus, aucun pouvoir d'empêcher la concession.**
 
 ::hypothese:: **Le corpus enregistre le couplage, et c'est le résultat principal de ce chapitre.** **La trajectoire du dispositif est indexée sur la disponibilité effective du substitut** (L5.C08, L11.C10). **Or le substitut est fait de minéraux et de métaux, qui viennent du sous-sol, et le sous-sol est précisément l'endroit qu'un barème adossé à la propriété n'atteint pas.**
 
@@ -104,7 +108,7 @@ renvois: [L1.C02, L1.C03, L1.C04, L5.C08, L6.C08, L11.C10, L11.C24, L18.C01, L18
 
 ::etat:: **L'extraction et la transformation des matières portent plus de 55 % des émissions mondiales, plus de 60 % avec le changement d'usage des sols, et la biomasse porte plus de 90 % de la perte de biodiversité liée aux terres.** **Quatre systèmes — bâti, mobilité, alimentation, énergie — portent environ 90 % de la demande matérielle.** **L'usage de matières a triplé en cinquante ans et croît de plus de 2,3 % par an.**
 
-::hypothese:: **Le résultat principal couple deux chapitres écrits séparément.** La transition exige **plus de trois milliards de tonnes de minéraux et métaux** ; **L6.C08 a établi que le sous-sol se détache du sol et que le propriétaire n'a aucun droit d'opposition.** **Le substitut sur lequel la trajectoire est indexée vient donc du lieu exact où l'instrument ne mord pas** — et **le déverrouillage passe par un secteur que l'indexation exempte.**
+::hypothese:: **Le résultat principal couple deux chapitres écrits séparément.** La transition exige **plus de trois milliards de tonnes de minéraux et métaux** ; **L6.C08 a établi que le sous-sol se détache du sol et que, dans les articles lus, le propriétaire n'a aucun pouvoir d'empêcher la concession.** **Le substitut sur lequel la trajectoire est indexée vient donc du lieu exact où l'instrument ne mord pas** — et **le déverrouillage passe par un secteur que l'indexation exempte.**
 
 ::etat:: **Aucune preuve de découplage absolu généralisé n'a été observée au niveau mondial**, aucun découplage absolu n'est projeté sous le scénario tendanciel, et l'extraction pourrait passer de **100 à 160 milliards de tonnes d'ici 2060**, « bien au-delà de ce qu'exigent les besoins humains essentiels pour tous ».
 

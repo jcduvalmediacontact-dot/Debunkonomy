@@ -83,7 +83,7 @@ renvois: [L1.C21, L1.C27, L2.C16, L11.C02, L11.C05, L11.C09, L11.C21, L11.C24, L
 
 ::hypothese:: **Et le corpus relève les trois motifs, parce qu'ils sont bons et rarement réunis.** L'assiette est **déjà mesurée** — les comptabilités nationales la portent. Le **mécanisme de perception existe** — il n'y a pas d'administration à créer. Et **les flux financiers sont exclus**, ce qui écarte l'objection que L2.C16 avait faite au calendrier : une assiette de dépense finale ne suit pas le cycle spéculatif.
 
-::etat:: **Le Cahier Technique ne contredit pas le livre : il est plus vague.** Son épisode 9 restitue l'instrument comme « un prélèvement modulé sur **les transactions monétaires** » [S5] — **et le mot « assiette » n'y figure pas.** Le corpus s'interdit d'en conclure à une divergence : **c'est une imprécision de restitution**, et la règle qu'il vient d'adopter en L6.C04 vaut ici — contredire exige la même preuve qu'affirmer.
+::etat:: **Le Cahier Technique ne contredit pas le livre : il est plus vague.** Son épisode 9 restitue l'instrument comme « un prélèvement modulé sur **les transactions monétaires** » [S5] — **et le mot « assiette » n'y figure pas.** Le corpus s'interdit d'en conclure à une divergence : **c'est une imprécision de restitution**, et la règle de méthode de l'auteur que L6.C04 § 4 énonce vaut ici — contredire exige la même preuve qu'affirmer.
 
 ## 3. Ce que le choix coûte, et personne ne l'a posé
 

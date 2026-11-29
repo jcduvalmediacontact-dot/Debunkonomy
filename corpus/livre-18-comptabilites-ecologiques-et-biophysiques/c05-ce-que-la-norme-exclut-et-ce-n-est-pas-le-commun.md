@@ -25,6 +25,10 @@ sources_primaires:
     nature: theorie
     reference: "**Le corpus lui-même.** **L6.C06** : un commun ne tient pas parce qu'on interdit de vendre, mais parce qu'**un droit réel inhérent suit le fonds** — *inerenza*, *ius sequelae*, **opposabilité erga omnes**, survie à la vente forcée, effet « **a prescindere dal rispetto di oneri pubblicitari** ». **L11.C16** : la **valorisation à bénéficiaire nommé** existe en droit positif — loi italienne n° 168 du 20 novembre 2017, art. 2 § 1, ressources renouvelables à valoriser « **a beneficio delle collettività locali degli aventi diritto** », et art. 1 § 1 qualifiant le patrimoine de **comproprietà inter-generazionale**. **L1.C09** : le lexique comptable comme **règle de l'architecture invisible**. **L1.C20** : une monnaie qui n'est le crédit de personne"
     etat_lecture: a_requalifier
+  # 2026-11-29 : le nom du droit que cette entrée prête à L6.C06 n'y est plus ; son texte est gardé tel que le manifeste le fixe.
+  # L6.C06 § 2 (l. 123) dit des droits d'usage civique qu'ils ne sont aucun des droits réels du code civil mais en ont les traits
+  # (inhérence, droit de suite, opposabilité à tous) et suivent le fonds ; § 7 (l. 207) en tire, en hypothèse, que sur ces terres
+  # la charge tient par ce droit, que la contrainte paysagère double, et non par l'interdiction de vendre.
 verifications_en_attente:
   # 2026-10-02, CORRECTION ÉDITORIALE, sur le mot de l'auteur du même jour (« Oui, remets les minuscules ») : les capitales
   # d'insistance que le chapitre mettait dans deux citations des publications de l'IPSASB sont remises en minuscules, la pièce ne les
@@ -88,7 +92,7 @@ renvois: [L1.C09, L1.C20, L1.C29, L6.C06, L6.C08, L11.C13, L11.C16, L18.C01, L18
 
 ::etat:: **CE QUI SUBSISTE DE L'OBJECTION, ET IL SUBSISTE.** **Pour tout objet écologique en accès ouvert — l'atmosphère, la haute mer, un climat stable — le § 19 mord pleinement**, et ce sont ceux que le dispositif vise en premier. **Et pour un commun délimité, la capacité de restreindre appartient à SA COMMUNAUTÉ D'AYANTS DROIT, non à une institution émettrice tierce** — l'obstacle n'est pas levé, **il redevient la question du titre, posée objet par objet.**
 
-::etat:: **CE QUE LE CORPUS DOIT CONSTRUIRE, et il ne l'a pas** : une matrice **objet écologique / titulaire / régime d'accès / contrôle / unité comptable / méthode de mesure**. **L6.C06 en tient une ligne** — le droit réel inhérent, opposable erga omnes, sur un fonds délimité ; **L11.C16 en tient une autre** — la valorisation à bénéficiaire nommé. **Aucune autre n'est instruite.**
+::etat:: **CE QUE LE CORPUS DOIT CONSTRUIRE, et il ne l'a pas** : une matrice **objet écologique / titulaire / régime d'accès / contrôle / unité comptable / méthode de mesure**. **L6.C06 en tient une ligne** — le droit qui a les traits de la réalité, opposable erga omnes, sur un fonds délimité ; **L11.C16 en tient une autre** — la valorisation à bénéficiaire nommé. **Aucune autre n'est instruite.**
 
 ::etat:: **Et le corpus relève que cela recoupe exactement le deuxième indicateur du cadre conceptuel** [S2] — « the ability to **deny or restrict access** to the resource ». **Les deux normes disent la même chose à deux endroits.**
 
@@ -116,7 +120,7 @@ renvois: [L1.C09, L1.C20, L1.C29, L6.C06, L6.C08, L11.C13, L11.C16, L18.C01, L18
 
 ## 4. Ce qui reste ouvert du côté du droit
 
-::etat:: **La sortie nommée en L18.C01 revient ici avec plus de force** [S3]. **L6.C06** a établi qu'un commun tient parce qu'un **droit réel inhérent suit le fonds** — *inerenza*, *ius sequelae*, **opposabilité erga omnes**, survivant à la vente forcée et opérant « **a prescindere dal rispetto di oneri pubblicitari** ».
+::etat:: **La sortie nommée en L18.C01 revient ici avec plus de force** [S3]. **L6.C06** tient, en hypothèse, qu'un commun tient parce qu'un **droit qui a les traits de la réalité suit le fonds** — *inerenza*, *ius sequelae*, **opposabilité erga omnes**, survivant à la vente forcée et opérant « **a prescindere dal rispetto di oneri pubblicitari** ».
 
 ::hypothese:: **Le corpus enregistre que c'est exactement la matière du § 19 : un droit qui suit le fonds et s'oppose à tous EST une capacité de restreindre.** **Et L11.C16 tient la seconde moitié** — la loi italienne de 2017 valorise ces ressources « **a beneficio delle collettività locali degli aventi diritto** », **bénéficiaire nommé et distinct de l'État**, le patrimoine étant qualifié de **comproprietà inter-generazionale.**
 
@@ -140,7 +144,7 @@ renvois: [L1.C09, L1.C20, L1.C29, L6.C06, L6.C08, L11.C13, L11.C16, L18.C01, L18
 
 ::hypothese:: **Et la conséquence tient sans l'extension retirée.** **Un dispositif qui prétend émettre sans inscrire de dette doit ou bien PRODUIRE L'ACTIF, ou bien ASSUMER DE S'ÉCARTER DU RÉFÉRENTIEL EN DISANT AU NOM DE QUOI.** **L1.C09 avait annoncé que le lexique comptable est une règle de l'architecture invisible ; une règle se conteste avec un argument.**
 
-::hypothese:: **Le seul candidat tenu est en droit et non en comptabilité** : le droit réel inhérent qui suit le fonds (L6.C06), **couplé à la valorisation à bénéficiaire nommé de L11.C16.** **Le corpus tient les deux moitiés et pas le lien** : le titulaire y est la collectivité des ayants droit, l'émetteur est une institution tierce.
+::hypothese:: **Le seul candidat tenu est en droit et non en comptabilité** : le droit qui a les traits de la réalité et suit le fonds (L6.C06), **couplé à la valorisation à bénéficiaire nommé de L11.C16.** **Le corpus tient les deux moitiés et pas le lien** : le titulaire y est la collectivité des ayants droit, l'émetteur est une institution tierce.
 
 ::etat:: **La question change donc de formulation** : non plus « comment mesurer un commun », mais **« à quel titre une institution émettrice serait-elle titulaire d'un droit réel sur un fonds qu'elle ne possède pas »**. **Elle est adressée au Livre 6 autant qu'à celui-ci.**
 

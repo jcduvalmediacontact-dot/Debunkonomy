@@ -115,7 +115,7 @@ renvois: [L6.C09, L1.C23, L3.C02, L3.C06, L7.C05, L11.C29, L20.C08, L20.C12]
 
 ::hypothese:: **Et elle est ici dans un texte que le corpus détenait depuis le 2026-09-06.** **Le corpus a cherché ailleurs, dans le droit prudentiel américain, une structure qu'il avait sous la main dans un traité monétaire de 1944.**
 
-::etat:: **Le corpus ne tient aucune pratique.** Il ignore combien de fois une dérogation a été accordée, combien de fois un membre a été déclaré inéligible, et **L6.C09 § 4 tient, en hypothèse, ce que devient une obligation dont personne n'est tenu de vérifier l'exécution** : la fausse déclaration n'y rencontre aucun contrôle. Ce paragraphe écrivait « a établi ».
+::etat:: **Le corpus ne tient aucune pratique.** Il ignore combien de fois une dérogation a été accordée, combien de fois un membre a été déclaré inéligible, et **L6.C09 § 4 tient, en hypothèse, ce que devient une obligation dont personne n'est tenu de vérifier l'exécution** : la fausse déclaration n'y rencontre aucun contrôle obligé. Ce paragraphe écrivait « a établi ».
 
 ## 6. Le remboursement est indexé, non calendaire
 

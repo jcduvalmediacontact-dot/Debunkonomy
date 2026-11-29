@@ -115,7 +115,7 @@ renvois: [L1.C27, L7.C17, L11.C24, L20.C01, L20.C18, L20.C20, L20.C22]
 
 ::etat:: **Annotation portée à la clôture de la passe 1 du Livre 6.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **Un appui de droit interne pour l'extraterritorialité, et sa limite** [L6.C10]. **Conseil constitutionnel, n° 2019-823 QPC, texte lu le 2026-09-07** : « le législateur est fondé à tenir compte des effets que les activités exercées en France peuvent porter à l'environnement **à l'étranger** » — le Conseil précisant que le législateur fait obstacle à ce que des entreprises établies en France participent à la vente de tels produits « partout dans le monde et donc, **indirectement**, aux atteintes qui peuvent en résulter ».
+::etat:: **Un appui de droit interne pour l'extraterritorialité, et sa limite** [L6.C10]. **Conseil constitutionnel, n° 2019-823 QPC, texte lu le 2026-09-07** : « le législateur est fondé à tenir compte des effets que les activités exercées en France peuvent porter à l'environnement **à l'étranger** ».
 
 ::etat:: **LA LIMITE EST NETTE** : l'énoncé regarde au-delà de la frontière **la conséquence d'un acte accompli EN DEÇÀ.** Il ne dit rien de l'opération inverse — réglementer, depuis un territoire, un acte accompli à l'étranger — **qui est celle de l'ajustement aux frontières. Le précédent est réel et il ne couvre pas le cas du corpus.**
 
