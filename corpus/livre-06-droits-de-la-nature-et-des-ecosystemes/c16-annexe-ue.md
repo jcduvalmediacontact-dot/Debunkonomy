@@ -117,13 +117,13 @@ renvois: [L6.C08, L6.C12, L6.C14, L6.C15]
 
 Cette annexe établit, sur pièces lues, ce que trois mécanismes du droit de l'Union font au recours ou à la décision locale, et comment ils se rapportent au droit français. Le règlement (UE) 2024/1252 sur les matières premières critiques fait reconnaître par la Commission, à la demande du promoteur, des projets stratégiques d'extraction, de transformation ou de recyclage, sauf objection de l'État membre dont le territoire est concerné ; aucune autorité locale n'est destinataire de la procédure de reconnaissance. Les projets reconnus « sont considérés comme servant l'intérêt public » et « peuvent être considérés comme revêtant un intérêt public majeur, pour autant que toutes les conditions énoncées dans ces actes législatifs de l'Union soient remplies » ; ils reçoivent « le statut le plus important existant au niveau national, lorsqu'un tel statut existe dans le droit national », leurs recours sont traités comme urgents si et dans la mesure où le droit national prévoit de telles procédures, et leur procédure d'octroi des autorisations ne dépasse pas 27 mois lorsqu'ils impliquent l'extraction (UE-1). L'arrêt du Conseil d'État n° 497567 rapporte que la Commission a reconnu le projet d'Imerys à Beauvoir parmi quarante-sept projets stratégiques ; la décision de la Commission n'est pas déposée (UE-1).
 
-Pour les installations d'énergie renouvelable, leur raccordement, le réseau et le stockage, le règlement (UE) 2022/2577, puis l'article 16 septies de la directive (UE) 2018/2001, inséré par la directive (UE) 2023/2413, posent une présomption : dans la mise en balance que fait l'autorité qui accorde l'une de quatre dérogations — site Natura 2000, espèces protégées, état d'une masse d'eau, oiseaux —, ces projets sont présumés relever de l'intérêt public « supérieur » (règlement), puis « majeur » (directive). La présomption est simple, et le règlement n'est plus applicable depuis le 1er juillet 2025 (UE-2). Ces projets ne sont pas des projets d'extraction, et le règlement (UE) 2024/1252 ne pose pas de présomption semblable pour les projets stratégiques (UE-1, UE-2).
+Pour les installations d'énergie renouvelable, leur raccordement, le réseau et le stockage, le règlement (UE) 2022/2577, puis l'article 16 septies de la directive (UE) 2018/2001, inséré par la directive (UE) 2023/2413, posent une présomption : dans la mise en balance que fait l'autorité qui accorde l'une de quatre dérogations — site Natura 2000, espèces protégées, état d'une masse d'eau, oiseaux —, ces projets sont présumés relever de l'intérêt public « supérieur » (règlement), puis « majeur » (directive). La présomption est simple ; celle de l'article 3, paragraphe 1, du règlement (UE) 2022/2577 a cessé de s'appliquer le 30 juin 2024, et le règlement (UE) 2024/223 n'a prolongé jusqu'au 30 juin 2025 que d'autres articles du règlement (UE) 2022/2577 (UE-2). Ces projets ne sont pas des projets d'extraction, et le règlement (UE) 2024/1252 ne pose pas de présomption semblable pour les projets stratégiques (UE-1, UE-2).
 
 La même directive (UE) 2023/2413 insère dans la directive (UE) 2018/2001, aux articles 15 ter à 16 sexies, une planification par zones et un examen allégé des projets planifiés. Au plus tard le 21 février 2026, les autorités compétentes adoptent des plans désignant des « zones d'accélération des énergies renouvelables », qui « excluent les sites Natura 2000 » et les zones protégées, sauf leurs surfaces artificielles et construites, et qui passent par l'évaluation environnementale et la participation du public. Dans ces zones, le respect des règles des plans et la mise en œuvre des mesures d'atténuation font présumer que les projets ne contreviennent pas aux dispositions de protection que nomme l'article 15 quater ; les nouvelles demandes « sont exemptées de l'obligation de procéder à une évaluation spécifique des incidences sur l'environnement » et, après un examen préalable de 45 jours, « sont acceptées d'un point de vue environnemental sans qu'une décision expresse de l'autorité compétente ne soit requise », sauf décision « dûment motivée » contraire ; la procédure d'octroi de permis « ne dépasse pas douze mois », et les décisions finales restent « explicites » ; hors des zones, elle « ne dépasse pas deux ans » (UE-3). Cette présomption porte sur le respect des obligations de protection elles-mêmes, non, comme celle de l'article 16 septies, sur l'intérêt public majeur dans la mise en balance d'une dérogation ; le dispositif ne sert pas l'extraction, les « mines » n'y paraissant qu'au nombre des « surfaces artificielles et construites » où les plans « donnent la priorité » aux énergies renouvelables (UE-3).
 
-Rapport au droit français, selon les fiches : le règlement (UE) 2024/1252 ne se transpose pas ; la loi n° 2023-973 du 23 octobre 2023 le précède, et le décret n° 2024-740 qui qualifie le projet d'Imerys ne le vise pas ; la raison impérative y est reconnue par le décret de qualification (UE-1). Pour les renouvelables, l'article L. 411-2-1 du code de l'environnement répute répondre à une raison impérative d'intérêt public majeur, pour la seule dérogation « espèces protégées », les projets qui satisfont aux conditions de l'article L. 211-2-1 du code de l'énergie ; que cet alinéa corresponde à l'article 16 septies est une inférence (UE-2). Le premier alinéa du même article, en vigueur depuis le 3 mai 2025, dit la dérogation « pas requise » lorsqu'un projet comporte des mesures d'évitement et de réduction qui rendent le risque pour les espèces insuffisamment caractérisé, et il vise « un projet », sans le restreindre aux énergies renouvelables ; qu'il transpose l'article 16 ter, paragraphe 2, aucune pièce lue ne le dit, et l'autorité compétente en France pour les plans des zones d'accélération n'est pas établie (UE-3).
+Rapport au droit français, selon les fiches : le règlement (UE) 2024/1252 ne se transpose pas ; la loi n° 2023-973 du 23 octobre 2023 le précède, et le décret n° 2024-740 qui qualifie le projet d'Imerys ne le vise pas ; la raison impérative y est reconnue par le décret de qualification (UE-1). Pour les renouvelables, l'article L. 411-2-1 du code de l'environnement répute répondre à une raison impérative d'intérêt public majeur, pour la seule dérogation « espèces protégées », les projets qui satisfont aux conditions de l'article L. 211-2-1 du code de l'énergie ; que cet alinéa corresponde à l'article 16 septies est une inférence (UE-2). Le premier alinéa du même article, que portent sa version en vigueur du 3 mai 2025 au 21 mai 2026 et sa version en vigueur depuis le 19 août 2026 (les versions d'entre-deux ne sont pas lues dans ce chapitre), dit la dérogation « pas requise » lorsqu'un projet comporte des mesures d'évitement et de réduction qui rendent le risque pour les espèces insuffisamment caractérisé, et il vise « un projet », sans le restreindre aux énergies renouvelables ; qu'il transpose l'article 16 ter, paragraphe 2, aucune pièce lue ne le dit, et l'autorité compétente en France pour les plans des zones d'accélération n'est pas établie (UE-3).
 
-Chaque fiche suit la même grille : pays, c'est-à-dire l'ordre juridique de l'acte, l'Union, la fiche suivant son application en France ; intitulé exact du texte ; nature ; ce qu'il fait au recours ou à la décision locale ; qui l'a porté ; à qui il profite ; source primaire ; état de certitude, l'un de six — fait documenté, allégation d'une partie, conclusion d'un tribunal, inférence, position normative, point non établi —, écrit en toutes lettres. Deux lignes suivent : ce que la pièce dit contre l'usage qui en est fait, et ce qui manque. Les actes de l'Union sont lus dans des fichiers pris au dépôt de l'Office des publications de l'Union, qui suffisent à lire le texte, non à établir l'édition authentique du Journal officiel : « au Journal officiel » désigne dans les fiches le texte que portent ces fichiers. Les appels [Sn] renvoient aux pièces de l'en-tête.
+Chaque fiche suit la même grille : pays, c'est-à-dire l'ordre juridique de l'acte, l'Union, la fiche suivant son application en France ; intitulé exact du texte ; nature ; ce qu'il fait au recours ou à la décision locale ; qui l'a porté ; à qui il profite ; source primaire ; état de certitude, l'un de six — fait documenté, allégation d'une partie, conclusion d'un tribunal, inférence, position normative, point non établi —, écrit en toutes lettres. Deux lignes suivent : ce que la pièce dit contre l'usage qui en est fait, et ce qui manque. Les actes de l'Union sont lus dans des fichiers pris au dépôt de l'Office des publications de l'Union, qui suffisent à lire le texte, non à établir l'édition authentique du Journal officiel : « au Journal officiel » désigne dans les fiches le texte que portent ces fichiers. Les appels [Sn] renvoient aux pièces de l'en-tête. Les conditions, les réserves et les délais de chaque article étudié sont dans les fiches ; les formules de cette ouverture et du résumé ne les reprennent pas tous.
 
 ## Fiche UE-1 — la reconnaissance des projets stratégiques par la Commission, leur statut prioritaire et la durée bornée de leur procédure d'octroi des autorisations, règlement (UE) 2024/1252
 
@@ -297,9 +297,10 @@ Chaque fiche suit la même grille : pays, c'est-à-dire l'ordre juridique de l'a
 
 **Ce que la pièce dit contre l'usage qui en est fait.** Le règlement (UE)
 2024/1252 ne pose de présomption ni d'intérêt public supérieur ni
-d'intérêt public majeur :
-les projets stratégiques « sont considérés comme servant l'intérêt public »,
-mais seulement « peuvent être considérés comme revêtant un intérêt public
+d'intérêt public majeur ; ce que son article 10, paragraphe 2, impose est
+que les projets stratégiques « sont considérés comme servant l'intérêt
+public ou la santé et la sécurité publiques », et ce qu'il laisse ouvert
+est qu'ils « peuvent être considérés comme revêtant un intérêt public
 majeur, pour autant que toutes les conditions énoncées dans ces actes
 législatifs de l'Union soient remplies » (article 10, paragraphe 2) [S1], et le
 considérant 27 renvoie à l'autorité compétente « sur la base d'une
@@ -367,8 +368,8 @@ l'intérêt public majeur à l'appréciation de l'autorité compétente, projet
 par projet ; le décret n° 2024-740 du 5 juillet 2024 (FR-3), pris après
 l'entrée en vigueur du règlement, ne le vise pas (recherche par script de
 « 1252 », « matières premières » et « européen » dans la pièce, aucune
-occurrence ; contrôle positif : « 411-2-1 » y est trouvé) [S5] : il applique la
-loi française, non le règlement ; c'est le juge qui **applique** la
+occurrence ; contrôle positif : « 411-2-1 » y est trouvé) [S5] ; c'est le juge
+qui **applique** la
 reconnaissance européenne comme un élément de fait à l'appui de la raison
 impérative française (arrêt n° 497567, point 12, cité au champ 6) [S3], et le
 décret de concession n° 2026-969 du 20 octobre 2026 vise le règlement
@@ -389,14 +390,20 @@ rectificatifs au Journal officiel (absents du dépôt sous les numéros CELEX
 essayés, réponse 404) ; l'acte français désignant le point unique de
 contact de l'article 9 ; une décision de justice, européenne ou française,
 qui applique l'article 10 ou 11. La fiche ne dépend d'aucune de ces pièces
-pour le mécanisme fiché, lu au Journal officiel.
+pour le mécanisme fiché, lu au Journal officiel. Questions que le chapitre
+ne traite pas : ce que la qualification imposée par l'article 10,
+paragraphe 2, change à la mise en balance que demandent les actes
+auxquels il renvoie, non lus dans ce chapitre ; le poids du considérant 27
+dans la lecture de cet article ; si traiter un recours comme urgent, au
+sens de l'article 10, paragraphe 5, en restreint l'exercice.
 
 ## Fiche UE-2 — la présomption que les installations d'énergie renouvelable relèvent de l'intérêt public « supérieur » (règlement) ou « majeur » (directive), une même présomption sous deux libellés : règlement (UE) 2022/2577, article 3, et directive (UE) 2023/2413, article 16 septies de la directive (UE) 2018/2001
 
 Une fiche
 pour deux actes : le mécanisme est un, la même présomption, pour les mêmes
-quatre dérogations, posée à titre temporaire par le règlement puis à titre
-permanent par la directive ; le règlement (UE) 2024/223 dit lui-même que
+quatre dérogations, posée à titre temporaire par le règlement puis par la
+directive jusqu'à l'atteinte de la neutralité climatique (article 16
+septies, cité au champ 4) ; le règlement (UE) 2024/223 dit lui-même que
 l'article 16 septies l'introduit « avec un libellé presque identique à
 celui de l'article 3, paragraphe 1, du règlement (UE) 2022/2577 »
 (considérant 13) [S6].
@@ -503,9 +510,14 @@ celui de l'article 3, paragraphe 1, du règlement (UE) 2022/2577 »
    alinéa) [S9], et « Au plus tard le 21 février 2024 », ils « veillent à ce
    que » les installations « soient présumés relever de l'intérêt public
    majeur » (article 16 septies) [S9] : la première borne la mise en vigueur des
-   textes nationaux, la seconde l'effet à assurer ; qu'il dût être assuré
-   avant la date limite de ces textes, aucune pièce lue ne l'explique
-   (point non établi). Le règlement (UE) 2022/2577, lu en entier, ne
+   textes nationaux, la seconde l'effet à assurer ; le règlement (UE)
+   2024/223 place la date du 1er juillet 2024, celle des règles d'octroi de
+   permis de la directive autres que celles des zones d'accélération,
+   « immédiatement après la date de fin de validité du règlement (UE)
+   2022/2577 » (règlement (UE) 2024/223, considérant 4) [S6] ; que l'effet dût
+   être assuré dès le 21 février 2024, avant la date limite de ces textes,
+   aucune pièce lue ne l'explique (point non établi). Le règlement (UE)
+   2022/2577, lu en entier, ne
    nomme pas d'autorité locale (il ne dit « locales » que des « communautés
    d'énergie locales », considérants 5 et 12) [S7] ; la présomption agit sur
    l'appréciation de l'autorité qui accorde la dérogation et, par elle, sur
@@ -709,11 +721,12 @@ renouvelables (règlement en vigueur le 30 décembre 2022, loi française
 n° 2023-175 du 10 mars 2023), puis l'industrie, extraction comprise, sous
 une autre forme (loi n° 2023-973 du 23 octobre 2023, FR-1, faculté
 reconnue par décret), presque en même temps que la directive (UE)
-2023/2413, qui rend permanente la présomption des renouvelables par
-l'article 16 septies (« Fait à Strasbourg, le 18 octobre 2023 », publiée le
+2023/2413, qui porte la présomption des renouvelables, par l'article
+16 septies, « jusqu'à ce que la neutralité climatique soit atteinte »
+(« Fait à Strasbourg, le 18 octobre 2023 », publiée le
 31 octobre 2023, entrée en vigueur le 20 novembre 2023, après la loi
 n° 2023-973) [S9], puis
-les matières premières critiques, sous une forme plus faible encore
+les matières premières critiques, sous une autre forme encore
 (règlement (UE) 2024/1252, « peuvent être considérés », UE-1) [S1] ; que l'une
 ait servi de modèle à l'autre, aucune pièce lue ne le dit (inférence, à ne
 pas écrire comme un fait). Rapport au droit français, sur pièce : la France
@@ -728,8 +741,9 @@ n° 2023-1366 et une quarantaine d'autres textes ou articles, au relevé des
 mesures nationales d'exécution de la directive inscrites pour la France au
 dépôt de l'Office des publications (titres seuls ; l'article L. 411-2-1 n'y
 figure pas comme article ; que ces mesures aient été notifiées par la
-France est une inférence) [S12] ; mais le texte français ne vise que la dérogation « espèces
-protégées » (« au sens du c du 4° du I de l'article L. 411-2 du présent
+France est une inférence) [S12] ; mais le texte français ne vise que la dérogation
+dite des espèces protégées, nom d'usage que l'article ne porte pas (il écrit
+« au sens du c du 4° du I de l'article L. 411-2 du présent
 code ») [S11], sous des conditions fixées par décret, là où les deux actes de
 l'Union visent quatre dérogations ; et « réputés » français, « présumés »
 européen : le texte lu ne dit pas si la présomption française est simple.
@@ -741,7 +755,11 @@ code de l'énergie et du décret n° 2023-1366 du 28 décembre 2023 (Légifrance
 l'article 16 septies, et les restrictions éventuelles notifiées ; une
 décision de justice qui applique l'une ou l'autre présomption. La fiche ne
 dépend pas de ces pièces pour le mécanisme de l'Union, lu au Journal
-officiel.
+officiel. Questions que le chapitre ne traite pas : ce qu'il reste, après
+la fin de l'application du règlement (UE) 2022/2577, des procédures
+engagées sous son empire ; ce que valait la date du 21 février 2024 de
+l'article 16 septies avant l'échéance de transposition du 1er juillet
+2024.
 
 ## Fiche UE-3 — les zones d'accélération des énergies renouvelables : la planification par zones, l'examen préalable des projets qui s'y trouvent, leur acceptation environnementale sans décision expresse et les délais de la procédure d'octroi de permis, articles 15 ter à 16 sexies de la directive (UE) 2018/2001, insérés ou remplacés par la directive (UE) 2023/2413
 
@@ -825,20 +843,39 @@ officiel.
    « sont acceptées d'un point de vue environnemental sans qu'une décision
    expresse de l'autorité compétente ne soit requise », sauf « décision
    administrative, dûment motivée et fondée sur des éléments de preuve
-   clairs », qui renvoie le projet à une évaluation des incidences dans les
-   six mois, évaluation dont les États membres « peuvent exempter » les
-   projets éoliens et photovoltaïques solaires, l'exploitant adoptant alors
-   des mesures d'atténuation ou de compensation, au besoin « une
-   compensation financière » (paragraphe 5) [S9] ; la procédure d'octroi de
+   clairs », selon laquelle le projet est « hautement susceptible d'avoir
+   une incidence négative imprévue importante », compte tenu de la
+   sensibilité environnementale de la zone géographique où il est situé,
+   incidence que ni les mesures définies dans les plans ni celles que
+   propose le promoteur ne peuvent atténuer ; cette décision renvoie le
+   projet à une évaluation des incidences dans les six mois ; « Dans des
+   circonstances justifiées », y compris lorsqu'il est nécessaire
+   d'accélérer le déploiement de l'énergie renouvelable pour atteindre les
+   objectifs en matière de climat et d'énergie renouvelable, les États
+   membres « peuvent exempter » de ces évaluations les projets éoliens et
+   photovoltaïques solaires ; l'exploitant adopte alors des mesures
+   d'atténuation ou, à défaut, des mesures compensatoires, qui peuvent
+   prendre « la forme d'une compensation financière » si d'autres mesures
+   compensatoires proportionnées ne sont pas disponibles, et, lorsque
+   l'incidence négative a un effet sur la protection des espèces, il
+   « verse une compensation financière en faveur des programmes de
+   protection des espèces » pour la durée d'exploitation de l'installation
+   (paragraphe 5) [S9] ; la procédure d'octroi de
    permis « ne dépasse pas douze mois » dans les zones (deux ans en mer,
    paragraphe 1 ; six mois pour le rééquipement, les installations de moins
    de 150 kW et le stockage colocalisé, paragraphe 2) [S9], et, faute de réponse
    dans le délai, « les étapes administratives intermédiaires spécifiques
    soient considérées comme approuvées », sauf évaluation des incidences ou
    absence du « principe d'approbation administrative tacite » en droit
-   national, les décisions finales restant « explicites » (paragraphe 6) [S9] ;
+   national, les décisions finales restant « explicites », et « Toutes les
+   décisions sont rendues publiques » (paragraphe 6) [S9] ;
    hors des zones, elle « ne dépasse pas deux ans » (article 16 ter,
-   paragraphe 1) [S9], et, « Lorsqu'un projet d'énergie renouvelable comporte les
+   paragraphe 1 ; trois ans en mer, et une prolongation de six mois au plus
+   dans des circonstances extraordinaires dûment justifiées, même
+   paragraphe ; douze mois pour le rééquipement, les nouvelles
+   installations de moins de 150 kW et le stockage colocalisé, deux ans en
+   mer, prolongeables de trois mois au plus, paragraphe 2, deuxième
+   alinéa) [S9], et, « Lorsqu'un projet d'énergie renouvelable comporte les
    mesures d'atténuation nécessaires, toute mise à mort ou perturbation des
    espèces protégées en vertu de l'article 12, paragraphe 1, de la directive
    92/43/CEE et de l'article 5 de la directive 2009/147/CE n'est pas
@@ -847,9 +884,10 @@ officiel.
    « Procédure d'octroi de permis en dehors des zones d'accélération des
    énergies renouvelables » (sa portée dans les zones : ligne « contre ») ;
    pour le solaire d'une capacité inférieure ou égale à
-   100 kW, la procédure « ne dépasse pas un mois » et, sans réponse, « le
-   permis est réputé octroyé » si la capacité ne dépasse pas celle du
-   raccordement existant (article 16 quinquies, paragraphe 2) [S9] ; l'article
+   100 kW, la procédure « ne dépasse pas un mois » et, sans réponse dans
+   les délais lorsque le dossier de la demande est complet, « le permis est
+   réputé octroyé » si la capacité ne dépasse pas celle du raccordement
+   existant (article 16 quinquies, paragraphe 2) [S9] ; l'article
    15 sexies pose deux facultés, la seconde ne suivant pas de la première :
    les États membres « peuvent adopter un ou plusieurs plans pour désigner
    des zones d'infrastructure spécifiques » destinées aux projets de réseau
@@ -862,7 +900,9 @@ officiel.
    paragraphe 1 du présent article et qu'il respecte les règles établies »
    au paragraphe 1, point e), et non pour les projets « susceptibles
    d'avoir une incidence importante sur l'environnement dans un autre État
-   membre » (paragraphe 2) [S9] ; un État membre qui exempte procède alors à un
+   membre » ni lorsqu'un État membre susceptible d'être touché de manière
+   importante le demande (paragraphe 2) [S9] ; un État membre qui exempte procède
+   alors à un
    examen préalable « dans un délai de trente jours » (paragraphe 3) [S9] ;
    enfin, les recours
    « administratifs et judiciaires [...] y compris les recours liés aux
@@ -984,7 +1024,9 @@ paragraphe 1, point a) ii)) [S9], les plans passent par l'évaluation environnem
 participation du public (article 15 quater, paragraphe 2 ; article 15
 quinquies) [S9], l'exemption d'évaluation ne joue pas pour un projet
 « susceptible d'avoir une incidence importante sur l'environnement dans un
-autre État membre » (article 16 bis, paragraphe 3) [S9], l'autorité garde une
+autre État membre », ni lorsqu'un État membre susceptible d'être touché de
+manière importante le demande (article 16 bis, paragraphe 3) [S9], l'autorité
+garde une
 décision « dûment motivée » contraire (paragraphe 5) [S9], et les décisions
 finales « sont explicites » (paragraphe 6) [S9] ; hors des zones, les États
 membres « devraient conserver la possibilité d'octroyer des permis »
@@ -1005,7 +1047,8 @@ qui se transpose. L'article 15 quinquies, paragraphe 2, dit que les États
 membres « promeuvent l'acceptation par le public des projets [...] grâce à
 une participation directe et indirecte des communautés locales à ces
 projets » : participation aux projets, non à la décision, et sans dire sous
-quelle forme (point non établi). Le dispositif ne sert pas l'extraction :
+quelle forme (point non établi). Les articles fichés ne nomment pas
+l'extraction :
 les « mines » n'y paraissent qu'au nombre des « surfaces artificielles et
 construites » auxquelles les plans « donnent la priorité » pour y installer
 des énergies renouvelables (article 15 quater, paragraphe 1, point a) i)) [S9].
@@ -1104,4 +1147,11 @@ articles fichés ; la proposition de la Commission ; une consolidation
 postérieure au 16 juillet 2024 ; une décision de justice qui applique l'un
 des articles fichés. La fiche ne dépend pas de ces pièces pour le mécanisme
 de l'Union, lu au Journal officiel ; le rapport au droit français en
-dépend.
+dépend. Questions que le chapitre ne traite pas : si l'examen
+environnemental des projets est supprimé ou déplacé vers les plans ; si la
+règle de l'article 16 ter, paragraphe 2, dispense de la dérogation,
+question qui suppose les directives 92/43/CEE et 2009/147/CE, non lues ;
+si le premier alinéa de l'article L. 411-2-1, qui vise un projet sans le
+restreindre aux énergies renouvelables, tient dans ce que la directive
+permet ; ce que ces articles changent à la répartition des compétences
+entre l'État et les collectivités en France.
