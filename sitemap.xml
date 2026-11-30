@@ -793,6 +793,10 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-1/" />
   </url>
   <url>
+    <loc>https://debunkonomy.org/corpus/livre-6/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-6/" />
+  </url>
+  <url>
     <loc>https://debunkonomy.org/corpus/livre-0/c02/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-0/c02/" />
   </url>
@@ -951,5 +955,21 @@
   <url>
     <loc>https://debunkonomy.org/corpus/livre-1/c31/</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-1/c31/" />
+  </url>
+  <url>
+    <loc>https://debunkonomy.org/corpus/livre-6/c14/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-6/c14/" />
+  </url>
+  <url>
+    <loc>https://debunkonomy.org/corpus/livre-6/c15/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-6/c15/" />
+  </url>
+  <url>
+    <loc>https://debunkonomy.org/corpus/livre-6/c16/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-6/c16/" />
+  </url>
+  <url>
+    <loc>https://debunkonomy.org/corpus/livre-6/c17/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://debunkonomy.org/corpus/livre-6/c17/" />
   </url>
 </urlset>
