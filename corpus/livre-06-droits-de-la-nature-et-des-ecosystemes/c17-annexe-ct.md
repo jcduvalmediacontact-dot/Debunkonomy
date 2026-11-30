@@ -1314,10 +1314,8 @@ par la décision** : conclusion d'un tribunal au sens faible,
    à l'Équateur « US$54,439,517.00 » pour la remise en état de
    l'environnement et des infrastructures des blocs (paragraphe 1023(b)) [S8],
    après imputation des 39 199 373 dollars payés par Burlington
-   (paragraphes 898 et 899) [S8] ; cette condamnation et la contribution de
-   Perenco aux frais des demandes reconventionnelles (1023(d)) [S8] reposent sur
-   une décision prise à la majorité : le tribunal a rejeté « by a
-   majority » la seconde demande de Perenco tendant à écarter les demandes
+   (paragraphes 898 et 899) [S8] ; le tribunal a rejeté « by a majority » la
+   seconde demande de Perenco tendant à écarter les demandes
    reconventionnelles (paragraphes 33 et 486) [S8], et il rappelle, aux frais :
    « The Tribunal has already held, by a majority, that under Ecuadorian
    and international law, Ecuador had a right to make counterclaims against
@@ -1326,8 +1324,10 @@ par la décision** : conclusion d'un tribunal au sens faible,
    « Mr. Kaplan cannot agree with the majority on this conclusion. He
    considers that on its true interpretation the Settlement Agreement
    between Burlington and Ecuador releases the other co-contractor, namely
-   Perenco. » (note 612, sous le paragraphe 513) [S8] ; le dispositif,
-   paragraphe 1023(b) et (d), ne mentionne pas de majorité ; aucune
+   Perenco. » (note 612, sous le paragraphe 513) [S8] ; le dispositif ne
+   mentionne de majorité ni pour la condamnation à la remise en état ni
+   pour la contribution de Perenco aux frais des demandes
+   reconventionnelles (1023(b) et (d)) [S8] ; aucune
    compensation entre ces montants n'est ordonnée dans le dispositif lu ;
    frais : l'Équateur verse « US$23,000,000.00 » à Perenco (1023(c)) [S8],
    Perenco « US$6,276,153.00 » à l'Équateur (1023(d)) [S8] et « US$49,629.76 » à
@@ -1489,14 +1489,16 @@ par la décision** : conclusion d'un tribunal au sens faible,
    dans le scénario « but for » de l'indemnité (sentence, paragraphes 140
    et 141) [S8], que le comité dit « a hypothetical scenario » (décision sur
    l'annulation, paragraphe 421) [S13], l'indemnité due à Perenco, les intérêts et les frais autres que ceux des
-   demandes reconventionnelles ; conclusion d'un tribunal reposant sur une
-   décision prise à la majorité (Neil Kaplan dissident, qui tenait Perenco
-   pour libérée par l'accord Burlington-Équateur), pour le rejet de la
-   seconde demande d'écarter les demandes reconventionnelles, pour la
-   condamnation de Perenco à la remise en état de l'environnement et des
-   infrastructures (1023(b)) et pour sa contribution aux frais des demandes
-   reconventionnelles (1023(d)) (sentence, paragraphes 33, 486 et 1004,
-   note 612 ; le dispositif ne mentionne pas de majorité) [S8] ; conclusion d'un comité ad hoc, à
+   demandes reconventionnelles ; conclusion d'un tribunal prise à la
+   majorité pour le rejet de la seconde demande d'écarter les demandes
+   reconventionnelles (Neil Kaplan dissident, qui tenait Perenco pour
+   libérée par l'accord Burlington-Équateur) et pour le droit de l'Équateur
+   d'en former contre les deux membres du consortium ; conclusion d'un
+   tribunal pour la condamnation de Perenco à la remise en état de
+   l'environnement et des infrastructures (1023(b)) et pour sa contribution
+   aux frais des demandes reconventionnelles (1023(d)), le dispositif ne
+   mentionnant pas de majorité et un arbitre étant en dissentiment sur ce
+   rejet (sentence, paragraphes 33, 486 et 1004, note 612) [S8] ; conclusion d'un comité ad hoc, à
    l'unanimité, pour l'annulation partielle, le montant de
    412 182 000 dollars, son motif (défaut de motifs, paragraphes 469 et
    574) [S13] et la levée de la suspension ; fait rapporté par la décision
