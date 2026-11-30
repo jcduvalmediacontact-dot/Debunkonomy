@@ -90,7 +90,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-11-16
 verifications_en_attente: []
-resume: "L'annexe CT rassemble deux fiches sur une même clause de contrat d'État, la clause de modification fiscale des contrats pétroliers des blocs 7 et 21 en Équateur, lue par deux tribunaux du CIRDI, dans les affaires Burlington et Perenco, face à la loi 42 à 50 % puis à 99 %. Le premier tribunal juge la correction obligatoire et fait évaluer les contrats comme si la loi 42 n'existait pas ; le second y voit une obligation de négocier un facteur de correction, non une clause de stabilisation, et reconstruit une négociation au taux de 33 %. Dans les deux affaires, la clause n'a empêché ni la loi ni sa perception et ne pèse que dans l'évaluation des revenus perdus, une fois retenus d'autres actes de l'État ; les contrats ne sont pas lus dans leur texte, et ce que les fiches rapportent des faits est un fait rapporté par la décision, que le tribunal écrit sans le trancher ; seul ce qu'il tranche est une conclusion d'un tribunal."
+resume: "L'annexe CT rassemble deux fiches sur une même clause de contrat d'État, la clause de modification fiscale des contrats pétroliers des blocs 7 et 21 en Équateur, lue par deux tribunaux du CIRDI, dans les affaires Burlington et Perenco, face à la loi 42 à 50 % puis à 99 %. Le premier tribunal juge la correction obligatoire et fait évaluer les contrats comme si la loi 42 n'existait pas ; le second y voit une obligation de négocier un facteur de correction, non une clause de stabilisation en tant que telle, et reconstruit une négociation au taux de 33 %. Dans les deux affaires, la clause n'a empêché ni la loi ni sa perception et ne pèse que dans l'évaluation des revenus perdus, une fois retenus d'autres actes de l'État ; les contrats ne sont pas lus dans leur texte, et ce que les fiches rapportent des faits est un fait rapporté par la décision, que le tribunal écrit sans le trancher ; seul ce qu'il tranche est une conclusion d'un tribunal."
 concepts: [clause_de_modification_fiscale, clause_de_stabilisation, arbitrage_investisseur_etat]
 renvois: [L6.C02, L6.C08, L6.C12, L6.C15]
 ---
@@ -103,9 +103,9 @@ Dans l'affaire Burlington c. Équateur, saisie sur le traité entre les États-U
 
 Dans l'affaire Perenco c. Équateur, saisie à la fois sur le traité entre la France et l'Équateur et sur les contrats, le tribunal juge que la clause ne retire pas à l'État le pouvoir d'imposer, qu'elle l'oblige à négocier un facteur de correction dont elle fixe le résultat, la charge de la preuve pesant sur le contractant, et que ces clauses « do not constitute stabilisation clauses per se ». La loi 42 à 50 % ne viole ni les contrats ni le traité ; le décret n° 662, qui porte le taux à 99 %, les viole, au titre des limites que le droit administratif équatorien met au pouvoir de modification unilatérale, non de la clause fiscale ; l'expropriation retenue est la déchéance du 20 juillet 2010. Dans l'indemnité, la sentence reconstruit la négociation que la clause aurait ouverte et retient la loi 42 stabilisée à 33 % à partir du 5 octobre 2008 ; après une annulation partielle prononcée à l'unanimité, le montant accordé est ramené à « US$412,182,000 », et le paiement n'est pas établi (CT-2). La demanderesse, société des Bahamas, est jugée contrôlée par des ressortissants français (CT-2).
 
-Les deux tribunaux lisent donc la même clause en sens différents, et dans les deux affaires la clause n'a empêché ni la loi ni sa perception : elle ne pèse que dans l'évaluation des revenus perdus, une fois retenus d'autres actes de l'État (CT-1, CT-2). Ils ne se rapportent pas de la même manière aux juges de l'État : le tribunal Burlington ne se tient pas lié par les décisions des juridictions équatoriennes ; le tribunal Perenco suit le Tribunal constitutionnel sur le droit équatorien et ne s'en dit libre que pour le droit international. Selon les fiches, sur une recherche dans les pièces lues, aucune des mesures jugées n'est une mesure de protection de l'environnement ; l'environnement n'entre dans l'affaire Perenco que par la demande reconventionnelle de l'Équateur, accueillie contre Perenco par une décision prise à la majorité (CT-2) ; dans l'affaire Burlington, il entre par la demande reconventionnelle de l'Équateur, accueillie contre Burlington pour l'atteinte à l'environnement des blocs, et par un risque de dommage à l'environnement en cas de suspension, que l'Équateur a invoqué pour la prise de possession et que le tribunal n'a pas tenu pour significatif (CT-1).
+Les deux tribunaux lisent donc la même clause en sens différents, et dans les deux affaires la clause n'a empêché ni la loi ni sa perception : elle ne pèse que dans l'évaluation des revenus perdus, une fois retenus d'autres actes de l'État (CT-1, CT-2). Ils ne se rapportent pas de la même manière aux juges de l'État : le tribunal Burlington ne se tient pas lié par les décisions des juridictions équatoriennes ; le tribunal Perenco suit le Tribunal constitutionnel sur le droit équatorien et ne s'en dit libre que pour le droit international. Selon les fiches, sur une recherche dans les pièces lues, aucune des mesures jugées n'est une mesure de protection de l'environnement ; l'environnement n'entre dans l'affaire Perenco que par la demande reconventionnelle de l'Équateur, accueillie contre Perenco ; c'est à la majorité que le tribunal a rejeté la seconde demande de Perenco tendant à écarter les demandes reconventionnelles et jugé que l'Équateur avait, en droit équatorien et en droit international, le droit d'en former contre les deux membres du consortium (CT-2) ; dans l'affaire Burlington, il entre par la demande reconventionnelle de l'Équateur, accueillie contre Burlington pour l'atteinte à l'environnement des blocs, et par un risque de dommage à l'environnement en cas de suspension, que l'Équateur a invoqué pour la prise de possession et que le tribunal n'a pas tenu pour significatif (CT-1).
 
-Chaque fiche suit la même grille : pays, c'est-à-dire l'État hôte partie au contrat et l'État de l'investisseur ; intitulé exact ; nature ; ce qu'il fait à la décision ultérieure de l'État hôte et à ses juges ; qui l'a porté, c'est-à-dire qui a conclu le contrat, qui a pris la mesure de l'État, qui a saisi le tribunal et qui a défendu ; à qui il profite ; source primaire ; état de certitude, l'un de six — fait documenté, allégation d'une partie, conclusion d'un tribunal, inférence, position normative, point non établi —, écrit en toutes lettres. Deux lignes suivent : ce que la pièce dit contre l'usage qui en est fait, et ce qui manque. Une clause n'est fichée que lue dans une pièce publiée par une institution ; aucun contrat n'étant lu dans son texte, les clauses ne le sont qu'à travers les décisions publiées par le CIRDI, dans leur texte anglais. Les appels [Sn] renvoient aux pièces de l'en-tête.
+Chaque fiche suit la même grille : pays, c'est-à-dire l'État hôte partie au contrat et l'État de l'investisseur ; intitulé exact ; nature ; ce qu'il fait à la décision ultérieure de l'État hôte et à ses juges ; qui l'a porté, c'est-à-dire qui a conclu le contrat, qui a pris la mesure de l'État, qui a saisi le tribunal et qui a défendu ; à qui il profite ; source primaire ; état de certitude, l'un de six — fait documenté, allégation d'une partie, conclusion d'un tribunal, inférence, position normative, point non établi —, écrit en toutes lettres. Deux lignes suivent : ce que la pièce dit contre l'usage qui en est fait, et ce qui manque. Une clause n'est fichée que lue dans une pièce publiée par une institution ; aucun contrat n'étant lu dans son texte, les clauses ne le sont qu'à travers les décisions publiées par le CIRDI, dans leur texte anglais. Les appels [Sn] renvoient aux pièces de l'en-tête. Les nuances et les réserves de chaque décision étudiée sont dans les fiches ; les formules de cette ouverture et du résumé ne les reprennent pas toutes.
 
 ## Fiche CT-1 — la clause d'absorption fiscale des contrats de partage de production des blocs 7 et 21, jugée obligatoire par un tribunal du CIRDI, et son poids dans l'indemnité de l'expropriation : Burlington Resources Inc. c. République de l'Équateur, affaire CIRDI n° ARB/08/5, décision sur la responsabilité du 14 décembre 2012 et sentence du 7 février 2017
 
@@ -313,11 +313,14 @@ la fiche le dit.
    Burlington's treaty claim », paragraphe 223) [S1], mais elle évalue les
    contrats pris comme si la loi 42 n'existait pas : « the PSCs gave
    Burlington the contractual right to generate revenues as if Law 42 did
-   not exist » (paragraphe 360) [S1] ; « when calculating the PSCs' future
+   not exist » (paragraphe 360) [S1] ; « when calculating the PSCs’ future
    revenue stream, the effects of Law 42 must be ignored. This is not
    because Law 42 was an internationally wrongful act or an otherwise
    unlawful value-depressing measure. It is because Ecuador was
-   contractually required to apply a correction factor » (paragraphe 362) [S1] ;
+   contractually required to apply a correction factor that would “wipe out
+   the effects of the tax on the economy of the PSC”, and that right is
+   “part and parcel of the value of Burlington’s investment”. »
+   (paragraphe 362, sans les appels des notes 610 et 611) [S1] ;
    le tribunal ajoute : « The Tribunal is aware that the Perenco tribunal
    adopted a different reasoning, but this Tribunal stands by its finding
    that the impact of new taxes needed to be wiped out. » (paragraphe 360) [S1].
@@ -390,7 +393,10 @@ la fiche le dit.
    des dispositions de la présente Convention. » (article 53, alinéa 1,
    édition d'avril 2006, pièce de TR-2) [S6]. TR-3 : l'accord franco-argentin fait
    régir l'investissement par un « engagement particulier » de l'État quand
-   il « comporte des dispositions plus favorables » (article 10, TR-3,
+   il « comporte des dispositions plus favorables » (article 10 ; mots de
+   l'accord, pièce que porte L6.C15, annexe en brouillon, et non ce
+   chapitre : entrée de source S20, état de lecture ouverte, vérifiée le
+   2026-11-18 ; article rapporté à la fiche TR-3,
    champ 4) ; la clause du traité équato-américain citée par la décision
    (« Each Party shall observe any obligation it may have entered into with
    regard to investments », paragraphe 201) [S2] est d'une autre rédaction, et
@@ -430,7 +436,11 @@ la fiche le dit.
    « Dechert, Paris, France » (page du CIRDI) [S3].
 6. **À qui il profite** : au contractant, dont la clause protège la part de
    production contre l'impôt nouveau, et ici à Burlington Resources Inc.,
-   filiale de ConocoPhillips. Les cinq données (L6.C02), sans les fondre :
+   filiale de ConocoPhillips. La clause, dans la traduction du tribunal,
+   absorbe l'effet de la hausse comme de la baisse de l'impôt (« the
+   increase or decrease », clause 11.12, champ 4) ; dans les deux affaires
+   (CT-1, CT-2), elle profite au contractant. Les cinq données (L6.C02),
+   sans les fondre :
    (1) **réclamé** (allégation d'une partie) : « US$1,139.1 million » au
    mémoire, avec intérêts composés « at a rate of 12.1 percent compounded
    annually » (sentence, paragraphe 37) [S1], « $1,350.3 million » en réplique,
@@ -823,9 +833,16 @@ fin de l'instance d'annulation que le paragraphe 905 de la sentence Perenco
 rapporte. La sentence Perenco c. Équateur (CIRDI, ARB/08/6), dont le
 raisonnement diffère sur la loi 42 (sentence Burlington, paragraphe 360) [S1],
 est lue depuis dans CT-2 ; les données (4) et (5) n'en reprennent que la
-table des abréviations et les paragraphes 445, 898, 905 et 966 [S8].
+table des abréviations et les paragraphes 445, 898, 905 et 966 [S8]. Questions
+que le chapitre ne traite pas : si une clause qui rétablit l'économie du
+contrat est une forme de stabilisation, la doctrine n'étant pas lue ;
+comment la valeur d'un actif exproprié s'évalue sans une loi en vigueur
+à la date de l'expropriation, au-delà de ce que la sentence en dit
+(champ 4) ; si la violation de la clause est par elle-même un manquement
+au traité, au-delà de ce que le champ 4 rapporte de l'expropriation et de
+la clause relative aux engagements.
 
-## Fiche CT-2 — les clauses de modification fiscale des contrats de participation des blocs 7 et 21, jugées par un tribunal du CIRDI comme une obligation de négocier un facteur de correction, non comme des clauses de stabilisation, et la loi 42 à 50 % puis à 99 % : Perenco Ecuador Limited c. République de l'Équateur, affaire CIRDI n° ARB/08/6, décision sur les questions restantes de compétence et sur la responsabilité du 12 septembre 2014, sentence du 27 septembre 2019 et décision sur l'annulation du 28 mai 2021
+## Fiche CT-2 — les clauses de modification fiscale des contrats de participation des blocs 7 et 21, jugées par un tribunal du CIRDI comme une obligation de négocier un facteur de correction, non comme des clauses de stabilisation en tant que telles, et la loi 42 à 50 % puis à 99 % : Perenco Ecuador Limited c. République de l'Équateur, affaire CIRDI n° ARB/08/6, décision sur les questions restantes de compétence et sur la responsabilité du 12 septembre 2014, sentence du 27 septembre 2019 et décision sur l'annulation du 28 mai 2021
 
 Toutes les citations
 viennent des textes anglais publiés par le CIRDI (version marquée « English
@@ -977,7 +994,11 @@ par la décision** : conclusion d'un tribunal au sens faible,
    paragraphe 352 ; contrôle positif : « 22.1 » aux paragraphes 318, 319,
    333 (note 529), 352 et 356 ; contrôle négatif : aucun passage de l'analyse
    du tribunal ne la qualifie de stabilisation) [S10].
-   **Ce que la clause fait à la loi 42 et au décret n° 662.** À 50 %, rien :
+   **Ce que la clause fait à la loi 42 et au décret n° 662.** À 50 %, le
+   tribunal reconnaît que la loi 42 entre dans le champ des clauses de
+   modification fiscale des deux contrats et ouvrait à Perenco le droit
+   d'exiger la négociation (paragraphes 377, 378 et 400) [S10], mais rejette la
+   demande de violation du contrat :
    « The claim of breach of contract in respect of Law 42 at 50% is
    rejected. » (dispositif, paragraphe 713(3)) [S10] ; ni violation du traitement
    juste et équitable, « Law 42 per se did not amount to a breach of
@@ -1073,14 +1094,21 @@ par la décision** : conclusion d'un tribunal au sens faible,
    mindful of what the Court did and did not decide » (paragraphe 331) [S10] ;
    « It is not open to the Tribunal to second-guess the Ecuadorian courts’
    determination and application of Ecuadorian law in relation to such
-   legal matters. » (paragraphe 332) [S10] ; il tient la loi pour constitutionnelle
-   et fait céder le quatrième critère de l'expert de Perenco (indemnisation
+   legal matters. » (paragraphe 332) [S10] ; il le suit sur les deux critères de
+   l'expert de Perenco sur lesquels l'arrêt s'est prononcé (paragraphe 405) [S10] :
+   il tient la loi pour constitutionnelle, et donc le troisième critère
+   (respect des garanties constitutionnelles) pour satisfait, et fait céder
+   le quatrième (indemnisation
    du contractant) : « it must yield to the Constitutional Court’s finding
    that the Participation Contracts’ financial-economic equilibrium could
    be modified » (paragraphe 405) [S10] ; il s'appuie sur l'arrêt pour juger que
    la loi a modifié le fonctionnement des contrats (paragraphe 372) [S10], et
    relève que l'arrêt est antérieur au décret n° 662 (paragraphes 405 et
-   406) [S10]. Sur le traité, il ne s'en tient pas lié : « the Tribunal is not
+   406) [S10] ; les deux premiers critères (justification raisonnable, objet du
+   contrat), que l'arrêt n'a pas examinés, il les tient, avec l'expert de
+   Perenco, pour reconnus en droit équatorien, et juge lui-même que le
+   décret n° 662 les méconnaît (paragraphes 406 à 410 ; 407, 409 et 410
+   cités plus haut) [S10]. Sur le traité, il ne s'en tient pas lié : « the Tribunal is not
    bound by Ecuadorian law or by the courts’ interpretation of that law,
    although it will defer to an authoritative interpretation of the
    domestic law » (paragraphe 581) [S10]. Le paragraphe 583 s'ouvre sur la
@@ -1249,8 +1277,11 @@ par la décision** : conclusion d'un tribunal au sens faible,
    groupe Perenco, que le tribunal juge contrôlée par des ressortissants
    français (champ 1) ; et, par la clause reconstruite à 33 %, à
    l'investisseur pour la période postérieure au 5 octobre 2008, non pour la
-   loi 42 elle-même avant le décret. Les cinq données (L6.C02), sans les
-   fondre :
+   loi 42 elle-même avant le décret. La clause, dans la traduction du
+   tribunal, absorbe la hausse comme la baisse de la charge fiscale
+   (« the increase or decrease in the tax burden », clause 11.12, champ 4) ;
+   dans les deux affaires (CT-1, CT-2), elle profite au contractant. Les
+   cinq données (L6.C02), sans les fondre :
    (1) **réclamé** (allégation d'une partie) : « US$1.6984 billion » au
    mémoire sur le quantum, ramené à « US$1.572 billion » (sentence,
    paragraphe 59) [S8], puis à « US$1.423 billion as of 18 April 2016 »
@@ -1267,7 +1298,7 @@ par la décision** : conclusion d'un tribunal au sens faible,
    multipliés par « an adjustment factor of 1.0776 » (paragraphe 422) [S8] ;
    ramenés, après annulation partielle prononcée à l'unanimité (perte de
    chance de prolonger le contrat du bloc 7, 25 millions, et déductibilité
-   fiscale des coûts de l'oléoduc OCP), à « US$412,182,000 » (décision sur
+   fiscale intégrale des coûts de l'oléoduc OCP), à « US$412,182,000 » (décision sur
    l'annulation, paragraphe 744(a) et (b)) [S13] ; motif des deux annulations, un
    défaut de motifs : le tribunal « failed to state reasons » pour la perte
    de chance (paragraphe 469) [S13] et « failed to state the reasons for its
@@ -1328,7 +1359,13 @@ par la décision** : conclusion d'un tribunal au sens faible,
    counted as from the decision of the Committee on the application. for
    annulment » si l'annulation n'était pas admise en tout ou en partie
    (ordonnance de procédure n° 2, paragraphe 4) [S12] ; elle a été en partie
-   admise, et aucune pièce lue ne dit si l'engagement valait pour ce cas.
+   admise ; dans la décision qui l'admet en partie, au paragraphe qui suit
+   le montant réduit, le comité « recalls the commitment made by the
+   Applicant in the Minister’s Letter on April 20, 2020 as a condition
+   requested by the Committee to grant the stay of enforcement of the Award
+   pending the annulment decision » (décision sur l'annulation, paragraphe 734) [S13] ;
+   ce rappel ne dit pas si l'engagement valait pour une annulation
+   partielle, et aucune autre pièce lue ne le dit.
    Perenco alléguait que « Except for one award of US$5.6 million, Ecuador
    has not paid promptly and in full any major adverse award » (décision
    sur la suspension, paragraphe 19 ; allégation d'une partie) [S11].
@@ -1569,4 +1606,10 @@ dans la sentence ; toute pièce de paiement de la sentence, ou d'accord entre
 Perenco et l'Équateur ; l'accord Burlington-Équateur du 1er décembre 2017
 (pièce CE-CC-431 du dossier arbitral, non publiée sur la page), qui dirait
 le montant net que « payment in full » recouvre et la voie du paiement des
-39 199 373 dollars de l'environnement.
+39 199 373 dollars de l'environnement. Questions que le chapitre ne
+traite pas : comment un même contrat reçoit deux régimes pour deux membres
+d'un même consortium ; si le rejet des motifs d'annulation dirigés contre
+le taux de 33 % vaut approbation de ce taux ; si une contrainte financière
+retire le pouvoir d'imposer ou le renchérit ; si un effet sur une
+réglementation de l'environnement est établi, au-delà des mesures jugées
+(ligne « contre »).
