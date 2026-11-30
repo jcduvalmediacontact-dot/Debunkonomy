@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-11-30T12:37:56Z",
+ "genere_le": "2026-11-30T14:05:10Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 45,
- "non_publies": 304,
+ "publies": 46,
+ "non_publies": 303,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -741,6 +741,25 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-11-30",
    "sources": 3
+  },
+  {
+   "id": "L6.C12",
+   "titre": "La technique qui résiste au changement, et elle protège l'investisseur",
+   "livre": 6,
+   "url": "/corpus/livre-6/c12/",
+   "resume": "Ce chapitre répond à la question de savoir quelle technique juridique est conçue pour résister à un rapport de forces qui change, et il la lit dans le traité sur la Charte de l'énergie. L'article 47 a quatre paragraphes : une partie peut, cinq ans après l'entrée en vigueur du traité pour elle, notifier par écrit son retrait au dépositaire ; le retrait prend effet un an après la réception de la notification, ou à une date plus tardive qu'elle fixe ; et les dispositions du traité continuent de s'appliquer vingt ans aux investissements existants à cette date, dans les deux catégories que le texte nomme. L'article 45 maintient vingt ans, après la fin d'une application provisoire, les parties III et V pour les investissements faits pendant celle-ci par les investisseurs des autres signataires, sauf déclaration à la signature ou inscription à l'annexe PA. Le dossier établit que la clause existe, ce qu'elle protège et pour combien de temps ; il n'établit ni qu'un tribunal l'ait appliquée, ni qu'elle ait arrêté une politique. Le chapitre pose en hypothèse, sans la démontrer, qu'un mécanisme qui rend une décision résistante à sa révision serait indifférent au sens de cette décision, et il rapporte que, selon un rapport d'OpenExp de janvier 2020, quatre-vingt-trois des quatre-vingt-huit affaires visant l'Union et ses États membres portaient sur des changements d'incitations à l'électricité renouvelable. Il verse des grandeurs sous les réserves de leurs pièces : cent soixante-deux affaires connues du Secrétariat au premier décembre deux mille vingt-trois, compte qu'il dit non exhaustif ; un coût potentiel pour les contribuables chiffré par ce rapport, non une facture ; une sentence d'environ cent quatre-vingt-dix millions d'euros contre l'Italie, dont l'Italie a demandé l'annulation, dont la société classait la créance en actif éventuel, dont elle avait conclu sous condition une participation financée aux produits et assuré l'annulation, et dont l'annulation se déduit de ses communiqués sans qu'aucune pièce porte la décision. Le rapport d'OpenExp écrit qu'« a British company » a attaqué l'Italie en 2017, après le retrait italien du traité, et il cite l'article 47 § 3 ; il ne nomme pas la société, et le rapprochement avec cette sentence, qui n'est pas au dossier, est celui du chapitre. Il corrige la première version sur la compensation néerlandaise accordée à RWE pour la limitation de ses centrales à charbon : selon la lettre du ministre, elle relève de la protection de la propriété, que la lettre rattache à la convention européenne des droits de l'homme ; la lettre ne mentionne aucun traité d'investissement, et que la compensation ne doive rien au traité est la lecture du chapitre ; elle était accordée sous condition et non versée à la date de la lettre. Il lit enfin l'accord sur l'interprétation et l'application du traité, approuvé par l'Union le 10 septembre 2025, dont les parties désignées sont vingt-six États membres, sans la Hongrie, et l'Union : ce n'est pas un retrait, il est soumis à ratification, et rien au dossier n'établit sa signature ni son entrée en vigueur. Le chapitre le lit comme une interprétation rétroactive qui écrit aussi des conditions d'une modification entre certaines parties, sans traiter celle de l'objet et du but ; les parties le présentent comme la réaffirmation d'une interprétation constante ; sa tenue devant les arbitres n'est pas établie.",
+   "concepts": [
+    "architecture_invisible",
+    "fausse_richesse",
+    "externalisation",
+    "fenetre_de_reforme",
+    "dette_ecologique",
+    "limites_planetaires"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-30",
+   "sources": 9
   },
   {
    "id": "L6.C14",
