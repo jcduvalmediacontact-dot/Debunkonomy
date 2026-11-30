@@ -5,10 +5,10 @@ livre: 6
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-11-14
 autorite: canonique
-citable: false
+citable: true
 regime: descriptif
 sources_primaires:
   - ref: S1
