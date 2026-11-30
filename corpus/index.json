@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-10-04T07:53:14Z",
+ "genere_le": "2026-11-30T07:28:31Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 40,
+ "publies": 44,
  "non_publies": 305,
  "chapitres": [
   {
@@ -450,7 +450,7 @@
    ],
    "statut": "verifie",
    "autorite": "canonique",
-   "revision_de_fond": "2026-10-01",
+   "revision_de_fond": "2026-11-29",
    "sources": 14
   },
   {
@@ -478,7 +478,7 @@
    "titre": "Le GAÏA Economic Symposium",
    "livre": 1,
    "url": "/corpus/livre-1/c18/",
-   "resume": "Ce chapitre expose le GAÏA Economic Symposium — l'institution à quatre chambres que le livre propose — et le lit sous la règle d'émission que l'auteur a arrêtée, qui sépare cinq fonctions et non deux. Il établit que la séparation du livre fait ce qu'elle annonce : le cumul complet est absent, et celui qui définit ce qui compte n'est pas celui qui décide combien on émet. Il établit aussi que cette architecture ne couvre pas les cinq fonctions : l'Office réunit la mesure, la qualification et le contrôle sans séparation écrite, et deux niveaux de contrôle n'ont aucun titulaire — la suspension conservatoire et le contrôle indépendant de conformité —, la suspension que le livre prévoit étant celle du juge, après que l'auteur a attribué à l'Assemblée des Communs la fixation des seuils et de la grille de priorité. Il borne ce qui manque à l'architecture internationale : non la capacité d'émettre, qu'une allocation de droits de tirage spéciaux a montrée, mais la règle qui décide où va l'émission. Il dit qui émet depuis la décision de conception du 2026-09-21 : les banques centrales participantes, le Symposium qualifiant sans bilan d'émission. Il corrige trois des cinq mécanismes du régime probatoire, établit que la comptabilité écosystémique ne supporte pas une décision binaire faute de marge d'erreur documentée, et infère qu'un biais de sélection subsisterait dans le régime des services. Il retire l'unicité que le livre revendique pour sa règle de vote, dont la démonstration part en L7.C09, et établit que la tutelle d'une entité sans volonté suppose deux conditions matérielles et non une. Huit choses restent non réglées, et elles ne sont pas de même nature.",
+   "resume": "Ce chapitre expose le GAÏA Economic Symposium — l'institution à quatre chambres que le livre propose — et le lit sous la règle d'émission que l'auteur a arrêtée, qui sépare cinq fonctions et non deux. Il établit que la séparation du livre fait ce qu'elle annonce : le cumul complet est absent, et celui qui définit ce qui compte n'est pas celui qui décide combien on émet. Il établit aussi que cette architecture ne couvre pas les cinq fonctions : l'Office réunit la mesure, la qualification et le contrôle sans séparation écrite, et deux niveaux de contrôle n'ont aucun titulaire — la suspension conservatoire et le contrôle indépendant de conformité —, la suspension que le livre prévoit étant celle du juge, après que l'auteur a attribué à l'Assemblée des Communs la fixation des seuils et de la grille de priorité. Il borne ce qui manque à l'architecture internationale : non la capacité d'émettre, qu'une allocation de droits de tirage spéciaux a montrée, mais la règle qui décide où va l'émission. Il dit qui émet depuis la décision de conception du 2026-09-21 : les banques centrales participantes, le Symposium qualifiant sans bilan d'émission. Il corrige trois des cinq mécanismes du régime probatoire, établit que la comptabilité écosystémique ne supporte pas une décision binaire faute de marge d'erreur documentée, et infère qu'un biais de sélection subsisterait dans le régime des services. Il retire l'unicité que le livre revendique pour sa règle de vote, dont la démonstration part en L7.C09, et tient en hypothèse, sans appui dans le corpus, que la tutelle d'une entité sans volonté suppose deux conditions matérielles et non une. Huit choses restent non réglées, et elles ne sont pas de même nature.",
    "concepts": [
     "creation_monetaire",
     "essentiel_insolvable",
@@ -490,7 +490,7 @@
    ],
    "statut": "verifie",
    "autorite": "canonique",
-   "revision_de_fond": "2026-10-01",
+   "revision_de_fond": "2026-11-29",
    "sources": 25
   },
   {
@@ -722,6 +722,70 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-10-01",
    "sources": 4
+  },
+  {
+   "id": "L6.C14",
+   "titre": "Annexe FR — le projet d'intérêt national majeur, la concession de mines et deux règles du contentieux de l'urbanisme et de l'autorisation environnementale en droit français",
+   "livre": 6,
+   "url": "/corpus/livre-6/c14/",
+   "resume": "L'annexe FR rassemble neuf fiches sur des textes et décisions du droit français qui agissent sur le recours, sur la décision locale ou, pour la concession de mines, sur les droits du propriétaire de la surface : le régime du projet d'intérêt national majeur et le contentieux du décret qui qualifie le projet de lithium d'Imerys dans l'Allier, la concession de mines, et deux règles du contentieux de l'urbanisme et de l'autorisation environnementale. Chaque fiche dit, sur pièce officielle lue, ce que le texte fait, qui l'a porté, à qui il profite et dans quel état de certitude, puis ce que la pièce dit contre l'usage qui en est fait et ce qui manque. Plusieurs de ces mécanismes ne sont pas propres à l'extraction et n'en nomment aucune ; des neuf décrets de qualification de projet d'intérêt national majeur que les fiches recensent, seul celui d'Imerys qualifie une extraction.",
+   "concepts": [
+    "projet_interet_national_majeur",
+    "raison_imperative_interet_public_majeur",
+    "irrecevabilite_exception_illegalite",
+    "mise_en_compatibilite_par_decret"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-23",
+   "sources": 93
+  },
+  {
+   "id": "L6.C15",
+   "titre": "Annexe TR — le consentement à l'arbitrage entre un investisseur et un État dans trois traités auxquels la France est ou a été partie",
+   "livre": 6,
+   "url": "/corpus/livre-6/c15/",
+   "resume": "L'annexe TR rassemble trois fiches sur des traités qui ouvrent à l'investisseur d'un autre État l'arbitrage contre l'État hôte : l'article 26 du traité sur la Charte de l'énergie, dont la France et l'Union se sont retirées, ses dispositions continuant de s'appliquer vingt ans aux investissements déjà réalisés hors des relations entre États membres ; la convention CIRDI, qui donne ses effets au consentement donné par écrit et fait reconnaître la sentence comme un jugement définitif ; l'accord entre la France et l'Argentine du 3 juillet 1991. Chaque fiche dit, sur pièce lue, ce que le texte fait au recours de l'État hôte et de ses juges, qui l'a porté, à qui il profite et dans quel état de certitude, puis ce que la pièce dit contre l'usage qui en est fait et ce qui manque. Les deux sentences lues portent sur des mesures d'un État, non sur une décision locale : celle de l'affaire Rockhopper est annulée, la demande d'annulation de celle de l'affaire Total est rejetée, et aucun paiement n'est établi.",
+   "concepts": [
+    "arbitrage_investisseur_etat",
+    "clause_de_survie"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-23",
+   "sources": 31
+  },
+  {
+   "id": "L6.C16",
+   "titre": "Annexe UE — le statut des projets stratégiques de matières premières, la présomption d'intérêt public majeur des énergies renouvelables et leurs zones d'accélération en droit de l'Union",
+   "livre": 6,
+   "url": "/corpus/livre-6/c16/",
+   "resume": "L'annexe UE rassemble trois fiches sur des mécanismes du droit de l'Union qui agissent sur l'autorisation des projets : la reconnaissance des projets stratégiques de matières premières par la Commission, avec leur statut prioritaire et la durée bornée de leur procédure d'octroi des autorisations (règlement (UE) 2024/1252) ; la présomption que les installations d'énergie renouvelable relèvent de l'intérêt public supérieur ou majeur dans quatre dérogations environnementales (règlement (UE) 2022/2577, directive (UE) 2023/2413) ; les zones d'accélération des énergies renouvelables, où les projets sont acceptés d'un point de vue environnemental sans décision expresse, sauf décision motivée contraire, dans des délais bornés (articles 15 ter à 16 sexies de la directive (UE) 2018/2001). Chaque fiche dit, sur pièce lue, ce que le texte fait au recours ou à la décision locale, qui l'a porté, à qui il profite et dans quel état de certitude, puis ce que la pièce dit contre l'usage qui en est fait et ce qui manque. Le règlement sur les matières premières ne pose pas de présomption d'intérêt public majeur, la seule pièce lue qui nomme un projet stratégique en France est l'arrêt du Conseil d'État sur le projet d'Imerys, et les zones d'accélération ne servent pas l'extraction.",
+   "concepts": [
+    "projet_strategique_matieres_premieres",
+    "presomption_interet_public_majeur",
+    "zone_acceleration_renouvelables"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-14",
+   "sources": 16
+  },
+  {
+   "id": "L6.C17",
+   "titre": "Annexe CT — la clause de modification fiscale des contrats pétroliers des blocs 7 et 21 en Équateur, lue par deux tribunaux du CIRDI",
+   "livre": 6,
+   "url": "/corpus/livre-6/c17/",
+   "resume": "L'annexe CT rassemble deux fiches sur une même clause de contrat d'État, la clause de modification fiscale des contrats pétroliers des blocs 7 et 21 en Équateur, lue par deux tribunaux du CIRDI, dans les affaires Burlington et Perenco, face à la loi 42 à 50 % puis à 99 %. Le premier tribunal juge la correction obligatoire et fait évaluer les contrats comme si la loi 42 n'existait pas ; le second y voit une obligation de négocier un facteur de correction, non une clause de stabilisation en tant que telle, et reconstruit une négociation au taux de 33 %. Dans les deux affaires, la clause n'a empêché ni la loi ni sa perception et ne pèse que dans l'évaluation des revenus perdus, une fois retenus d'autres actes de l'État ; les contrats ne sont pas lus dans leur texte, et ce que les fiches rapportent des faits est un fait rapporté par la décision, que le tribunal écrit sans le trancher ; seul ce qu'il tranche est une conclusion d'un tribunal.",
+   "concepts": [
+    "clause_de_modification_fiscale",
+    "clause_de_stabilisation",
+    "arbitrage_investisseur_etat"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-16",
+   "sources": 13
   }
  ]
 }
