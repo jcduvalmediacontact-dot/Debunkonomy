@@ -1538,7 +1538,7 @@ par la décision** : conclusion d'un tribunal au sens faible,
 
 **Ce que la pièce dit contre l'usage qui en est fait.** Ici, le tribunal
 refuse aux clauses de modification fiscale le nom de clauses de
-stabilisation (paragraphe 366) [S10] ; l'Équateur soutenait déjà que les clauses
+stabilisation en tant que telles (paragraphe 366) [S10] ; l'Équateur soutenait déjà que les clauses
 « at best imposed on the parties an obligation to negotiate » et que la
 preuve pesait sur Perenco (paragraphe 351 ; allégation d'une partie) [S10], et le
 tribunal a jugé dans ce sens (paragraphes 362 et 394) [S10]. Il ne voit dans la loi 42 à 50 % ni
@@ -1566,14 +1566,21 @@ déchéance (713(12)). La sentence va plus loin dans
 le même sens : les rendements tirés de la hausse des prix étaient, pour
 l'Équateur, « practically-speaking unsustainable » (sentence, paragraphe
 143) [S8], et l'indemnité laisse à l'État un tiers des revenus au-delà du prix de
-référence (paragraphe 144) [S8]. Le tribunal s'en remet aux juges de l'État sur
-le droit équatorien (paragraphes 331, 332 et 405) [S10] ; il ne s'en dit libre
+référence (paragraphe 144) [S8]. Sur le droit équatorien, le tribunal s'en remet
+aux juges de l'État pour ce que le Tribunal constitutionnel a décidé
+(paragraphes 331, 332 et 405) [S10], et juge lui-même le décret n° 662 sur les
+deux critères que cette juridiction n'a pas examinés (champ 4) ; il ne s'en dit libre
 que pour le droit international (paragraphes 581 et 583) [S10], comme le tribunal
 Burlington (CT-1, paragraphe 410) [S2], mais avec une déférence affirmée. Aucune
 des mesures jugées n'est une mesure de protection de l'environnement ;
 l'environnement n'entre dans l'affaire que par la demande reconventionnelle
 de l'Équateur, que la sentence accueille contre Perenco (54 439 517
-dollars, paragraphe 1023(b) ; décision prise à la majorité, champ 6) [S8], avec l'« expectation » que les fonds iront à
+dollars, paragraphe 1023(b) ; le dispositif ne dit pas de majorité ; c'est
+à la majorité que le tribunal a rejeté la seconde demande de Perenco
+tendant à écarter les demandes reconventionnelles et jugé que l'Équateur
+avait, en droit équatorien et en droit international, le droit d'en
+former contre les deux membres du consortium, paragraphes 33, 486 et
+1004 ; champ 6) [S8], avec l'« expectation » que les fonds iront à
 la remise en état des blocs (paragraphe 904) [S8] ; inférence,
 appuyée sur une recherche limitée aux passages lus : la clause vaut ici
 contre une décision de partage de la rente, non contre une décision
