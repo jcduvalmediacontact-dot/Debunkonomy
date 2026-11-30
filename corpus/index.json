@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-11-30T07:28:31Z",
+ "genere_le": "2026-11-30T12:37:56Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 44,
- "non_publies": 305,
+ "publies": 45,
+ "non_publies": 304,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -722,6 +722,25 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-10-01",
    "sources": 4
+  },
+  {
+   "id": "L6.C07",
+   "titre": "La charge attachée au sol, et qui garde le droit de la refuser",
+   "livre": 6,
+   "url": "/corpus/livre-6/c07/",
+   "resume": "Ce chapitre lit sur les textes deux techniques d'attachement d'une charge écologique à un sol, qu'il sépare par la question de savoir qui peut la refuser, et une décision de contrôle constitutionnel. La première est l'obligation réelle environnementale, qu'un propriétaire fait naître par contrat avec une collectivité publique, un établissement public ou une personne morale de droit privé agissant pour la protection de l'environnement, à sa charge et à celle des propriétaires ultérieurs, pour quatre-vingt-dix-neuf ans au plus et avec des possibilités de révision et de résiliation que le contrat doit porter : elle ne serait pas, par elle-même, une technique de commun, ce que le chapitre tient en hypothèse, puisque l'article ne crée ni assemblée ni ayants droit ; la loi encadre le refus du preneur à bail rural, met les droits de chasse hors de son atteinte et ne nomme pas le créancier hypothécaire, dont le veto, qu'aucune pièce ne porte, reste une hypothèse, en face d'une lecture par l'opposabilité et le rang que le dossier ne tranche pas davantage. La deuxième est le bail réel d'adaptation à l'érosion côtière, dont le terme est fixé par le contrat en fonction de l'état des connaissances sur le recul du trait de côte, qui est résilié de plein droit à la date de l'arrêté du maire ou du préfet pris quand la sécurité des personnes ne peut plus être assurée, et dont le terrain est renaturé à l'échéance par le bailleur, sauf stipulations contraires, la somme du prix et des redevances tenant notamment compte du coût prévisionnel de cette renaturation. La décision du Conseil constitutionnel sur l'immeuble Le Signal juge que ne pas appliquer au propriétaire d'un bien menacé par l'érosion côtière une procédure d'expropriation pour risques naturels ne porte pas atteinte à son droit de propriété, rappelle qu'en l'absence de privation une atteinte doit être justifiée par un motif d'intérêt général et proportionnée, et laisse hors de son examen les mesures de police.",
+   "concepts": [
+    "communs",
+    "solvabilite_anticipee",
+    "architecture_invisible",
+    "dette_ecologique",
+    "valorisation_des_communs",
+    "limites_planetaires"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-30",
+   "sources": 3
   },
   {
    "id": "L6.C14",
