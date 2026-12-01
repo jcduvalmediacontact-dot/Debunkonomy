@@ -224,7 +224,7 @@ renvois: [L2.C22, L6.C05, L6.C07, L11.C16, L11.C29, L18.C05, L18.C06, L20.C14, L
 
 ::etat:: **Ce que la décision apporte en outre** [S13] [S16] : l'article L. 2411-16 du code général des collectivités territoriales soumet la vente d'un bien sectional, à défaut de commission syndicale, à **l'accord de la majorité des électeurs de la section** — **et prévoit qu'en l'absence de cet accord, le représentant de l'État « statue, par arrêté motivé »**.
 
-::hypothese:: **C'est un veto borné au sens de L6.C07 § 3** (chapitre en brouillon, ses sources toutes à `ouverte` au 2026-11-25), **et il est borné par le haut.** Les ayants droit ont une procédure — convocation dans les six mois, vote à la majorité — **et leur refus ne clôt pas la question : il la déplace vers le préfet.** **Un veto qui, exercé, transfère la décision à l'État n'est pas un veto : c'est un droit d'être consulté avec effet suspensif.**
+::hypothese:: **C'est un veto borné au sens de L6.C07 § 3** (chapitre au statut `verifie`, ses sources toutes à `ouverte` au 2026-12-01), **et il est borné par le haut.** Les ayants droit ont une procédure — convocation dans les six mois, vote à la majorité — **et leur refus ne clôt pas la question : il la déplace vers le préfet.** **Un veto qui, exercé, transfère la décision à l'État n'est pas un veto : c'est un droit d'être consulté avec effet suspensif.**
 
 ::hypothese:: **Le cas africain montre que le juge ne suffit pas.** Tout a été jugé, chiffré, ordonné, et l'exécution vérifiée : partielle pour l'arrêt de 2017, aucun ordre de 2022 tenu pour exécuté (§ 6).
 
