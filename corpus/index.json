@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-11-30T14:31:04Z",
+ "genere_le": "2026-12-01T07:41:14Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 46,
- "non_publies": 303,
+ "publies": 47,
+ "non_publies": 302,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -741,6 +741,21 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-11-30",
    "sources": 3
+  },
+  {
+   "id": "L6.C08",
+   "titre": "Le sous-sol, et qui a compétence pour dire non",
+   "livre": 6,
+   "url": "/corpus/livre-6/c08/",
+   "resume": "Ce chapitre sépare, pour le sous-sol, trois questions et n'instruit que la première : dans les articles lus du code minier, le propriétaire du sol n'a pas le pouvoir d'empêcher la délivrance d'une concession de mines, accordée par décret, qui crée un droit immobilier distinct de la propriété de la surface et réserve au concessionnaire, dans son périmètre, le droit de rechercher et d'extraire les substances concédées, à l'exclusion de tous autres y compris le propriétaire, le pouvoir de refuser la concession étant à l'autorité ; ce que l'article 552 du code civil réserve aux lois sur les mines est le droit du propriétaire de faire des fouilles et d'en tirer les produits, non la propriété du dessous, et les articles du code minier sur les droits et obligations des propriétaires de la surface ne sont pas lus ; il reste au propriétaire, chaque fois sous ses conditions, d'être entendu avant des recherches autorisées sans son consentement, de consentir à certains travaux dans les enclos et près des habitations, ce à quoi l'expropriation peut passer outre, et une redevance que fixe chaque acte de concession, tandis que le régime des carrières laisse la carrière au propriétaire du sol, mais un décret peut faire passer une substance dans la catégorie des mines, et, dans les zones spéciales de carrières que des décrets définissent, peuvent être accordés, à défaut de son consentement, des autorisations de recherches et des permis exclusifs qui confèrent le droit d'exploiter à son exclusion, sauf sur les terrains que lui ou ses ayants droit exploitent régulièrement à la date de la demande ; l'opposabilité d'une obligation réelle environnementale au concessionnaire et ses effets sur les travaux ne sont pas instruits, la concession n'épuisant pas les conditions de l'exploitation, et que cette charge ne descende pas sous la surface reste une hypothèse bornée à la délivrance du titre. Le chapitre examine ensuite une technique française : le décret qui qualifie un projet d'intérêt national majeur peut lui reconnaître le caractère de projet répondant à une raison impérative d'intérêt public majeur, dont l'appréciation se conteste contre le décret et non plus à l'appui d'un recours contre la dérogation, les deux autres conditions de la dérogation restant à établir projet par projet ; le Conseil constitutionnel l'a déclarée conforme dans sa rédaction de 2023, en relevant que l'abrogation d'un décret devenu illégal par des circonstances postérieures peut être demandée, le Conseil d'État a rejeté la requête dirigée contre le décret du projet de lithium de l'Allier, sans nommer le degré de son contrôle, et la rédaction en vigueur depuis le 19 août 2026 répute en outre directement certains projets répondre à une raison impérative ; le corpus en tire pour ses barèmes une analogie de conception, bornée parce qu'une reconnaissance projet par projet n'est pas un barème général, et ne la présente pas comme une conquête, le but que la loi se donne étant, selon la décision qui la juge, de réduire l'incertitude juridique pesant sur certains projets industriels. Le chapitre se clôt sur une ordonnance communale de Pennsylvanie reconnaissant des droits aux écosystèmes : en 2015, un tribunal fédéral en a dit six dispositions invalides et a interdit à la commune de les appliquer, sur quatre motifs de droit de l'État, dont le dépassement de compétence d'une commune de deuxième classe ; trois griefs tirés de la Constitution fédérale ont été accueillis contre elle en 2017 ; et l'intervention d'une association et d'un bassin versant pour la défendre a été refusée parce que la commune, partie au procès, était présumée les représenter et que la présomption n'a pas été renversée, sans que soit tranchée la question de savoir si un écosystème peut agir en justice. Il en tire, en hypothèse, que la compétence du niveau qui donne des droits à un écosystème est une condition nécessaire, non suffisante, de leur validité, règle qui ne s'appuie, pour l'Italie et la Nouvelle-Zélande, que sur ce que lisent deux autres chapitres, et il en fait, pour le traité, un choix de conception.",
+   "concepts": [
+    "communs",
+    "polycentricite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-11-30",
+   "sources": 27
   },
   {
    "id": "L6.C12",
