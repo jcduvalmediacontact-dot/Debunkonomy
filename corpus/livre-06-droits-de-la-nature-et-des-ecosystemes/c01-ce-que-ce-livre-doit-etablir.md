@@ -80,7 +80,7 @@ renvois: [L1.C18, L6.C02, L6.C03, L6.C11, L6.C12, L7.C13, L20.C01, L20.C16, L20.
 
 ::hypothese:: La question que le Livre 20 laisse au Livre 6 n'est donc pas de savoir comment soustraire les communs à l'appropriation, à quoi le droit de la mer répond. Elle est de savoir quelle technique juridique résiste à un rapport de forces qui change, puisque, si l'hypothèse de L20.C17 est exacte, protéger un principe n'a pas protégé le régime qui le mettait en œuvre.
 
-::etat:: L6.C12 reprend cette question, qu'il rapporte à L20.C17, et y répond par la clause de survie du traité sur la Charte de l'énergie, qui protège l'investissement au-delà du retrait d'un État. Ses sources y sont ouvertes, et L6.C12 est un brouillon non citable.
+::etat:: L6.C12 reprend cette question, qu'il rapporte à L20.C17, et y répond par la clause de survie du traité sur la Charte de l'énergie, qui protège l'investissement au-delà du retrait d'un État. Ses sources y sont toutes à `ouverte`, et L6.C12 est au statut `verifie`, citable, au 2026-12-01.
 
 ::hypothese:: La personnalité juridique d'une entité naturelle, et plus largement sa reconnaissance comme sujet de droits, est une autre technique disponible. L1.C18 § 1 et L6.C11 § 3 la lisent sur ses textes.
 
