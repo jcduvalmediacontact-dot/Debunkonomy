@@ -342,7 +342,7 @@ renvois: [L1.C18, L1.C20, L1.C21, L1.C26, L1.C28, L11.C01, L11.C02, L11.C04, L11
 
 ::etat:: **Annotation portée à la clôture de la passe 1 du Livre 6, et revue par la passe de sources de ce chapitre.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::hypothese:: **Un instrument existant fait l'inverse de ce que ce chapitre suppose, et par la loi** : L6.C10, en brouillon, sur des pièces ouvertes, lit dans le code un **taux de surprime fixé par l'État, un par catégorie de contrat**, et une réassurance pratiquée avec la garantie de l'État. **Cette part du prix ne signale pas le risque**, et L6.C10 tient en hypothèse qu'un prix indexé rendrait la couverture inaccessible là où elle est le plus nécessaire.
+::hypothese:: **Un instrument existant fait l'inverse de ce que ce chapitre suppose, et par la loi** : L6.C10, vérifié au 2026-12-02, sur des pièces ouvertes, lit dans le code un **taux de surprime fixé par l'État, un par catégorie de contrat**, et une réassurance pratiquée avec la garantie de l'État. **Cette part du prix ne signale pas le risque**, et L6.C10 tient en hypothèse qu'un prix indexé rendrait la couverture inaccessible là où elle est le plus nécessaire.
 
 ::hypothese:: **L'affectation des instruments aux objectifs suppose donc un préalable que ce chapitre ne pose pas : que le signal soit l'instrument approprié.** Sur un marché où le signal exclut, **il est l'instrument d'un autre objectif que celui qu'on lui assigne.** Voir l'arbitrage A34.
 

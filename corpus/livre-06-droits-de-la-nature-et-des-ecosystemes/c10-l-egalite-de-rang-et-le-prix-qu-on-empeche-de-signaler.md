@@ -5,10 +5,10 @@ livre: 6
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-01
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: conception
 sources_primaires:
   # 2026-11-27, ordre 94 : chapitre récrit sur les documents officiels, par application des décisions D1 à D5 de l'auteur et des corrections de fait du dossier L6-C10-requalification (partie B du rédacteur et partie B du contrôle 93 bis, le contrôle prévalant) ; les sept entrées S1 à S7 sortent, S8 à S18 entrent, une par document officiel lu. Statut inchangé. Lignes : extraction du rédacteur de l'ordre 94 (relais-moteur/corps-L6/outils-ordre-94/textes/<nom>.txt, PyMuPDF, une ligne de séparation ouvrant chaque page) ; empreintes écrites par script (outils-ordre-94/remplir.py). Le dossier de presse du Gouvernement et les deux communiqués du 15 juin 2026, au dossier c10, ne sont ni lus ni employés et ne reçoivent pas d'entrée.

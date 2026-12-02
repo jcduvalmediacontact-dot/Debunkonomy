@@ -5,10 +5,10 @@ livre: 6
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-01
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: conception
 sources_primaires:
   # 2026-11-26, ordre 91 : chapitre récrit sur les documents officiels, par application des décisions D1 à D5 de l'auteur et des corrections de fait du dossier L6-C11-requalification (partie B du rédacteur et partie B du contrôle 90 bis) ; les huit entrées S1 à S8 sortent, S9 à S23 entrent, une par document officiel lu. Statut inchangé. Lignes : extraction du rédacteur de l'ordre 91 (relais-moteur/corps-L6/outils-ordre-91/textes/<nom>.txt, PyMuPDF, une ligne de séparation ouvrant chaque page), identique à celle des ordres 90 et 90 bis (outils-ordre-91/extraction.txt).
@@ -142,7 +142,7 @@ verifications_en_attente: []
   # Texte d'origine :
   #   - "IL N'EST PAS ÉTABLI QUE LES RÈGLES DE DÉCISION DU CONSEIL DE TE UREWERA ÉTAIENT DÉJÀ CELLES-LÀ EN 2022 : la version lue de la loi est celle du 5 avril 2025, qui ne porte aucune mention de modification des articles 21 à 36 ni des clauses 2 et 16 de l'annexe 2 ; une version de 2022 n'est pas lue."
 resume: "Ce chapitre compare trois manières, comptées par pays, de faire représenter une entité naturelle dotée de droits — en Nouvelle-Zélande le conseil de Te Urewera et Te Pou Tupua pour le fleuve Whanganui, lus sur leurs lois, en Colombie les gardiens du fleuve Atrato, lus sur la sentencia et le décret, en Inde les hauts fonctionnaires désignés pour le Gange et la Yamuna, connus seulement par une notice du Programme des Nations unies pour l'environnement et par l'ordonnance qui suspend le jugement — et il ne trouve, dans les pièces lues, qui sont des textes constitutifs, un jugement et une notice et non un relevé du contentieux, aucune action de ces organes contre l'État ; c'est une absence dans ces pièces, non une impossibilité, la loi de 2017 écrivant pour Te Pou Tupua la pleine capacité et les pouvoirs raisonnablement nécessaires à son objet. Les lois néo-zélandaises lient le représentant, chacune dans ses termes, à l'intérêt de l'entité — celle de 2017 l'oblige à agir dans cet intérêt, celle de 2014 fait déclarer par écrit à chaque membre proposé, avant que sa nomination prenne effet, qu'il agira de bonne foi sans poursuivre ses propres intérêts aux dépens de ceux de Te Urewera ou du conseil — et à des buts écrits ; c'est sur ces buts que la Haute Cour a jugé, le 14 décembre 2023, à la demande d'un particulier, que le conseil de Te Urewera avait agi illégalement autour de la démolition de refuges, l'entité tribale qui cogère le territoire et l'État étant jugés avoir agi illégalement aussi, notamment faute du plan opérationnel annuel que la loi exige, la réparation restant à fixer ; le chapitre garde, comme hypothèse de l'auteur, que représenter un milieu revient à lui attribuer une intention, et distingue cette volonté, que le milieu n'a pas, de l'intérêt, que les lois nomment sans le définir dans les parties lues. Sur les règles de décision, il lit qu'à Te Urewera le consensus est recherché, que le président peut passer au vote après une discussion raisonnable et que tout vote exige l'appui d'au moins deux membres nommés par le ou les ministres, chaque membre devant n'agir qu'aux fins du conseil, sans qu'aucune pièce lue ne dise pourquoi aucune action n'est trouvée ; la loi du Whanganui n'écrit, dans les parties lues, aucune règle entre les deux personnes de Te Pou Tupua, aucune pièce lue ne donne celle des gardiens de l'Atrato, l'ordonnance indienne de 2017 suspend sans motif l'application ou les effets du jugement, le chapitre ne tranchant pas, et les deux lois néo-zélandaises attribuent à l'organe ce dont l'entité répond. Il range, en hypothèse, les textes français qu'il a lus par ce qu'ils font — organiser une représentation pour un litige, recomposer un organe qui délibère, frapper l'acte, laisser agir un tiers —, nomme les réponses que les pièces portent déjà à la défaillance du représentant, et ne trouve, dans les dispositions lues des lois de personnalité, aucun représentant de remplacement pour agir contre une autorité qui participe à la représentation ordinaire."
-concepts: []
+concepts: [communs]
 renvois: [L6.C03, L6.C05, L6.C06, L6.C08, L6.C09, L7.C05, L20.C11, L20.C15]
 ---
 
