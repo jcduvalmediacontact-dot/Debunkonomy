@@ -5,10 +5,10 @@ livre: 6
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-02
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: conception
 sources_primaires:
   - ref: S11
@@ -111,10 +111,9 @@ sources_primaires:
     url: "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-12-30;199"
     etat_lecture: ouverte
     date_verification: 2026-12-02
-verifications_en_attente:
+verifications_en_attente: []
   # 2026-12-01, ordre 143 : tour de correction après les trois rapports d'audit tiers du 2026-12-01, par application des choix A à D de l'auteur et des retouches de fait 1 à 15 relues sur les pièces ; ce que la Cour africaine a fait et refusé est dit au mot de l'ordonnance, et la formule selon laquelle le juge avait fait tout ce qu'il pouvait sort ; le motif de l'arrêt n° 119 de 2023 est rendu au mot, la redondance devient une lecture du chapitre, et la thèse italienne est bornée par la liquidation ; la condition de vente à Rignat devient une condition de compétence que le représentant de l'État peut surmonter ; une limite de méthode entre au § 7 ; état de L6.C05 actualisé ; entrées S11 à S14, S16 à S18 et S20 complétées par ajout ; une vérification ajoutée. Statut inchangé.
   # 2026-12-02, ordre 146 : lecture des pièces déjà au dossier (arrêt africain sur les réparations de 2022 ; versions françaises de l'arrêt de 2017 et de l'ordonnance de 2025, pour les seuls passages cités ; article 142 du décret législatif n° 42 de 2004 ; arrêt n° 178 de 2018 ; loi n° 71-588 au Journal officiel ; liste des mises à jour Normattiva de la loi de 2017 et comma 688 de la loi n° 199 de 2025) ; entrées S21 à S28 ajoutées, S11, S17 et S18 complétées par ajout ; sept vérifications levées ou dites au corps comme limites ou questions ouvertes ; reste la vérification IPSAS, laissée en attente telle quelle sur le choix de l'auteur du 2026-12-02. Statut inchangé.
-  - "LES DEUX ÉNONCÉS DU BALAYAGE DU LIVRE 18 QUI CITENT IPSAS 47 § 19 NE SONT PAS VÉRIFIÉS. Ils reposent sur une publication que les modèles ne lisent pas, par décision de l'auteur du 2026-09-08 ; l'auteur seul peut les vérifier."
 resume: "Ce chapitre instruit, chacun sur ses documents officiels, trois cas qui ne sont pas de même nature : des droits d'usage collectifs en droit italien, la section de commune en droit français, et l'exécution d'un arrêt de la Cour africaine des droits de l'homme et des peuples sur les terres du peuple ogiek. En Italie, la loi n° 168 du 20 novembre 2017 reconnaît les domaines collectifs comme ordre juridique primaire de communautés originaires et qualifie de copropriété intergénérationnelle le patrimoine naturel, économique et culturel qui relève de la base territoriale de la propriété collective ; en 2023, la Cour constitutionnelle n'en a retranché que l'inaliénabilité des terres de propriétaires privés grevées d'usages civiques non liquidés, faute de toute connexion logique raisonnable avec la conservation de ces usages, qui ont les traits de la réalité, suivent le fonds, s'imposent à tout acquéreur et survivent à la vente forcée, l'indivisibilité, l'impossibilité d'acquérir par prescription et la destination demeurant pour ces terres, et la contrainte paysagère étant maintenue même après la liquidation des usages, que le propriétaire peut demander. En France, le Conseil d'État a jugé en 2026 qu'un décret de 1959, qui faisait de la commune réunie à une autre une section de commune lorsqu'elle possédait des biens autres que ceux servant à un usage public, n'avait pas été implicitement abrogé, dans deux limites que la décision pose, aucune section ne pouvant plus être constituée depuis 2013, le code ouvrant plusieurs voies de transfert à la commune et l'ampleur du phénomène restant inconnue ; au Kenya, la Cour africaine a jugé en 2017, chiffré les réparations en 2022 et constaté en décembre 2025 que l'exécution de l'arrêt au fond reste partielle et que les ordres de 2022 sont, selon l'ordre, non exécutés ou non pleinement exécutés, le rapport d'exécution n'ayant été déposé que hors délai. Le chapitre en tire, en hypothèse et pour les deux cas européens seulement, que l'inaction de la commune joue pour la section de commune dans ses limites, et qu'un droit d'usage qui suit la terre et s'impose à tout propriétaire tient contre le changement de propriétaire, même sur une terre privée et sans interdiction de vendre, tant qu'il n'est pas liquidé, après quoi ne demeure sur la terre libérée que la contrainte paysagère, non la jouissance collective."
 concepts: [communs, valorisation_des_communs, robustesse]
 renvois: [L2.C22, L6.C05, L6.C07, L11.C16, L11.C29, L18.C05, L18.C06, L20.C14, L20.C16, L20.C17]
@@ -286,7 +285,7 @@ renvois: [L2.C22, L6.C05, L6.C07, L11.C16, L11.C29, L18.C05, L18.C06, L20.C14, L
 
 ::etat:: **Annotation portée à la clôture de la première tranche du Livre 18.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **Le résultat de ce chapitre reçoit un emploi qu'il n'avait pas, et il est comptable** [L18.C05] [L18.C06]. **IPSAS 47 § 19** : « The ability to **exclude or regulate the access** of others to the benefits of an asset is an **essential element of control** that distinguishes an entity's assets **from those public goods that all entities have access to and benefit from**. »
+::etat:: **Le résultat de ce chapitre reçoit un emploi qu'il n'avait pas, et il est comptable** [L18.C05] [L18.C06]. **IPSAS 47 § 19** : « The ability to **exclude or regulate the access** of others to the benefits of an asset is an **essential element of control** that distinguishes an entity's assets **from those public goods that all entities have access to and benefit from**. » La citation a été comparée par l'auteur à son exemplaire de la norme le 2026-12-02 ; les modèles qui ont travaillé à ce corpus ne lisent pas cette publication.
 
 ::hypothese:: **Le corpus enregistre que le droit qui a les traits de la réalité, que ce chapitre lit dans l'arrêt de 2023, EST une capacité de restreindre.** *Inerenza*, *ius sequelae*, **opposabilité erga omnes**, survie à la vente forcée, effet « a prescindere dal rispetto di oneri pubblicitari » : **c'est exactement la matière que la norme comptable réclame**, et le corpus ne l'avait pas rapprochée d'elle.
 

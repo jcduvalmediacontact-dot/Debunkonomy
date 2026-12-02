@@ -270,7 +270,7 @@ renvois: [L1.C15, L1.C18, L1.C21, L1.C22, L1.C24, L1.C26, L1.C27, L1.C29, L6.C06
 
 ## BALAYAGE DU LIVRE 6 — 2026-09-07
 
-::etat:: **Annotation portée à la clôture de la première passe du Livre 6, ramenée à un renvoi par la passe de sources.** L6.C06, en brouillon et dont les sources sont ouvertes, rapporte d'une loi italienne sur les domaines collectifs une valorisation à bénéficiaire nommé — la collectivité locale des ayants droit —, et d'un arrêt de la Cour constitutionnelle italienne que ces droits suivent le fonds quel qu'en soit le propriétaire. Ce chapitre n'a ouvert ni la loi ni l'arrêt, et n'en cite plus le texte.
+::etat:: **Annotation portée à la clôture de la première passe du Livre 6, ramenée à un renvoi par la passe de sources.** L6.C06, vérifié au 2026-12-02 et dont les sources sont ouvertes, rapporte d'une loi italienne sur les domaines collectifs une valorisation à bénéficiaire nommé — la collectivité locale des ayants droit —, et d'un arrêt de la Cour constitutionnelle italienne que ces droits suivent le fonds quel qu'en soit le propriétaire. Ce chapitre n'a ouvert ni la loi ni l'arrêt, et n'en cite plus le texte.
 
 ::hypothese:: **La piste que le corpus en tirait reste une piste.** Une valorisation robuste n'aurait pas besoin d'immobiliser le bien, mais d'un droit opposable à tous qui le suive. Son coût est qu'un commun opposable pèse sur des propriétaires réels.
 
