@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-01T07:41:14Z",
+ "genere_le": "2026-12-02T06:35:30Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 47,
- "non_publies": 302,
+ "publies": 50,
+ "non_publies": 299,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -756,6 +756,51 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-11-30",
    "sources": 27
+  },
+  {
+   "id": "L6.C09",
+   "titre": "L'obligation désarmée, et le seuil défini par sa conséquence",
+   "livre": 6,
+   "url": "/corpus/livre-6/c09/",
+   "resume": "Ce chapitre lit sur leur texte deux instruments que le corpus rapproche sur une même question, que doit le droit à une communauté dont on prend une ressource : le traité de l'Organisation mondiale de la propriété intellectuelle du 24 mai 2024 sur la propriété intellectuelle, les ressources génétiques et les savoirs traditionnels associés, et l'arrêt de la Cour interaméricaine des droits de l'homme du 28 novembre 2007 dans l'affaire du peuple Saramaka contre le Suriname. Le traité oblige chaque Partie contractante à exiger du déposant d'un brevet qu'il divulgue l'origine de la ressource et, pour le savoir associé, le peuple ou la communauté qui l'a fourni, ou à défaut la source du savoir, ou encore qu'il déclare ignorer ces informations. Il ne donne à ces peuples et communautés ni consentement ni partage des avantages ; il prévoit leur consultation, le cas échéant, pour les systèmes d'information, encourage leur participation comme observateurs, rend l'information divulguée disponible et se met en œuvre de manière complémentaire avec les autres accords pertinents. Il impose des mesures appropriées, efficaces et proportionnées contre le défaut de divulgation ; il ne dispense que les offices, et de vérifier l'authenticité de la divulgation ; il donne une possibilité de rectifier, dont une Partie contractante peut exclure le comportement ou l'intention frauduleuse ; il interdit de révoquer, d'invalider ou de rendre inopposables les droits de brevet conférés au seul motif du défaut, sous réserve des sanctions ou mesures correctives après délivrance qu'une Partie peut prévoir en cas d'intention frauduleuse, l'article qui les permet ne visant que l'intention. Le corpus en tire, en hypothèse, F8, un test qu'il s'applique à ses propres barèmes et qui n'est pas le portrait du traité. L'arrêt exige le consentement libre, préalable et éclairé pour les projets de grande envergure qui auraient un impact majeur dans le territoire saramaka ; à titre de réparation et jusqu'à la délimitation du territoire, il soumet au consentement les actes qui pourraient l'affecter, et il ordonne de réexaminer les concessions déjà accordées. Il rattache ces garanties à l'article 21 de la Convention américaine, lit le droit de propriété à travers des pactes que le Suriname a ratifiés, cite à l'appui le Comité des droits de l'homme, la déclaration des Nations unies que le Suriname a soutenue et d'autres organes, porte l'obligation à son dispositif, et compte la survie du peuple parmi les conditions de toute restriction. Le corpus y lit, en hypothèse, l'option d'un seuil défini par sa conséquence, dont la résistance au contournement dépendrait d'une évaluation et d'une règle de cumul que l'arrêt ne donne pas. Aucune pièce lue ne dit si l'arrêt a été exécuté dans les délais qu'il fixe, ni si le traité est en vigueur.",
+   "concepts": [
+    "bareme",
+    "polycentricite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-01",
+   "sources": 3
+  },
+  {
+   "id": "L6.C10",
+   "titre": "L'objectif de valeur constitutionnelle, et le taux que la loi fixe pour tous",
+   "livre": 6,
+   "url": "/corpus/livre-6/c10/",
+   "resume": "Ce chapitre lit sur leur texte deux pièces du droit français. La décision n° 2019-823 QPC du 31 janvier 2020 juge que la protection de l'environnement constitue un objectif de valeur constitutionnelle, que le législateur peut concilier avec la liberté d'entreprendre en restreignant celle-ci, et qu'il peut tenir compte des effets que les activités exercées en France peuvent porter à l'environnement à l'étranger ; elle constate une atteinte à cette liberté, la juge en lien avec les objectifs poursuivis, relève le délai laissé aux entreprises et conclut à une conciliation non manifestement déséquilibrée ; la décision de 2013 qualifiait la même protection de but d'intérêt général, et le commentaire officiel dit que, face à un objectif de valeur constitutionnelle, le contrôle de la proportion est restreint en principe, alors qu'il est entier face à un motif d'intérêt général, tout en rapportant une décision de 2018 qui disait déjà « manifestement » d'un objectif d'intérêt général. Le code des assurances, dans sa version de novembre 2026, fait fixer par arrêté un taux de surprime catastrophes naturelles unique par catégorie de contrat, comme l'écrivait déjà la loi du 13 juillet 1982 qui a institué le régime, taux appliqué à une prime principale ou à des capitaux qu'il ne fixe pas, la réponse la plus fréquente des treize organismes d'assurance qui ont répondu au questionnaire de l'Autorité de contrôle prudentiel et de résolution (ACPR) étant une politique tarifaire selon la zone géographique, si bien que le montant payé peut suivre le lieu à taux égal ; il fait fixer, pour les biens que vise l'article A. 125-6, un montant de franchise qui ne dépend pas du lieu, 380 euros, que le contrat peut, hors sécheresse, remplacer par le montant de sa franchise tempête, sans le dépasser, et 1 520 euros pour la sécheresse, qu'il ne peut pas remplacer, les contrats conclus avant le 1er janvier 2024 demeurant soumis à la loi ancienne, dans une mesure que le chapitre ne lit pas ; la surprime se paie avec la prime du contrat, la franchise reste à la charge de l'assuré après un sinistre ; le chapitre lit, en hypothèse, que ce taux et cette franchise signalent mal le risque, la mission jugeant le signal prix insuffisant pour susciter la prévention ; l'ACPR donne, dans l'encadré des chiffres clés de son exercice climatique et sans y nommer de scénario, une sinistralité multipliée par deux à cinq dans les départements les plus touchés et des primes en hausse de 130 à 200 % sur trente ans ; le corps du même rapport donne, entre 2022 et 2050, des primes en hausse de 158 % dans le scénario adverse et de 127 % dans un scénario de référence fictif, sans risque physique ni risque de transition, et un écart de 9 % sur les primes de 2050 une fois corrigé l'écart d'inflation entre les deux. Le rapport de l'Observatoire de l'assurabilité des risques naturels conclut qu'on pouvait encore s'assurer en 2022 dans toutes les communes qu'il étudie, en métropole et dans cinq territoires d'outre-mer, hors Mayotte et les autres territoires d'outre-mer, pour les maisons individuelles et sur les contrats souscrits auprès des assureurs que réassure la Caisse centrale de réassurance, en relevant des signaux faibles de tension et en écartant de son analyse les prix des contrats et la surprime ; le chapitre en tire, comme règle de méthode de l'auteur, qu'on n'écrit pas que des biens sont devenus inassurables, l'inassurabilité pouvant se manifester, en hypothèse, par les prix et les franchises comme par les refus, les exclusions et le retrait d'assureurs, et il garde aussi, comme hypothèses, le rapprochement avec le mandat européen de la banque centrale et la contrainte, déjà nommée par le corpus, d'un barème qui exclut ceux qui ne peuvent pas payer.",
+   "concepts": [
+    "essentiel_insolvable",
+    "bareme",
+    "reflux_transactionnel"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-01",
+   "sources": 15
+  },
+  {
+   "id": "L6.C11",
+   "titre": "Trois modèles de représentation, et aucun qui se retourne",
+   "livre": 6,
+   "url": "/corpus/livre-6/c11/",
+   "resume": "Ce chapitre compare trois manières, comptées par pays, de faire représenter une entité naturelle dotée de droits — en Nouvelle-Zélande le conseil de Te Urewera et Te Pou Tupua pour le fleuve Whanganui, lus sur leurs lois, en Colombie les gardiens du fleuve Atrato, lus sur la sentencia et le décret, en Inde les hauts fonctionnaires désignés pour le Gange et la Yamuna, connus seulement par une notice du Programme des Nations unies pour l'environnement et par l'ordonnance qui suspend le jugement — et il ne trouve, dans les pièces lues, qui sont des textes constitutifs, un jugement et une notice et non un relevé du contentieux, aucune action de ces organes contre l'État ; c'est une absence dans ces pièces, non une impossibilité, la loi de 2017 écrivant pour Te Pou Tupua la pleine capacité et les pouvoirs raisonnablement nécessaires à son objet. Les lois néo-zélandaises lient le représentant, chacune dans ses termes, à l'intérêt de l'entité — celle de 2017 l'oblige à agir dans cet intérêt, celle de 2014 fait déclarer par écrit à chaque membre proposé, avant que sa nomination prenne effet, qu'il agira de bonne foi sans poursuivre ses propres intérêts aux dépens de ceux de Te Urewera ou du conseil — et à des buts écrits ; c'est sur ces buts que la Haute Cour a jugé, le 14 décembre 2023, à la demande d'un particulier, que le conseil de Te Urewera avait agi illégalement autour de la démolition de refuges, l'entité tribale qui cogère le territoire et l'État étant jugés avoir agi illégalement aussi, notamment faute du plan opérationnel annuel que la loi exige, la réparation restant à fixer ; le chapitre garde, comme hypothèse de l'auteur, que représenter un milieu revient à lui attribuer une intention, et distingue cette volonté, que le milieu n'a pas, de l'intérêt, que les lois nomment sans le définir dans les parties lues. Sur les règles de décision, il lit qu'à Te Urewera le consensus est recherché, que le président peut passer au vote après une discussion raisonnable et que tout vote exige l'appui d'au moins deux membres nommés par le ou les ministres, chaque membre devant n'agir qu'aux fins du conseil, sans qu'aucune pièce lue ne dise pourquoi aucune action n'est trouvée ; la loi du Whanganui n'écrit, dans les parties lues, aucune règle entre les deux personnes de Te Pou Tupua, aucune pièce lue ne donne celle des gardiens de l'Atrato, l'ordonnance indienne de 2017 suspend sans motif l'application ou les effets du jugement, le chapitre ne tranchant pas, et les deux lois néo-zélandaises attribuent à l'organe ce dont l'entité répond. Il range, en hypothèse, les textes français qu'il a lus par ce qu'ils font — organiser une représentation pour un litige, recomposer un organe qui délibère, frapper l'acte, laisser agir un tiers —, nomme les réponses que les pièces portent déjà à la défaillance du représentant, et ne trouve, dans les dispositions lues des lois de personnalité, aucun représentant de remplacement pour agir contre une autorité qui participe à la représentation ordinaire.",
+   "concepts": [
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-01",
+   "sources": 17
   },
   {
    "id": "L6.C12",
