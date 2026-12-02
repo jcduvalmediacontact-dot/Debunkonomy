@@ -119,7 +119,7 @@ renvois: [L1.C07, L1.C09, L1.C11, L6.C01, L6.C06, L11.C16, L11.C29, L20.C17]
 
 ::etat:: **Ce chapitre instruit deux techniques d'attachement d'une charge écologique à un sol, et les sépare par une question : qui peut la refuser ; il y joint une décision de contrôle.** Il les lit sur les textes : l'article du code de l'environnement sur l'obligation réelle environnementale [S8], l'ordonnance qui crée le bail réel d'adaptation à l'érosion côtière [S9], et la décision du Conseil constitutionnel sur l'immeuble Le Signal [S10], qui n'attache aucune charge mais dit ce que le contrôle de la propriété demande.
 
-::etat:: **La première version de ce chapitre les lisait dans le registre transversal et les épisodes du Livre 6, documents de l'auteur qui ne sont pas versés au dossier.** Ce que ces documents portaient seuls est retiré ou dit tel. L6.C06, en brouillon, tient que la contrainte paysagère, due à un autre code, survit à la liquidation des usages (§ 3) ; ce chapitre part de là.
+::etat:: **La première version de ce chapitre les lisait dans le registre transversal et les épisodes du Livre 6, documents de l'auteur qui ne sont pas versés au dossier.** Ce que ces documents portaient seuls est retiré ou dit tel. L6.C06, vérifié au 2026-12-02, tient que la contrainte paysagère, due à un autre code, survit à la liquidation des usages (§ 3) ; ce chapitre part de là.
 
 ## 1. L'instrument que le corpus cherchait existe en droit français
 
@@ -147,7 +147,7 @@ renvois: [L1.C07, L1.C09, L1.C11, L6.C01, L6.C06, L11.C16, L11.C29, L20.C17]
 
 ::hypothese:: **Dans la première lecture, le mécanisme serait propre, sans mauvaise foi d'aucune partie** : la sûreté est un droit acquis ; si la charge dépréciait le gage, ce qui n'est pas établi (§ 6), le refus serait rationnel. La troisième malédiction de L1.C11, vérifié, s'énoncerait en droit des biens : réparer la dette écologique exige une charge, la charge déprécierait le gage, et le gage a un titulaire qui pourrait dire non.
 
-::etat:: **Le cas italien que L6.C06, en brouillon, verse au dossier dit pourquoi la nature du droit compte.** Selon ce chapitre (§ 2), un arrêt de la Cour constitutionnelle italienne écrit que le droit d'usage civique ne cesse pas d'être opposable après une vente judiciaire du fonds, l'article 586 du code de procédure civile ne faisant tomber que les transcriptions des saisies et les inscriptions hypothécaires, et que l'opposabilité des usages joue indépendamment de toute formalité de publicité ; la pièce y est ouverte.
+::etat:: **Le cas italien que L6.C06, vérifié au 2026-12-02, verse au dossier dit pourquoi la nature du droit compte.** Selon ce chapitre (§ 2), un arrêt de la Cour constitutionnelle italienne écrit que le droit d'usage civique ne cesse pas d'être opposable après une vente judiciaire du fonds, l'article 586 du code de procédure civile ne faisant tomber que les transcriptions des saisies et les inscriptions hypothécaires, et que l'opposabilité des usages joue indépendamment de toute formalité de publicité ; la pièce y est ouverte.
 
 ::hypothese:: **La différence serait de nature et non de degré.** L'obligation réelle environnementale est un droit constitué par contrat sur un bien qui peut être déjà grevé ; le droit d'usage civique est antérieur et inhérent au fonds. Une charge écologique qui ne voudrait dépendre d'aucun accord pourrait, pour cela, être établie par la loi plutôt que par contrat : c'est une voie possible, non une nécessité, et la lecture par le rang en suggère d'autres, que le dossier n'instruit pas.
 
