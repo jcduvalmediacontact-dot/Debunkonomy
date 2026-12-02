@@ -31,7 +31,7 @@ renvois: [L2.C06, L2.C09, L6.C01, L6.C02, L19.C08, L20.C04]
 
 ::norme:: Règle de méthode de l'auteur pour le Livre 6, attachée au sixième état : lorsqu'une recherche n'aboutit pas, écrire que le point n'est pas établi par les sources consultées à telle date, et ne jamais convertir un point non établi en négation. Pour écrire qu'une chose n'existe pas, ou qu'aucune décision n'a été rendue, exiger une source qui l'atteste. Ne jamais tenir une étude associative ou un article général pour la preuve d'une exhaustivité négative.
 
-::etat:: L6.C01 § 2 pose la même règle des six états de certitude pour le Livre 6 et renvoie, pour son énoncé, à ce § 1. L6.C01 est un brouillon non citable, qui ne déclare aucune source.
+::etat:: L6.C01 § 2 pose la même règle des six états de certitude pour le Livre 6 et renvoie, pour son énoncé, à ce § 1. L6.C01 est un chapitre de synthèse, vérifié au 2026-12-02, qui n'ouvre aucune pièce.
 
 ::etat:: La convention du corpus, `corpus/convention.md`, n'a ni marque ni règle pour le point non établi. Ses trois marques de régime sont `::etat::`, `::hypothese::` et `::norme::` (§ 8), et elle tient, dans le champ `verifications_en_attente` de l'en-tête, ce qui reste à vérifier (§ 4).
 
