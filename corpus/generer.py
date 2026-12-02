@@ -169,8 +169,10 @@ def _inline(texte: str, appels: bool = True) -> str:
     # liens Markdown, avant les appels de source pour ne pas manger leurs crochets
     t = re.sub(r"\[([^\]\[]+)\]\((https?://[^)\s]+)\)",
                lambda m: f'<a href="{html.escape(m.group(2), quote=True)}" rel="noopener">{m.group(1)}</a>', t)
-    t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
+    # l'italique d'abord : le gras n'admet pas d'astérisque à l'intérieur, et une phrase en gras
+    # qui contient un mot en italique sortait avec ses astérisques bruts (2026-12-02, L6.C09 et L6.C11).
     t = re.sub(r"(?<![\w*])\*([^*\n]+)\*(?![\w*])", r"<em>\1</em>", t)
+    t = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", t)
     if appels:
         # appels de source : ancre vers la fiche de la source, en bas de page
         t = re.sub(r"\[(S\d+)\]",
