@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-02T07:26:45Z",
+ "genere_le": "2026-12-02T08:55:05Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 51,
- "non_publies": 298,
+ "publies": 52,
+ "non_publies": 297,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -836,6 +836,20 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-11-30",
    "sources": 9
+  },
+  {
+   "id": "L6.C13",
+   "titre": "Un régime de responsabilité créé puis retiré, et l'outil qui a survécu",
+   "livre": 6,
+   "url": "/corpus/livre-6/c13/",
+   "resume": "Ce chapitre lit sur leur texte la directive (UE) 2024/1760 sur le devoir de vigilance des entreprises en matière de durabilité, dans le texte français du rectificatif du 10 novembre 2025, et la directive (UE) 2026/470 qui la révise : la règle européenne qui fixait les conditions de la responsabilité civile des sociétés, adoptée en 2024, est supprimée en 2026 avant l'échéance de transposition, avec la règle qui obligeait les États à permettre à une personne prétendument lésée d'autoriser un syndicat ou une organisation non gouvernementale à agir pour elle, sans préjudice du droit national qui le permet, et avec la règle impérative ; les conditions de la responsabilité sont renvoyées au droit national, tandis que la directive continue d'écrire la réparation intégrale, la prescription, le coût non prohibitif, les mesures de cessation, l'outil de preuve, la responsabilité solidaire et la réserve des règles plus strictes ; le seuil passe, pour les sociétés de l'Union, à plus de 5 000 salariés et 1,5 milliard d'euros de chiffre d'affaires mondial, et, pour celles de pays tiers, à 1,5 milliard d'euros réalisé dans l'Union, le plan de transition climatique est supprimé et la clause de réexamen ne nomme plus la responsabilité civile ; la Commission avait déjà proposé les trois suppressions faites à l'article 29, en motivant, dans son exposé des motifs, la première par le respect des régimes nationaux de responsabilité, la subsidiarité et la sécurité juridique, les deux autres par les différences entre règles nationales sur les actions représentatives, et n'avait proposé ni le seuil relevé, ni la suppression du plan de transition, ni le plafond de 3 %. Sur les sanctions, le texte de 2024 imposait un niveau minimal au plafond légal qu'un État fixe, 5 % au moins du chiffre d'affaires net mondial, et la révision fixe ce plafond pour tous à 3 % : le plafond baisse et l'instrument change ; l'article 27 ne dit pas dans quel cas l'autorité doit sanctionner, il oblige les États à des sanctions effectives, proportionnées et dissuasives et à leur mise en œuvre, et le plafond borne le montant ; que l'autorité ne soit pas tenue de sanctionner dans un cas donné est la lecture du chapitre, et qu'un taux exprimé en plafond ne dise pas à lui seul quand sanctionner, une hypothèse bornée à ce texte. Il met ce mouvement en regard de l'affaire du barrage de Fundão, jugée en Angleterre en droit brésilien dix ans et neuf jours après les faits, sur des demandes anglaises formées à partir de novembre 2018, pour plus de six cent mille demandeurs : à la date de la dernière décision lue, le 6 mai 2026, l'autorisation d'appel est refusée sur les moyens de responsabilité et de prescription, un moyen sur les intérêts des frais subsiste, aucune réparation n'est chiffrée par le juge anglais et un second procès est prévu de la seconde moitié de 2027 à 2028, un accord de réparation brésilien étant chiffré à part ; il tient en hypothèse que cette lenteur peut aboutir au même résultat qu'un droit inexécuté, aucune réparation chiffrée par le juge anglais, sans tenir l'exercice des voies de recours pour une faute ni les deux affaires anglaises pour une évaluation de la directive. Dans l'affaire du delta du Niger, portée devant le juge anglais en droit nigérian, la défenderesse nigériane a changé de nom et reste partie à la date du jugement du 20 juin 2025, qui l'appelle encore filiale de Shell, et qu'elle ait été cédée pendant l'instance reste une question ouverte, aucune pièce officielle sur ce point n'étant lue.",
+   "concepts": [
+    "bareme"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-02",
+   "sources": 12
   },
   {
    "id": "L6.C14",
