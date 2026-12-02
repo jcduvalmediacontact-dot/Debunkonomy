@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-02T08:55:05Z",
+ "genere_le": "2026-12-02T14:32:34Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 52,
- "non_publies": 297,
+ "publies": 53,
+ "non_publies": 296,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -722,6 +722,20 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-10-01",
    "sources": 4
+  },
+  {
+   "id": "L6.C05",
+   "titre": "Qui agit quand le représentant est le défendeur",
+   "livre": 6,
+   "url": "/corpus/livre-6/c05/",
+   "resume": "Ce chapitre traite la promesse P17 du corpus, représenter une entité sans volonté par la définition statutaire de son intérêt, sur la question de son titre. En Nouvelle-Zélande, la loi de 2014 fait de Te Urewera une personne juridique dont un conseil exerce les droits ; le 14 décembre 2023, sur la demande de contrôle juridictionnel de la légalité des décisions qu'un particulier présentait en son nom propre, la Haute Cour a jugé que ce conseil, l'entité tribale qui cogère le territoire et l'État avaient agi illégalement autour de la démolition des refuges, le conseil pour l'avoir décidée sans plan respectant les principes que la loi lui assigne et, avec l'État, pour avoir prétendu adopter un plan opérationnel rétroactif autorisant la démolition, la réparation restant à fixer ; en Inde, la Cour suprême a suspendu le 7 juillet 2017, sans motif écrit, le jugement que le chapitre rapprochait de ce cas, et qu'il n'a pas lu. Le chapitre relève, en hypothèse, que le jugement ne rapporte l'intervention d'aucun contre-pouvoir indépendant de ceux qui nomment le conseil, ce qui n'est pas un constat qu'aucun n'ait agi, et que la loi, lue pour tous ses articles et ses deux premières annexes, n'institue personne pour agir au nom de l'entité contre son conseil, fragilité possible qu'il pose en question sans que le jugement établisse qu'elle ait causé les illégalités ; il propose une construction nouvelle inspirée de la commission syndicale spéciale du code français, désignée par le représentant de l'État pour le seul procès contre la commune quand la section n'a pas de commission syndicale, le préfet en arrêtant la composition dans un litige né qu'il constate sur demande, ses trois membres tirés au sort parmi les électeurs de la commune membres de la section sans intérêt à agir en leur nom propre, et dissoute par le jugement définitif, en demandant dans quel collège on tirerait au sort pour une entité naturelle et qui serait le tiers quand l'État est lui-même en cause, le même code ouvrant aussi l'action au contribuable membre de la section et la loi néo-zélandaise les poursuites pour infraction à toute personne. Il se demande si P17 n'était pas mal posée en un point, la définition de l'intérêt ayant servi au juge, laisse en question ce qu'une action au nom de l'entité ajouterait au recours d'un particulier, et laisse la promesse ouverte.",
+   "concepts": [
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-02",
+   "sources": 9
   },
   {
    "id": "L6.C06",
