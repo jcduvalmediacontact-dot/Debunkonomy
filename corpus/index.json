@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-02T14:32:34Z",
+ "genere_le": "2026-12-02T19:52:34Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 53,
- "non_publies": 296,
+ "publies": 54,
+ "non_publies": 295,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -722,6 +722,20 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-10-01",
    "sources": 4
+  },
+  {
+   "id": "L6.C01",
+   "titre": "Ce que ce livre doit établir",
+   "livre": 6,
+   "url": "/corpus/livre-6/c01/",
+   "resume": "Ce chapitre ouvre le Livre 6 sans ouvrir de pièce : il pose les règles de méthode de l'auteur pour ce livre, distinguer les cinq données d'une affaire contentieuse, distinguer six états de certitude, dater toute donnée qui change et qualifier exactement un tribunal arbitral, et il constate que la convention du corpus n'a pas de règle des cinq données, n'a que trois marques de régime et ne date pas les données. Il nomme ce que le livre doit au premier livre : L1.C18 énonce trois cas où une entité naturelle est reconnue sujet de droits, dont le texte d'un seul emploie les mots de personne juridique, et lui laisse la comparaison des résultats d'exécution des tutelles néo-zélandaise et colombienne, que ce chapitre ne fait pas. Il nomme ce que le livre doit au Livre 20 : le régime du patrimoine commun de l'humanité que L20.C16 dit verser comme régime déclaré, non comme régime appliqué, l'accord de 1994 n'y étant pas lu, et l'hypothèse de L20.C17 selon laquelle la clause de 1982 a tenu dans sa lettre, le régime qui mettait le principe en œuvre ayant été réécrit douze ans plus tard. Il garde la question de la technique juridique qui résiste à un rapport de forces qui change, que L6.C12 reprend, et il dit ses limites : deux des règles ne sont instruites par aucun des chapitres qu'il nomme, et aucun des dix-sept chapitres que le Livre 6 compte au 2026-12-02 ne déclare la Constitution de l'Équateur parmi ses sources.",
+   "concepts": [
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-02",
+   "sources": 0
   },
   {
    "id": "L6.C05",
