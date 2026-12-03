@@ -376,5 +376,23 @@
   "libelle": "Clause de stabilisation",
   "definition": "Clause d'un contrat d'État qui, selon le tribunal de l'affaire Perenco, figerait, pour le contrat, le droit de l'État hôte au jour de sa signature et interdirait à l'État de modifier le régime fiscal. Il la définit par ce que les contrats des blocs 7 et 21 en Équateur ne faisaient pas : ils « plainly did not purport to freeze Ecuadorian law as at the time of their signing and prohibit the State from modifying the tax regime » ; un contrat « fully stabilised » « cannot be changed unilaterally » ; l'Équateur faisait valoir devant lui que les accords de stabilisation de la pratique équatorienne écartent expressément les lois postérieures. Le tribunal juge que les clauses de modification fiscale de ces contrats « do not constitute stabilisation clauses per se » ; le tribunal de l'affaire Burlington ne leur donne pas ce nom, et l'un de ses arbitres, dissident, les tient pour équivalentes à des clauses de stabilisation fiscale.",
   "premiere_occurrence": "L6.C17"
+ },
+ {
+  "terme": "regle_des_cinq_donnees",
+  "libelle": "Règle des cinq données",
+  "definition": "Règle de méthode de l'auteur pour le Livre 6 : pour toute affaire contentieuse, distinguer le montant réclamé, le montant accordé en principal, les intérêts ajoutés, l'état des recours et la somme effectivement payée, sans jamais les fondre en un chiffre unique. La convention du corpus ne la porte pas : L6.C02 la verse sans l'imposer.",
+  "premiere_occurrence": "L6.C02"
+ },
+ {
+  "terme": "point_non_etabli",
+  "libelle": "Point non établi",
+  "definition": "Sixième des six états de certitude qu'une règle de méthode de l'auteur pour le Livre 6 distingue, avec le fait documenté, l'allégation d'une partie, la conclusion d'un tribunal, l'inférence de l'auteur et la position normative. Une seconde règle de méthode de l'auteur s'y attache : lorsqu'une recherche n'aboutit pas, écrire que le point n'est pas établi par les sources consultées à telle date, et ne jamais convertir un point non établi en négation ; pour écrire qu'une chose n'existe pas, ou qu'aucune décision n'a été rendue, exiger une source qui l'atteste. La convention du corpus n'a aucune marque ni aucune règle qui nomme le point non établi ou dise comment l'écrire : L6.C03 verse ces règles sans les imposer.",
+  "premiere_occurrence": "L6.C03"
+ },
+ {
+  "terme": "rapport_de_defrichage",
+  "libelle": "Rapport de défrichage",
+  "definition": "Texte produit par un modèle sur commande, pour reconnaître un territoire mal connu, dont le corpus n'a ouvert aucune des sources qu'il invoque ; c'est la définition que L6.C04 en donne. Une règle de méthode de l'auteur pour le Livre 6 en borne l'usage : il ne sert qu'à nommer des pistes dans un territoire mal connu ; il ne se cite jamais pour établir un fait du monde, une décision, un chiffre, une date, ni en source primaire, ni en source secondaire, ni en bibliographie ; il peut être montré comme pièce de ce qu'un modèle a écrit, et seulement de cela. La convention du corpus ne porte pas cette règle.",
+  "premiere_occurrence": "L6.C04"
  }
 ]

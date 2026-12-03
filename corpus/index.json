@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-02T19:52:34Z",
+ "genere_le": "2026-12-03T16:34:04Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 54,
- "non_publies": 295,
+ "publies": 57,
+ "non_publies": 292,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -735,6 +735,48 @@
    "statut": "verifie",
    "autorite": "canonique",
    "revision_de_fond": "2026-12-02",
+   "sources": 0
+  },
+  {
+   "id": "L6.C02",
+   "titre": "La discipline des cinq données",
+   "livre": 6,
+   "url": "/corpus/livre-6/c02/",
+   "resume": "Ce chapitre énonce la règle de méthode de l'auteur pour le Livre 6 qui, pour toute affaire contentieuse, distingue le montant réclamé, le montant accordé, les intérêts, l'état des recours et la somme effectivement payée, sans jamais les fondre en un chiffre unique, qui écrit l'absence de demande indemnitaire et ne tient pas l'exécution provisoire pour une preuve de paiement, et deux règles voisines : ne pas tenir une sentence obtenue pour une somme encaissée, et dire par quelle méthode un montant a été évalué. Il dit que la règle ne nomme ni les frais de procédure ni les demandes reconventionnelles et ne les range dans aucune des cinq données, et tient en hypothèse qu'ils se disent à part, hors des cinq données, et qu'un principal non séparé des intérêts antérieurs à la sentence se déclare comme tel ; L6.C17 déclare ce principal, et dit ces frais et ces condamnations à part de ce qu'il accorde à l'investisseur, sous la rubrique du montant accordé. Il donne trois objections à la lettre de la règle et la lecture qu'il en fait, sans la changer : le montant convenu suppose un accord établi, le sans objet vaut pour les données de montant, et un total dont la composition est donnée n'est pas le chiffre que la règle interdit. Il tient en hypothèse que les cinq données diffèrent par leur nature, prétention, décision, calcul, procédure et fait, et non par leur précision, et, sans relevé, que la règle rend le propos plus solide au prix des chiffres les plus frappants. Il voit, en hypothèse, une parenté entre la règle et la question à poser à toute grandeur du corpus, par trois questions qui en sont un minimum et non une suffisance, qui l'énonce, ce qu'elle mesure exactement, par quelle méthode elle a été produite ; L13.C01 en demande davantage pour le Livre 13. Il nomme le fichier de routage du corpus sans l'avoir confronté et n'en tire rien. Il n'ouvre aucune pièce, n'instruit aucune affaire, ne relève aucun chiffre du corpus, et nomme L6.C17, qui renseigne les cinq données pour deux affaires du Livre 6 et dit lesquelles ne sont pas séparées ou pas établies, et L6.C12, qui en sépare plusieurs dans deux cas sans les tenir toutes.",
+   "concepts": [
+    "regle_des_cinq_donnees"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-03",
+   "sources": 0
+  },
+  {
+   "id": "L6.C03",
+   "titre": "Le sixième état et l'exhaustivité négative",
+   "livre": 6,
+   "url": "/corpus/livre-6/c03/",
+   "resume": "Ce chapitre énonce deux règles de méthode de l'auteur pour le Livre 6 : distinguer six états de certitude, le fait documenté, l'allégation d'une partie, la conclusion d'un tribunal, l'inférence de l'auteur, la position normative et un sixième état, le point non établi ; et ne jamais convertir un point non établi en négation, écrire qu'une chose n'existe pas exigeant une source qui l'atteste. Il tient en hypothèse qu'un énoncé d'existence, affirmatif ou négatif, se prouve par un cas, pourvu que ce cas soit lui-même établi, quand un énoncé général, « tous » comme « aucun », exige un balayage du domaine entier ou une pièce qui le couvre entier, que la seconde règle vise donc le bon endroit, « il n'y a pas » étant un énoncé général, et qu'une négation n'est recevable que si son domaine est borné, énoncé et accessible en entier, ou si une pièce qui couvre ce domaine entier l'atteste, une recherche sur le texte d'un document n'établissant l'absence que des chaînes cherchées ; il relève comme une limite, sans changer la règle, que le sixième état qualifie les cinq autres plutôt qu'il ne s'y ajoute, que la liste n'est pas montrée exhaustive et que le mot « niveaux » ne pose aucun ordre entre les cinq. Il constate que la convention du corpus n'a aucune marque ni aucune règle qui nomme le point non établi ou dise comment l'écrire, que son § 8 donne pour exemple de la marque de la norme une proposition politique sans dire où se range un jugement de valeur qui ne prescrit rien, et que L2.C09, qui rapporte en son § 1 une recherche sur le texte intégral d'un rapport, écrit en son § 5 que ce rapport n'est pas ouvert ; il garde en hypothèse qu'un verdict ne tranche pas entre des valeurs, mais peut juger la cohérence d'une position normative, ses présupposés de fait et la faisabilité de ce qu'elle propose. Il n'ouvre aucune pièce, tient ce qu'il dit du corpus aux chapitres qu'il nomme, dans l'état qu'ils ont au 2026-12-03, et ne relève ni les énoncés négatifs du corpus ni l'usage de ses marques.",
+   "concepts": [
+    "point_non_etabli"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-03",
+   "sources": 0
+  },
+  {
+   "id": "L6.C04",
+   "titre": "Les rapports de défrichage : deux règles de méthode, et ce que l'auteur dit y avoir trouvé de faux",
+   "livre": 6,
+   "url": "/corpus/livre-6/c04/",
+   "resume": "Ce chapitre appelle rapport de défrichage un texte produit par un modèle sur commande, pour reconnaître un territoire mal connu, dont le corpus n'a ouvert aucune des sources qu'il invoque, et il pose deux règles de méthode de l'auteur : un tel rapport ne sert qu'à nommer des pistes, ne se cite jamais pour établir un fait du monde, une décision, un chiffre, une date, ni en source primaire, ni en source secondaire, ni en bibliographie, et peut être montré comme pièce de ce qu'un modèle a écrit, et seulement de cela ; dire qu'une affirmation est fausse demande le même niveau de preuve que la dire vraie, et dire qu'elle n'est pas établie demande seulement de montrer que la preuve manque. Il rapporte, en hypothèse, ce que l'auteur dit avoir relevé dans des rapports que ce chapitre n'a ni ouverts ni cherchés, et ce n'est pas un fait vérifié : une décision de justice inexistante, le sens d'arrêts inversé, une étude fabriquée, une procédure racontée comme aboutie, une échéance de transposition périmée, un motif d'irrecevabilité déplacé d'une affaire à l'autre, un pourvoi annoncé dans une affaire déjà jugée, des numéros, des juridictions, des années, des noms de parties et des articles faux ; et ce que l'auteur rapporte de sa propre erreur inverse, une affirmation exacte dite fausse sans que le texte qui la portait ait été ouvert. Il en tire, en hypothèse, qu'une décision inexistante et une étude fabriquée seraient des objets construits, quand des années ou des numéros faux peuvent être des écarts, que certaines erreurs toucheraient ce qui permet de retrouver la source et d'autres ce qu'elle dit, qu'une lecture peut faire soupçonner une erreur et que seule la source ouverte l'établit, qu'un rapport ne dispense d'aucune vérification sans que le temps gagné ou perdu soit mesuré, et que l'amélioration rapportée par l'auteur a suivi une exigence de format sans qu'il puisse en dire la cause. Il ne donne aucun compte d'erreurs, ne montre aucun rapport, n'ouvre aucune pièce et ne refait aucun constat ; ce qu'il dit du corpus tient à L6.C02, synthèse vérifiée, et à L7.C21, brouillon non citable, au 2026-12-03, à CLAUDE.md, pour qui ce que rapportent les modèles tiers est une piste, jamais une vérification, et à la convention du corpus, qui ne porte aucune règle nommant les rapports de modèles et porte la règle générale d'ouverture des sources.",
+   "concepts": [
+    "rapport_de_defrichage"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-03",
    "sources": 0
   },
   {
