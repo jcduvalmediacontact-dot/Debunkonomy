@@ -826,3 +826,18 @@
                arbitres, dissident, les tient pour équivalentes à des clauses
                de stabilisation fiscale."
   premiere_occurrence: L6.C17
+
+- terme: regle_des_cinq_donnees
+  libelle: "Règle des cinq données"
+  definition: "Règle de méthode de l'auteur pour le Livre 6 : pour toute affaire contentieuse, distinguer le montant réclamé, le montant accordé en principal, les intérêts ajoutés, l'état des recours et la somme effectivement payée, sans jamais les fondre en un chiffre unique. La convention du corpus ne la porte pas : L6.C02 la verse sans l'imposer."
+  premiere_occurrence: L6.C02
+
+- terme: point_non_etabli
+  libelle: "Point non établi"
+  definition: "Sixième des six états de certitude qu'une règle de méthode de l'auteur pour le Livre 6 distingue, avec le fait documenté, l'allégation d'une partie, la conclusion d'un tribunal, l'inférence de l'auteur et la position normative. Une seconde règle de méthode de l'auteur s'y attache : lorsqu'une recherche n'aboutit pas, écrire que le point n'est pas établi par les sources consultées à telle date, et ne jamais convertir un point non établi en négation ; pour écrire qu'une chose n'existe pas, ou qu'aucune décision n'a été rendue, exiger une source qui l'atteste. La convention du corpus n'a ni marque ni règle pour le point non établi : L6.C03 verse ces règles sans les imposer."
+  premiere_occurrence: L6.C03
+
+- terme: rapport_de_defrichage
+  libelle: "Rapport de défrichage"
+  definition: "Recherche commandée à un modèle externe pour reconnaître un territoire mal connu. Une règle de méthode de l'auteur pour le Livre 6 en borne l'usage : il ne sert qu'à nommer des pistes, et il ne se cite jamais comme source, à aucun titre, ni en source primaire, ni en source secondaire, ni en bibliographie. La convention du corpus ne porte pas cette règle."
+  premiere_occurrence: L6.C04
