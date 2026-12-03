@@ -12,8 +12,9 @@ citable: true
 regime: conception
 sources_primaires: []
 chapitres_sources: [L1.C18, L6.C02, L6.C03, L6.C11, L6.C12, L7.C13, L20.C01, L20.C16, L20.C17]
-verifiee_le: 2026-12-02
+verifiee_le: 2026-12-03
 verifications_en_attente: []
+  # 2026-12-03, sur le mot de l'auteur du même jour (« Oui, pour L6C01. ») : reconfrontation à L6.C02 et à L6.C03, révisés sur le fond et portés à verifie ce jour ; les règles que ce chapitre leur attribue (§ 2) sont relues sur leur § 1 de ce jour, dont les paragraphes de règle n'ont pas changé ; trois mentions de leur statut mises à jour (§ 2, § 6), changement éditorial ; verifiee_le porté au 2026-12-03 ; revision_de_fond inchangée.
   # 2026-12-02, ORDRE 150 (cycle 171), sur le mot de l'auteur du même jour (« Lance ») : second et dernier tour, huit corrections retenues après l'audit tiers, chacune au mot du chapitre cité, relu dans son fichier de ce jour ; chapitre d'avant dans coordination/relais-moteur/corps-L6/outils-ordre-150/c01-avant.md. § 2 : la seconde règle de L6.C03 § 1 rapportée, les règles de ce chapitre restant quatre ; § 4 : les deux sources de L7.C13, le régime déclaré de L20.C16, la lecture de l'accord de 1994 bornée à l'entrée S6 de L20.C17 ; § 5 : la question de L6.C12 à son mot, sa réserve entière, son hypothèse rapportée ; l'état des six chapitres en brouillon daté du 2026-12-02 ; la négation sur la Constitution de l'Équateur bornée aux dix-sept chapitres du livre et datée (§ 6, § 7, résumé). Statut inchangé ; aucune pièce ouverte, aucun écrit de l'auteur ouvert.
   # 2026-12-02, ORDRE 149 (cycle 169), sur le mot de l'auteur du même jour : chapitre porté au type synthese, ses attributions confrontées aux chapitres qu'il nomme, dans leur fichier de ce jour ; chapitre d'avant dans coordination/relais-moteur/corps-L6/outils-ordre-149/c01-avant.md. La première vérification ci-dessous est sans objet sous le type synthese, qui dispense de sources primaires, et le § 6 dit que le chapitre n'ouvre aucune pièce ; les quatre autres sont dites au corps comme limites, § 6 et § 7, après revérification sur les fichiers du jour. Statut inchangé ; aucune pièce ouverte, aucun écrit de l'auteur ouvert.
   # Textes d'origine :
@@ -39,13 +40,13 @@ renvois: [L1.C18, L6.C02, L6.C03, L6.C11, L6.C12, L7.C13, L20.C01, L20.C16, L20.
 
 ::norme:: Règle de méthode de l'auteur pour le Livre 6 : pour toute affaire contentieuse, distinguer le montant réclamé, le montant accordé, les intérêts, l'état des recours et la somme effectivement payée, sans jamais réduire ces cinq données à un seul montant.
 
-::etat:: L6.C02 instruit cette règle et l'énonce en son § 1. Au 2026-12-02, L6.C02 est un brouillon non citable, qui ne déclare aucune source.
+::etat:: L6.C02 instruit cette règle et l'énonce en son § 1. Au 2026-12-03, L6.C02 est une synthèse vérifiée, citable, qui ne déclare aucune source primaire.
 
 ::etat:: La convention du corpus, `corpus/convention.md`, n'a aucune règle de ce genre : ni son § 4, qui règle l'en-tête d'un chapitre, ni son § 10, qui règle la rédaction, ne demandent de distinguer ces cinq données.
 
 ::norme:: Règle de méthode de l'auteur pour le Livre 6 : distinguer six états de certitude, le fait documenté, l'allégation d'une partie, la conclusion d'un tribunal, l'inférence de l'auteur, la position normative, et un sixième état, le point non établi.
 
-::etat:: L6.C03 instruit cette règle et l'énonce en son § 1. Au 2026-12-02, L6.C03 est un brouillon non citable, qui ne déclare aucune source.
+::etat:: L6.C03 instruit cette règle et l'énonce en son § 1. Au 2026-12-03, L6.C03 est une synthèse vérifiée, citable, qui ne déclare aucune source primaire.
 
 ::etat:: L6.C03 § 1 attache au sixième état une seconde règle de méthode de l'auteur, que ce chapitre rapporte sans l'ajouter aux siennes : lorsqu'une recherche n'aboutit pas, ne jamais convertir un point non établi en négation, et, pour écrire qu'une chose n'existe pas, ou qu'aucune décision n'a été rendue, exiger une source qui l'atteste.
 
@@ -95,7 +96,7 @@ renvois: [L1.C18, L6.C02, L6.C03, L6.C11, L6.C12, L7.C13, L20.C01, L20.C16, L20.
 
 ## 6. Ce que ce chapitre n'établit pas
 
-::etat:: Le chapitre est une synthèse : il n'ouvre aucune pièce, et ce qu'il dit du reste du corpus tient à ce que portent les chapitres qu'il nomme, dans l'état de lecture qu'ils ont là-bas. Les règles de méthode qu'il pose sont celles de l'auteur, non une pièce lue ; deux d'entre elles, les cinq données et les six états de certitude, sont instruites par L6.C02 et L6.C03, brouillons qui, au 2026-12-02, ne déclarent aucune source, et les deux autres, la datation des données et la qualification d'un tribunal arbitral, ne le sont par aucun des chapitres qu'il nomme.
+::etat:: Le chapitre est une synthèse : il n'ouvre aucune pièce, et ce qu'il dit du reste du corpus tient à ce que portent les chapitres qu'il nomme, dans l'état de lecture qu'ils ont là-bas. Les règles de méthode qu'il pose sont celles de l'auteur, non une pièce lue ; deux d'entre elles, les cinq données et les six états de certitude, sont instruites par L6.C02 et L6.C03, synthèses vérifiées qui, au 2026-12-03, ne déclarent aucune source primaire, et les deux autres, la datation des données et la qualification d'un tribunal arbitral, ne le sont par aucun des chapitres qu'il nomme.
 
 ::etat:: Il ne fait pas la comparaison des résultats d'exécution des tutelles néo-zélandaise et colombienne que L1.C18 laisse au Livre 6. Pour le premier des trois cas que L1.C18 énonce, aucun des dix-sept chapitres que le Livre 6 compte au 2026-12-02 ne déclare la Constitution de l'Équateur parmi ses sources ; L1.C18 la lit en partie. Il ne refait pas l'hypothèse de L20.C17 sur la clause de 1982 : il la rapporte comme celle de ce chapitre.
 
