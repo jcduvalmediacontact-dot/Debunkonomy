@@ -304,7 +304,7 @@ renvois: [L1.C02, L1.C09, L1.C25, L6.C01, L6.C02, L6.C03, L6.C06, L6.C08, L7.C13
 
 ::hypothese:: **Un renoncement laisse peut-être des traces — projets abandonnés, avis, correspondances —, mais le corpus n'en a recueilli aucune**, et rien ne dit qu'elles suffiraient à mesurer le poids de l'effet.
 
-::hypothese:: **Le corpus refuse d'en tirer une conséquence, et il refuse aussi de l'écarter.** Un effet dissuasif non mesuré n'est pas un effet nul : son existence est affirmée par une source que le corpus n'a pas ouverte, et son poids n'est mesuré nulle part ; L6.C03, en brouillon, pose que le point non établi ne se convertit jamais en négation.
+::hypothese:: **Le corpus refuse d'en tirer une conséquence, et il refuse aussi de l'écarter.** Un effet dissuasif non mesuré n'est pas un effet nul : son existence est affirmée par une source que le corpus n'a pas ouverte, et son poids n'est mesuré nulle part ; L6.C03, synthèse vérifiée, pose que le point non établi ne se convertit jamais en négation.
 
 ## 10. Portée
 

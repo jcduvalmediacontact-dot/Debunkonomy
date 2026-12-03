@@ -5,10 +5,10 @@ livre: 6
 langue: fr
 licence: CC-BY-SA-4.0
 type: synthese
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-03
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: conception
 sources_primaires: []
 chapitres_sources: [L2.C03, L6.C12, L6.C17, L11.C05, L11.C09, L11.C16, L13.C01]
@@ -16,6 +16,7 @@ verifiee_le: 2026-12-03
 verifications_en_attente: []
   # 2026-12-03, ORDRE 154 (cycle 179), second et dernier tour, sur les mots de l'auteur du même jour (« Règle gardée, limites dites », « Garder, dire les objections », « Resserrer ») : limites de la règle dites au § 5 et à la Portée ; trois objections à la lettre de la règle et leur lecture au § 1, données pour une lecture de ce chapitre ; parenté au lieu de transposition entière, trois questions comme minimum, hypothèses sans relevé et besoin par cas distingué d'une obligation, aux § 3 et § 4, au résumé, à l'ouverture et à la Portée ; corrections de fait aux § 4 et § 5, citations tirées par script des sept chapitres cités dans leur fichier de ce jour. Chapitre d'avant dans coordination/relais-moteur/corps-L6/outils-ordre-154/c02-avant.md. Paragraphes de la norme inchangés, vérifiés par script. Rien n'est en attente qui ne soit dit au corps. Statut inchangé ; aucune pièce ouverte, aucun écrit de l'auteur ouvert, fichier de routage non ouvert.
   # 2026-12-03, ORDRE 151 (cycle 173), sur le mot de l'auteur du même jour (« go ») : chapitre porté au type synthese, ses attributions confrontées aux chapitres qu'il nomme, dans leur fichier de ce jour ; chapitre d'avant dans coordination/relais-moteur/corps-L6/outils-ordre-151/c02-avant.md. La première vérification ci-dessous est sans objet sous le type synthese, qui dispense de sources primaires, et le § 5 dit que le chapitre n'ouvre aucune pièce ; les trois autres sont dites au corps comme limites, au § 5 et au § 6, après revérification sur les fichiers du jour. Ce que le § 4 rapporte du fichier de routage n'est pas reconfronté : ce fichier n'a pas été ouvert. Statut inchangé ; aucune pièce ouverte, aucun écrit de l'auteur ouvert.
+  # 2026-12-03, sur le mot de l'auteur du même jour (« Passe les trois chapitres à vérifié et publie ») : statut porté à verifie, autorité canonique, citable, après deux tours, un audit tiers par trois modèles et les retouches des deux contrôles.
   # Textes d'origine :
   #   - "Aucune source : le chapitre ne déclare aucune source primaire. La règle des cinq données et ses deux règles voisines sont celles de l'auteur, non une pièce lue ; ce que le chapitre dit du reste du corpus tient aux chapitres et aux fichiers qu'il nomme, dans l'état de lecture qu'ils ont là-bas."
   #   - "Aucune affaire n'est instruite ici. Le chapitre ne dit pas si la règle est tenue dans tout le Livre 6 ni ailleurs ; il nomme seulement L6.C17, qui tient les cinq données pour les affaires de ses fiches CT-1 et CT-2, et L6.C12, qui en sépare plusieurs dans deux cas sans les tenir toutes."
