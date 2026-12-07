@@ -1,6 +1,6 @@
 # Knowledge Base — Debunk'Onomy Assistant
 
-**État v1.0** — 27 août 2026
+**État v1.1** — 6 décembre 2026 : les onze réponses qui portent la doctrine NEMO IMS sont réécrites d'après le Livre 1 du corpus (`corpus/livre-01-monnaie-finance-limites-planetaires/`), qui fait autorité sur le livre.
 
 ---
 
@@ -15,10 +15,10 @@
 | 3 | Monnaie & Création Monétaire | `monnaie`, `création monétaire`, `banques`, `dette` | ✅ | Core |
 | 4 | Décroissance | `décroissance`, `post-croissance`, `degrowth` | ✅ | Core |
 | 5 | Régénération | `régénération`, `régénérer`, `reforester`, `communs` | ✅ | Core |
-| 6 | Finance Yin/Yang | `finance yin`, `yin yang`, `circuits` | ✅ | Core |
-| 7 | Croissance Verte (Impossible) | `croissance verte`, `green`, `découplage` | ✅ | Objection |
+| 6 | Yin et Yang de la finance (deux orientations d'une seule monnaie) | `finance yin`, `yin yang`, `yin`, `yang`, `circuits` | ✅ | Core |
+| 7 | Croissance verte et découplage | `croissance verte`, `green`, `découplage` | ✅ | Objection |
 | 8 | Financer la Transition | `financer`, `transition`, `fiscalité` | ✅ | Policy |
-| 9 | Inflation & Fonte Monétaire | `inflation`, `prix` | ✅ | Technique |
+| 9 | Inflation & reflux collectif | `inflation`, `prix`, `reflux`, `fonte`, `demurrage` | ✅ | Technique |
 | 10 | Superflu & Consommation | `superflu`, `ostentatoire`, `obsolescence` | ✅ | Pilier 1 |
 | 11 | Fast Fashion (Cas) | `fast fashion`, `mode`, `textile` | ✅ | Case Study |
 | 12 | Agriculture Industrielle (Cas) | `agriculture`, `agro-industrie`, `pesticide` | ✅ | Case Study |
@@ -39,15 +39,15 @@
 
 - **Mal de la monnaie : 3 malédictions**
   Keywords: `malédiction monétaire`, `malédictions`, `crédits`
-  Contenu: Les 3 malédictions du système monétaire actuel (chapitre 6 du livre)
+  Contenu: Les 3 malédictions du système monétaire actuel (Livre 1 du corpus, chapitres 11 à 14)
   
 - **Valeur vs Rentabilité**
   Keywords: `valeur`, `rentabilité`, `valeur réelle`
   Contenu: La distinction fondamentale entre ce qui a de la valeur et ce qui est rentable
   
 - **Système monétaire international & Dollar**
-  Keywords: `dollar`, `hémon`, `réserve`, `bretton woods`
-  Contenu: Pourquoi l'architecture monétaire mondiale force la compétition extractive
+  Keywords: `dollar`, `hégémon`, `réserve`, `bretton woods`, `nes`
+  Contenu: Le NEMO Exchange Standard, référentiel de change sans devise clé à parités administrées, pour une coalition volontaire (Livre 1, chapitres 24, 26 et 27)
   
 - **Les 3 piliers de la robustesse (détail complet)**
   Keywords: `trois piliers`, `piliers`, `robustesse`
@@ -55,7 +55,7 @@
 
 - **GAÏA Economic Symposium**
   Keywords: `gaïa`, `symposium`, `economique`
-  Contenu: Explication du concept du "GAÏA Economic Symposium" du livre
+  Contenu: Le GAÏA Economic Symposium qualifie les activités et n'émet pas ; ce sont les banques centrales participantes qui émettent et perçoivent le reflux (Livre 1, chapitre 18)
 
 ### Priorité MOYENNE (enrichissement)
 
@@ -77,7 +77,7 @@
   
 - **Inégalités économiques & redistribution**
   Keywords: `inégalités`, `pauvreté`, `redistribution`
-  Contenu: Comment NEMO IMS adresse les inégalités économiques
+  Contenu: Ce que NEMO IMS dit des inégalités, y compris l'effet régressif du reflux transactionnel sur les ménages contraints (Livre 1, chapitre 21)
   
 - **Cas d'étude : Extraction minière**
   Keywords: `extraction minière`, `mines`, `lithium`
@@ -99,7 +99,7 @@
   
 - **Objection : "Mais ça n'a jamais été testé"**
   Keywords: `testé`, `réalité`, `faisabilité`, `utopie`
-  Contenu: Réponse aux critiques sur la faisabilité théorique de NEMO IMS
+  Contenu: Ce qui est établi et ce qui ne l'est pas : calibrage inexistant, apport propre non établi (Livre 1, chapitre 31)
 
 ---
 
@@ -117,7 +117,9 @@ Chaque réponse suit ce pattern :
 
 **Longueur cible :** 150-300 mots par réponse  
 **Ton :** Académique mais accessible, pas de jargon inutile  
-**Référence :** Basé sur le livre "L'Économie de l'Équilibre"
+**Référence :** Le Livre 1 du corpus fait autorité ; le livre "L'Économie de l'Équilibre" en est la source, et le corpus en corrige plusieurs formules  
+**Vocabulaire :** celui de `corpus/vocabulaire.yaml` — « monnaie régénérative à contrepartie collective » et non « monnaie sans dette » ; « reflux collectif » et non « fonte » ; le reflux retire la monnaie, il ne la détruit pas  
+**Limites :** chaque réponse de doctrine dit ce qui n'est pas établi ; ni « seule solution », ni « automatique », ni « résout »
 
 ---
 
@@ -136,7 +138,9 @@ Chaque réponse suit ce pattern :
 
 ## Flux d'intégration recommandé
 
-**Phase 1 (current v1.0) :** 18 thèmes fondamentaux ✅ Done
+**Phase 1 (v1.0) :** 18 thèmes fondamentaux ✅ Done
+
+**Phase 1 bis (v1.1 — 6 décembre 2026) :** onze réponses de doctrine alignées sur le Livre 1 du corpus ✅ Done
 
 **Phase 2 (v1.1 — Sept 2026) :** Ajouter 5 thèmes priorité HAUTE
 - Les 3 malédictions
@@ -163,7 +167,7 @@ Chaque réponse suit ce pattern :
 ## Maintenance
 
 **Ajouter une réponse :**
-1. Ouvrir `debunkonomy-assistant-widget.html`
+1. Ouvrir `assets/widgets/debunkonomy-assistant-widget.html`
 2. Chercher la section `const knowledgeBase = {`
 3. Ajouter une nouvelle clé avec `keywords` et `response`
 4. Tester avec une question contenant un des mots-clés
@@ -191,4 +195,4 @@ valeur_vs_rentabilite: {
 ---
 
 *Debunk'Onomy — Think & Move to Degrowth*  
-*Dernière mise à jour : 27 août 2026*
+*Dernière mise à jour : 6 décembre 2026*
