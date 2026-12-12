@@ -1,5 +1,6 @@
 {
   "news": [
+    {"type": "texto", "date": "2026-12-12", "title": "A economia dos desejos, a economia das necessidades: repensar o equilíbrio", "excerpt": "Aquilo que desejamos assenta num essencial que ninguém quer financiar.", "link": "/pt/articles/economia-dos-desejos-economia-das-necessidades/"},
     {"type": "texto", "date": "2026-08-31", "title": "Neobancos verdes: o impasse estrutural da moeda-dívida", "excerpt": "O esverdeamento bancário desloca fluxos. Não muda a arquitetura monetária.", "link": "/pt/articles/neobancos-verdes-impasse-moeda-divida/"},{"date": "2026-07-25", "type": "texto", "title": "Alinhar os incentivos económicos com a integridade ambiental", "excerpt": "Realinhar os incentivos económicos com a integridade ambiental: condição necessária de uma reindustrialização sustentável.", "link": "/pt/articles/invites/renaud-vignes/alinhar-incentivos-economicos-integridade-ambiental/"}, 
     {
       "date": "2026-07-13",

@@ -1,5 +1,6 @@
 {
   "news": [
+    {"type": "texte", "date": "2026-12-12", "title": "L'économie des désirs, l'économie des besoins : repenser l'équilibre", "excerpt": "Ce que nous désirons repose sur un essentiel que personne ne souhaite financer.", "link": "/articles/auteur/economie-des-desirs-economie-des-besoins/"},
     {
       "type": "texte",
       "date": "2026-09-28",
