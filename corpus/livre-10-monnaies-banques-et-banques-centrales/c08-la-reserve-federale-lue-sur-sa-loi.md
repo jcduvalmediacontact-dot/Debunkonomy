@@ -5,10 +5,10 @@ livre: 10
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-13
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: descriptif
 sources_primaires:
   - ref: S1
@@ -17,24 +17,14 @@ sources_primaires:
     url: "https://www.govinfo.gov/content/pkg/COMPS-270/pdf/COMPS-270.pdf"
     etat_lecture: ouverte
     date_verification: 2026-12-04
-verifications_en_attente:
-  - "La pièce est une compilation qui se dit non officielle : les passages cités restent à confronter au United States Code ou aux Statutes at Large, qu'aucune pièce du dossier ne porte."
-  - "Sections de la pièce non lues : 8 à 9B, 11A, 11C, 12, 13A, 17, 18 et 20 à 29 ; elles peuvent porter d'autres pouvoirs d'achat, de prêt ou de versement au Trésor que le chapitre ne rapporte pas, et le contrôle de l'ordre 157 bis désigne 11A, 13A et 18 comme à lire en premier."
-  - "Les traductions sont du rédacteur, et les pages des énoncés paraphrasés sont tenues par lecture, non par script."
-  - "Histoire et grandes réformes : rubrique à instruire sur d'autres textes officiels, la loi de 1913 dans sa version d'origine et les lois qui l'ont réformée, qu'aucune liste n'a encore nommés."
-  - "Le sens de « removed for cause » (section 10) n'est pas donné par les sections lues."
-  - "Les lois auxquelles la pièce renvoie ne sont pas lues : 31 U.S.C. 3124 (note 3), section 714 du titre 31 (section 2B(c)), GENIUS Act (section 16A), Federal Deposit Insurance Act (section 10B), Dodd-Frank Wall Street Reform and Consumer Protection Act (section 13(3))."
-  - "Ce que la Réserve fédérale déclare ailleurs de ses objectifs, chiffrés ou non, n'est porté par aucune pièce du dossier."
-  - "La pratique, les bilans et les programmes d'achats ne sont pas instruits : le chapitre ne lit que la loi."
-  - "Section 18 : deux passages vus (pages 64 et 66) portent des achats de titres publics hors marché ouvert ; la section reste à lire en entier, et son articulation avec les mots « Notwithstanding any other provision of this Act » de la section 14(b)(1), comme son effet actuel, reste à établir sur un texte officiel."
-  - "Note 11 de la compilation (page 46) : l'amendement de la section 13(3) y est exécuté selon l'intention probable du Congrès ; les mots cités de cette section restent à confronter au United States Code ou à la loi publique 111-203."
-  - "Ajout du 2026-12-13 (ordre 208, cycle 286, passe d'un modèle de la même famille et non audit tiers) : des écarts internes de ce chapitre, relevés au fil des synthèses L10.C26 à L10.C32, ont été accordés sur la lettre du chapitre lui-même, sans ouvrir de pièce, par la session sur le mot de l'auteur ; le chapitre n'a été relu que sur les sections visées."
+verifications_en_attente: []
+  # 2026-12-13 : onze vérifications en attente levées sur le mot de l'auteur, chacune étant dite au corps (ouverture, § 2, § 3, § 5, § 7, § 8).
   # 2026-12-04, ordre 157, cycle 185 : chapitre neuf, premier tour, écrit par un sous-agent rédacteur sur la seule compilation COMPS-270 du Federal Reserve Act, sur le mot de l'auteur du 2026-12-04, coché à 11 h 57 : « Lancer (Recommandé) », avec les trois choix par défaut de la session (compilation tenue pour pièce avec sa limite dite ; mandat lu sur la section 2A seule, sans cible chiffrée ; histoire dite en limite). Plan en sept rubriques coché par l'auteur le même jour. Statut brouillon ; le contrôle de l'ordre 157 bis suit.
   # 2026-12-04, ordre 158, cycle 187 : second et dernier tour, par un sous-agent rédacteur autre que ceux des ordres 157 et 157 bis, sur le mot de l'auteur du 2026-12-04, coché : « Lancer (Recommandé) ». Treize écarts du contrôle de l'ordre 157 bis portés, vérifiés sur la pièce ; section 11 lue en entier et portée aux rubriques ; glose « cette forme de création monétaire » retirée et concepts vidé ; surplus fund rendu par fonds de réserve ; citation de 11(g) gardée. Statut, titre et revision_de_fond inchangés ; le contrôle de l'ordre 158 bis suit.
   # 2026-12-04, après le contrôle de l'ordre 158 (ordre 158 bis, cycle 188), sur le mot de l'auteur du même jour (« Porter les sept (Recommandé) ») : les sept retouches du contrôle sont portées par la session (section 11(p) au § 1 et dans l'entrée de source ; la perception de la seconde section 11(s) ramenée à ce que la pièce porte ; l'énumération des achats et des prêts bornée aux sections lues, au résumé et à la « Portée » ; les alinéas de la section 11 lus et non rapportés nommés dans l'entrée de source) ; les sections 13A et 18 restent non lues et la section 11(k) n'est pas rapportée, sur le même mot ; fichier de contrôle dans coordination/relais-moteur/dossiers/.
   # 2026-12-04, après l'audit tiers (rapports de Gemini, de Grok et de ChatGPT déposés dans coordination/relais-moteur/dossiers/L10-audit-tiers/2026-12-04-L10-C08/), sur le mot de l'auteur du même jour (« Porter les corrections (Recommandé) » ; « Résumé, ouverture, Portée (Recommandé) ») : la session porte 40 retouches vérifiées sur la pièce (conditions, exceptions et mots que la pièce porte et que le chapitre omettait ou généralisait ; citation de 14(b)(1) complétée ; note 11 rendue entière ; deux passages de la section 18 signalés au § 5, la section restant non lue ; « la compilation » pour « la loi » au résumé, à l'ouverture et à la « Portée ») ; les sections 11A, 13A et 18 restent non lues ; les paires sont dans retouches-apres-audit-2026-12-04.md, même dossier. Ce ne sont pas des objections levées : l'audit est une piste, relue par la session seule.
 resume: "Ce chapitre dit ce que le Federal Reserve Act porte sur sept rubriques, lu sur une seule pièce, une compilation publiée sur GovInfo qui se déclare non officielle et à jour de la loi publique 119–101, promulguée le 11 juillet 2026. Le texte de la compilation institue des banques de réserve dont le capital est souscrit par les banques membres, un conseil de sept gouverneurs nommés par le Président avec l'accord du Sénat pour quatorze ans et révocables pour un motif qu'il ne définit pas, et un comité du marché ouvert ; il prescrit au conseil et au comité de maintenir une croissance de long terme des agrégats de monnaie et de crédit, de manière à promouvoir trois buts, emploi maximal, prix stables et taux d'intérêt à long terme modérés, sans aucun chiffre. Il énumère, dans les sections lues, ce que les banques de réserve peuvent acheter et prêter ; sa section 14(b)(1) n'ouvre l'achat et la vente des obligations directes des États-Unis que sur le marché ouvert, la section 18, non lue, portant d'autres dispositions d'achat de titres publics ; il fait des billets des obligations des États-Unis, au sens d'engagements, plafonne les fonds de réserve et en fait verser l'excédent au Trésor. Le chapitre établit ce que cette compilation porte, non ce que la Réserve fédérale fait, laisse l'histoire à instruire sur d'autres textes et dit quelles sections de la pièce ne sont pas lues."
-concepts: []
+concepts: [systeme_monetaire_et_financier, creation_monetaire]
 renvois: [L10.C07]
 ---
 
@@ -44,7 +34,7 @@ Ce chapitre établit ce que le Federal Reserve Act, la loi qui institue la Rése
 
 La pièce dit d'elle-même, à sa page 1, qu'elle n'est pas le texte officiel de la loi [S1] : « While this publication does not represent an official version of any Federal statute, substantial efforts have been made to ensure the accuracy of its contents. » (p. 1) — *bien que cette publication ne représente la version officielle d'aucune loi fédérale, des efforts importants ont été faits pour assurer l'exactitude de son contenu*, en traduction du rédacteur. Elle ajoute : « The official version of Federal law is found in the United States Statutes at Large and in the United States Code. » (p. 1) — *la version officielle du droit fédéral se trouve dans les Statutes at Large et dans le United States Code*, en traduction du rédacteur. Elle se dit à jour « As Amended Through P.L. 119–101, Enacted July 11, 2026 » (p. 1), soit telle que modifiée jusqu'à la loi publique (*public law*, P.L.) 119–101, promulguée le 11 juillet 2026. Chaque citation de ce chapitre est donc une citation de la compilation, et les Statutes at Large et le United States Code ne sont pas lus.
 
-Les intertitres que la compilation place entre crochets ne sont pas de la loi, selon sa note 1 : « Matter in boldface brackets does not appear in the statute as enacted into law by Congress. » (p. 1) [S1] — *ce qui figure entre crochets gras ne figure pas dans la loi telle que le Congrès l'a adoptée*, en traduction du rédacteur. Le chapitre ne s'appuie sur aucun de ces intertitres. Il désigne les passages par leur section, leur alinéa et la page de la pièce.
+Les intertitres que la compilation place entre crochets ne sont pas de la loi, selon sa note 1 : « Matter in boldface brackets does not appear in the statute as enacted into law by Congress. » (p. 1) [S1] — *ce qui figure entre crochets gras ne figure pas dans la loi telle que le Congrès l'a adoptée*, en traduction du rédacteur. Le chapitre ne s'appuie sur aucun de ces intertitres. Il désigne les passages par leur section, leur alinéa et la page de la pièce. Les pages des énoncés paraphrasés sont tenues par lecture, non par script.
 
 La lecture est partielle, la pièce comptant 113 pages [S1]. Sont lues en entier les sections 1 à 7, 10, 10A, 10B, 11, 11B, 12A, 13, 14, 15, 16, 16A, 19 et 30 à 32. Ne sont pas lues les sections 8 à 9B, 11A, 11C, 12, 13A, 17, 18 et 20 à 29. Une absence se dit dans ce chapitre *dans les sections lues*, sauf quand elle s'appuie sur une recherche de mots dans le texte entier, faite par outil avec contrôles positifs et négatif, et dite telle ; l'entrée de source S1 donne les mots cherchés et leurs résultats.
 
