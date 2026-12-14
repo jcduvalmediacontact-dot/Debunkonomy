@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: verifie
-revision_de_fond: 2026-12-07
+revision_de_fond: 2026-12-14
 autorite: canonique
 citable: true
 regime: descriptif
@@ -160,7 +160,7 @@ Les comptes annuels sont soumis à un audit obligatoire par un cabinet que chois
 
 ## 7. Histoire et grandes réformes
 
-Les pièces ne racontent pas l'histoire de la Banque ; elles en portent les traces dans les dispositions finales de la loi, dans la liste des lois modificatrices et dans le pied de l'article 75, et le chapitre ne dit que ce qu'elles portent [S1] [S2]. Aucune pièce ne dit les motifs d'une réforme, ni la situation économique qui l'a précédée ; aucune ne donne la date de création de la Banque.
+Les pièces ne racontent pas l'histoire de la Banque ; elles en portent les traces dans les dispositions finales de la loi, dans la liste des lois modificatrices et dans le pied de l'article 75, et le chapitre ne dit que ce qu'elles portent [S1] [S2]. Aucune pièce ne dit les motifs d'une réforme, ni la situation économique qui l'a précédée ; aucune ne donne la date de création de la Banque. La rubrique reste à instruire sur d'autres textes.
 
 La loi de 2002 a remplacé une loi de la RSFSR de 1990 sur la Banque centrale de la RSFSR (Banque de Russie), et les lois qui l'avaient modifiée (article 99) [S1]. L'article 99 dit sans effet, à compter de l'entrée en vigueur de la loi, « RSFSR Law No. 394-I, dated 2 December 1990, ‘On the Central Bank of the RSFSR (Bank of Russia)’ » (S1, art. 99, p. 219), la loi de la République socialiste fédérative soviétique de Russie (RSFSR) n° 394-I du 2 décembre 1990 sur la Banque centrale de la RSFSR (Banque de Russie), ainsi qu'un article d'une loi de 1992 et des lois fédérales de 1995 à 2002 qui avaient modifié la loi de 1990 ou la loi sur la Banque centrale de la Fédération de Russie (S1, art. 99, pp. 219 à 221). Le fichier ne dit pas quand la loi de 1990 a pris le nom de loi sur la Banque centrale de la Fédération de Russie. La loi de 2002 entre en vigueur au jour de sa publication officielle, hormis l'article 10, au 1er janvier 2003, et la partie deux de l'article 58, au 1er janvier 2004 (S1, art. 97, p. 218), sans que le fichier donne la date de cette publication ; elle se termine, dans le fichier, par le nom et la qualité du président de la Fédération de Russie qui l'a signée, « Moscow, the Kremlin », le 10 juillet 2002 et le numéro (S1, pp. 221 et 222). L'article 98 est dit sans effet par la loi n° 41-FZ du 5 avril 2013, et la partie quatre de l'article 97 depuis le 1er janvier 2013 par la loi n° 327-FZ du 21 novembre 2011 (S1, art. 97 et 98, p. 219). L'article 96 fait mettre en conformité avec la loi les actes réglementaires du président de la Fédération, du Gouvernement et de la Banque (S1, art. 96, p. 218).
 

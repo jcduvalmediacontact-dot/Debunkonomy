@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: verifie
-revision_de_fond: 2026-12-13
+revision_de_fond: 2026-12-14
 autorite: canonique
 citable: true
 regime: descriptif
@@ -200,7 +200,7 @@ La loi exonère d'impôts le capital, une réserve et le bénéfice afférent au
 
 ## 7. Histoire et grandes réformes
 
-Les pièces ne racontent pas l'histoire de la Banque ; elles en portent les traces dans les articles provisoires, les mentions de modification et les tableaux, et le chapitre ne dit que ce qu'elles portent [S1] [S2] [S3]. Aucune pièce ne dit les motifs d'une réforme, ni la situation économique qui l'a précédée ; aucune ne donne la date de création de la Banque.
+Les pièces ne racontent pas l'histoire de la Banque ; elles en portent les traces dans les articles provisoires, les mentions de modification et les tableaux, et le chapitre ne dit que ce qu'elles portent [S1] [S2] [S3]. Aucune pièce ne dit les motifs d'une réforme, ni la situation économique qui l'a précédée ; aucune ne donne la date de création de la Banque. La rubrique reste à instruire sur d'autres textes.
 
 La loi de 1970 a pris la suite d'une loi de 1930 et réorganisé les organes de la Banque [S1] [S2]. Elle abroge la loi n° 1715 du 11/6/1930 sur la Banque centrale, ses lois modificatrices et la loi n° 1514 du 2/6/1929 (S1, art. 69, pp. 32 et 33) ; les statuts abrogent l'ancien règlement de base de la société anonyme établi sous la loi de 1930 (S2, art. 68, p. 24). Les articles provisoires de 1970 disent ce qui a changé : « Banka Müdürler Kurulu, bu kanunun yürürlüğe girdiği günden itibaren Banka Meclisine inkılabeder; » (S1, art. provisoire 1, p. 31) — *le Conseil des directeurs (Müdürler Kurulu) de la Banque se transforme en Conseil de la Banque à compter du jour où la présente loi entre en vigueur*, en traduction du rédacteur, le membre représentant du personnel perdant ce jour-là sa fonction ; le directeur général (*Genel Müdür*) et les directeurs généraux adjoints prennent les titres de président (gouverneur) et de vice-présidents (vice-gouverneurs) (S1, art. provisoire 2, p. 31) ; les contrôleurs (*murakıp*) deviennent membres du Conseil de surveillance (S1, art. provisoire 3, p. 31) ; les billets émis sous la loi n° 1715 restent en circulation jusqu'à leur remplacement (S1, art. provisoire 6, p. 32). Le capital passe de quinze à vingt-cinq millions de lira, et « artırılan 10 milyon lirasına tekabül eden hisse senetlerinin tamamı (A) grubuna tahsis edilir » (S1, art. provisoire 8, p. 32), la totalité des actions qui correspondent aux dix millions d'augmentation est affectée au groupe (A), leur montant étant couvert par les provisions de la Banque (S1, art. provisoire 8, p. 32). La loi est entrée en vigueur à sa publication (S1, art. 70, p. 33), le 26/1/1970 selon l'en-tête (S1, p. 1), et l'article 71 la fait exécuter par le Conseil des ministres (S1, art. 71, p. 33).
 
