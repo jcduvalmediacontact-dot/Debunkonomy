@@ -6,93 +6,121 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-07
+revision_de_fond: 2026-12-16
 autorite: preparatoire
 citable: false
 regime: hybride
 sources_primaires:
-  - ref: S1
+  - ref: S4
     nature: normatif
-    reference: "**Décision (UE, Euratom) 2020/2053 du Conseil du 14 décembre 2020 relative au système des ressources propres de l'Union**, JO L 424/1 du 15 décembre 2020 — **OUVERTE PAR TÉLÉCHARGEMENT DIRECT le 2026-09-07**, texte français lu sur EUR-Lex. **CONSIDÉRANT 10** : « Les États membres devraient retenir, **à titre de FRAIS DE PERCEPTION, 25 %** des montants des ressources propres traditionnelles qu'ils ont perçus. » **ET LA SÉRIE HISTORIQUE FIGURE DANS LE TEXTE MÊME** : les États membres continuent de retenir **10 %** pour les montants dus avant le 28 février 2001 ; **25 %** entre le 1er mars 2001 et le 28 février 2014 ; **20 %** entre le 1er mars 2014 et le 28 février 2021 ; **et 25 %** à compter de 2021"
-    etat_lecture: a_requalifier
-  - ref: S2
-    nature: normatif
-    reference: "**Même décision, article 2 § 1 — CE QUE SONT LES RESSOURCES PROPRES, ET LEUR NATURE DIFFÈRE.** **a) Ressources propres TRADITIONNELLES** : « des prélèvements, primes, montants supplémentaires ou compensatoires [...] **des droits du tarif douanier commun** et autres droits établis ou à établir par les institutions de l'Union **sur les échanges avec les pays tiers** ». **b)** application d'« un **taux d'appel uniforme de 0,30 %** » à l'assiette de la taxe sur la valeur ajoutée, **plafonnée à 50 % du revenu national brut** de chaque État. **c)** application d'un taux d'appel uniforme **au poids des déchets d'emballages en plastique non recyclés**, soit **0,80 EUR par kilogramme**, avec des réductions forfaitaires pour certains États. **LES FRAIS DE PERCEPTION DE 25 % NE PORTENT QUE SUR LE POINT a)**"
-    etat_lecture: a_requalifier
-  - ref: S3
-    nature: theorie
-    reference: "**Le corpus lui-même.** **L11.C21, LA PERCEPTION** : « le mécanisme se transporte, **le motif ne se transporte pas** » ; sous le régime de la taxe sur la valeur ajoutée « l'administration perçoit pour l'État dont elle relève », et « **l'alignement d'intérêts qui fait tenir l'instrument existant est exactement ce que le dispositif retire** ». Le chapitre y relevait qu'« un mécanisme d'alignement existe dans un régime voisin non ouvert — **les frais de perception retenus par les États sur les ressources propres de l'Union** — et c'est exactement la réponse au défaut de motif ». **L23.C01** : la deuxième des quatre questions du livre est « **par qui, et avec quel intérêt à bien percevoir ?** ». **L11.C24** : le barème aux frontières. **L18.C09** : l'écart à combler est d'environ 351 milliards de dollars par an"
-    etat_lecture: a_requalifier
-verifications_en_attente:
-  - "LE RÈGLEMENT D'APPLICATION N'EST PAS OUVERT. La décision fixe le taux de
-     rétention ; **le règlement (UE, Euratom) 609/2014 relatif aux modalités de
-     mise à disposition des ressources propres**, qui porte la comptabilité, les
-     délais, les intérêts de retard et **les contrôles de la Commission**, n'est
-     pas tenu. **Le corpus tient l'incitation, non le dispositif de contrôle qui
-     l'accompagne** — et c'est ce dispositif qui dirait si l'alignement suffit."
-  - "AUCUNE DONNÉE SUR L'EFFICACITÉ DE LA PERCEPTION N'EST TENUE — ni taux de
-     recouvrement des droits de douane par État, ni montant des redressements
-     opérés par la Commission, ni contentieux. **Le corpus ne peut donc pas dire
-     si l'incitation de 25 % PRODUIT l'effet qu'on lui prête** ; il constate
-     qu'elle existe."
-  - "LA JUSTIFICATION DU NIVEAU DU TAUX N'EST NULLE PART DANS LE TEXTE. Le
-     considérant 10 énonce le taux sans le motiver, et **aucun calcul de coût
-     réel de perception n'est produit.**"
-resume: "Ce chapitre ouvre la décision du Conseil relative au système des ressources propres de l'Union, seule réponse disponible au défaut d'alignement que le onzième livre avait établi, et il en tire un acquis puis une objection qui le limite. L'acquis est que le mécanisme existe et qu'il est simple, les États membres retenant un quart des montants qu'ils perçoivent pour le compte de l'Union au titre des frais de perception, ce qui rend le percepteur intéressé au produit sans lui en attribuer la destination. Le corpus tient donc enfin un exemple en vigueur de la solution qu'il cherchait, applicable à une ressource perçue par une administration nationale au bénéfice d'une institution supranationale. L'objection tient à la série historique que le texte porte lui-même, puisque ce taux a été de dix pour cent avant deux mille un, puis de vingt-cinq, puis de vingt, puis de nouveau de vingt-cinq, et que le considérant qui l'énonce ne le motive par aucun calcul de coût. Un taux qui varie du simple à plus du double au gré des négociations budgétaires n'est pas la compensation d'une dépense mesurée, c'est une variable politique, et le corpus enregistre qu'il tient un mécanisme d'alignement dont le paramètre est lui-même l'objet du marchandage qu'il devait neutraliser. Il relève enfin que la rétention ne porte que sur les ressources traditionnelles, celles qui naissent aux frontières, et que les deux autres ressources propres ne donnent lieu à aucun frais de perception, ce qui suggère que l'incitation est liée à l'existence d'un acte de contrôle physique."
+    reference: "Décision (UE, Euratom) 2020/2053 du Conseil du 14 décembre 2020 relative au système des ressources propres de l'Union européenne et abrogeant la décision 2014/335/UE, Euratom, JO L 424 du 15 décembre 2020, page 1, texte français. ENTRÉE CRÉÉE le 2026-12-16 : les anciennes entrées S1 et S2 (cette pièce, scindée en deux entrées, sans exemplaire nommé) et S3 (« le corpus lui-même », qui n'est pas une pièce, règle 12), toutes trois `a_requalifier`, sont retirées ; aucun numéro n'est réattribué, et les chapitres que S3 citait passent au corps en renvois. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-12-16 depuis l'entrepôt de l'Office des publications de l'Union européenne, http://publications.europa.eu/resource/celex/32020D2053, en français, EUR-Lex ayant renvoyé un fichier vide (2026-12-16/livre-23/ue-decision-2020-2053-fr.html, 117 276 octets, SHA-256 D328548B0DA1B954274C3D17259B7EB351BD9664BC911F7378AA51826E34CF60). DROITS : acte publié au Journal officiel de l'Union européenne ; réutilisation autorisée avec mention de la source. LU le 2026-12-16, en entier : les trente considérants, les treize articles, les notes et le tableau de correspondance de l'annexe. Passages lus, au mot. « Les États membres devraient retenir, à titre de frais de perception, 25 % des montants des ressources propres traditionnelles qu'ils ont perçus » (considérant 10) ; « fondée sur des contributions nationales calculées sur la base des déchets d'emballages en plastique non recyclés » et « les États membres seront libres de prendre les mesures les mieux adaptées pour atteindre ces objectifs » (considérant 7) ; « la souveraineté nationale étant ainsi pleinement respectée » (considérant 25) ; « des droits du tarif douanier commun et autres droits établis ou à établir par les institutions de l'Union sur les échanges avec les pays tiers » (article 2 § 1 a)) ; « de l'application d'un taux d'appel uniforme de 0,30 % pour tous les États membres au montant total des recettes de la TVA perçues sur toutes les opérations imposables » (article 2 § 1 b)) ; « de l'application d'un taux d'appel uniforme au poids des déchets d'emballages en plastique non recyclés produits dans chaque État membre. Le taux d'appel uniforme est de 0,80 EUR par kilogramme » (article 2 § 1 c)) ; « de l'application d'un taux d'appel uniforme, à fixer dans le cadre de la procédure budgétaire compte tenu de toutes les autres recettes, à la somme des RNB de tous les États membres » (article 2 § 1 d)) ; « sont perçues par les États membres conformément aux dispositions législatives, réglementaires et administratives nationales » (article 9 § 1) ; « Les États membres retiennent, à titre de frais de perception, 25 % des montants visés à l'article 2, paragraphe 1, point a) » (article 9 § 2) ; « les dispositions et modalités nécessaires au contrôle et à la surveillance de la perception des ressources propres » (article 10 b)) ; « Les États membres continuent de retenir, à titre de frais de perception, 10 % des montants visés à l'article 2, paragraphe 1, point a), qui auraient dû être mis à disposition avant le 28 février 2001 » (article 11 § 3) ; « Elle est applicable à partir du 1 er janvier 2021 » (article 12). CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : quatre choses. Elle établit quatre ressources et non trois, la quatrième étant assise sur le revenu national brut. Elle ne motive aucun taux de retenue et ne dit pas pourquoi les taux ont changé : la lecture du taux comme variable de négociation est du chapitre. Elle ne dit pas pourquoi la retenue est réservée aux ressources traditionnelles : la distinction entre contrôler et calculer est du chapitre. Et la ressource assise sur les déchets plastiques est une contribution des États, non un prélèvement sur des agents ; le tout repose sur un traité et sur l'approbation de chaque État membre (considérant 25)."
+    url: "https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32020D2053"
+    etat_lecture: ouverte
+    date_verification: 2026-12-16
+verifications_en_attente: []
+  # PASSE DE SOURCES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Fais la passe des
+  # sources. »). Règles V2 et W2 de l'auteur (2026-09-28), règle 12, règle éditoriale du
+  # 2026-09-08. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Cinq sections
+  # numérotées conservées ; les intitulés des §§ 2 et 3 sont accordés au corps. Chapitre
+  # d'avant gardé hors corpus.
+  # TROIS ENTRÉES RETIRÉES (S1, S2, S3, `a_requalifier`) ; aucun numéro réattribué. UNE ENTRÉE
+  # CRÉÉE ET OUVERTE : S4, la décision 2020/2053, lue en entier sur un exemplaire nommé.
+  # CE QUE LA LECTURE A CHANGÉ, avec trace au corps : § 3, la décision établit quatre
+  # ressources et non trois, celle assise sur le revenu national brut étant omise ; § 2,
+  # « aucun coût de perception n'a doublé ni diminué d'un cinquième » sort, rien de lu ne le
+  # portant, et la lecture du taux comme variable de négociation est donnée pour une lecture ;
+  # § 3, la distinction entre contrôler et calculer est du chapitre, la décision ne motivant
+  # pas la réserve ; la ressource sur les déchets plastiques est une contribution des États
+  # (considérant 7), non un prélèvement sur des agents ; § 4, le mécanisme repose sur un traité
+  # et sur l'approbation de chaque État membre (considérant 25), et le chapitre est daté
+  # d'avant la décision de conception du 2026-09-21, qui fait percevoir le reflux par les
+  # banques centrales participantes.
+  # CORRECTIONS DE RÉDACTION, dont la trace est ici : la phrase prêtée entre guillemets à
+  # L11.C21 n'y est pas au mot et devient un renvoi à ses §§ 4 et 6 ; « exactement la
+  # structure que le dispositif exige » sort ; la section de portée, qui répétait le corps,
+  # est resserrée ; les capitales d'insistance sont ramenées à la casse courante. Résumé
+  # accordé.
+  # RENVOIS : L1.C29, que le corps cite, entre dans la liste ; L18.C09, L20.C20, L23.C01,
+  # L23.C02 et L23.C03, déclarés et non cités au corps, n'ont pas été examinés.
+  # NON FAIT : le règlement nº 609/2014 n'est pas ouvert ; le chapitre n'est pas repris sous
+  # la décision du 2026-09-21.
+  # DÉPLACÉE VERS « CE QUE LE CHAPITRE NE PEUT PAS ÉTABLIR » le 2026-12-16 — RÈGLE W2, POINT OUVERT. Le § 4 l'écrit : « Les règles de contrôle ne sont pas ouvertes. » La pièce nomme le règlement et le renvoi de l'article 10 [S4].
+  # Texte d'origine :
+  #   - "LE RÈGLEMENT D'APPLICATION N'EST PAS OUVERT. La décision fixe le taux de
+  #   rétention ; **le règlement (UE, Euratom) 609/2014 relatif aux modalités de
+  #   mise à disposition des ressources propres**, qui porte la comptabilité, les
+  #   délais, les intérêts de retard et **les contrôles de la Commission**, n'est
+  #   pas tenu. **Le corpus tient l'incitation, non le dispositif de contrôle qui
+  #   l'accompagne** — et c'est ce dispositif qui dirait si l'alignement suffit."
+  # SOLDÉE le 2026-12-16 — RÈGLE W2, LIMITE PORTÉE PAR LE CORPS. Le § 4 l'écrit : « Aucune donnée d'efficacité n'est tenue ».
+  # Texte d'origine :
+  #   - "AUCUNE DONNÉE SUR L'EFFICACITÉ DE LA PERCEPTION N'EST TENUE — ni taux de
+  #   recouvrement des droits de douane par État, ni montant des redressements
+  #   opérés par la Commission, ni contentieux. **Le corpus ne peut donc pas dire
+  #   si l'incitation de 25 % PRODUIT l'effet qu'on lui prête** ; il constate
+  #   qu'elle existe."
+  # SOLDÉE le 2026-12-16 — SUR PIÈCE. La décision est lue en entier [S4] : aucun de ses considérants ni de ses articles ne rapporte un taux de retenue à un coût. Le § 2 l'écrit : « Le texte énonce chaque taux sans le motiver. »
+  # Texte d'origine :
+  #   - "LA JUSTIFICATION DU NIVEAU DU TAUX N'EST NULLE PART DANS LE TEXTE. Le
+  #   considérant 10 énonce le taux sans le motiver, et **aucun calcul de coût
+  #   réel de perception n'est produit.**"
+resume: "Ce chapitre ouvre la décision du Conseil de l'Union européenne du quatorze décembre deux mille vingt sur le système des ressources propres, qu'un chapitre du livre onze signalait comme un régime où le percepteur est intéressé au produit. La décision fait percevoir les ressources propres traditionnelles, pour l'essentiel des droits de douane, par les administrations nationales, qui en retiennent vingt-cinq pour cent à titre de frais de perception. La retenue porte sur les montants perçus, de sorte qu'un État qui recouvre davantage retient davantage. Les dispositions transitoires du texte portent trois taux antérieurs, dix, vingt-cinq puis vingt pour cent, et la décision n'en motive aucun. Le chapitre en tire, sans que le texte le dise, que ce taux est une variable de négociation budgétaire plutôt que la compensation d'un coût mesuré. La décision établit quatre ressources, et la retenue ne porte que sur la première. Les trois autres, assises sur la taxe sur la valeur ajoutée, sur les déchets d'emballages en plastique non recyclés et sur le revenu national brut, sont des contributions calculées. Le chapitre y lit une distinction entre celui qui doit contrôler, qu'on intéresse, et celui qui doit calculer, et en tire qu'un barème aux frontières appellerait une retenue davantage qu'une fonte assise sur des transactions enregistrées. Le mécanisme repose sur un traité et sur l'approbation de chaque État membre, ses règles de contrôle ne sont pas ouvertes, et aucune donnée d'efficacité n'est tenue. Le chapitre est antérieur à la décision de conception qui fait percevoir le reflux par les banques centrales participantes."
 concepts: [bareme, reflux_transactionnel, regle_contre_discretion, polycentricite, seuil_d_activation]
-renvois: [L11.C21, L11.C24, L18.C09, L20.C20, L23.C01, L23.C02, L23.C03]
+renvois: [L1.C29, L11.C21, L11.C24, L18.C09, L20.C20, L23.C01, L23.C02, L23.C03]
 ---
 
 # Intéresser le percepteur, et ce que le taux révèle
 
-::etat:: **L11.C21 avait nommé la piste sans l'ouvrir** [S3] : « un mécanisme d'alignement existe dans un régime voisin non ouvert — **les frais de perception retenus par les États sur les ressources propres de l'Union** — et c'est exactement la réponse au défaut de motif ». **Ce chapitre l'ouvre.**
+::etat:: **L11.C21 § 6, en brouillon, sources en partie ouvertes, signalait sans l'ouvrir un régime où le percepteur est intéressé au produit : les frais de perception que les États membres retiennent sur les ressources propres de l'Union européenne.** Ce chapitre ouvre le texte qui les fixe, la décision du Conseil du 14 décembre 2020 relative au système des ressources propres, et dit ce qu'elle porte et ce qu'elle ne porte pas.
 
 ## 1. Le mécanisme existe, et il est simple
 
-::etat:: **Considérant 10 de la décision du 14 décembre 2020** [S1] : « Les États membres devraient retenir, **à titre de frais de perception, 25 %** des montants des ressources propres traditionnelles qu'ils ont perçus. »
+::norme:: Considérant 10 de la décision : « Les États membres devraient retenir, à titre de frais de perception, 25 % des montants des ressources propres traditionnelles qu'ils ont perçus » [S4]. L'article 9 l'ordonne : « Les États membres retiennent, à titre de frais de perception, 25 % des montants visés à l'article 2, paragraphe 1, point a) » [S4, article 9 § 2].
 
-::hypothese:: **Le corpus enregistre qu'il tient enfin un exemple EN VIGUEUR de la solution qu'il cherchait.** **Une administration nationale perçoit pour le compte d'une institution supranationale, et elle conserve un quart de ce qu'elle recouvre.** **Le percepteur est intéressé au produit sans en recevoir la destination** — ce qui est exactement la structure que le dispositif exige.
+::etat:: Ces ressources sont perçues par les administrations nationales, selon leur propre droit : elles « sont perçues par les États membres conformément aux dispositions législatives, réglementaires et administratives nationales » [S4, article 9 § 1].
 
-::hypothese:: **Et la propriété décisive est que l'intérêt croît avec le recouvrement, non avec l'assiette déclarée.** **Un État qui contrôle mieux encaisse davantage pour lui-même.** **C'est ce qui manquait à L11.C21 : sous le dispositif, l'administration percevrait sans rien retirer, et le zèle n'avait aucun motif.**
+::hypothese:: **Le corpus tient là un exemple en vigueur de la structure qu'il cherchait.** Une administration nationale perçoit pour une institution supranationale et conserve un quart de ce qu'elle recouvre. La retenue porte sur les montants perçus : un État qui recouvre davantage retient davantage. L11.C21 § 4 tenait que, sous le dispositif, l'administration percevrait sans rien en retirer.
 
-## 2. Mais la série historique dit ce que ce taux est réellement
+## 2. Mais la série des taux dit ce que ce taux est
 
-::etat:: **Le texte porte lui-même les taux antérieurs** [S1]. **10 %** pour les montants dus avant le 28 février 2001. **25 %** entre le 1er mars 2001 et le 28 février 2014. **20 %** entre le 1er mars 2014 et le 28 février 2021. **Et 25 %** à compter de 2021.
+::norme:: **Les dispositions transitoires de la décision portent trois taux antérieurs**, pour les montants qui auraient dû être mis à disposition à ces dates : 10 % avant le 28 février 2001 ; 25 % entre le 1er mars 2001 et le 28 février 2014 ; 20 % entre le 1er mars 2014 et le 28 février 2021 [S4, article 11 §§ 3 à 5]. La décision, applicable à partir du 1er janvier 2021, revient à 25 % [S4, article 9 § 2 et article 12].
 
-::hypothese:: **Le corpus enregistre que c'est le résultat du chapitre, et qu'il limite l'acquis sans le détruire.** **Un taux qui passe de 10 à 25, redescend à 20, puis remonte à 25 n'est pas la compensation d'une dépense mesurée : c'est une variable de négociation budgétaire.** **Il a doublé puis varié d'un cinquième, dans les deux sens, sans qu'aucun coût de perception ait doublé ni diminué d'un cinquième.**
+::etat:: **Le texte énonce chaque taux sans le motiver.** Ni le considérant 10 ni les articles 9 et 11 ne rapportent le taux à un coût de perception.
 
-::etat:: **Et le considérant 10 énonce le taux sans le motiver** : **aucun calcul de coût réel de perception ne figure dans le texte.**
+::hypothese:: **Le chapitre en tire que ce taux est une variable de négociation budgétaire plutôt que la compensation d'une dépense mesurée.** Il passe de 10 à 25, redescend à 20, remonte à 25. C'est une lecture du chapitre : la décision ne dit pas pourquoi les taux ont changé, et le corpus ne tient aucune mesure du coût de perception. La version du 7 septembre 2026 de ce chapitre écrivait qu'aucun coût n'avait doublé ni diminué d'un cinquième ; rien de lu ne le porte.
 
-::hypothese:: **La conséquence pour le dispositif est nette.** **Le mécanisme d'alignement existe, et son paramètre est lui-même l'objet du marchandage qu'il devait neutraliser.** **Un État qui juge sa rétention insuffisante ne cesse pas de percevoir : il la renégocie au prochain cadre financier** — et **entre deux négociations, rien ne l'empêche de percevoir sans zèle, ce que L11.C21 a établi comme invisible.**
+::hypothese:: La conséquence pour le dispositif : le mécanisme d'alignement existe, et son paramètre peut être l'objet du marchandage qu'il devait neutraliser. L11.C21 § 4 tient qu'un État qui perçoit sans zèle n'est ni visible ni sanctionnable ; un taux de retenue ne change pas cela entre deux négociations.
 
-::hypothese:: **Le corpus relève néanmoins que la variation reste bornée et que cela compte.** **Entre 10 et 25 pour cent, l'intéressement n'a jamais été supprimé.** **Ce qui se négocie est son niveau, non son principe** — et un dispositif qui inscrirait le principe dans son instrument fondateur laisserait au marchandage une amplitude, non une existence.
+::hypothese:: La variation reste bornée dans les périodes que le texte porte : de 10 à 25 %, la retenue n'y a jamais été supprimée. Ce qui s'y négocie est son niveau.
 
-## 3. Ce que la rétention ne couvre pas, et le motif est instructif
+## 3. Ce que la retenue ne couvre pas
 
-::etat:: **Les frais de perception ne portent que sur les ressources propres TRADITIONNELLES** [S2] — droits de douane et prélèvements sur les échanges avec les pays tiers. **Les deux autres ressources n'en donnent aucun** : ni le taux d'appel de **0,30 %** sur l'assiette de la taxe sur la valeur ajoutée, ni celui de **0,80 EUR par kilogramme** de déchets d'emballages plastiques non recyclés.
+::norme:: **La décision établit quatre ressources, et la retenue ne porte que sur la première** [S4, article 2 § 1 et article 9 § 2]. La première : les ressources propres traditionnelles, soit pour l'essentiel « des droits du tarif douanier commun et autres droits établis ou à établir par les institutions de l'Union sur les échanges avec les pays tiers » [S4, article 2 § 1 a)]. La deuxième : « un taux d'appel uniforme de 0,30 % » appliqué à une assiette calculée à partir des recettes de la taxe sur la valeur ajoutée [S4, article 2 § 1 b)]. La troisième : un taux d'appel appliqué « au poids des déchets d'emballages en plastique non recyclés produits dans chaque État membre », fixé à « 0,80 EUR par kilogramme » [S4, article 2 § 1 c)]. La quatrième : un taux d'appel appliqué à la somme des revenus nationaux bruts [S4, article 2 § 1 d)].
 
-::hypothese:: **Le corpus enregistre une distinction qu'il n'avait pas faite et qui vaut pour son propre barème.** **La ressource traditionnelle suppose un ACTE DE CONTRÔLE À LA FRONTIÈRE** — vérifier une marchandise, la classer, liquider un droit. **Les deux autres se CALCULENT sur des agrégats déjà établis à d'autres fins.** **On intéresse celui qui doit contrôler ; on n'intéresse pas celui qui doit calculer.**
+::etat:: La version du 7 septembre 2026 de ce chapitre comptait trois ressources ; elle omettait la quatrième.
 
-::hypothese:: **Et cela départage les deux instruments du dispositif.** **Un barème aux frontières (L11.C24) ressemble à la ressource traditionnelle : il suppose un contrôle, et il appelle une rétention.** **Une fonte assise sur des transactions ressemble davantage au taux d'appel : elle se calcule sur des flux déjà enregistrés, et l'intéressement n'y aurait pas le même objet.** **Le corpus ne peut donc pas transposer le mécanisme uniformément.**
+::hypothese:: **Le chapitre y lit une distinction.** La ressource traditionnelle suppose un acte de contrôle, vérifier une marchandise, la classer, liquider un droit. Les trois autres se calculent sur des grandeurs établies par ailleurs, et l'État y verse une contribution. On intéresserait celui qui doit contrôler, non celui qui doit calculer. La décision ne donne pas ce motif : elle ne dit pas pourquoi la retenue est réservée à la première ressource.
 
-::etat:: **La troisième ressource mérite d'être notée pour elle-même** : **0,80 EUR par kilogramme de déchets d'emballages plastiques non recyclés**, avec des réductions forfaitaires pour certains États. **C'est une ressource propre assise sur une grandeur PHYSIQUE et sur un critère environnemental**, et le corpus n'en tenait aucun exemple.
+::hypothese:: **Cela départagerait les deux instruments du dispositif.** Un barème aux frontières, que L11.C24, en brouillon, sources non ouvertes, instruit, ressemble à la ressource traditionnelle et appellerait une retenue. Une fonte assise sur des transactions déjà enregistrées ressemble davantage à un taux d'appel, et l'intéressement n'y aurait pas le même objet.
+
+::etat:: **La troisième ressource est assise sur une grandeur physique, et c'est une contribution des États.** Le considérant 7 la décrit comme « fondée sur des contributions nationales calculées sur la base des déchets d'emballages en plastique non recyclés » et lui prête un effet d'incitation, les États restant « libres de prendre les mesures les mieux adaptées » [S4, considérant 7]. Elle ne frappe aucun agent : elle ne dit rien d'un prélèvement levé sur des personnes.
 
 ## 4. Ce que le chapitre ne peut pas établir
 
-::etat:: **Le règlement d'application n'est pas ouvert.** La décision fixe le taux ; **le règlement relatif aux modalités de mise à disposition des ressources propres — comptabilité, délais, intérêts de retard et CONTRÔLES DE LA COMMISSION — n'est pas tenu.** **Le corpus tient l'incitation, non le dispositif de contrôle qui l'accompagne**, et c'est ce dispositif qui dirait si l'alignement suffit.
+::etat:: **Le mécanisme repose sur un traité et sur l'accord de tous les États.** La décision est prise sur le fondement de l'article 311 du traité sur le fonctionnement de l'Union européenne, et elle n'entre en vigueur qu'approuvée par chaque État membre selon ses règles constitutionnelles, « la souveraineté nationale étant ainsi pleinement respectée » [S4, considérant 25]. Le chapitre ne dit pas comment une retenue se transposerait hors d'un tel cadre.
 
-::etat:: **Et aucune donnée d'efficacité n'est tenue** — ni taux de recouvrement par État, ni redressements, ni contentieux. **Le corpus constate que l'incitation existe ; il ne peut pas dire qu'elle produit l'effet qu'on lui prête.**
+::etat:: **Les règles de contrôle ne sont pas ouvertes.** La décision renvoie à un règlement du Conseil « les dispositions et modalités nécessaires au contrôle et à la surveillance de la perception des ressources propres » [S4, article 10 b)], et nomme le règlement (UE, Euratom) nº 609/2014 pour la mise à disposition [S4, article 9 § 4]. Le corpus tient l'incitation, non le contrôle qui l'accompagne.
+
+::etat:: **Aucune donnée d'efficacité n'est tenue** : ni taux de recouvrement par État, ni redressements, ni contentieux. Le chapitre constate que l'incitation existe ; il ne peut pas dire qu'elle produit l'effet qu'on lui prête.
+
+::etat:: **Le chapitre date du 7 septembre 2026.** La décision de conception du 21 septembre 2026 fait percevoir le reflux par les banques centrales participantes (L1.C29 § 1, vérifié) ; la question de l'intérêt du percepteur n'est pas reprise à cette lumière.
 
 ## 5. Portée
 
-::etat:: **Le mécanisme d'alignement que L11.C21 avait nommé existe et il est en vigueur** : les États membres retiennent **25 % des ressources propres traditionnelles qu'ils perçoivent**, à titre de frais de perception. **Le percepteur est intéressé au produit sans en recevoir la destination**, et **son intérêt croît avec le recouvrement, non avec l'assiette déclarée.**
+::etat:: Un régime en vigueur fait percevoir une ressource supranationale par des administrations nationales qui en retiennent 25 %. La retenue porte sur les montants perçus.
 
-::hypothese:: **Mais la série historique portée par le texte lui-même limite l'acquis : 10 %, puis 25 %, puis 20 %, puis 25 %.** **Un taux qui double, redescend d'un cinquième et remonte n'est pas la compensation d'une dépense mesurée : c'est une variable de négociation budgétaire** — **et le considérant qui l'énonce ne le motive par aucun calcul de coût.**
+::hypothese:: La série des taux, 10 %, 25 %, 20 %, 25 %, que le texte énonce sans motif, conduit le chapitre à lire ce taux comme une variable de négociation ; aucune mesure du coût de perception n'appuie ni ne dément cette lecture.
 
-::hypothese:: **Le mécanisme d'alignement existe donc, et son paramètre est l'objet du marchandage qu'il devait neutraliser.** **Entre deux négociations, rien n'empêche de percevoir sans zèle** — ce que L11.C21 a établi comme invisible. **Le corpus relève toutefois que la variation reste bornée : ce qui se négocie est le NIVEAU, non le PRINCIPE.**
+::hypothese:: La retenue ne porte que sur la ressource qui suppose un contrôle à la frontière, et sur aucune des trois ressources calculées. Le chapitre en tire, sans que le texte le dise, qu'un barème aux frontières appellerait une retenue et qu'une fonte assise sur des transactions enregistrées l'appellerait moins.
 
-::hypothese:: **Une distinction non faite jusqu'ici est versée, et elle départage les deux instruments du dispositif.** **La rétention ne porte QUE sur les ressources traditionnelles**, qui supposent **un acte de contrôle à la frontière** ; ni le taux d'appel sur la taxe sur la valeur ajoutée ni celui sur les déchets plastiques n'en donnent. **On intéresse celui qui doit CONTRÔLER, non celui qui doit CALCULER.** **Un barème aux frontières appelle une rétention ; une fonte assise sur des transactions enregistrées, beaucoup moins.**
-
-::etat:: **Un exemple est noté pour lui-même** : la ressource assise sur **0,80 EUR par kilogramme de déchets d'emballages plastiques non recyclés** est **une ressource propre fondée sur une grandeur physique et un critère environnemental**, et le corpus n'en tenait aucun.
-
-::etat:: **Le règlement d'application n'est pas ouvert** — comptabilité, délais, intérêts de retard et **contrôles de la Commission** — **et c'est lui qui dirait si l'alignement suffit.** **Aucune donnée d'efficacité de perception n'est tenue.**
+::etat:: Le mécanisme tient à un traité et à l'accord de tous les États membres ; ses règles de contrôle ne sont pas ouvertes, et aucune donnée d'efficacité n'est tenue.
