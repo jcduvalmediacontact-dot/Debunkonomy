@@ -6,141 +6,151 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-10-02
+revision_de_fond: 2026-12-16
 autorite: preparatoire
 citable: false
 regime: descriptif
 sources_primaires:
-  - ref: S1
+  - ref: S5
     nature: normatif
-    reference: "**Statuts du Fonds monétaire international, texte originel de Bretton Woods, 1944 — ARTICLE V, « Transactions with the Fund », OUVERT LE 2026-09-07**, source acquise le 2026-09-06 et détenue sans avoir été instruite. **SECTION 2, ET ELLE COMMANDE TOUT LE RESTE** : « operations on the account of the Fund shall be limited to transactions for the purpose of **supplying a member, on the initiative of such member, with the currency of another member IN EXCHANGE FOR GOLD OR FOR THE CURRENCY OF THE MEMBER desiring to make the purchase** ». **SECTION 1** : chaque membre ne traite avec le Fonds que par son Trésor, sa banque centrale, son fonds de stabilisation « or other similar fiscal agency » REQUALIFIÉE ET OUVERTE SOUS LE RÉGIME VÉRIFIABLE le 2026-09-16, sur le mandat de l'auteur du même jour. ÉDITION : Statuts du Fonds monétaire international, texte originel du 22 juillet 1944, dans le Recueil des Traités des Nations unies, vol. 2 (1947), couche OCR d'époque. EXEMPLAIRE : 2026-09-08/acquisitions-claude/bretton-woods-unts-v2.pdf (352 pages, SHA-256 DABCC42277BCCA2AE7462DCCCBA24BF169C966061EB732CA87F8C2B47D19CF5F). PASSAGES LUS : « Article V. Transactions with the Fund » et « Each member shall deal with the Fund only through its Treasury, central bank, stabilization fund or other similar fiscal agency » (page PDF 60). RELEVÉS DE FIDÉLITÉ : le traité écrit « per cent. », avec un point, là où l'entrée écrit « percent » ; la couche OCR de 1947 césure les mots en fin de ligne (« repur- chase », « inter- national ») et une recherche exacte les manque. ADRESSE VÉRIFIÉE LE 2026-09-18 : le fichier servi à l'url est identique à l'exemplaire du dossier, même SHA-256."
+    reference: "Statuts du Fonds monétaire international (Articles of Agreement of the International Monetary Fund), texte originel signé à Bretton Woods le 22 juillet 1944, dans le Recueil des traités des Nations unies, volume 2, 1947, nº 20 (a), texte anglais, couche OCR d'époque. ENTRÉE CRÉÉE le 2026-12-16 : les anciennes entrées S1, S2, S3 et S4, toutes `ouverte` depuis le 2026-09-16, découpaient cette même pièce en quatre entrées (« Même article ») ; elles sont retirées et aucun numéro n'est réattribué. OUVERT PAR TÉLÉCHARGEMENT DIRECT, exemplaire acquis le 2026-09-08 (2026-09-08/acquisitions-claude/bretton-woods-unts-v2.pdf, 352 pages, 5 514 283 octets, SHA-256 DABCC42277BCCA2AE7462DCCCBA24BF169C966061EB732CA87F8C2B47D19CF5F). LU le 2026-12-16 : l'article V en entier, sections 1 à 8 (pages PDF 60, 62, 64, 66 et 68, le texte anglais occupant les pages paires), l'article VI en entier (pages PDF 68 et 70) et l'article VII en entier, sections 1 à 5 (pages PDF 72 et 74). NON LUS : les autres articles, dont l'article III sur les quotas, et les annexes, dont Schedule B, à laquelle la section 7 de l'article V renvoie. Passages lus, au mot. « operations on the account of the Fund shall be limited to transactions for the purpose of supplying a member, on the initiative of such member, with the currency of another member in exchange for gold or for the currency of the member desiring to make the purchase » (V, section 2, page PDF 62) ; « A member shall be entitled to buy the currency of another member from the Fund in exchange for its own currency subject to the following conditions » (V, section 3 (a), page PDF 62) ; « represents that it is presently needed for making, in that currency, payments which are consistent with the provisions of this Agreement » (V, section 3 (a) (i), page PDF 62) ; « to increase by more than twenty-five per cent. of its quota during the period of twelve months ending on the date of the purchase nor to exceed two hundred per cent. of its quota, but the twenty-five per cent. limitation shall apply only to the extent that the Fund's holdings of the member's currency have been brought above seventy-five per cent. of its quota if they had been below that amount » (V, section 3 (a) (iii), page PDF 62) ; « The Fund may, in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in Section 3 (a) of this Article, especially in the case of members with a record of avoiding large or continuous use of the » (V, section 4, page PDF 62, la phrase s'achevant page PDF 64 par les mots Fund's resources) ; « In making a waiver it shall take into consideration periodic or exceptional requirements of the member requesting the waiver » et « to pledge as collateral security gold, silver, securities, or other acceptable assets » (V, section 4, page PDF 64) ; « prescribing a suitable time for reply », « After presenting such a report to a member, the Fund may limit the use of its resources by the member » et « or may, after giving reasonable notice to the member, declare it ineligible to use the resources of the Fund » (V, section 5, page PDF 64) ; « an amount of its monetary reserves equal in value to one-half of any increase that has occurred during the year in the Fund's holdings of its currency plus one-half of any increase, or minus one-half of any decrease, that has occurred during the year in the member's monetary reserves. This rule shall not apply when a member's monetary reserves have decreased during the year by more than the Fund's holdings of its currency have increased » (V, section 7 (b) (i), page PDF 66) ; « the member's monetary reserves are below its quota » (V, section 7 (c), page PDF 66) ; « a service charge uniform for all members of three-fourths per cent. in addition to the parity price » (V, section 8 (a), page PDF 66) ; « on the average daily balances of its currency held by the Fund in excess of its quota », « the Fund and the member shall consider means by which the Fund's holdings of the currency can be reduced » et « All charges shall be paid in gold » (V, section 8 (c), (d) et (f), page PDF 68) ; « no member shall be under any obligation to make such loans to the Fund » (VII, section 2, page PDF 72) ; « shall formally declare such currency scarce and shall thenceforth apportion its existing and accruing supply of the scarce currency with due regard to the relative needs of members » et « temporarily to impose limitations on the freedom of exchange operations in the scarce currency » (VII, section 3 (a) et (b), page PDF 72). RELEVÉS DE FIDÉLITÉ : le traité écrit « per cent. », avec un point ; la couche OCR césure les mots en fin de ligne et porte des caractères parasites, que les citations évitent. CONTRÔLE D'ABSENCE, fait sur le texte extrait de l'article V avec contrôle positif sur l'article VII : aucun mot de la famille de loan, lend, borrow ou credit ne figure à l'article V. CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : quatre choses. La section 8 fait payer au membre des commissions qui croissent avec le montant et avec les années, et la section 7 l'oblige à racheter : l'opération, écrite comme un achat, porte la charge d'un emprunt, ce qui borne la lecture « le Fonds ne prête pas, il échange ». La borne d'un quart du quota ne joue qu'au-dessus de soixante-quinze pour cent du quota, et les deux bornes portent sur les avoirs du Fonds, non sur le montant acheté. La formule de rachat additionne la moitié de la hausse des avoirs du Fonds et la moitié de la variation des réserves ; la version précédente du chapitre coupait la phrase et n'en gardait qu'un terme. Et l'article VII rationne la monnaie déclarée rare : le droit d'acheter s'arrête là où la monnaie la plus demandée manque."
     url: "https://treaties.un.org/doc/Publication/UNTS/Volume%202/v2.pdf"
     etat_lecture: ouverte
-    date_verification: 2026-09-16
-  - ref: S2
-    nature: normatif
-    reference: "Même article, **SECTION 3, quatre conditions cumulatives**. **(i) DÉCLARATIVE** : « The member desiring to purchase the currency **REPRESENTS** that it is presently needed for making in that currency payments which are consistent with the provisions of this Agreement ». **(ii)** la monnaie demandée ne doit pas avoir été déclarée rare au sens de l'article VII § 3. **(iii) QUANTITATIVE, ET ELLE EST CHIFFRÉE** : l'achat ne doit pas accroître les avoirs du Fonds en la monnaie du membre acheteur « **by more than twenty-five percent of its quota during the period of twelve months** ending on the date of the purchase **nor to exceed two hundred percent of its quota** ». **(iv)** le membre ne doit pas avoir été déclaré inéligible REQUALIFIÉE ET OUVERTE SOUS LE RÉGIME VÉRIFIABLE le 2026-09-16, sur le mandat de l'auteur du même jour. ÉDITION : Statuts du Fonds monétaire international, texte originel du 22 juillet 1944, dans le Recueil des Traités des Nations unies, vol. 2 (1947), couche OCR d'époque. EXEMPLAIRE : 2026-09-08/acquisitions-claude/bretton-woods-unts-v2.pdf (352 pages, SHA-256 DABCC42277BCCA2AE7462DCCCBA24BF169C966061EB732CA87F8C2B47D19CF5F). PASSAGES LUS : § 3 (i) : « The member desiring to purchase the currency represents that it is presently needed for making, in that currency, payments which are consistent with the provisions of this Agreement » (page PDF 62) ; « to increase by more than twenty-five per cent. of its quota during the period of twelve months ending on the date of the purchase nor to exceed two hundred per cent. of its quota » (page PDF 62). RELEVÉS DE FIDÉLITÉ : le traité écrit « per cent. », avec un point, là où l'entrée écrit « percent » ; la couche OCR de 1947 césure les mots en fin de ligne (« repur- chase », « inter- national ») et une recherche exacte les manque. ADRESSE VÉRIFIÉE LE 2026-09-18 : le fichier servi à l'url est identique à l'exemplaire du dossier, même SHA-256."
-    url: "https://treaties.un.org/doc/Publication/UNTS/Volume%202/v2.pdf"
-    etat_lecture: ouverte
-    date_verification: 2026-09-16
-  - ref: S3
-    nature: normatif
-    reference: "Même article, **SECTION 4, DÉROGATION** : « The Fund **MAY IN ITS DISCRETION**, and **on terms which safeguard its interests**, waive any of the conditions prescribed in Section 3 (a) [...] **ESPECIALLY IN THE CASE OF MEMBERS WITH A RECORD OF AVOIDING LARGE OR CONTINUOUS USE OF THE FUND'S RESOURCES.** » Et : « The Fund shall also take into consideration a member's willingness to **pledge as COLLATERAL security gold, silver, securities, or other acceptable assets** [...] and **may require as a condition of waiver the pledge of such collateral security.** » **SECTION 5, INÉLIGIBILITÉ, ET LA GRADATION EST ÉCRITE** : le Fonds « shall present to the member **a report** setting forth the views of the Fund and **prescribing a suitable time for reply** » ; après ce rapport, il « **may LIMIT** the use of its resources » ; et si la réponse manque ou n'est pas satisfaisante, il peut, « **after giving reasonable notice**, **declare it INELIGIBLE** to use the resources of the Fund » REQUALIFIÉE ET OUVERTE SOUS LE RÉGIME VÉRIFIABLE le 2026-09-16, sur le mandat de l'auteur du même jour. ÉDITION : Statuts du Fonds monétaire international, texte originel du 22 juillet 1944, dans le Recueil des Traités des Nations unies, vol. 2 (1947), couche OCR d'époque. EXEMPLAIRE : 2026-09-08/acquisitions-claude/bretton-woods-unts-v2.pdf (352 pages, SHA-256 DABCC42277BCCA2AE7462DCCCBA24BF169C966061EB732CA87F8C2B47D19CF5F). PASSAGES LUS : § 4 : « The Fund may, in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in Section 3 (a) of this Article » (page PDF 62). RELEVÉS DE FIDÉLITÉ : le traité écrit « per cent. », avec un point, là où l'entrée écrit « percent » ; la couche OCR de 1947 césure les mots en fin de ligne (« repur- chase », « inter- national ») et une recherche exacte les manque. ADRESSE VÉRIFIÉE LE 2026-09-18 : le fichier servi à l'url est identique à l'exemplaire du dossier, même SHA-256."
-    url: "https://treaties.un.org/doc/Publication/UNTS/Volume%202/v2.pdf"
-    etat_lecture: ouverte
-    date_verification: 2026-09-16
-  - ref: S4
-    nature: normatif
-    reference: "Même article, **SECTION 7, RACHAT — et le mécanisme est indexé.** « At the end of each financial year of the Fund, a member **SHALL repurchase** from the Fund with gold or convertible currencies [...] part of the Fund's holdings of its currency under the following conditions : (i) **Each member shall use in repurchases of its own currency from the Fund an amount of its MONETARY RESERVES equal in value to ONE-HALF OF ANY INCREASE that has occurred DURING THE YEAR** in the Fund's holdings ». **RÉSERVE PORTÉE SUR TOUT LE CHAPITRE** : ce texte est celui de 1944, **antérieur aux amendements de 1969 et de 1978** ; le régime décrit **n'est plus en vigueur**, et le corpus ne tient aucun des deux amendements REQUALIFIÉE ET OUVERTE SOUS LE RÉGIME VÉRIFIABLE le 2026-09-16, sur le mandat de l'auteur du même jour. ÉDITION : Statuts du Fonds monétaire international, texte originel du 22 juillet 1944, dans le Recueil des Traités des Nations unies, vol. 2 (1947), couche OCR d'époque. EXEMPLAIRE : 2026-09-08/acquisitions-claude/bretton-woods-unts-v2.pdf (352 pages, SHA-256 DABCC42277BCCA2AE7462DCCCBA24BF169C966061EB732CA87F8C2B47D19CF5F). PASSAGES LUS : § 7 (b) : « At the end of each financial year of the Fund, a member shall repurchase from the Fund with gold or convertible currencies, as determined in accordance with Schedule B » (page PDF 64). RELEVÉS DE FIDÉLITÉ : le traité écrit « per cent. », avec un point, là où l'entrée écrit « percent » ; la couche OCR de 1947 césure les mots en fin de ligne (« repur- chase », « inter- national ») et une recherche exacte les manque. ADRESSE VÉRIFIÉE LE 2026-09-18 : le fichier servi à l'url est identique à l'exemplaire du dossier, même SHA-256."
-    url: "https://treaties.un.org/doc/Publication/UNTS/Volume%202/v2.pdf"
-    etat_lecture: ouverte
-    date_verification: 2026-09-16
-verifications_en_attente:
+    date_verification: 2026-12-16
+verifications_en_attente: []
+  # PASSE DE SOURCES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, continue »,
+  # après « Ok, pour le livre 3, on y va. »). Règles V2 et W2 de l'auteur (2026-09-28), règle
+  # 12, règle éditoriale du 2026-09-08. Passe par Claude, non audit tiers. STATUT ET TITRE
+  # INCHANGÉS. Sept sections numérotées conservées ; les intitulés des §§ 1 à 6 sont accordés
+  # au corps. Chapitre d'avant gardé hors corpus.
+  # QUATRE ENTRÉES RETIRÉES (S1 à S4, `ouverte`, une même pièce découpée) ; aucun numéro
+  # réattribué. UNE ENTRÉE CRÉÉE ET OUVERTE : S5, les statuts de 1944, articles V, VI et VII
+  # lus en entier sur l'exemplaire nommé.
+  # CE QUE LA LECTURE A CHANGÉ, avec trace au corps : § 1, la section 8 (commissions
+  # croissantes) et la section 7 (rachat obligatoire), que la version précédente ne lisait pas
+  # pour la première et lisait en partie pour la seconde, bornent « le Fonds ne prête pas, il
+  # échange » ; « ce qui limite le secours est la composition de ce que le membre peut céder »
+  # sort, le membre payant dans sa propre monnaie ; § 2, la citation de la troisième condition
+  # est complétée de sa restriction, et les bornes portent sur les avoirs du Fonds ; § 3,
+  # l'article VII est lu, et la rareté suspend le droit d'acheter ; § 4, le second critère de
+  # la dérogation est ajouté ; § 5, la limitation peut suivre le rapport sans attendre la
+  # réponse, « chacun est conditionné par le précédent » sort, ainsi que le compte « vingt-huit
+  # chapitres, zéro » relevé à la main ; § 6, la formule de rachat était coupée après son
+  # premier terme, et les commissions de la section 8 font que le temps se paie : « indexé,
+  # non calendaire » devient « indexé, et le temps se paie ». La mention du protocole de
+  # falsification sort du § 3 (règle 12).
+  # CORRECTIONS DE RÉDACTION : section de portée resserrée ; gras et capitales d'insistance
+  # ramenés à la casse courante. Résumé accordé.
+  # RENVOIS : L6.C07 et L11.C10, que le corps cite, entrent dans la liste. L1.C23, L3.C02,
+  # L3.C06, L7.C05, L20.C08 et L20.C12, déclarés et non cités au corps, n'ont pas été examinés.
+  # NON FAIT : l'article III (quotas) et Schedule B ne sont pas lus ; les amendements de 1969
+  # et de 1978 ne sont pas ouverts.
+  # COMMENTAIRES ANTÉRIEURS DE L'EN-TÊTE, gardés tels quels :
   # 2026-10-02, CORRECTION DE FOND, sur l'ordre 18 de l'ordre du jour (Fable, 2026-10-01, 21 h 10, sur le mot de l'auteur « OK ! et Donne tes consignes à Opus stp ») :
   # propagation de quatrième rang (renvois qui font tenir à leur cible ce qu'elle ne tient pas ou plus) : au § 5 et dans une vérification en attente, L6.C09 était dit avoir établi ce que devient une obligation dont personne ne vérifie l'exécution ; L6.C09 § 4 le tient en hypothèse.
   # Relevé du Moteur du 2026-10-01 ; appliqué le 2026-10-02 par Fable en relais du Moteur (AD4).
   # Statut inchangé.
-  - "LE RÉGIME DÉCRIT N'EST PLUS EN VIGUEUR. Le texte est celui de 1944, et
-     **ni l'amendement de 1969 ni celui de 1978 ne sont détenus.** Le chapitre
-     instruit **une conception**, non un dispositif opérant : tout ce qui suit
-     vaut comme précédent de rédaction, **jamais comme description du Fonds
-     d'aujourd'hui.**"
-  - "AUCUNE PRATIQUE N'EST TENUE. Le corpus ne sait pas **combien de fois** une
-     dérogation de la section 4 a été accordée, ni **combien de fois** un
-     membre a été déclaré inéligible au titre de la section 5, ni si le rachat
-     de la section 7 s'est opéré comme prévu. **Un mécanisme écrit dont on
-     ignore l'usage est une conception, pas un résultat** — et L6.C09 § 4 tient, en hypothèse, ce que devient une obligation dont personne n'est tenu de vérifier l'exécution (cette note écrivait « a établi »)."
-  - "LA NOTION DE QUOTA N'EST PAS INSTRUITE. Toutes les bornes de la section 3
-     sont exprimées en pourcentage du quota, **et le corpus n'a jamais examiné
-     comment un quota se fixe ni se révise** — ce qui décide de la taille réelle
-     du filet pour chaque membre."
-  - "L'ARTICLE VII, SUR LES MONNAIES RARES, N'EST PAS OUVERT, alors que la
-     deuxième condition de la section 3 y renvoie et que **c'est le mécanisme
-     qui joue quand la monnaie demandée vient à manquer** — c'est-à-dire dans
-     la situation même que le dilemme de Triffin décrit."
-resume: "Ce chapitre ouvre l'article des statuts de 1944 que le chapitre précédent avait déclaré manquant, et il y trouve six éléments de conception que le corpus ne possède nulle part. Le premier renverse une attente : le Fonds ne prête pas, il échange. Ses opérations sont limitées à fournir à un membre, sur l'initiative de celui-ci, la monnaie d'un autre membre contre de l'or ou contre sa propre monnaie, de sorte que le secours prend la forme d'un achat de devises et non d'un crédit. Le deuxième est que l'accès est borné par des nombres inscrits dans le traité, l'achat ne pouvant accroître les avoirs du Fonds en la monnaie de l'acheteur de plus d'un quart de son quota par an ni au-delà du double de ce quota. Le troisième est que le déclenchement est déclaratif, le membre représentant que la monnaie lui est présentement nécessaire, sans que le texte prévoie de vérification. Le quatrième est une dérogation discrétionnaire qui récompense expressément les membres ayant évité un usage important ou continu des ressources, et qui peut être subordonnée à la remise de garanties. Le cinquième est une gradation de sanctions écrite en toutes lettres, du rapport avec délai de réponse à la limitation puis à l'inéligibilité, c'est-à-dire exactement la structure dont le onzième livre avait établi l'absence dans le corpus. Le sixième est que le remboursement n'est pas calendaire mais indexé sur la reconstitution des réserves du débiteur, celui-ci devant chaque année consacrer au rachat la moitié de l'augmentation de ses propres réserves. Le chapitre porte enfin la réserve qui vaut pour tout ce qui précède, à savoir que ce régime n'est plus en vigueur et que le corpus ne détient aucun des deux amendements qui l'ont défait."
+  # SOLDÉE le 2026-12-16 — RÈGLE W2, LIMITE PORTÉE PAR LE CORPS. Le second alinéa de tête et le § 7 l'écrivent : texte de 1944, antérieur aux deux amendements, régime qui n'est plus en vigueur.
+  # Texte d'origine :
+  #   - "LE RÉGIME DÉCRIT N'EST PLUS EN VIGUEUR. Le texte est celui de 1944, et
+  #   **ni l'amendement de 1969 ni celui de 1978 ne sont détenus.** Le chapitre
+  #   instruit **une conception**, non un dispositif opérant : tout ce qui suit
+  #   vaut comme précédent de rédaction, **jamais comme description du Fonds
+  #   d'aujourd'hui.**"
+  # SOLDÉE le 2026-12-16 — RÈGLE W2, LIMITE PORTÉE PAR LE CORPS. Les §§ 5 et 7 l'écrivent : le chapitre ne tient aucune pratique.
+  # Texte d'origine :
+  #   - "AUCUNE PRATIQUE N'EST TENUE. Le corpus ne sait pas **combien de fois** une
+  #   dérogation de la section 4 a été accordée, ni **combien de fois** un
+  #   membre a été déclaré inéligible au titre de la section 5, ni si le rachat
+  #   de la section 7 s'est opéré comme prévu. **Un mécanisme écrit dont on
+  #   ignore l'usage est une conception, pas un résultat** — et L6.C09 § 4 tient, en hypothèse, ce que devient une obligation dont personne n'est tenu de vérifier l'exécution (cette note écrivait « a établi »)."
+  # DÉPLACÉE VERS LE CORPS le 2026-12-16 — RÈGLE W2, POINT OUVERT. Le § 2 l'écrit : la notion de quota n'est pas instruite, l'article qui le fixe n'est pas lu.
+  # Texte d'origine :
+  #   - "LA NOTION DE QUOTA N'EST PAS INSTRUITE. Toutes les bornes de la section 3
+  #   sont exprimées en pourcentage du quota, **et le corpus n'a jamais examiné
+  #   comment un quota se fixe ni se révise** — ce qui décide de la taille réelle
+  #   du filet pour chaque membre."
+  # SOLDÉE le 2026-12-16 — SUR PIÈCE. L'article VII est lu en entier dans le même volume [S5, pages PDF 72 et 74] ; le § 3 en porte la déclaration de rareté, le rationnement et l'autorisation de restreindre les opérations de change.
+  # Texte d'origine :
+  #   - "L'ARTICLE VII, SUR LES MONNAIES RARES, N'EST PAS OUVERT, alors que la
+  #   deuxième condition de la section 3 y renvoie et que **c'est le mécanisme
+  #   qui joue quand la monnaie demandée vient à manquer** — c'est-à-dire dans
+  #   la situation même que le dilemme de Triffin décrit."
+resume: "Ce chapitre lit en entier l'article cinq des statuts du Fonds monétaire international dans leur texte de 1944, ainsi que l'article sept auquel il renvoie, et en tire la manière dont le financement de secours du régime de Bretton Woods était écrit. Le texte écrit un achat et non un prêt : le Fonds fournit à un membre, à son initiative, la monnaie d'un autre membre contre de l'or ou contre sa propre monnaie. Mais le membre doit racheter cette monnaie et paie des commissions qui croissent avec le montant et avec les années, de sorte que l'opération porte la charge d'un emprunt. L'accès est un droit sous quatre conditions, borné par deux nombres rapportés au quota, qui portent sur les avoirs du Fonds dans la monnaie de l'acheteur. Il est déclenché sur une déclaration du membre, sans vérification préalable, et il est suspendu par un rationnement lorsque la monnaie demandée est déclarée rare. Une dérogation discrétionnaire regarde l'usage passé des ressources et les besoins du membre, et peut être subordonnée à un gage. Les sanctions sont écrites par degrés, rapport avec délai de réponse, limitation, puis inéligibilité après préavis. Le rachat annuel suit la hausse des avoirs du Fonds et la variation des réserves du membre, avec des clauses qui protègent celui dont les réserves baissent, tandis que les commissions donnent un prix croissant à la durée. Ce régime n'est plus en vigueur, le corpus ne tient aucun des deux amendements qui l'ont modifié ni aucune pratique, et le quota n'est pas instruit."
 concepts: [hierarchie_monetaire, robustesse, resilience, bareme, regle_contre_discretion]
-renvois: [L6.C09, L1.C23, L3.C02, L3.C06, L7.C05, L11.C29, L20.C08, L20.C12]
+renvois: [L6.C07, L6.C09, L1.C23, L3.C02, L3.C06, L7.C05, L11.C10, L11.C29, L20.C08, L20.C12]
 ---
 
 # Comment le filet était écrit
 
-::etat:: **L3.C06 a déclaré que le corpus détenait le texte organisant le filet de sécurité du régime de 1944 sans l'avoir jamais ouvert, et que c'était la lacune la moins coûteuse du livre.** **Elle est comblée** : l'article V a été ouvert le 2026-09-07.
+::etat:: Ce chapitre lit l'article V des statuts du Fonds monétaire international dans leur texte de 1944, « Transactions with the Fund », en entier, ainsi que l'article VII, auquel il renvoie [S5]. Il en tire la manière dont le financement de secours du régime de Bretton Woods était écrit : un achat de devises borné par le quota, déclenché sur déclaration, suivi d'un rachat obligatoire et de commissions qui croissent avec la durée.
 
-::etat:: **Réserve portée sur tout ce qui suit, et elle est entière** : ce texte est celui de 1944, **antérieur aux amendements de 1969 et de 1978**. **Le régime décrit n'est plus en vigueur.** Le chapitre instruit **une conception**, non un dispositif opérant.
+::etat:: Une réserve vaut pour tout ce qui suit. Ce texte est antérieur aux amendements de 1969 et de 1978, que le corpus ne tient pas, et le régime qu'il décrit n'est plus en vigueur. Le chapitre instruit une rédaction, non un dispositif opérant, et il ne tient aucune pratique.
 
-## 1. Le Fonds ne prête pas — il échange
+## 1. Le texte écrit un achat, et il le fait payer dans le temps
 
-::etat:: **La section 2 borne les opérations** [S1] : elles sont limitées à « **supplying a member, on the initiative of such member, with the currency of another member IN EXCHANGE FOR GOLD OR FOR THE CURRENCY OF THE MEMBER desiring to make the purchase** ».
+::etat:: La section 2 borne les opérations du Fonds à « transactions for the purpose of supplying a member, on the initiative of such member, with the currency of another member in exchange for gold or for the currency of the member desiring to make the purchase » [S5]. Le membre achète la monnaie d'un autre et la paie, en or ou dans sa propre monnaie. Le mot de prêt ne figure pas à l'article V.
 
-::hypothese:: **Le corpus enregistre que cela défait l'attente avec laquelle il abordait ce chapitre.** L3.C06 parlait d'un « prêteur » ; **le texte ne décrit pas un prêt.** Un membre **achète** la monnaie d'un autre, **et il la paie** — en or, ou en sa propre monnaie. **L'opération est un échange d'actifs, non une création de créance.**
+::etat:: La section 1 ajoute que chaque membre ne traite avec le Fonds que par son Trésor, sa banque centrale, son fonds de stabilisation ou une agence semblable [S5].
 
-::hypothese:: **Et cela change ce que le mécanisme suppose.** Un prêteur en dernier ressort fournit de la liquidité **contre une promesse** ; ici, le Fonds fournit une devise **contre une contrepartie immédiate.** **Ce qui limite le secours n'est donc pas la solvabilité du demandeur mais la composition de ce qu'il peut céder.**
+::etat:: La version précédente de ce chapitre en concluait que l'opération était un échange d'actifs et non une créance, et que le secours était limité par la composition de ce que le membre peut céder. La suite de l'article, qu'elle ne lisait pas, borne cette conclusion. Le membre paie dans sa propre monnaie, qu'il émet : ce n'est pas elle qui limite l'achat, c'est le quota (§ 2). Il doit racheter cette monnaie au Fonds (§ 6). Et la section 8 fait payer la durée : outre une commission de service à l'achat, « a service charge uniform for all members of three-fourths per cent. in addition to the parity price », le membre doit des commissions « on the average daily balances of its currency held by the Fund in excess of its quota », dont les taux montent avec le montant et avec les années [S5].
 
-::etat:: **La section 1 ajoute que le membre ne traite avec le Fonds que par son Trésor, sa banque centrale, son fonds de stabilisation ou une agence fiscale semblable** [S1] — **jamais par un opérateur privé.**
+::hypothese:: La forme est donc un achat, et la charge est celle d'un emprunt : un montant plafonné, une obligation de dénouer, un coût qui croît avec le temps, et la possibilité d'un gage (§ 4). Le chapitre garde l'observation que le texte n'écrit pas un prêt, et retire la conclusion qu'il en tirait sur ce qui limite le secours.
 
-## 2. Le filet est borné par des nombres écrits dans le traité
+## 2. L'accès est borné par des nombres écrits dans le traité
 
-::etat:: **La troisième condition de la section 3 est chiffrée** [S2] : l'achat ne doit pas accroître les avoirs du Fonds en la monnaie du membre acheteur « **by more than twenty-five percent of its quota during the period of twelve months** ending on the date of the purchase **nor to exceed two hundred percent of its quota** ».
+::etat:: La section 3 ouvre un droit sous conditions : « A member shall be entitled to buy the currency of another member from the Fund in exchange for its own currency subject to the following conditions » [S5]. Elles sont quatre.
 
-::hypothese:: **Le corpus enregistre deux bornes de nature différente, et le couple est instructif.** **Un plafond de flux** — un quart du quota par an. **Un plafond de stock** — le double du quota. **La première règle la vitesse, la seconde l'ampleur**, et elles ne se déduisent pas l'une de l'autre.
+::etat:: La troisième est chiffrée. L'achat ne doit pas porter les avoirs du Fonds dans la monnaie de l'acheteur « to increase by more than twenty-five per cent. of its quota during the period of twelve months ending on the date of the purchase nor to exceed two hundred per cent. of its quota, but the twenty-five per cent. limitation shall apply only to the extent that the Fund's holdings of the member's currency have been brought above seventy-five per cent. of its quota if they had been below that amount » [S5].
 
-::hypothese:: **C'est un barème au sens du corpus** : « table de taux ou de pondérations arrêtée par décision et non par un marché ». **Le filet n'est donc pas une capacité indéterminée à secourir : c'est une enveloppe calculée**, et le membre sait ex ante ce qu'il peut en attendre.
+::hypothese:: Le chapitre y lit deux bornes de nature différente : une borne de flux, un quart du quota sur douze mois, et une borne de stock, deux quotas. Les deux portent sur les avoirs du Fonds dans la monnaie du membre, non sur le montant acheté, et la première ne joue qu'au-dessus de soixante-quinze pour cent du quota. Ce qu'un membre peut effectivement acheter dépend donc du niveau de départ de ces avoirs, que l'article V ne dit pas.
 
-::etat:: **Le corpus n'instruit pas la notion de quota**, à laquelle toutes ces bornes sont rapportées. **Il ne sait ni comment un quota se fixe, ni comment il se révise** — ce qui décide de la taille réelle du filet pour chaque membre.
+::hypothese:: Ces bornes sont arrêtées par le traité et non par un marché, ce qui les rapproche de ce que le vocabulaire du corpus nomme un barème. Elles donnent au membre un droit dont il connaît la mesure, sous trois réserves que le même article écrit : la monnaie demandée peut être déclarée rare (§ 3), le membre peut être déclaré inéligible (§ 5), et le Fonds peut lever les conditions à sa discrétion (§ 4).
 
-## 3. Le déclenchement est déclaratif
+::etat:: Le chapitre n'instruit pas la notion de quota, à laquelle toutes ces bornes sont rapportées. Il ne lit pas l'article des statuts qui le fixe.
 
-::etat:: **La première condition** [S2] : « The member desiring to purchase the currency **REPRESENTS** that it is presently needed for making in that currency payments which are consistent with the provisions of this Agreement ».
+## 3. Le déclenchement est déclaratif, et la rareté le suspend
 
-::hypothese:: **Le corpus relève le verbe et ce qu'il ne comporte pas.** Le membre **déclare** ; **le texte ne prévoit à cet endroit aucune vérification.** **C'est le premier étage du désarmement que F8 décrit** — sauf que le contrôle existe ailleurs, à la section 5, et **a posteriori.**
+::etat:: La première condition tient à une déclaration : le membre qui veut acheter « represents that it is presently needed for making, in that currency, payments which are consistent with the provisions of this Agreement » [S5]. La section 3 ne prévoit à cet endroit aucune vérification préalable.
 
-::hypothese:: **Le corpus enregistre donc une conception qu'il n'avait pas envisagée : déclencher sur déclaration, contrôler après, sanctionner par gradation.** **L'accès rapide est acheté par un contrôle différé**, et non par une instruction préalable qui ralentirait le secours. **Pour un filet de sécurité, c'est peut-être le seul ordre praticable.**
+::hypothese:: Le contrôle vient après, à la section 5 (§ 5 ci-dessous). Le chapitre y lit un ordre de conception : déclencher sur déclaration, contrôler ensuite, sanctionner par degrés, de sorte que la rapidité de l'accès est payée par un contrôle différé. Que ce soit le seul ordre praticable pour un financement de secours est une conjecture du chapitre.
 
-## 4. La dérogation récompense la modération passée
+::etat:: La deuxième condition renvoie à l'article VII, que la version précédente ne lisait pas. Lorsque la demande d'une monnaie menace la capacité du Fonds à la fournir, celui-ci « shall formally declare such currency scarce and shall thenceforth apportion its existing and accruing supply of the scarce currency with due regard to the relative needs of members » [S5]. Le droit d'acheter cède alors à un rationnement. La même déclaration autorise tout membre, après consultation du Fonds, « temporarily to impose limitations on the freedom of exchange operations in the scarce currency » [S5]. Et pour reconstituer ses avoirs, le Fonds peut proposer au membre dont la monnaie manque de la lui prêter, mais « no member shall be under any obligation to make such loans to the Fund » [S5].
 
-::etat:: **La section 4** [S3] : « The Fund **may in its discretion**, and **on terms which safeguard its interests**, waive any of the conditions prescribed in Section 3 (a) [...] **especially in the case of members with a record of avoiding large or continuous use of the Fund's resources.** »
+::hypothese:: Le filet de 1944 s'arrête donc là où la monnaie la plus demandée vient à manquer : le texte prévoit de la répartir et d'en restreindre l'usage, non de la créer. C'est une borne que le dispositif devrait dire s'il reprend cette rédaction.
 
-::etat:: **Et elle peut être gagée** : le Fonds prend en considération la disposition du membre à « **pledge as collateral security gold, silver, securities, or other acceptable assets** », et **peut l'exiger comme condition de la dérogation.**
+## 4. La dérogation est discrétionnaire, et elle regarde l'usage passé
 
-::hypothese:: **Le corpus enregistre un mécanisme qu'il ne possède nulle part : la dérogation tarifée par l'historique.** Elle est **discrétionnaire** — donc elle n'est pas un droit — **et son critère nommé est le comportement antérieur.** **Celui qui a peu tiré obtient plus facilement de tirer.**
+::etat:: La section 4 permet au Fonds de lever les conditions : « The Fund may, in its discretion, and on terms which safeguard its interests, waive any of the conditions prescribed in Section 3 (a) of this Article », en particulier pour les membres qui ont évité un usage important ou continu de ses ressources [S5]. Elle ajoute un second critère : « In making a waiver it shall take into consideration periodic or exceptional requirements of the member requesting the waiver » [S5].
 
-::hypothese:: **C'est l'exact complément de ce que L11.C29 avait établi.** Ce chapitre y montrait qu'une dérogation qui expire fait revenir le défaut par l'inaction ; **ici, une dérogation qui se mérite fait de la modération un actif.** **Deux façons d'empêcher qu'une dérogation soit gratuite** — l'une par le temps, l'autre par la réputation.
+::etat:: Elle peut être gagée. Le Fonds prend en considération la disposition du membre « to pledge as collateral security gold, silver, securities, or other acceptable assets », et peut faire de ce gage une condition de la dérogation [S5].
 
-## 5. La gradation des sanctions est écrite, et le corpus la cherchait
+::hypothese:: Le chapitre y lit une dérogation qui n'est pas un droit et dont l'un des critères nommés est la conduite antérieure : celui qui a peu tiré obtient plus aisément de tirer davantage. L11.C29 § 5 (brouillon, sources non ouvertes) retient d'un autre texte une dérogation qui expire ; celle-ci se mérite. Ce sont deux manières d'éviter qu'une dérogation soit gratuite, et le rapprochement est du chapitre.
 
-::etat:: **La section 5** [S3]. Lorsque le Fonds estime qu'un membre use de ses ressources contrairement à ses fins, il « **shall present to the member a REPORT** setting forth the views of the Fund and **prescribing a suitable time for reply** ». Après ce rapport, il « **may LIMIT** the use of its resources ». Et si la réponse manque ou n'est pas satisfaisante, il peut, « **after giving reasonable notice**, **declare it INELIGIBLE** to use the resources of the Fund ».
+## 5. Les sanctions sont écrites par degrés
 
-::hypothese:: **Quatre degrés, et chacun est conditionné par le précédent** : rapport motivé, **délai de réponse imparti**, limitation, inéligibilité après préavis. **C'est exactement la structure dont L11.C29 avait établi l'absence dans le corpus** — vingt-huit chapitres sur les niveaux, zéro sur les sanctions.
+::etat:: La section 5 vise le membre qui use des ressources du Fonds contrairement aux fins de celui-ci. Le Fonds lui présente un rapport, « prescribing a suitable time for reply » [S5]. Puis : « After presenting such a report to a member, the Fund may limit the use of its resources by the member » [S5]. Si la réponse manque ou ne satisfait pas, il peut maintenir la limitation ou, après un préavis raisonnable, « declare it ineligible to use the resources of the Fund » [S5].
 
-::hypothese:: **Et elle est ici dans un texte que le corpus détenait depuis le 2026-09-06.** **Le corpus a cherché ailleurs, dans le droit prudentiel américain, une structure qu'il avait sous la main dans un traité monétaire de 1944.**
+::hypothese:: Le texte écrit ainsi trois mesures, rapport, limitation, inéligibilité, et deux garanties de procédure, le délai de réponse et le préavis. La limitation peut suivre le rapport sans attendre la réponse : les degrés ne sont pas tous conditionnés l'un par l'autre, contrairement à ce que la version précédente écrivait. L11.C29 (brouillon, sources non ouvertes) cherche une structure de sanctions pour les barèmes dans un texte prudentiel ; l'article V en offre une autre, dans un traité monétaire.
 
-::etat:: **Le corpus ne tient aucune pratique.** Il ignore combien de fois une dérogation a été accordée, combien de fois un membre a été déclaré inéligible, et **L6.C09 § 4 tient, en hypothèse, ce que devient une obligation dont personne n'est tenu de vérifier l'exécution** : la fausse déclaration n'y rencontre aucun contrôle obligé. Ce paragraphe écrivait « a établi ».
+::etat:: Le chapitre ne tient aucune pratique : ni les dérogations accordées, ni les inéligibilités prononcées. L6.C09 § 4 (vérifié) tient en hypothèse ce que devient une obligation dont l'exécution n'est pas contrôlée.
 
-## 6. Le remboursement est indexé, non calendaire
+## 6. Le rachat suit les réserves, et le temps se paie
 
-::etat:: **La section 7** [S4] : « At the end of each financial year [...] a member **shall repurchase** from the Fund with gold or convertible currencies [...] (i) Each member shall use in repurchases of its own currency **an amount of its MONETARY RESERVES equal in value to ONE-HALF OF ANY INCREASE that has occurred DURING THE YEAR** in the Fund's holdings ».
+::etat:: La section 7 oblige le membre à racheter sa monnaie au Fonds à la fin de chaque exercice. Il y consacre « an amount of its monetary reserves equal in value to one-half of any increase that has occurred during the year in the Fund's holdings of its currency plus one-half of any increase, or minus one-half of any decrease, that has occurred during the year in the member's monetary reserves » [S5]. La version précédente coupait la phrase après le premier terme et en tirait que le membre consacre au rachat la moitié de la hausse de ses réserves : la formule additionne la moitié de la hausse des avoirs du Fonds et la moitié de la variation des réserves.
 
-::hypothese:: **Le corpus enregistre le trait décisif : le rachat n'est pas dû à une date, il est dû à proportion de la reconstitution des réserves du débiteur.** **Un membre qui ne se rétablit pas ne rembourse pas ; un membre qui se rétablit rembourse à mesure.**
+::etat:: Deux clauses protègent le membre qui ne se rétablit pas. « This rule shall not apply when a member's monetary reserves have decreased during the year by more than the Fund's holdings of its currency have increased » [S5]. Et aucun rachat n'est poussé jusqu'au point où « the member's monetary reserves are below its quota » [S5]. Le détail du calcul est renvoyé à une annexe, « Schedule B », que le chapitre ne lit pas.
 
-::hypothese:: **C'est la même famille que le bail côtier de L6.C07** — un terme écrit par une variable observable plutôt que par un calendrier. **Le corpus tient donc deux occurrences, dans deux ordres juridiques sans rapport**, et il peut en faire une figure de conception : **indexer l'obligation sur l'état, non sur la date, évite d'avoir à choisir entre l'échéance intenable et le report négocié.**
+::hypothese:: Le rachat n'est donc pas dû à une date : il est dû à proportion de ce que le membre a tiré et de ce que ses réserves ont regagné. L6.C07 § 4 (vérifié) instruit un bail dont le terme est fixé par un état observable plutôt que par un calendrier, et L11.C10 § 5 (brouillon, sources non ouvertes) propose d'indexer une trajectoire sur une observation. Le chapitre range les trois dans une même famille de conception.
 
-::hypothese:: **Et cela répond par avance à ce que L11.C10 a mis en réserve.** Une trajectoire datée est une promesse exposée à la révision au moment où la pression pour reporter est maximale ; **une obligation indexée sur un état observable ne se reporte pas, elle se constate.**
+::etat:: Le temps n'est pas absent pour autant, et la version précédente l'ignorait. Les commissions de la section 8 montent d'un demi-point par an et par tranche d'un quart de quota ; lorsqu'elles atteignent quatre pour cent, « the Fund and the member shall consider means by which the Fund's holdings of the currency can be reduced », et lorsqu'elles atteignent cinq pour cent, faute d'accord, le Fonds peut fixer les commissions qu'il juge appropriées [S5]. Elles sont dues en or : « All charges shall be paid in gold », sauf si les réserves du membre sont inférieures à la moitié de son quota [S5]. L'obligation suit l'état du débiteur, et la durée a un prix croissant : le texte combine les deux, il ne choisit pas l'un contre l'autre.
 
 ## 7. Portée
 
-::etat:: **La lacune déclarée en L3.C06 est comblée : l'article V a été ouvert.** Réserve entière — **le texte est celui de 1944, le régime n'est plus en vigueur, et aucun des deux amendements qui l'ont défait n'est détenu.**
+::etat:: L'article V de 1944 écrit le financement de secours comme un achat de devises, que le membre paie dans sa monnaie, doit dénouer par un rachat et rémunère par des commissions croissantes. Le mot de prêt n'y figure pas ; la charge est celle d'un emprunt.
 
-::hypothese:: **Le Fonds ne prêtait pas : il échangeait.** Un membre achète la monnaie d'un autre contre de l'or ou contre la sienne. **Ce qui limite le secours n'est donc pas la solvabilité du demandeur mais la composition de ce qu'il peut céder** — et le corpus abordait ce chapitre avec l'idée d'un prêteur en dernier ressort.
+::etat:: L'accès est un droit sous quatre conditions, borné par deux nombres rapportés au quota, déclenché sur déclaration, et suspendu par un rationnement lorsque la monnaie demandée est déclarée rare.
 
-::hypothese:: **Le filet est borné par deux nombres de nature différente** — un quart de quota par an, deux quotas au total : **un plafond de vitesse et un plafond d'ampleur.** C'est un barème au sens du corpus, **et le membre sait ex ante ce qu'il peut en attendre.**
+::hypothese:: Le chapitre en retient quatre figures de rédaction : le contrôle différé, la dérogation qui regarde l'usage passé, la sanction par degrés avec délai de réponse et préavis, et le rachat indexé sur l'état du débiteur, assorti d'un coût du temps. Les rapprochements avec L11.C29, L6.C07 et L11.C10 sont les siens.
 
-::hypothese:: **Le déclenchement est déclaratif et le contrôle est différé.** **Pour un filet de sécurité, c'est peut-être le seul ordre praticable** : instruire avant de secourir, c'est ne pas secourir.
-
-::hypothese:: **La dérogation est discrétionnaire, gageable, et son critère nommé est la modération passée.** **Complément exact de L11.C29** : là une dérogation qui expire, ici **une dérogation qui se mérite.**
-
-::hypothese:: **La gradation des sanctions est écrite en quatre degrés — rapport, délai de réponse, limitation, inéligibilité.** **C'est la structure dont L11.C29 avait établi l'absence, et elle était dans un texte que le corpus détenait.** Il l'a cherchée dans le droit prudentiel américain.
-
-::hypothese:: **Le rachat est indexé sur la reconstitution des réserves du débiteur, non sur une date** — la moitié de l'augmentation annuelle. **Deuxième occurrence, avec le bail côtier de L6.C07, d'un terme écrit par une variable observable** : **indexer l'obligation sur l'état évite de choisir entre l'échéance intenable et le report négocié**, ce que L11.C10 tenait en réserve.
-
-::etat:: **Aucune pratique n'est tenue** — ni les dérogations accordées, ni les inéligibilités prononcées, ni l'exécution des rachats. **Un mécanisme écrit dont on ignore l'usage est une conception, pas un résultat.**
+::etat:: Rien de tout cela ne décrit le Fonds d'aujourd'hui, ni l'usage qui a été fait de ces clauses. Le quota et l'annexe de calcul du rachat ne sont pas lus.

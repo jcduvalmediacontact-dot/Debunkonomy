@@ -6,128 +6,148 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-07
+revision_de_fond: 2026-12-16
 autorite: preparatoire
 citable: false
 regime: conception
 sources_primaires:
-  - ref: S1
+  - ref: S4
     nature: theorie
-    reference: "**Le corpus lui-même, et c'est un inventaire de ce que ce livre a emprunté à un seul traité.** **L3.C02** : le dispositif occupe le coin du contrôle des capitaux, avec précédent exprès à l'**art. VI § 3** des statuts de 1944. **L20.C08** : la procédure de révision de parité de l'**art. IV** — motif du déséquilibre fondamental, zone franche de dix pour cent, objection sous soixante-douze heures, maintien de la valeur des avoirs. **L3.C07** : l'**art. V** — bornes de vingt-cinq et deux cents pour cent du quota, gradation des sanctions en quatre degrés, rachat indexé sur la reconstitution des réserves. **L20.C09 et C10** : la double majorité de l'**art. XVII** et les voix de base de l'**art. XII**. **L20.C12** : les pouvoirs non délégables de l'**art. XII § 2 (b)**. **L20.C13** : l'amorçage de l'**art. XX § 2 (d)**"
-    etat_lecture: a_requalifier
-  - ref: S2
-    nature: theorie
-    reference: "**Le mécanisme du dilemme, tel que L3.C04 le tient** d'après Gourinchas, Rey et Sauzet 2019 : ou bien l'émetteur fournit assez d'avoirs de réserve **« et accumule des engagements que sa contrepartie ne couvre plus, ce qui ruine la confiance »**, ou bien il en fournit trop peu et le monde connaît « **a shortage of reserve assets, which would impede international transactions** ». **L3.C06** ajoute d'où vient la demande : « **La sur-accumulation de réserves de change permet à un pays de s'autoassurer** », de sorte que **la prudence de chacun produit la fragilité de tous**"
-    etat_lecture: a_requalifier
-  - ref: S3
-    nature: theorie
-    reference: "**Les deux critères du corpus, et ils décident du chapitre.** **L1.C24**, `devise_cle` : « **la capacité de règlement est le critère qui sépare un référentiel de comparaison d'une devise clé** ». **L1.C26**, `referentiel_de_change` : unité « qui sert de pivot de conversion **sans être elle-même détenue, échangée ni acceptée en règlement** ». **ARBITRAGE A30 du 2026-09-07** : l'unité est **adossée à une dette collective**, et **n'est pas un titre de créance sur l'institution émettrice**"
-    etat_lecture: a_requalifier
-verifications_en_attente:
-  - "LE RAISONNEMENT DE LA SECTION 3 EST UNE DÉDUCTION DU CORPUS, appuyée sur
-     ses propres définitions et sur une restitution de Triffin faite dans un
-     article de 2019. **Triffin 1961 n'est pas ouvert**, et le corpus ne peut
-     donc pas vérifier que le mécanisme qu'il décrit est bien celui que Triffin
-     décrivait — ce qui est nécessaire pour affirmer qu'en retirant une pièce
-     on le désamorce."
-  - "AUCUNE DONNÉE SUR LA COMPOSITION DES RÉSERVES MONDIALES N'EST TENUE. La
-     section 4 soutient que les membres continueraient d'accumuler des
-     monnaies nationales ; **le corpus ne tient aucune série** permettant de
-     dire dans quelles proportions, ni comment cette composition a évolué."
-  - "LE CORPUS N'A PAS INSTRUIT CE QUI FAIT QU'UN ACTIF DEVIENT UN ACTIF DE
-     RÉSERVE. Il tient les déterminants d'une devise clé et **rien sur les
-     critères par lesquels une banque centrale choisit ce qu'elle détient** —
-     liquidité, profondeur de marché, rendement, sécurité juridique. **C'est ce
-     qui déciderait de la section 4.**"
-resume: "Ce chapitre dresse l'inventaire de ce que ce livre a emprunté à un seul traité, et il est plus lourd que le corpus ne le croyait. Le coin de change et le contrôle des capitaux viennent de l'article six, la procédure de révision de parité de l'article quatre, les bornes d'exposition, la gradation des sanctions et le dénouement indexé de l'article cinq, la double majorité et les voix de base des articles douze et dix-sept, les pouvoirs non délégables et le mécanisme d'amorçage encore de l'article douze et de l'article vingt. Sur son architecture internationale, le dispositif est donc en grande partie une reconstruction du régime de 1944, avec deux différences seulement : la règle d'émission, et l'absence de pivot national au centre. Le chapitre demande alors si cette seconde différence suffit à écarter le mécanisme qui a défait l'original. Il soutient qu'elle le désamorce en partie, parce que le dilemme de Triffin suppose que l'avoir de réserve soit l'engagement de quelqu'un, de sorte qu'en fournir davantage accumule des dettes contre un émetteur identifié ; or l'arbitrage rendu la veille établit que l'unité n'est pas un titre de créance sur l'institution émettrice, ce qui retire au mécanisme sa pièce maîtresse. Mais il soutient aussi que le désamorçage est incomplet pour une raison qui tient au corpus lui-même : si l'unité ne règle pas, alors elle ne peut pas être un actif de réserve, et les membres continueront d'accumuler des monnaies nationales pour s'auto-assurer, de sorte que la boucle de Triffin se poursuivra hors du dispositif sans que celui-ci puisse rien y faire. Il en conclut que le dispositif ne remplace pas le système existant mais s'y ajoute, ce qui est une position que le corpus n'a jamais énoncée."
+    reference: "P.-O. Gourinchas, H. Rey et M. Sauzet, « The International Monetary and Financial System », Annual Review of Economics, volume 11, 2019, pages 859 à 893, PDF de l'éditeur. Revue de littérature. ENTRÉE CRÉÉE le 2026-12-16 : les anciennes entrées S1 (« le corpus lui-même »), S2 (cette pièce citée à travers L3.C04) et S3 (le vocabulaire et un arbitrage), `a_requalifier` et qui ne sont pas des pièces (règle 12), sont retirées ; aucun numéro n'est réattribué, et ce qu'elles citaient passe au corps en renvois. OUVERTE PAR VERSEMENT : exemplaire fourni par l'auteur (2026-09-16/c25/fournis/S9-gourinchas-rey-sauzet-2019-annual-review-fourni.pdf, 35 pages, 1 585 125 octets, SHA-256 FB689D3A20D915CB4921B62FD04A07DF4BE18904E43D8FD610B9552E1896764D). LU le 2026-12-16, pièce de plus de trente pages, par sections nommées : le résumé et l'introduction (pages PDF 1 à 3), les sections 5, 6 et 7 (pages 885 à 889, pages PDF 27 à 31). NON LUES : les sections 2, 3 et 4 (pages 862 à 885) et la bibliographie. Passages lus, au mot. « as it accumulates liabilities to foreign officials without increasing official assets like gold » et « there would be a shortage of reserve assets, which would impede international transactions » (page 886, page PDF 28) ; « the Triffin dilemma has nothing to do with the current account deficits of the United States » et « Fundamentally, the Triffin dilemma is about the magnitude of the gross stock of liquid dollar liabilities held abroad » (page 887, page PDF 29). CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : trois choses. Elle restitue Triffin et ne le reproduit pas ; l'ouvrage de 1961 n'est pas ouvert. Elle ne parle que d'un émetteur national de réserve : rien n'y porte sur une unité non nationale, ni sur ce qui arriverait au dilemme sans monnaie nationale au centre ; toute la section 3 du chapitre est une déduction. Et elle écrit que le dilemme garde sa pertinence dans un système sans or, la perte de confiance pouvant venir des politiques, du sentiment ou des fondamentaux : ce n'est donc pas la seule couverture en or qui le fait jouer."
+    url: "https://doi.org/10.1146/annurev-economics-080217-053518"
+    etat_lecture: ouverte
+    date_verification: 2026-12-16
+verifications_en_attente: []
+  # PASSE DE SOURCES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, continue »).
+  # Règles V2 et W2 de l'auteur (2026-09-28), règle 12, règle éditoriale du 2026-09-08. Passe
+  # par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Cinq sections numérotées et les
+  # deux annotations de balayage conservées ; les intitulés des §§ 3 et 4 sont accordés au
+  # corps. Chapitre d'avant gardé hors corpus.
+  # TROIS ENTRÉES RETIRÉES (S1, S2, S3, `a_requalifier`, qui ne sont pas des pièces) ; aucun
+  # numéro réattribué. UNE ENTRÉE CRÉÉE ET OUVERTE : S4, la revue de 2019, pour ce que le
+  # chapitre dit du dilemme de Triffin.
+  # LE RÉSULTAT DU § 3 CHANGE, et c'est à relire par l'auteur. La première version concluait
+  # que l'absence de pivot désamorçait le dilemme, sur un arbitrage du 2026-09-07 selon
+  # lequel l'unité n'était pas un titre de créance sur l'institution émettrice. L1.C29 § 1,
+  # vérifié, rapporte que l'unité est inscrite au passif de l'émetteur et que les banques
+  # centrales participantes émettent (décision du 2026-09-21). La conclusion redescend donc
+  # en question ; le corps le dit et garde ce qui reste soutenable.
+  # AUTRES CHANGEMENTS, avec trace au corps : § 1, le compte de sept éléments sort (aucun
+  # compteur recopié), et l'inventaire dit lesquels des emprunts sont lus sur pièce ouverte
+  # et lesquels attendent au Livre 20 ; « quatre degrés » sort, L3.C07 § 5 ne les comptant
+  # pas ; § 2, la formule donnée entre guillemets pour la première branche du dilemme était
+  # une paraphrase du corpus et non le texte de la revue : le texte la remplace ; la phrase
+  # sur la prudence de chacun est rendue à L3.C06, qui la tient pour une déduction ; § 4,
+  # « le dispositif s'y ajoute » était donné pour jamais énoncé : L1.C24 § 4 et L1.C25 § 5,
+  # vérifiés, le portent, et le chapitre y renvoie ; la phrase est gardée, d'autres
+  # chapitres la citant d'ici.
+  # ANNOTATIONS DE BALAYAGE : la citation des principes pour les infrastructures de marchés
+  # financiers, non ouverts ici, est remplacée par un renvoi à L21.C02 avec son état ; le
+  # matricule du protocole de falsification sort (règle 12).
+  # CORRECTIONS DE RÉDACTION : gras et capitales d'insistance ramenés à la casse courante ;
+  # résumé accordé.
+  # RENVOIS : L1.C29, L3.C05, L5.C03, L5.C10, L20.C09, L20.C10, L20.C12, L20.C13 et L21.C02
+  # entrent. L1.C26, L3.C03 et L11.C04, déclarés et non cités, n'ont pas été examinés.
+  # NON FAIT : les statuts ne sont pas rouverts ici ; les chapitres du Livre 20 ne sont pas
+  # relus sur pièce.
+  # DÉPLACÉE VERS LE CORPS le 2026-12-16 — RÈGLE W2, POINT OUVERT. Les §§ 2, 3 et 5 l'écrivent : Triffin 1961 n'est pas ouvert, et la section 3 est une déduction du chapitre sur une restitution de 2019 [S4, pages 886 et 887].
+  # Texte d'origine :
+  #   - "LE RAISONNEMENT DE LA SECTION 3 EST UNE DÉDUCTION DU CORPUS, appuyée sur
+  #   ses propres définitions et sur une restitution de Triffin faite dans un
+  #   article de 2019. **Triffin 1961 n'est pas ouvert**, et le corpus ne peut
+  #   donc pas vérifier que le mécanisme qu'il décrit est bien celui que Triffin
+  #   décrivait — ce qui est nécessaire pour affirmer qu'en retirant une pièce
+  #   on le désamorce."
+  # DÉPLACÉE VERS LE CORPS le 2026-12-16 — RÈGLE W2, LIMITE PORTÉE PAR LE CORPS. Les §§ 4 et 5 l'écrivent : aucune donnée sur la composition des réserves mondiales n'est tenue.
+  # Texte d'origine :
+  #   - "AUCUNE DONNÉE SUR LA COMPOSITION DES RÉSERVES MONDIALES N'EST TENUE. La
+  #   section 4 soutient que les membres continueraient d'accumuler des
+  #   monnaies nationales ; **le corpus ne tient aucune série** permettant de
+  #   dire dans quelles proportions, ni comment cette composition a évolué."
+  # DÉPLACÉE VERS LE CORPS le 2026-12-16 — RÈGLE W2, POINT OUVERT. Le § 4 l'écrit : aucune pièce n'est tenue sur les critères par lesquels une banque centrale choisit ce qu'elle détient.
+  # Texte d'origine :
+  #   - "LE CORPUS N'A PAS INSTRUIT CE QUI FAIT QU'UN ACTIF DEVIENT UN ACTIF DE
+  #   RÉSERVE. Il tient les déterminants d'une devise clé et **rien sur les
+  #   critères par lesquels une banque centrale choisit ce qu'elle détient** —
+  #   liquidité, profondeur de marché, rendement, sécurité juridique. **C'est ce
+  #   qui déciderait de la section 4.**"
+resume: "Ce chapitre relève ce que le dispositif emprunte, dans son architecture internationale, aux statuts du Fonds monétaire international de 1944, puis demande si l'absence d'une monnaie nationale au centre écarte le mécanisme qui a défait ce régime. Le contrôle des mouvements de capitaux et le financement de secours sont lus sur pièce ouverte dans ce livre ; la révision de parité, l'amendement, les voix de base, les pouvoirs non délégables et l'entrée en vigueur attendent dans des chapitres du vingtième livre dont les sources restent à requalifier. Le dispositif serait ainsi en grande partie une reprise du régime de 1944, à deux différences près : la règle d'émission et l'absence de pivot national. Le mécanisme est celui que la revue de Gourinchas, Rey et Sauzet restitue d'après Triffin : il porte sur le stock d'engagements liquides de l'émetteur détenus à l'étranger et sur la confiance. La première version du chapitre concluait que l'absence de pivot le désamorçait, parce que l'unité n'aurait été l'engagement de personne. Les décisions de l'auteur ont changé depuis : l'unité est inscrite au passif des banques centrales participantes, et cette conclusion redescend en question. Ce qui reste tient à une définition du corpus : le référentiel de change ne règle pas, il ne peut donc pas servir d'avoir de réserve, et l'accumulation de monnaies nationales se poursuivrait hors du dispositif. Le dispositif ne remplace pas le système existant, il s'y ajoute, ce que le premier livre porte déjà. Triffin 1961 n'est pas ouvert, et aucune donnée sur la composition des réserves mondiales n'est tenue."
 concepts: [devise_cle, referentiel_de_change, hierarchie_monetaire, robustesse, creation_monetaire]
-renvois: [L1.C24, L1.C25, L1.C26, L3.C02, L3.C03, L3.C04, L3.C06, L3.C07, L11.C04, L20.C08]
+renvois: [L1.C24, L1.C25, L1.C26, L1.C29, L3.C02, L3.C03, L3.C04, L3.C05, L3.C06, L3.C07, L5.C03, L5.C10, L11.C04, L20.C08, L20.C09, L20.C10, L20.C12, L20.C13, L21.C02]
 ---
 
 # Un Bretton Woods sans pivot
 
-::etat:: **Ce chapitre dresse l'inventaire de ce que le corpus a emprunté à un seul traité, et le compte est plus lourd qu'il ne le croyait.**
+::etat:: Ce chapitre relève ce que le dispositif emprunte, dans son architecture internationale, aux statuts du Fonds monétaire international de 1944, puis il demande si l'absence d'une monnaie nationale au centre écarte le mécanisme que la revue de Gourinchas, Rey et Sauzet de 2019 [S4] restitue d'après Triffin. L'inventaire renvoie aux chapitres qui portent chaque article ; le chapitre n'ouvre pas les statuts lui-même.
 
 ## 1. L'inventaire
 
-::etat:: **Sept éléments de l'architecture internationale du dispositif viennent des statuts du Fonds de 1944** [S1].
+::etat:: Plusieurs éléments de l'architecture internationale du dispositif sont lus par le corpus dans les statuts de 1944. Deux chapitres le font sur une pièce ouverte. L3.C02 § 2 (brouillon, sources ouvertes) porte le contrôle des mouvements de capitaux, avec l'article VI, section 3, pour précédent. L3.C07 (brouillon, source ouverte) porte l'article V : les bornes de vingt-cinq et de deux cents pour cent du quota, la dérogation, les mesures par degrés, le rachat qui suit les réserves, les commissions.
 
-::etat:: **Le régime de change et son verrou** — le coin du contrôle des capitaux, avec l'article VI § 3 pour précédent exprès [L3.C02]. **La révision de parité** — motif du déséquilibre fondamental, zone franche de dix pour cent, objection sous soixante-douze heures, maintien de la valeur des avoirs de l'institution, article IV [L20.C08]. **Le filet de sécurité** — bornes de vingt-cinq et deux cents pour cent du quota, gradation des sanctions en quatre degrés, rachat indexé, article V [L3.C07].
+::etat:: Les autres le font dans des chapitres du Livre 20 dont les sources restent à requalifier, et le présent chapitre ne les a pas relus sur pièce : la révision de parité, avec ses bandes et le motif du déséquilibre fondamental (L20.C08 § 3) ; la procédure d'amendement (L20.C09) ; les voix de base (L20.C10) ; les pouvoirs que le conseil des gouverneurs ne peut pas déléguer (L20.C12 § 1) ; l'entrée en vigueur et l'avance de la phase de constitution (L20.C13 §§ 1 et 2).
 
-::etat:: **Et la gouvernance** — la double majorité de l'article XVII, les voix de base de l'article XII [L20.C09, C10], les pouvoirs non délégables de l'article XII § 2 (b) [L20.C12], le mécanisme d'amorçage de l'article XX § 2 (d) [L20.C13].
+::hypothese:: Sur son architecture internationale, le dispositif serait donc en grande partie une reprise du régime de 1944, à deux différences près : la règle d'émission, qui est l'objet du corpus, et l'absence d'une monnaie nationale au centre.
 
-::hypothese:: **Le corpus enregistre ce qu'il n'avait jamais énoncé : sur son architecture internationale, le dispositif est en grande partie une reconstruction du régime de 1944.** **Deux différences seulement subsistent** — **la règle d'émission**, qui est tout l'objet du corpus, **et l'absence de pivot national au centre.**
-
-::hypothese:: **Ce n'est pas un reproche et le corpus ne le prend pas comme tel.** Emprunter à un traité qui a fonctionné vingt-sept ans est raisonnable. **Mais cela impose une question que le livre ne peut pas éviter : le dispositif hérite-t-il aussi du mécanisme qui a défait l'original ?**
+::hypothese:: Ce n'est pas un reproche. L1.C25 § 3 (vérifié) compte vingt-sept ans entre la fondation de ce régime et sa fin en 1971. Mais l'emprunt impose une question : le dispositif hérite-t-il aussi du mécanisme qui a défait l'original ?
 
 ## 2. Ce qui a défait l'original
 
-::etat:: **Le mécanisme est celui du dilemme de Triffin** [S2]. Ou bien l'émetteur fournit assez d'avoirs de réserve **« et accumule des engagements que sa contrepartie ne couvre plus, ce qui ruine la confiance »** ; ou bien il en fournit trop peu, **et le monde connaît une pénurie d'avoirs de réserve qui entrave les transactions.**
+::etat:: La revue restitue le mécanisme d'après Triffin 1961, que le corpus n'a pas ouvert. Pour fournir assez d'avoirs de réserve, l'émetteur doit être en déficit de balance des paiements, « as it accumulates liabilities to foreign officials without increasing official assets like gold » [S4], ce qui, le dollar étant fixé à l'or, peut miner la confiance. S'il limite cette fourniture, « there would be a shortage of reserve assets, which would impede international transactions » [S4].
 
-::etat:: **Et L3.C06 a établi d'où vient la demande** : de l'auto-assurance par sur-accumulation de réserves. **La prudence de chacun produit la fragilité de tous.**
+::etat:: Elle précise l'objet du dilemme : « Fundamentally, the Triffin dilemma is about the magnitude of the gross stock of liquid dollar liabilities held abroad » [S4]. L3.C04 § 2 (brouillon, source ouverte) le porte avec le reste de la section.
 
-::hypothese:: **Le corpus isole la pièce maîtresse du mécanisme, et c'est ce qui permet la suite.** **Le dilemme suppose que l'avoir de réserve soit L'ENGAGEMENT DE QUELQU'UN.** C'est parce que fournir des dollars, c'est émettre des dettes en dollars, que l'accumulation de réserves par les uns devient une accumulation d'engagements pour l'autre. **Retirez cette propriété, et le mécanisme perd son moteur.**
+::hypothese:: Sur la demande, L3.C06 § 3 (brouillon, source ouverte) instruit l'auto-assurance par accumulation de réserves. Que la prudence de chacun produise la fragilité de tous y est une déduction du chapitre, non un énoncé de sa pièce.
 
-## 3. Ce que l'absence de pivot désamorce
+::hypothese:: Le chapitre isole ce qui lui paraît être la pièce maîtresse : le dilemme suppose que l'avoir de réserve soit l'engagement liquide de quelqu'un, détenu à l'étranger. C'est une lecture du passage cité, et non un mot de la revue.
 
-::etat:: **L'arbitrage A30, rendu le 2026-09-07, établit que l'unité n'est pas un titre de créance sur l'institution émettrice** [S3] : elle est **adossée à une dette collective**, dont le débiteur est l'ensemble des agents dont les transactions restent dégradantes.
+## 3. Ce que l'absence de pivot change, et ce qu'elle ne règle pas
 
-::hypothese:: **Si c'est exact, la pièce maîtresse est retirée.** **Fournir davantage d'unités n'accumule pas d'engagements contre un émetteur identifié**, puisque l'unité n'est l'engagement de personne au sens où un dollar l'est. **La première branche du dilemme — « accumuler des engagements que sa contrepartie ne couvre plus » — ne trouve pas de sujet.**
+::etat:: La première version de ce chapitre concluait ici que le mécanisme était désamorcé. Elle s'appuyait sur un arbitrage du 2026-09-07 selon lequel l'unité n'était pas un titre de créance sur l'institution émettrice. Cet état des décisions est dépassé. L1.C29 § 1 (vérifié, sources ouvertes) rapporte que l'unité est inscrite au passif de l'émetteur, et que, par décision de conception de l'auteur du 2026-09-21, les banques centrales participantes émettent et perçoivent le reflux. Il ajoute que ce sont des règles de conception, non des qualifications comptables validées.
 
-::hypothese:: **Et la seconde branche change de nature sans disparaître.** Une pénurie d'unités resterait possible ; **mais elle serait le produit d'une décision d'émission, non d'une contrainte de bilan.** **Un émetteur national restreint parce qu'il craint pour sa couverture ; une institution qui n'est le débiteur de personne restreint parce qu'elle le décide** — ce qui déplace la question vers la gouvernance, où L7 et L20.C12 l'ont déjà instruite.
+::hypothese:: La conclusion ne tient donc plus dans sa première forme. L'unité émise est l'engagement d'un émetteur, et cet émetteur est une banque centrale nationale. Ce que le chapitre peut encore dire est plus étroit : aucune monnaie nationale n'est désignée comme centre, et l'émission ne répond pas à une demande étrangère de réserves. La première branche du dilemme, celle d'un stock d'engagements liquides détenus à l'étranger, ne se formerait que si l'unité était détenue hors de sa zone d'émission, ce que le chapitre ne sait pas.
 
-::hypothese:: **Le corpus tient donc un résultat favorable, et il le borne aussitôt.** Il repose sur **une restitution de Triffin faite dans un article de 2019**, Triffin 1961 n'étant pas ouvert. **Affirmer qu'on désamorce un mécanisme suppose de tenir l'énoncé de ce mécanisme, et le corpus ne le tient pas.**
+::hypothese:: La seconde branche reste possible : une pénurie. Elle viendrait d'une décision d'émission plutôt que d'une crainte pour une couverture en or, ce qui déplace la question vers la gouvernance sans la résoudre.
 
-## 4. Pourquoi le désamorçage est incomplet, et la raison est dans le corpus
+::etat:: Ce raisonnement repose sur une restitution de Triffin faite en 2019. Dire qu'un mécanisme est écarté suppose d'en tenir l'énoncé, et le corpus ne tient pas le texte de 1961.
 
-::etat:: **Le critère de L1.C24 revient ici et il coupe** [S3] : « la capacité de règlement est le critère qui sépare un référentiel de comparaison d'une devise clé ». Et L1.C26 pose que le référentiel de change **« n'est ni détenue, ni échangée, ni acceptée en règlement »**.
+## 4. Pourquoi le dilemme se poursuivrait hors du dispositif
 
-::hypothese:: **Si l'unité ne règle pas, alors elle ne peut pas être un actif de réserve.** Un actif de réserve sert à payer ce qu'on ne peut plus payer autrement — **c'est sa fonction même**, et L3.C06 l'a rappelé : un pays sans réserves suffisantes ne peut plus « payer ses importations essentielles ».
+::etat:: Deux définitions du vocabulaire décident ici. La capacité de règlement sépare un référentiel de comparaison d'une devise clé (L1.C24 § 4, vérifié). Le référentiel de change sert de pivot de conversion « sans être elle-même détenue, échangée ni acceptée en règlement ».
 
-::hypothese:: **Donc les membres continueront d'accumuler des monnaies nationales pour s'auto-assurer.** **La boucle de Triffin se poursuivra hors du dispositif**, entre les monnaies qui règlent — et le dispositif n'aura aucune prise sur elle.
+::hypothese:: Si le référentiel ne règle pas, il ne peut pas être un avoir de réserve. La fiche de la Banque de France que L3.C06 § 2 cite donne la fonction d'une réserve par son défaut : un pays qui n'en a plus assez peine à payer ses importations essentielles ou à rembourser sa dette en devises.
 
-::hypothese:: **Le corpus enregistre la conséquence, qu'il n'avait jamais énoncée : le dispositif ne remplace pas le système existant, il s'y ajoute.** Il fournirait un pivot de conversion et un régime de qualification ; **il ne fournirait pas ce dont les banques centrales se servent quand elles ont peur.** **Ce sont deux couches, et la seconde reste dans les mains de qui elle est aujourd'hui.**
+::hypothese:: Les membres continueraient donc d'accumuler des monnaies nationales pour s'assurer, et le mécanisme du § 2 se poursuivrait hors du dispositif, entre les monnaies qui règlent.
 
-::hypothese:: **Et cela rejoint exactement ce que L3.C05 avait tiré de mBridge** : le rail et l'unité se séparent. **Ici, le référentiel et l'actif de réserve se séparent aussi** — et le corpus n'occupe que l'un des deux.
+::etat:: La conséquence est déjà au corpus sous une forme vérifiée. L1.C24 § 4 écrit que le dispositif ne propose pas de remplacer le dollar : il ne remplace pas le système existant, il s'y ajoute. L1.C25 § 5 (vérifié) en tire que le corpus ne tient aucun cas d'installation d'une couche monétaire qui s'ajoute à un système qui continue.
 
-::etat:: **Le corpus ne tient aucune donnée sur la composition des réserves mondiales**, ni sur les critères par lesquels une banque centrale choisit ce qu'elle détient. **La section repose sur ses propres définitions, non sur une observation.**
+::hypothese:: Le présent chapitre y ajoute une raison : le dispositif fournirait un pivot de conversion et un régime de qualification, non ce que les banques centrales détiennent par précaution. L3.C05 § 4 (brouillon, source sans autorité) sépare de même le rail de l'unité ; ici le référentiel et l'avoir de réserve se séparent.
+
+::etat:: Le chapitre ne tient aucune donnée sur la composition des réserves mondiales, ni aucune pièce sur les critères par lesquels une banque centrale choisit ce qu'elle détient. Cette section repose sur des définitions, non sur une observation.
 
 ## 5. Portée
 
-::etat:: **Sept éléments de l'architecture internationale du dispositif viennent des statuts de 1944** — régime de change, contrôle des capitaux, révision de parité, filet de sécurité avec ses bornes et sa gradation, double majorité, voix de base, pouvoirs non délégables, amorçage.
+::hypothese:: Sur son architecture internationale, le dispositif reprend en grande partie le régime de 1944, à deux différences près : la règle d'émission et l'absence d'une monnaie nationale au centre. Deux des emprunts sont lus sur pièce ouverte dans ce livre ; les autres attendent au Livre 20.
 
-::hypothese:: **Sur son architecture, le dispositif est en grande partie une reconstruction du régime de 1944**, à deux différences près : **la règle d'émission et l'absence de pivot national.** Le corpus ne l'avait jamais énoncé, **et emprunter à un traité qui a fonctionné vingt-sept ans est raisonnable** — à condition de savoir si l'on hérite aussi de ce qui l'a défait.
+::etat:: Le dilemme que la revue de 2019 restitue porte sur le stock d'engagements liquides de l'émetteur détenus à l'étranger et sur la confiance.
 
-::hypothese:: **La pièce maîtresse du dilemme de Triffin est que l'avoir de réserve soit l'engagement de quelqu'un.** A30 ayant établi que l'unité n'est pas un titre de créance sur l'institution, **la première branche ne trouve pas de sujet** : fournir davantage d'unités n'accumule pas d'engagements contre un émetteur identifié.
+::hypothese:: La première version concluait que l'absence de pivot désamorçait ce mécanisme, parce que l'unité n'aurait été l'engagement de personne. Depuis les décisions de l'auteur que L1.C29 § 1 rapporte, l'unité est au passif des banques centrales participantes, et cette conclusion redescend en question.
 
-::hypothese:: **La seconde branche change de nature sans disparaître** : une pénurie resterait possible, **mais comme produit d'une décision d'émission et non d'une contrainte de bilan** — ce qui la déplace vers la gouvernance.
+::hypothese:: Ce qui reste : le référentiel ne règle pas, il ne peut donc pas servir d'avoir de réserve, et l'accumulation de monnaies nationales se poursuivrait hors du dispositif. Le dispositif ne remplace pas le système existant, il s'y ajoute, ce que L1.C24 § 4 porte.
 
-::hypothese:: **MAIS LE DÉSAMORÇAGE EST INCOMPLET, ET LA RAISON EST DANS LE CORPUS.** Si l'unité ne règle pas, **elle ne peut pas être un actif de réserve** — or un actif de réserve sert précisément à payer ce qu'on ne peut plus payer autrement. **Les membres continueront donc d'accumuler des monnaies nationales, et la boucle de Triffin se poursuivra hors du dispositif.**
+::etat:: Triffin 1961 n'est pas ouvert, et aucune donnée sur la composition des réserves n'est tenue.
 
-::hypothese:: **D'où ce que le corpus n'avait jamais écrit : LE DISPOSITIF NE REMPLACE PAS LE SYSTÈME EXISTANT, IL S'Y AJOUTE.** Il fournirait un pivot de conversion et un régime de qualification ; **il ne fournirait pas ce dont les banques centrales se servent quand elles ont peur.**
+## Balayage du Livre 5 — 2026-09-07
 
-::etat:: **Triffin 1961 n'est pas ouvert**, et affirmer qu'on désamorce un mécanisme suppose d'en tenir l'énoncé. **Aucune donnée sur la composition des réserves mondiales n'est tenue**, et le corpus n'a pas instruit ce qui fait qu'un actif devient un actif de réserve.
+::etat:: Annotation portée à la clôture de la passe 1 du Livre 5. Ce qui suit n'a pas été instruit ici et ne modifie pas ce qui précède.
 
-## BALAYAGE DU LIVRE 5 — 2026-09-07
+::hypothese:: Le Livre 5 rencontre trois fois l'énoncé selon lequel le dispositif s'ajoute au système existant. L5.C03 (brouillon, sources à requalifier) en tire un avantage à l'entrée, l'adhésion ne demandant de renoncer à rien, et une absence de bénéfice tant que la couche est mince. L5.C10 § 2 (brouillon, sources à requalifier) en tire qu'aucun chemin d'entrée n'identifie de mécanisme rendant coûteuse la position du créancier dominant.
 
-::etat:: **Annotation portée à la clôture de la passe 1 du Livre 5.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
+::hypothese:: Ces trois résultats seraient un même fait vu trois fois : un coût en régime permanent, un avantage à l'entrée, et le motif pour lequel la position du créancier dominant reste intacte.
 
-::hypothese:: **Le résultat de ce chapitre est d'une portée plus large que celle qui lui était attribuée, et le Livre 5 l'a rencontré trois fois** [L5.C03] [L5.C09] [L5.C10]. « Le dispositif ne remplace pas le système existant : il s'y ajoute » **commande toute l'analyse de l'adoption.**
+## Balayage du Livre 21, seconde tranche — 2026-09-07
 
-::etat:: **Première occurrence — avantage à l'entrée** [L5.C03]. L'adhésion ne demandant de renoncer à rien, **la menace tarifaire perd son fait générateur** : il n'y a pas de sortie à tarifer.
+::etat:: Annotation portée après l'instruction, au Livre 21, de trois principes pour les infrastructures de marchés financiers. Ce qui suit ne modifie pas ce qui précède.
 
-::etat:: **Deuxième occurrence — absence de bénéfice à l'entrée** [L5.C03]. Une adhésion qui ne retire rien **ne rapporte rien tant que la couche est mince.**
+::etat:: L21.C02 § 1 (brouillon, sources à requalifier) rapporte au principe 12 de ce texte l'exigence qu'un règlement d'échange de valeur soit conditionnel dans les deux sens. Le présent chapitre n'a pas ouvert ce texte.
 
-::etat:: **Troisième occurrence — F6 ne se lève pas** [L5.C10]. **Aucun des quatre chemins d'entrée n'identifie de mécanisme rendant coûteuse la position du créancier dominant**, pour la même raison : une couche qui ne retire rien à personne ne rend coûteuse la position de personne.
-
-::hypothese:: **Le corpus enregistre que ces trois résultats sont un seul fait vu trois fois, et que le périmètre étroit établi ici en est la cause commune.** **Il est un coût en régime permanent, un avantage à l'entrée, et le motif pour lequel la seconde branche de F6 tient intacte.**
-
-## BALAYAGE DU LIVRE 21, SECONDE TRANCHE — 2026-09-07
-
-::etat:: **Annotation portée après instruction des principes 7, 12 et 20 du standard des infrastructures de marché.** Ce que ce chapitre reçoit **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
-
-::etat:: **Le résultat de ce chapitre — l'unité NE RÈGLE PAS et le dispositif s'ajoute — rencontre un principe qui en tire une exigence** [L21.C02]. **PFMI, principe 12** : une infrastructure réglant des échanges de valeur doit « **eliminate principal risk** by ensuring that the final settlement of one obligation occurs **IF AND ONLY IF** the final settlement of the linked obligation also occurs ».
-
-::hypothese:: **Si l'unité ne règle pas, toute opération utile suppose à un moment UN ÉCHANGE CONTRE UNE MONNAIE QUI RÈGLE.** **Et cet échange doit être conditionnel DANS LES DEUX SENS, techniquement et simultanément** — livrer sans recevoir expose au risque en principal, c'est-à-dire à la perte du montant entier.
-
-::etat:: **Le dispositif a donc besoin d'un MÉCANISME DE RÈGLEMENT CONTRE UNE AUTRE VALEUR, objet distinct du rail, et le corpus ne l'a jamais nommé.**
+::hypothese:: Si le référentiel ne règle pas, toute opération utile supposerait à un moment un échange contre une monnaie qui règle, et cet échange devrait être conditionnel dans les deux sens et simultané. Le dispositif aurait alors besoin d'un mécanisme de règlement contre une autre valeur, distinct du rail.
