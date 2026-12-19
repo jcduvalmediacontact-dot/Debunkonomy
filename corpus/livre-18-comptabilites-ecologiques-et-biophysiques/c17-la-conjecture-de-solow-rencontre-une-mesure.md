@@ -39,8 +39,8 @@ verifications_en_attente:
      se précise : le long terme est une coupe transversale, sur deux études. La quatrième tient : les données
      s'arrêtent en 1990."
   - "ÉNONCÉS VENUS D'AUTRES CHAPITRES, NON CONTRÔLÉS À CETTE PASSE. La condition de Solow et sa citation (§ 1 et
-     § 2) viennent de L18.C16, en brouillon, sources à requalifier ; la pièce de Solow est au Codex et s'ouvrira à
-     la passe de L18.C16. L26.C09, L26.C11 et L26.C12 (§ 4 et § 6) : brouillon, sources à requalifier. L11.C30
+     § 2) viennent de L18.C16, en brouillon, sources ouvertes depuis sa passe du 2026-12-19, où la citation est lue
+     sur l'image de sa page. L26.C09, L26.C11 et L26.C12 (§ 4 et § 6) : brouillon, sources à requalifier. L11.C30
      (§ 3) : brouillon, source à requalifier, et absent des renvois de ce chapitre."
   - "LA PARUTION EN REVUE N'EST PAS DANS LA PIÈCE. Le seul indice au corpus est la citation, par le traité de
      Neumayer, d'une méta-analyse de Koetse et de ses coauteurs datée de 2008 (L18.C20 § 6, en brouillon, source
@@ -49,7 +49,8 @@ verifications_en_attente:
   - "TITRE NON TOUCHÉ, À VOIR PAR L'AUTEUR. Celui de la section 4 dit du troisième résultat qu'il est celui qui
      converge le plus : la phrase qu'il porte n'est pas un résultat de la pièce."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C20 et L26.C04 : brouillon, sources ouvertes.
-     L18.C11, L18.C14, L18.C16, L26.C09, L26.C11 et L26.C12 : brouillon, sources à requalifier. L'adresse du fichier
+     L18.C11, L18.C14, L26.C09, L26.C11 et L26.C12 : brouillon, sources à requalifier ; L18.C16 : brouillon, sources
+     ouvertes depuis sa passe du même jour. L'adresse du fichier
      téléchargé en septembre n'a pas été consignée."
   # 2026-10-02, CORRECTION DE FOND, sur l'ordre 18 de l'ordre du jour (Fable, 2026-10-01, 21 h 10, sur le mot de l'auteur « OK ! et Donne tes consignes à Opus stp ») :
   # propagation de quatrième rang (renvois qui font tenir à leur cible ce qu'elle ne tient pas ou plus) : au § 4, L26.C09 était dit avoir établi que toutes les méthodes trouvent une relation positive entre efficacité et activité ; L26.C09 § 4 le rapporte des dix-sept études d'un rapport, et § 5 refuse d'en faire une loi sur toutes les méthodes.
@@ -92,7 +93,7 @@ renvois: [L11.C13, L18.C11, L18.C14, L18.C16, L26.C04, L26.C09, L26.C11, L26.C12
 
 ::etat:: **Solow conditionne son résultat** à l'élasticité de substitution entre **les ressources naturelles** d'une part et **le travail et les biens capitaux** d'autre part, dans une fonction à élasticité constante — le sigma d'une CES [L18.C16].
 
-::etat:: **Cet énoncé de Solow n'est pas dans la pièce de ce chapitre** : il vient de L18.C16, en brouillon, sources à requalifier au 2026-12-19, et n'est pas contrôlé à cette passe. CES abrège « élasticité de substitution constante » (*constant elasticity of substitution*).
+::etat:: **Cet énoncé de Solow n'est pas dans la pièce de ce chapitre** : il vient de L18.C16, en brouillon, sources ouvertes depuis sa passe du 2026-12-19, où la note 13 de Solow est lue sur l'image de sa page. CES abrège « élasticité de substitution constante » (*constant elasticity of substitution*).
 
 ::etat:: **Cette source mesure la substitution entre CAPITAL et ÉNERGIE**, par deux instruments distincts : les **élasticités de Morishima**, qui *« represent purely technical substitution possibilities »*, et les **élasticités de prix croisés**, qui *« include an income effect and therefore represent economic substitution potential »* [S1].
 

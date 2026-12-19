@@ -42,7 +42,8 @@ verifications_en_attente:
   - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui du chapitre affirme ses deux résultats sans leurs conditions ;
      celui de la section 3 dit une règle d'agrégation là où la pièce écrit deux phrases au conditionnel."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L18.C17, L18.C19, L18.C21 et L18.C24 : brouillon, sources
-     ouvertes. L18.C16, L18.C25, L24.C01 et L11.C30 : brouillon, sources à requalifier. Le traité de Neumayer résume
+     ouvertes, comme L18.C16 depuis sa passe du même jour. L18.C25, L24.C01 et L11.C30 : brouillon, sources à
+     requalifier. Le traité de Neumayer résume
      un travail des mêmes auteurs daté de 2008 (L18.C24 § 1) ; que ce soit le même travail n'est pas vérifié."
   - "**RÉSERVE D'ÉDITION, ET C'EST LA CINQUIÈME DE CE TYPE EN DEUX JOURS.** Le
      corpus lit un DOCUMENT DE TRAVAIL de 2007 dont le texte déclare lui-même
@@ -110,7 +111,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::hypothese:: **LE CORPUS RETROUVE ICI, POUR LA TROISIÈME FOIS, LA MÊME GRANDEUR AU MÊME ENDROIT.** L18.C16 a établi que l'adversaire déclare sa condition et que l'alternative est zéro en dessous de l'unité. L18.C17 a rencontré une mesure voisine, à 0,64 à court terme. **Ce chapitre-ci montre que le seuil de l'unité commande AUSSI le mécanisme des prix relatifs.** **La même grandeur décide de trois résultats différents, et personne ne sait la mesurer là où il faudrait.**
 
-::hypothese:: **Ce ne sont pas trois fois la même grandeur.** L18.C16, en brouillon, sources à requalifier, porte une élasticité de production entre les ressources et l'ensemble du travail et du capital. L18.C17, en brouillon, source ouverte, porte une élasticité entre capital et énergie tirée de fonctions de coût de l'industrie. Ce chapitre porte une élasticité dans l'utilité, entre biens matériels et biens environnementaux. Le seuil de l'unité joue dans les trois, et c'est ce qui se tient ; « la même grandeur » va plus loin, et « la troisième fois » est un compte recopié à la main. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **Ce ne sont pas trois fois la même grandeur.** L18.C16, en brouillon, sources ouvertes depuis sa passe du 2026-12-19, porte une élasticité de production entre les ressources et l'ensemble du travail et du capital. L18.C17, en brouillon, source ouverte, porte une élasticité entre capital et énergie tirée de fonctions de coût de l'industrie. Ce chapitre porte une élasticité dans l'utilité, entre biens matériels et biens environnementaux. Le seuil de l'unité joue dans les trois, et c'est ce qui se tient ; « la même grandeur » va plus loin, et « la troisième fois » est un compte recopié à la main. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ## 3. Une règle d'agrégation, et c'est la première que le corpus trouve
 
