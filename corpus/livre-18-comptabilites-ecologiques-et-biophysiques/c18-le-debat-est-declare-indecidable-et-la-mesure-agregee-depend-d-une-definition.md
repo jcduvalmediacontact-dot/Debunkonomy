@@ -31,10 +31,10 @@ verifications_en_attente:
      des comptes de richesse qu'il commente est celui de 2021, non de 2024 (§ 6)."
   - "LA PREMIÈRE VÉRIFICATION CI-DESSOUS EST PÉRIMÉE SUR UN POINT ET N'EST PAS RÉÉCRITE : elle dit le chapitre 3 du livre
      non ouvert. L18.C20 le traite depuis ; L18.C24, C21, C22 et C19 traitent les chapitres 2, 4, 5 et 6. Tous sont en
-     brouillon et leurs entrées restent à requalifier au 2026-12-19 : leur passe est à faire. L18.C19 a
-     reçu la sienne le même jour : sa source est ouverte."
-  - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. L18.C21 et L18.C22 écrivent « rédigée
-     en 2024 » : à vérifier à leur passe."
+     brouillon et leurs entrées restent à requalifier au 2026-12-19 : leur passe est à faire. L18.C19 et
+     L18.C21 ont reçu la leur le même jour : leurs sources sont ouvertes."
+  - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. L18.C22 écrit « rédigée en 2024 » :
+     à vérifier à sa passe. L18.C21 ne l'écrit plus depuis la sienne."
   - "**DEUX CHAPITRES SUR SEPT SONT LUS, ET CE SONT CEUX OÙ L'AUTEUR RÉSUME LES
      CINQ AUTRES.** Le chapitre 1 annonce l'argument et le chapitre 7 le conclut.
      **Ce sont des textes de l'auteur, non des résumés de modèle** : l'ouverture
@@ -112,7 +112,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::etat:: **La pièce borne elle-même cette non-falsifiabilité** [S1]. Elle la dit « strictly speaking » et ajoute qu'elle n'empêche pas la recherche d'éclairer la décision (p. 4). La conclusion y revient : « In no way should Chapter 3 be misinterpreted as saying that scientific research cannot inform decision-making in a society committed to SD. » (p. 173). Et la phrase citée ci-dessus a une première moitié : « There is, on the one hand, reason to be concerned about the substitutability of natural capital. »
 
-::hypothese:: **CE QUE CELA COÛTE AU CORPUS, ET LE COÛT EST RÉEL.** Le corpus ne peut plus présenter la soutenabilité forte comme la position que les faits établissent et la soutenabilité faible comme une croyance. **Il peut soutenir que la seconde est une hypothèse déclarée ; il doit reconnaître que la première l'est aussi.** **Ce qui distingue les deux n'est donc pas leur statut épistémique mais l'asymétrie des conséquences en cas d'erreur** — et cet argument-là, le corpus ne l'a pas encore construit. L'auteur, lui, le construit dans son chapitre 4, que son introduction résume : les traits propres du capital naturel, joints au risque, à l'incertitude et à l'ignorance, font « a persuasive case for the preservation of certain forms of natural capital that provide basic life-support functions » (p. 4) — sans ignorer les coûts d'opportunité. L18.C21, en brouillon, porte ce chapitre 4 ; son entrée y reste à requalifier.
+::hypothese:: **CE QUE CELA COÛTE AU CORPUS, ET LE COÛT EST RÉEL.** Le corpus ne peut plus présenter la soutenabilité forte comme la position que les faits établissent et la soutenabilité faible comme une croyance. **Il peut soutenir que la seconde est une hypothèse déclarée ; il doit reconnaître que la première l'est aussi.** **Ce qui distingue les deux n'est donc pas leur statut épistémique mais l'asymétrie des conséquences en cas d'erreur** — et cet argument-là, le corpus ne l'a pas encore construit. L'auteur, lui, le construit dans son chapitre 4, que son introduction résume : les traits propres du capital naturel, joints au risque, à l'incertitude et à l'ignorance, font « a persuasive case for the preservation of certain forms of natural capital that provide basic life-support functions » (p. 4) — sans ignorer les coûts d'opportunité. L18.C21, en brouillon, porte ce chapitre 4 ; sa source y est ouverte depuis le 2026-12-19.
 
 ## 2. Le verdict est coupé en deux, et le partage est celui de la source et du puits
 
@@ -180,7 +180,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ## 7. Ce que ce chapitre n'établit pas
 
-::etat:: **Il ne lit pas les démonstrations.** Deux chapitres sur sept sont ouverts, et ce sont ceux où l'auteur résume les cinq autres. **Les conclusions rapportées ici sont les siennes ; leurs arguments sont dans les chapitres 2 à 6 du livre**, que d'autres chapitres traitent depuis : L18.C24 pour une partie du chapitre 2, L18.C20 pour le 3, L18.C21 pour le 4, L18.C22 pour le 5, L18.C19 pour le 6 — tous en brouillon, leurs entrées restant à requalifier au 2026-12-19, sauf celle de L18.C19, ouverte ce jour-là.
+::etat:: **Il ne lit pas les démonstrations.** Deux chapitres sur sept sont ouverts, et ce sont ceux où l'auteur résume les cinq autres. **Les conclusions rapportées ici sont les siennes ; leurs arguments sont dans les chapitres 2 à 6 du livre**, que d'autres chapitres traitent depuis : L18.C24 pour une partie du chapitre 2, L18.C20 pour le 3, L18.C21 pour le 4, L18.C22 pour le 5, L18.C19 pour le 6 — tous en brouillon, leurs entrées restant à requalifier au 2026-12-19, sauf celles de L18.C19 et de L18.C21, ouvertes ce jour-là.
 
 ::etat:: **Il ne remplace pas les textes fondateurs du camp adverse.** Le corpus tient désormais l'EXPOSÉ de ce camp par un de ses analystes, **non les articles de 1977 et de 1993 que ce livre présente comme ses fondations.** **L'acquisition n'est pas levée : elle est contournée.**
 
