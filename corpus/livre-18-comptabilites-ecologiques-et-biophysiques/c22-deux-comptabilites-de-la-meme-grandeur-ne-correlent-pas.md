@@ -38,7 +38,7 @@ verifications_en_attente:
      section 3 dit « dommage transfrontière » ; la phrase citée porte sur la pollution globale."
   - "ÉTATS PÉRIMÉS OU À VOIR. La première vérification ci-dessous dit le rapport de 2024 de la Banque mondiale non
      ouvert, et la dernière le dit ouvert de première main par L18.C23 : les deux ne tiennent pas ensemble. L18.C23
-     le traite, en brouillon, et ses deux sources restent à requalifier au 2026-12-19 ; le § 6 du corps est corrigé en
+     le traite, en brouillon ; ses deux sources sont ouvertes depuis sa passe du 2026-12-19 ; le § 6 du corps est corrigé en
      ce sens, les deux vérifications ne sont pas réécrites. Le § 3 renvoie à L24.C06, qui n'est pas dans les renvois de
      l'en-tête, et le § 5 à L18.C20 : tous deux en brouillon. La source de L24.C06 reste à requalifier ; celle de L18.C20
      est ouverte depuis sa passe du 2026-12-19. Le § 5 écrit « une cinquième
@@ -113,7 +113,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::etat:: **CES CHIFFRES NE SONT PLUS CEUX DE L'ÉDITION EN VIGUEUR, ET LE CORPUS L'A VÉRIFIÉ DE PREMIÈRE MAIN.** L'édition de 2024, ouverte par L18.C23, donne pour 1995-2020 **un RECUL de plus de 20 % du capital naturel renouvelable par habitant** et un léger recul du non renouvelable. **La méthode a changé entre les deux éditions** — indice de volume enchaîné au lieu de déflateur de prix. **Le corpus tient les chiffres de 2021 comme un état daté, et non comme la position de la Banque mondiale.**
 
-::etat:: **Ce paragraphe ne repose pas sur la pièce de ce chapitre, et son appui n'est pas encore ouvert.** L18.C23, qui porte l'édition de 2024, est en brouillon ; ses deux sources restent à requalifier au 2026-12-19. « Vérifié de première main » se lit sous cette réserve jusqu'à sa passe.
+::etat:: **Ce paragraphe ne repose pas sur la pièce de ce chapitre.** L18.C23, qui porte l'édition de 2024, est en brouillon ; ses deux sources sont ouvertes depuis sa passe du 2026-12-19. Cette passe borne le rapprochement : le rapport de 2024 écrit lui-même qu'il n'est pas possible de comparer les bases de ses éditions, et son recul est un recul par habitant (L18.C23 § 3 et § 2).
 
 ::hypothese:: **CE QUI SUBSISTE EST UNE PROPRIÉTÉ, ET ELLE VAUT INDÉPENDAMMENT DU CHIFFRE.** **Une comptabilité en VALEUR du capital naturel peut monter pendant que la grandeur physique descend** — par les prix, par la découverte de réserves, par la substitution comptable. **Un dispositif qui adosserait son émission à une valeur, et non à une quantité, hériterait de cette propriété.** **Le corpus doit vérifier que sa qualification régénérative porte sur des grandeurs physiques et non sur des valeurs, et le déclarer.**
 
@@ -169,7 +169,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ## 6. Ce que ce chapitre n'établit pas
 
-::etat:: **Il n'ouvre ni les comptes de la Banque mondiale ni ceux du Programme des Nations unies.** **Le rapport phare de 2024 de la Banque est traité depuis par L18.C23**, en brouillon, dont les deux sources restent à requalifier au 2026-12-19.
+::etat:: **Il n'ouvre ni les comptes de la Banque mondiale ni ceux du Programme des Nations unies.** **Le rapport phare de 2024 de la Banque est traité depuis par L18.C23**, en brouillon, dont les deux sources sont ouvertes depuis sa passe du 2026-12-19.
 
 ::etat:: **Le chapitre du livre est lu en entier depuis la passe du 2026-12-19** [S1], y compris le début de la section 5.1 et la section 5.2 que la première lecture avait laissés. Les courbes des figures 5.1 et 5.2 sont des images : seules leur légende et leur source sont lues.
 
