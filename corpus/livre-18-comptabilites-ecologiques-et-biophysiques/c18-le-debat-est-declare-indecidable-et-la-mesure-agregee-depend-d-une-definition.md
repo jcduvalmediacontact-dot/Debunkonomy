@@ -31,7 +31,8 @@ verifications_en_attente:
      des comptes de richesse qu'il commente est celui de 2021, non de 2024 (§ 6)."
   - "LA PREMIÈRE VÉRIFICATION CI-DESSOUS EST PÉRIMÉE SUR UN POINT ET N'EST PAS RÉÉCRITE : elle dit le chapitre 3 du livre
      non ouvert. L18.C20 le traite depuis ; L18.C24, C21, C22 et C19 traitent les chapitres 2, 4, 5 et 6. Tous sont en
-     brouillon et leurs entrées restent à requalifier au 2026-12-19 : leur passe est à faire."
+     brouillon et leurs entrées restent à requalifier au 2026-12-19 : leur passe est à faire. L18.C19 a
+     reçu la sienne le même jour : sa source est ouverte."
   - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. L18.C21 et L18.C22 écrivent « rédigée
      en 2024 » : à vérifier à leur passe."
   - "**DEUX CHAPITRES SUR SEPT SONT LUS, ET CE SONT CEUX OÙ L'AUTEUR RÉSUME LES
@@ -179,7 +180,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ## 7. Ce que ce chapitre n'établit pas
 
-::etat:: **Il ne lit pas les démonstrations.** Deux chapitres sur sept sont ouverts, et ce sont ceux où l'auteur résume les cinq autres. **Les conclusions rapportées ici sont les siennes ; leurs arguments sont dans les chapitres 2 à 6 du livre**, que d'autres chapitres traitent depuis : L18.C24 pour une partie du chapitre 2, L18.C20 pour le 3, L18.C21 pour le 4, L18.C22 pour le 5, L18.C19 pour le 6 — tous en brouillon, leurs entrées restant à requalifier au 2026-12-19.
+::etat:: **Il ne lit pas les démonstrations.** Deux chapitres sur sept sont ouverts, et ce sont ceux où l'auteur résume les cinq autres. **Les conclusions rapportées ici sont les siennes ; leurs arguments sont dans les chapitres 2 à 6 du livre**, que d'autres chapitres traitent depuis : L18.C24 pour une partie du chapitre 2, L18.C20 pour le 3, L18.C21 pour le 4, L18.C22 pour le 5, L18.C19 pour le 6 — tous en brouillon, leurs entrées restant à requalifier au 2026-12-19, sauf celle de L18.C19, ouverte ce jour-là.
 
 ::etat:: **Il ne remplace pas les textes fondateurs du camp adverse.** Le corpus tient désormais l'EXPOSÉ de ce camp par un de ses analystes, **non les articles de 1977 et de 1993 que ce livre présente comme ses fondations.** **L'acquisition n'est pas levée : elle est contournée.**
 
