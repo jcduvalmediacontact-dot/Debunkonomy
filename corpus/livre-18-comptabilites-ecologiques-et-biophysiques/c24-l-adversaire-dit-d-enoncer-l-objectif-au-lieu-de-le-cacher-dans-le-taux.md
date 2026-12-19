@@ -38,8 +38,8 @@ verifications_en_attente:
      pièce rapporte un conseil à des contradicteurs. Celui de la section 1 dit un résultat inverse : la pièce dit des
      réductions bien plus fortes. Celui de la section 4 fait de la position décrite celle du corpus."
   - "RENVOIS À VOIR. La troisième vérification ancienne inscrit Sterner et Persson (2008) en acquisition : L18.C28
-     porte depuis un document de travail des mêmes auteurs daté de 2007, en brouillon, source à requalifier au
-     2026-12-19 ; que ce soit le même travail que celui que la pièce cite n'est pas vérifié. Le § 3 écrit « la
+     porte depuis un document de travail des mêmes auteurs daté de 2007, en brouillon, source ouverte depuis sa
+     passe du 2026-12-19 ; que ce soit le même travail que celui que la pièce cite n'est pas vérifié. Le § 3 écrit « la
      cinquième fois » : ce compte, recopié à la main, n'a pas été recompté. CRITERE-L25 renvoie au registre, non relu
      à cette passe, et l'affirmation du § 2 selon laquelle le corpus n'a jamais examiné cette famille de barèmes n'est
      pas vérifiée."
