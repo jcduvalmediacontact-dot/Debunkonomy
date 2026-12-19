@@ -36,13 +36,14 @@ verifications_en_attente:
      pièce en donne la taille : une revue de 1163 études et un atlas de 48 781. La troisième tient. La quatrième
      tient, et la passe la renforce. La cinquième cite la pièce de L18.C14, ouverte par sa passe du même jour :
      ses deux fragments y sont, page III, et L18.C14 y relève un critère à deux termes et un motif de fond. La
-     sixième cite la pièce de L18.C15, en brouillon, source à requalifier, non contrôlée ici."
+     sixième cite la pièce de L18.C15, en brouillon, source ouverte depuis sa passe du même jour : ses deux
+     citations y sont, pages 1 et 2."
   - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui du chapitre et celui de la section 3 tiennent à la lettre de
      la pièce, pour l'agrégation entre individus. Celui de la section 4 dit le dispositif du mauvais côté, et
      celui de la section 6 dit que la majorité refuse la métrique unique : la pièce écrit « do not attempt »."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C09, L18.C11, L18.C12 et L18.C14 : brouillon,
-     sources ouvertes. L18.C02 : brouillon, trois sources ouvertes et une à requalifier. L7.C22, L18.C05, L18.C10,
-     L18.C15 et L25.C01 : brouillon, sources à requalifier. La formule que l'ouverture prête à L18.C12 ne figure
+     sources ouvertes. L18.C02 : brouillon, trois sources ouvertes et une à requalifier. L7.C22, L18.C05, L18.C10
+     et L25.C01 : brouillon, sources à requalifier ; L18.C15 : brouillon, source ouverte depuis sa passe du même jour. La formule que l'ouverture prête à L18.C12 ne figure
      pas dans L18.C12 aujourd'hui."
   - "**LE CORPUS A LU UN CHAPITRE SUR SIX, ET PAS LE RÉSUMÉ À L'INTENTION DES
      DÉCIDEURS EN ANGLAIS.** Le rapport comporte six chapitres ; **seul le
@@ -177,4 +178,4 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::etat:: **Et le chapitre décrit la valorisation qui INFORME une décision, non un instrument qui ALLOUE.** **Le corpus soutient que les contraintes d'agrégation et d'échelle valent a fortiori pour un instrument qui alloue — mais c'est une inférence du corpus, pas un résultat de la source**, et un partisan du dispositif pourrait soutenir qu'allouer selon une règle publiée est plus contrôlable qu'informer selon cinquante méthodes.
 
-::etat:: **Ce qui est lu depuis la passe du 2026-12-19, et ce qui ne l'est pas** [S1]. Du chapitre 3 sont lus en entier le résumé exécutif et ses quinze constats, la section sur l'atlas des valorisations, la fin de la section sur les buts, le début de celle sur la pluralité, et la section sur l'agrégation. Le reste de ses 170 pages ne l'est pas. Le chapitre 4 est porté par L18.C15, en brouillon, source à requalifier. Le fichier du Codex nommé résumé aux décideurs en anglais est une page d'erreur, non un document : ce résumé reste à acquérir. « La cinquième fois en un jour », au § 4, est un compte du 2026-09-08, non recompté à cette passe.
+::etat:: **Ce qui est lu depuis la passe du 2026-12-19, et ce qui ne l'est pas** [S1]. Du chapitre 3 sont lus en entier le résumé exécutif et ses quinze constats, la section sur l'atlas des valorisations, la fin de la section sur les buts, le début de celle sur la pluralité, et la section sur l'agrégation. Le reste de ses 170 pages ne l'est pas. Le chapitre 4 est porté par L18.C15, en brouillon, source ouverte depuis sa passe du 2026-12-19. Le fichier du Codex nommé résumé aux décideurs en anglais est une page d'erreur, non un document : ce résumé reste à acquérir. « La cinquième fois en un jour », au § 4, est un compte du 2026-09-08, non recompté à cette passe.
