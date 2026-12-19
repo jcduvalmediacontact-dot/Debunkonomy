@@ -42,7 +42,7 @@ verifications_en_attente:
      sort par strates parmi plus de 79 000, mais la revue est déposée à part, d'après la note 4 du chapitre, et
      ni son protocole ni sa grille de codage ne sont lus. La deuxième est périmée, d'après le relevé du 2026-12-19 sur les chapitres qui nomment
      l'évaluation : le chapitre 4 est porté, ouvert, par L18.C15, L18.C26 et L1.C31 ; le chapitre 6 par L18.C29,
-     L18.C30 et L1.C31, ouvert, et par L18.C27 et L18.C31, à requalifier ; les chapitres 1, 2 et 5 ne sont
+     L18.C30 et L1.C31, ouvert, par L18.C27, ouvert depuis sa passe du même jour, et par L18.C31, à requalifier ; les chapitres 1, 2 et 5 ne sont
      portés par aucun. La troisième tient : le fichier du Codex nommé résumé aux décideurs en anglais est une
      page d'erreur de 92 octets, et ce que le § 6 écrit d'une approbation mot à mot en plénière n'est porté par
      aucune pièce lue ici. La quatrième tient, et la passe la précise : le chapitre ne définit pas ses cotes, et
