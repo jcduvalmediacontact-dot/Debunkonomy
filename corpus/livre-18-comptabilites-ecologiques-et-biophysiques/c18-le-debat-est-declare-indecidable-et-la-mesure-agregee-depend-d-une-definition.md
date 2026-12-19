@@ -31,10 +31,10 @@ verifications_en_attente:
      des comptes de richesse qu'il commente est celui de 2021, non de 2024 (§ 6)."
   - "LA PREMIÈRE VÉRIFICATION CI-DESSOUS EST PÉRIMÉE SUR UN POINT ET N'EST PAS RÉÉCRITE : elle dit le chapitre 3 du livre
      non ouvert. L18.C20 le traite depuis ; L18.C24, C21, C22 et C19 traitent les chapitres 2, 4, 5 et 6. Tous sont en
-     brouillon et leurs entrées restent à requalifier au 2026-12-19 : leur passe est à faire. L18.C19 et
-     L18.C21 ont reçu la leur le même jour : leurs sources sont ouvertes."
-  - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. L18.C22 écrit « rédigée en 2024 » :
-     à vérifier à sa passe. L18.C21 ne l'écrit plus depuis la sienne."
+     brouillon et leurs entrées restent à requalifier au 2026-12-19 : leur passe est à faire. L18.C19,
+     L18.C21 et L18.C22 ont reçu la leur le même jour : leurs sources sont ouvertes."
+  - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. Le chapitre 5 date la
+     rédaction de la révision d'octobre 2024 (p. 130), ce que L18.C22 porte, source ouverte."
   - "**DEUX CHAPITRES SUR SEPT SONT LUS, ET CE SONT CEUX OÙ L'AUTEUR RÉSUME LES
      CINQ AUTRES.** Le chapitre 1 annonce l'argument et le chapitre 7 le conclut.
      **Ce sont des textes de l'auteur, non des résumés de modèle** : l'ouverture
@@ -96,7 +96,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::etat:: **L'auteur ne parle pour aucun des deux camps, et il le dit** [S1]. L'objet du livre est « to explore the limits of the two opposing paradigms of sustainability » (p. 2), et sa conclusion met en garde contre le fait de suivre aveuglément l'un ou l'autre (p. 173). C'est la cinquième édition, que sa préface dit la plus remaniée de toutes (p. v).
 
-::hypothese:: **« Camp adverse » et « adversaire », que ce chapitre emploie pour lui, ne lui conviennent donc pas.** Il expose la soutenabilité faible sans la défendre, et il donne raison à la soutenabilité forte pour les fonctions de support de la vie. Les titres des sections 1 et 4 gardent ces mots ; ils ne sont pas touchés. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **« Camp adverse » et « adversaire », que ce chapitre emploie pour lui, ne lui conviennent donc pas.** Il expose la soutenabilité faible sans la défendre — son chapitre 5 la juge même viciée dans son principe, ce que L18.C22 § 5 porte, source ouverte —, et il donne raison à la soutenabilité forte pour les fonctions de support de la vie. Les titres des sections 1 et 4 gardent ces mots ; ils ne sont pas touchés. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ## 1. Le camp adverse déclare le débat indécidable, et cela vaut contre le corpus
 
@@ -180,7 +180,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ## 7. Ce que ce chapitre n'établit pas
 
-::etat:: **Il ne lit pas les démonstrations.** Deux chapitres sur sept sont ouverts, et ce sont ceux où l'auteur résume les cinq autres. **Les conclusions rapportées ici sont les siennes ; leurs arguments sont dans les chapitres 2 à 6 du livre**, que d'autres chapitres traitent depuis : L18.C24 pour une partie du chapitre 2, L18.C20 pour le 3, L18.C21 pour le 4, L18.C22 pour le 5, L18.C19 pour le 6 — tous en brouillon, leurs entrées restant à requalifier au 2026-12-19, sauf celles de L18.C19 et de L18.C21, ouvertes ce jour-là.
+::etat:: **Il ne lit pas les démonstrations.** Deux chapitres sur sept sont ouverts, et ce sont ceux où l'auteur résume les cinq autres. **Les conclusions rapportées ici sont les siennes ; leurs arguments sont dans les chapitres 2 à 6 du livre**, que d'autres chapitres traitent depuis : L18.C24 pour une partie du chapitre 2, L18.C20 pour le 3, L18.C21 pour le 4, L18.C22 pour le 5, L18.C19 pour le 6 — tous en brouillon, leurs entrées restant à requalifier au 2026-12-19, sauf celles de L18.C19, de L18.C21 et de L18.C22, ouvertes ce jour-là.
 
 ::etat:: **Il ne remplace pas les textes fondateurs du camp adverse.** Le corpus tient désormais l'EXPOSÉ de ce camp par un de ses analystes, **non les articles de 1977 et de 1993 que ce livre présente comme ses fondations.** **L'acquisition n'est pas levée : elle est contournée.**
 
