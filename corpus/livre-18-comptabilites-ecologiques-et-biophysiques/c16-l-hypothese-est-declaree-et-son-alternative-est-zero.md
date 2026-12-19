@@ -47,8 +47,8 @@ verifications_en_attente:
      la borne. Celui de la section 7 dit le critère propre à Solow. Celui de la section 5 attribue l'indicateur à
      des auteurs que la pièce ne nomme pas. Celui de la section 3 porte un compte recopié à la main."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C12, L18.C17, L18.C18, L18.C23 et L26.C01 :
-     brouillon, sources ouvertes. L18.C05, L18.C10, L18.C11, L18.C13, L18.C14, L20.C24, L25.C01 et L25.C07 :
-     brouillon, sources à requalifier. L20.C24 est cité au corps et absent des renvois."
+     brouillon, sources ouvertes. L18.C05, L18.C10, L18.C13, L18.C14, L20.C24, L25.C01 et L25.C07 :
+     brouillon, sources à requalifier ; L18.C11 : brouillon, source ouverte depuis sa passe du même jour. L20.C24 est cité au corps et absent des renvois."
   - "**LE CORPUS LIT UN DOCUMENT DE TRAVAIL, NON L'ARTICLE PUBLIÉ.** Solow 1973
      (MIT WP 103) contre Solow 1974 (*Review of Economic Studies*). **Aucune
      citation retenue ici ne doit être publiée sans collationnement avec l'article
@@ -133,7 +133,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **L'accusation de dissimulation échoue donc une troisième fois, et cette fois plus nettement : l'adversaire en dit PLUS que le corpus ne lui reprochait de taire.** **F13 doit être reformulé.** **Il ne peut pas porter sur ce qui est caché ; il ne peut porter que sur ce que vaut la conjecture** — c'est-à-dire sur une grandeur mesurable que personne, dans ce corpus, n'a encore mesurée.
 
-::etat:: **La phrase de la Banque mondiale est dans la seconde pièce de ce chapitre** [S2], à l'annexe de son chapitre 1 (p. 23), où la suivante la borne : « Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. » L18.C11 et L18.C14 sont en brouillon, sources à requalifier au 2026-12-19.
+::etat:: **La phrase de la Banque mondiale est dans la seconde pièce de ce chapitre** [S2], à l'annexe de son chapitre 1 (p. 23), où la suivante la borne : « Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. » L18.C14 est en brouillon, source à requalifier au 2026-12-19 ; L18.C11, en brouillon, a sa source ouverte depuis sa passe du même jour.
 
 ::etat:: **Et le bilan que le corpus a dressé ce matin est corrigé.** L18.C14 écrivait que F13 tenait *« deux pièces de la PRATIQUE du camp adverse et AUCUNE de sa THÉORIE »*. **Ce n'est plus vrai : la théorie de Solow est ouverte.** **Restent fermés le raisonnement de Hartwick, celui de Pearce et Atkinson, et la taxonomie de Neumayer.**
 
@@ -171,7 +171,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **C'est un défaut de lecture, non de procédure, et il faut le nommer comme tel.** **Le corpus est allé chercher dans ce rapport ce qu'il y cherchait — un aveu — et a laissé le reste.** **La règle qui en sort rejoint celle que L20.C24 a dû s'appliquer le même jour** : **quand un document est ouvert pour un motif, ce qu'il contient d'autre n'est pas lu, et le corpus ne le sait pas.**
 
-::etat:: **Ce constat sur L18.C11 date de la rédaction.** L18.C11, en brouillon, source à requalifier au 2026-12-19, porte aujourd'hui l'énoncé de la règle dans ses vérifications ; il n'est pas relu à cette passe. L20.C24 est en brouillon, sources à requalifier.
+::etat:: **Ce constat sur L18.C11 date de la rédaction.** L18.C11, en brouillon, source ouverte depuis sa passe du 2026-12-19, porte aujourd'hui l'énoncé de la règle dans ses vérifications. L20.C24 est en brouillon, sources à requalifier.
 
 ## 7. Et Solow dit de son propre critère qu'il perpétue la pauvreté
 

@@ -49,7 +49,8 @@ verifications_en_attente:
      la section 2 dit qu'aucune ne se corrige en améliorant le barème : c'est une inférence du corpus, que la pièce
      ne porte pas."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L18.C09 et L11.C13 : brouillon, sources ouvertes. L18.C05,
-     L18.C10, L18.C11, L18.C13, L18.C15, L7.C22, L25.C01 et L26.C11 : brouillon, sources à requalifier. L11.C13 § 8
+     L18.C10, L18.C13, L18.C15, L7.C22, L25.C01 et L26.C11 : brouillon, sources à requalifier ; L18.C11 : brouillon,
+     source ouverte depuis sa passe du même jour. L11.C13 § 8
      écrit de ce chapitre qu'il repose sur une pièce à requalifier : périmé par cette passe, signalé à l'instance 01,
      le Livre 11 n'étant pas de l'instance 02."
   - "**LE CORPUS LIT UN MANUSCRIT ACCEPTÉ, NON LE TEXTE PUBLIÉ.** Pagination et
@@ -138,7 +139,7 @@ renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11,
 
 ::hypothese:: **C'est une objection de métrologie, et elle frappe le barème à l'endroit exact où L11.C13 le laisse ouvert.** **Un barème finance ce qu'il sait mesurer.** **Ce qu'il ne sait pas mesurer n'est pas sous-financé : il est invisible au dispositif.** **Et le corpus a déjà rencontré ce fait par une autre voie** — L18.C11 a lu un adversaire déclarer que la biodiversité est *« whose value we do not know »*. **La critique et la norme critiquée disent ici la même chose.**
 
-::etat:: **La phrase citée est coupée à ses deux bouts** [S1]. Elle commence par « In addition, it has been argued that », et elle continue : la sous-estimation expose la biodiversité et les écosystèmes aux aléas du marché, d'après Silvertown (2015), « particularly when used for making the case for conservation initiatives opposing large development projects » (p. 7). L'objection est rapportée, et son terrain est l'usage de la valorisation pour défendre un espace contre un projet d'aménagement. La citation de L18.C11 n'est pas de cette pièce ; L18.C11 est en brouillon, source à requalifier.
+::etat:: **La phrase citée est coupée à ses deux bouts** [S1]. Elle commence par « In addition, it has been argued that », et elle continue : la sous-estimation expose la biodiversité et les écosystèmes aux aléas du marché, d'après Silvertown (2015), « particularly when used for making the case for conservation initiatives opposing large development projects » (p. 7). L'objection est rapportée, et son terrain est l'usage de la valorisation pour défendre un espace contre un projet d'aménagement. La citation de L18.C11 n'est pas de cette pièce ; L18.C11 est en brouillon, source ouverte depuis sa passe du 2026-12-19.
 
 ::hypothese:: **« Un barème finance ce qu'il sait mesurer » est du corpus.** La pièce parle d'une valeur sous-estimée dans un arbitrage, non d'un financement ; le passage de l'un à l'autre reste à argumenter. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
