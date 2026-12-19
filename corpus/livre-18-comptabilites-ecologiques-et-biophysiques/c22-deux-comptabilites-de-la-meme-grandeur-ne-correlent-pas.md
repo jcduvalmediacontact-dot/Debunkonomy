@@ -40,7 +40,8 @@ verifications_en_attente:
      ouvert, et la dernière le dit ouvert de première main par L18.C23 : les deux ne tiennent pas ensemble. L18.C23
      le traite, en brouillon, et ses deux sources restent à requalifier au 2026-12-19 ; le § 6 du corps est corrigé en
      ce sens, les deux vérifications ne sont pas réécrites. Le § 3 renvoie à L24.C06, qui n'est pas dans les renvois de
-     l'en-tête, et le § 5 à L18.C20 : tous deux en brouillon, source à requalifier. Le § 5 écrit « une cinquième
+     l'en-tête, et le § 5 à L18.C20 : tous deux en brouillon. La source de L24.C06 reste à requalifier ; celle de L18.C20
+     est ouverte depuis sa passe du 2026-12-19. Le § 5 écrit « une cinquième
      fois » : ce compte, recopié à la main, n'a pas été recompté."
   - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. La pièce date la rédaction de la
      révision d'octobre 2024 (p. 130)."
@@ -162,7 +163,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::etat:: **Sa conclusion est donc déplacée d'un cran** [S1] : *« I would contest that countries are sustainable as indicated by the World Bank measures **not because these measures are inadequate in what they cover – though inadequate they are – but because WS is a fundamentally flawed and inadequate concept of sustainability** with its assumption of perfect substitutability of all forms of capital. »*
 
-::etat:: **La pièce répond en deux temps, et le premier est un non** [S1]. À la question de savoir si les données publiées donnent un indicateur fiable : « On one level, the answer is clearly no. » (p. 142). Ce qu'elle dit ensuite difficile à contester est la conclusion générale, au niveau du monde et des groupes de pays. Et son diagnostic tient en une phrase : « In general, the problem lies in the questionable substitutability assumption of WS, not so much in inadequate measurement of WS given this assumption. » (p. 142). L18.C20, auquel le paragraphe suivant renvoie, est en brouillon ; sa source reste à requalifier au 2026-12-19.
+::etat:: **La pièce répond en deux temps, et le premier est un non** [S1]. À la question de savoir si les données publiées donnent un indicateur fiable : « On one level, the answer is clearly no. » (p. 142). Ce qu'elle dit ensuite difficile à contester est la conclusion générale, au niveau du monde et des groupes de pays. Et son diagnostic tient en une phrase : « In general, the problem lies in the questionable substitutability assumption of WS, not so much in inadequate measurement of WS given this assumption. » (p. 142). L18.C20, auquel le paragraphe suivant renvoie, est en brouillon ; sa source est ouverte depuis sa passe du 2026-12-19.
 
 ::hypothese:: **CELA CONFIRME CE QUE L18.C18 AVAIT VERSÉ, ET CELA INTERDIT AU CORPUS UNE STRATÉGIE.** **Le verdict de soutenabilité des comptes de richesse ne tombera pas par une meilleure mesure.** **Attaquer la métrologie de ces comptes ne mène nulle part** : leurs auteurs concéderont les lacunes et le résultat tiendra. **Le seul terrain où il tombe est celui de l'hypothèse de substituabilité — c'est-à-dire le terrain que L18.C20 a déclaré non falsifiable.** **Le corpus est ramené, une cinquième fois, au même point : il devra assumer une position, ou renoncer.**
 

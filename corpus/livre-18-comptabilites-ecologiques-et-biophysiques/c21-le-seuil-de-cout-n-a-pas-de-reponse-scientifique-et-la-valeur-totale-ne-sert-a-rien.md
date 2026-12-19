@@ -39,7 +39,7 @@ verifications_en_attente:
      climatique. Celui de la section 6 dit que l'auteur « refuse » la critique."
   - "DEUX RENVOIS À VOIR. Le § 4 écrit que L15 a documenté « quatre architectures de fraude » : ce compte, recopié à
      la main, n'a pas été recompté à cette passe. Les § 6 et 7 écrivent que L18.C20 « interdit » et « a établi » :
-     L18.C20 est en brouillon et sa source reste à requalifier au 2026-12-19."
+     L18.C20 est en brouillon ; sa source est ouverte depuis sa passe du 2026-12-19."
   - "L'ANNÉE DE PUBLICATION DE LA CINQUIÈME ÉDITION N'EST PAS DANS LES PAGES LUES. L'ancienne entrée écrivait « rédigée
      en 2024 » ; la pièce cite des travaux de 2024 et ne dit pas quand elle a été rédigée."
   - "**LES DEUX PREMIÈRES SECTIONS DU CHAPITRE NE SONT PAS LUES, ET ELLES PORTENT
