@@ -49,7 +49,7 @@ verifications_en_attente:
   - "TITRE NON TOUCHÉ, À VOIR PAR L'AUTEUR. Celui de la section 4 dit du troisième résultat qu'il est celui qui
      converge le plus : la phrase qu'il porte n'est pas un résultat de la pièce."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C20 et L26.C04 : brouillon, sources ouvertes.
-     L18.C14, L26.C09, L26.C11 et L26.C12 : brouillon, sources à requalifier ; L18.C11 et L18.C16 : brouillon, sources
+     L26.C09, L26.C11 et L26.C12 : brouillon, sources à requalifier ; L18.C11, L18.C14 et L18.C16 : brouillon, sources
      ouvertes depuis leur passe du même jour. L'adresse du fichier
      téléchargé en septembre n'a pas été consignée."
   # 2026-10-02, CORRECTION DE FOND, sur l'ordre 18 de l'ordre du jour (Fable, 2026-10-01, 21 h 10, sur le mot de l'auteur « OK ! et Donne tes consignes à Opus stp ») :

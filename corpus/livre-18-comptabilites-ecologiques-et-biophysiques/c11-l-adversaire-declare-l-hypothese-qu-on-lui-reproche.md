@@ -27,20 +27,22 @@ verifications_en_attente:
      durable ; « soutenabilité forte » est une qualification du corpus (§ 3). Quatre : l'annexe nomme plus de trois
      omissions, et donne le sens de l'écart pour plusieurs (§ 4 et § 6). Cinq : « one useful indicator » n'est pas
      la règle des trois publications ; « mot pour mot » ne tient pas à la lettre (§ 5). Six : le nombre de cent
-     quarante-six pays n'est pas dans le chapitre lu, et l'entrée d'origine donnait 148 pages à l'ouvrage (§ 1)."
+     quarante-six pays n'est pas dans le chapitre lu, et l'entrée d'origine donnait 148 pages à l'ouvrage (§ 1). Ce
+     nombre est celui que la pièce de L18.C14 donne, page 4, pour l'édition de 2021."
   - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, SANS ÊTRE RÉÉCRITES. La première est périmée pour
      Solow, ouvert par L18.C16, et pour Neumayer, ouvert par L18.C18, tous deux en brouillon, sources ouvertes ;
      elle tient pour Hartwick et pour Pearce et Atkinson. La deuxième tient : l'édition de 2024 est la pièce de
      L18.C23, en brouillon, sources ouvertes, et aucun énoncé de méthode n'a été recoupé contre elle. La troisième
      tient. La quatrième cite la pièce de L18.C12, dont la passe a montré que la phrase y est rapportée, sous
-     « it has been argued that », et coupée. La cinquième cite la pièce de L18.C14, en brouillon, source à
-     requalifier, non contrôlée ici. La sixième est soldée pour la lecture : le chapitre 1 est lu en entier ; son
+     « it has been argued that », et coupée. La cinquième cite la pièce de L18.C14, ouverte par sa passe du même
+     jour : ses trois fragments sont aux pages II et III de la pièce, et la phrase qui suit le premier annonce
+     des estimations de meilleure qualité. La sixième est soldée pour la lecture : le chapitre 1 est lu en entier ; son
      troisième point attribue l'indicateur à Pearce et Atkinson, que l'ouvrage ne nomme pas ensemble."
   - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui de la section 2 dit une section là où la pièce a une
      sous-section d'annexe. Celui de la section 4 dit que la source chiffre l'omission ; elle n'en chiffre aucune."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C12, L18.C16, L18.C18 et L18.C23 : brouillon,
-     sources ouvertes. L12.C01, L17.C05, L18.C01, L18.C10, L18.C14, L20.C24, L24.C05 et L26.C10 : brouillon,
-     sources à requalifier. La règle des trois publications est invoquée au § 5 sans renvoi : L18.C10 et L26.C10
+     sources ouvertes. L12.C01, L17.C05, L18.C01, L18.C10, L20.C24, L24.C05 et L26.C10 : brouillon,
+     sources à requalifier ; L18.C14 : brouillon, sources ouvertes depuis sa passe du même jour. La règle des trois publications est invoquée au § 5 sans renvoi : L18.C10 et L26.C10
      la nomment."
   - "**LE VERSANT THÉORIQUE DU CORPUS ADVERSE RESTE ABSENT, ET CE CHAPITRE NE LE
      REMPLACE PAS.** Solow, Hartwick, Pearce et Atkinson, Neumayer ne sont pas
