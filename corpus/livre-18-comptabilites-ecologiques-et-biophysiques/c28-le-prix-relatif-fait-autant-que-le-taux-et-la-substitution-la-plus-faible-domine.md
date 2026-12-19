@@ -42,8 +42,8 @@ verifications_en_attente:
   - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui du chapitre affirme ses deux résultats sans leurs conditions ;
      celui de la section 3 dit une règle d'agrégation là où la pièce écrit deux phrases au conditionnel."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L18.C17, L18.C19, L18.C21 et L18.C24 : brouillon, sources
-     ouvertes, comme L18.C16 depuis sa passe du même jour. L18.C25, L24.C01 et L11.C30 : brouillon, sources à
-     requalifier. Le traité de Neumayer résume
+     ouvertes, comme L18.C16 depuis sa passe du même jour. L24.C01 et L11.C30 : brouillon, sources à
+     requalifier ; L18.C25 : brouillon, source ouverte depuis sa passe du même jour. Le traité de Neumayer résume
      un travail des mêmes auteurs daté de 2008 (L18.C24 § 1) ; que ce soit le même travail n'est pas vérifié."
   - "**RÉSERVE D'ÉDITION, ET C'EST LA CINQUIÈME DE CE TYPE EN DEUX JOURS.** Le
      corpus lit un DOCUMENT DE TRAVAIL de 2007 dont le texte déclare lui-même
