@@ -50,8 +50,9 @@ verifications_en_attente:
      faisabilité. Le régime des droits de S1 était écrit libre ; L18.C23 retient citation_seule pour la même
      clause, et cette passe s'y aligne."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C11, L18.C12, L18.C16, L18.C17, L18.C18 et
-     L18.C23 : brouillon, sources ouvertes. L18.C05, L18.C10, L18.C13 et L25.C01 : brouillon, sources à
-     requalifier. La citation prêtée à L18.C13 au § 5 vient d'une pièce non ouverte, et n'est pas contrôlée."
+     L18.C23 : brouillon, sources ouvertes. L18.C05, L18.C10 et L25.C01 : brouillon, sources à
+     requalifier ; L18.C13 : brouillon, source ouverte depuis sa passe du même jour, et la citation qui lui est
+     prêtée au § 5 est à la page 6 de sa pièce."
   - "**CE N'EST PAS LE RAPPORT PHARE, C'EST UN RAPPORT TECHNIQUE PRÉPARATOIRE.**
      Il évalue **la faisabilité** d'ajouter l'eau aux comptes ; **il ne publie
      aucune valeur de l'eau pour aucun pays.** **Le corpus ne sait donc pas ce que
@@ -153,7 +154,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ::hypothese:: **LE BIAIS DE VISIBILITÉ, quatrième source.** Le rapport retient deux services écosystémiques liés à l'eau parce qu'ils sont *« the most relevant and **tractable to measure** »* [S1]. **« Tractable to measure » est le critère de sélection, et il est déclaré.** **L18.C11 l'avait vu chez un adversaire, L18.C12 chez une critique, L18.C13 chez une institution intergouvernementale ; il est ici chez celui qui construit le chiffre.**
 
-::etat:: **Le critère a deux termes, et la pièce donne un motif de fond** [S1]. Elle écrit « the most relevant and tractable to measure » (p. III), puis : « The two most important services for valuation are water supply and water purification. » (p. 20), la qualité de l'eau décidant de ses usages. L18.C12, à sa passe, a montré que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle ; L18.C13 est en brouillon, sources à requalifier.
+::etat:: **Le critère a deux termes, et la pièce donne un motif de fond** [S1]. Elle écrit « the most relevant and tractable to measure » (p. III), puis : « The two most important services for valuation are water supply and water purification. » (p. 20), la qualité de l'eau décidant de ses usages. L18.C12, à sa passe, a montré que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle ; L18.C13 est en brouillon, source ouverte depuis sa passe du 2026-12-19.
 
 ::hypothese:: **« Le critère de sélection » est à borner.** La mesurabilité est l'un des deux critères écrits, et le second vient avec un motif. « Quatrième source » est un compte recopié à la main. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 

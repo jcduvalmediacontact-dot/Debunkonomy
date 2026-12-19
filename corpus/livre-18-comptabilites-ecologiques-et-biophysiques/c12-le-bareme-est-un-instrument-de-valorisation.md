@@ -49,8 +49,8 @@ verifications_en_attente:
      la section 2 dit qu'aucune ne se corrige en améliorant le barème : c'est une inférence du corpus, que la pièce
      ne porte pas."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L18.C09 et L11.C13 : brouillon, sources ouvertes. L18.C05,
-     L18.C10, L18.C13, L18.C15, L7.C22, L25.C01 et L26.C11 : brouillon, sources à requalifier ; L18.C11 : brouillon,
-     source ouverte depuis sa passe du même jour. L11.C13 § 8
+     L18.C10, L18.C15, L7.C22, L25.C01 et L26.C11 : brouillon, sources à requalifier ; L18.C11 et L18.C13 : brouillon,
+     sources ouvertes depuis leur passe du même jour. L11.C13 § 8
      écrit de ce chapitre qu'il repose sur une pièce à requalifier : périmé par cette passe, signalé à l'instance 01,
      le Livre 11 n'étant pas de l'instance 02."
   - "**LE CORPUS LIT UN MANUSCRIT ACCEPTÉ, NON LE TEXTE PUBLIÉ.** Pagination et

@@ -47,8 +47,8 @@ verifications_en_attente:
      la borne. Celui de la section 7 dit le critère propre à Solow. Celui de la section 5 attribue l'indicateur à
      des auteurs que la pièce ne nomme pas. Celui de la section 3 porte un compte recopié à la main."
   - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C12, L18.C17, L18.C18, L18.C23 et L26.C01 :
-     brouillon, sources ouvertes. L18.C05, L18.C10, L18.C13, L20.C24, L25.C01 et L25.C07 :
-     brouillon, sources à requalifier ; L18.C11 et L18.C14 : brouillon, sources ouvertes depuis leur passe du même jour. L20.C24 est cité au corps et absent des renvois."
+     brouillon, sources ouvertes. L18.C05, L18.C10, L20.C24, L25.C01 et L25.C07 :
+     brouillon, sources à requalifier ; L18.C11, L18.C13 et L18.C14 : brouillon, sources ouvertes depuis leur passe du même jour. L20.C24 est cité au corps et absent des renvois."
   - "**LE CORPUS LIT UN DOCUMENT DE TRAVAIL, NON L'ARTICLE PUBLIÉ.** Solow 1973
      (MIT WP 103) contre Solow 1974 (*Review of Economic Studies*). **Aucune
      citation retenue ici ne doit être publiée sans collationnement avec l'article
