@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-08
+revision_de_fond: 2026-12-20
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -16,6 +16,11 @@ sources_primaires:
     reference: "**Les quatre chapitres de la tranche et les trois sources qu'ils ont ouvertes de première main. L24.C01** — Richardson, Steffen, Lucht et al., Science Advances 2023, régime **`citation_seule`** : **neuf variables de contrôle, six limites dépassées, aucune unité commune** ; **F13 posé**. **L24.C02** — Rockström, Gupta, Qin, Lade et al., Nature 2023, régime **`libre`** : **une limite juste par domaine, plus stricte que la limite sûre pour le climat et les aérosols** ; **F13 restreint le jour même**. **L24.C03** — PNUE, Global Resources Outlook 2024, régime **`citation_seule`** : **l'extraction et la transformation des matières déterminent plus de 55 % des émissions et plus de 90 % de la pression foncière sur la biodiversité et l'eau** ; **F10 renforcé et déplacé**. **L24.C04** — relecture des deux premières sources : **l'agrégat mondial peut être tenu pendant que la limite est violée** ; **F13 reçoit une seconde face, spatiale**"
     etat_lecture: a_requalifier
 verifications_en_attente:
+  # PASSE DU 2026-12-20, lot 3 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 3 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
+  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, le type du chapitre : il récapitule cinq chapitres sur sept et pourrait relever du type synthèse, que la convention ouvre depuis sa révision 15 ; s'il le devient, il doit couvrir L24.C06 et L24.C07. Deux, « métrologique et non morale, et c'est ce qui la rend solide », à l'état en section 2, déjà tempéré par la dernière vérification ci-dessous : les pièces lues ne disent rien de ce qui se compense. Trois, « pour huit dimensions sur neuf », repris de L24.C04 où il est inscrit à décider. Quatre, deux énoncés à l'état de la section 4 qui sont des lectures du corpus : la définition quantitative de régénératif, et la règle des gains nets dite confirmée par la physique. Le résumé, non touché, garde les formulations d'avant la passe."
+  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. L'entrée S1, qui renvoie au corpus lui-même, est laissée en l'état et à requalifier, selon la méthode retenue ; ce qu'elle dit de L24.C01 est périmé depuis le lot 1. Au corps : « neuf variables, neuf unités » aligné deux fois sur L24.C01 ; deux citations rendues à leur casse ; quatre mentions datées — le livre a sept chapitres, l'état de 2023 est dépassé par L24.C07, les gains du rapport des ressources sont des scénarios et la même source tient le découplage pour possible, l'acquisition de la critique est faite par L24.C06."
+  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première est soldée : L24.C06 a ouvert la critique. Les quatre autres restent en l'état."
+  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L11.C13, L22.C04, L24.C02, L26.C01, L26.C02, L24.C06, L24.C07 : brouillon, sources ouvertes. L11.C24, L18.C01, L24.C01, L24.C04, L25.C05, L17.C05 : brouillon, sources à requalifier ou candidates pour partie. L24.C03 : passés dans le même lot."
   - "**LE CORPUS TIENT UN CADRE, PAS UN CONSENSUS, ET L'ACQUISITION DE RANG 1
      RESTE OUVERTE.** Les deux sources principales **partagent plusieurs auteurs
      et un même programme de recherche.** **La seule critique publiée que le
@@ -56,22 +61,22 @@ verifications_en_attente:
      deux écoles**, et F13 est amendé en conséquence au protocole."
 resume: "Ce chapitre clôt la première tranche du livre à cinq chapitres et en donne le verdict. La tranche a ouvert trois sources de première main et elle a rempli les deux fonctions que l'auteur avait assignées au livre. Elle établit ce qui doit être maintenu, par neuf variables de contrôle assorties de leur limite, de leur valeur de référence et de leur valeur actuelle, dont six sont dépassées. Et elle répond à la question des seuils non compensables, non par un principe moral mais par une propriété du système décrit, puisque les neuf variables sont exprimées dans neuf unités sans commune mesure et que le cadre ne comporte ni total ni pondération. Elle ajoute trois résultats que le corpus n'attendait pas. Le premier est que la limite juste est plus stricte que la limite sûre pour le climat et les aérosols, ce qui signifie qu'un dispositif se réclamant de la justice ne peut pas se calibrer sur la seule sécurité planétaire. Le deuxième est que les neuf dimensions, faute d'unité commune, ont néanmoins un déterminant commun qui se compte en tonnes, de sorte que le reflux trouve une assiette là où l'émission ne trouve pas d'échelle. Le troisième est qu'un budget mondial n'est pas partageable pour huit dimensions sur neuf, l'agrégat pouvant être tenu pendant que la limite est violée, ce qui oblige le dispositif à émettre sous contrainte de lieu."
 concepts: [limites_planetaires, plafond_ecologique, plancher_social, decouplage, qualification_regenerative, entropie]
-renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04, L25.C05, L26.C01, L26.C02, L17.C05]
+renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04, L25.C05, L26.C01, L26.C02, L17.C05, L24.C06, L24.C07]
 ---
 
 # Portée de la tranche
 
-::etat:: **Cinq chapitres, trois sources ouvertes de première main, et les deux fonctions que l'auteur avait assignées au livre sont remplies dans leur principe.**
+::etat:: **Cinq chapitres, trois sources ouvertes de première main, et les deux fonctions que l'auteur avait assignées au livre sont remplies dans leur principe.** Mention du 2026-12-20 : le livre compte depuis sept chapitres et cinq pièces, L24.C06 ayant ouvert une revue critique du cadre et L24.C07 le bilan de 2025 ; ce chapitre récapitule les cinq premiers et n'est pas réécrit.
 
 ## 1. Ce qui doit être maintenu
 
-::etat:: **Neuf variables de contrôle, avec pour chacune la valeur de référence holocène, la limite, le seuil de haut risque et la valeur actuelle.** **Six des neuf limites sont dépassées** [L24.C01]. **Climat 417 ppm contre 350. Extinctions plus de 100 par million d'espèces-années contre 10. Appropriation de la production primaire 30 % contre 10. Azote 190 Tg par an contre 62. Phosphore 22,6 contre 11. Forêts 60 % contre 75. Eau bleue 18,2 % contre 10,2. Eau verte 15,8 % contre 11,1.** **Entités nouvelles : limite zéro.**
+::etat:: **Les variables de contrôle de neuf processus, avec pour chacune la valeur de référence holocène, la limite, le seuil de haut risque et la valeur actuelle.** **Six des neuf limites sont dépassées** [L24.C01]. **Climat 417 ppm contre 350. Extinctions plus de 100 par million d'espèces-années contre 10. Appropriation de la production primaire 30 % contre 10. Azote 190 Tg par an contre 62. Phosphore 22,6 contre 11. Forêts 60 % contre 75. Eau bleue 18,2 % contre 10,2. Eau verte 15,8 % contre 11,1.** **Entités nouvelles : limite zéro.** C'est l'état de 2023. L24.C07 en compte sept depuis le bilan de 2025, et lit sur la pièce, ouverte là-bas, que le septième franchissement tient à la révision d'une valeur de référence.
 
 ::etat:: **Et une seconde couche, sociale, s'y superpose** [L24.C02]. **Pour le climat et les aérosols, la limite JUSTE est plus stricte que la limite SÛRE** — 1,0 °C contre 1,5 °C — **ce qui signifie que les gens subissent un dommage significatif avant que le système ne se déstabilise.** **Sept des huit limites globales sûres et justes sont déjà franchies.**
 
 ## 2. Quels seuils ne sont pas compensables
 
-::etat:: **La réponse est métrologique et non morale, et c'est ce qui la rend solide.** **Les neuf variables sont exprimées dans neuf unités sans aucune commune mesure, et le cadre ne comporte ni total, ni indice composite, ni pondération** [L24.C01]. **Payer pour du carbone ne rend pas d'azote.**
+::etat:: **La réponse est métrologique et non morale, et c'est ce qui la rend solide.** **Les variables de contrôle des neuf processus sont exprimées dans des unités sans commune mesure, et le cadre ne comporte ni total, ni indice composite, ni pondération** [L24.C01]. **Payer pour du carbone ne rend pas d'azote.**
 
 ::etat:: **F13 est posé sur ce fondement, puis restreint deux fois dans la même journée.** **Restreint une première fois par L24.C02** : la compensation d'un dommage humain économique est possible et déclarée nécessaire ; l'impossibilité vaut entre dimensions du système Terre. **Restreint une seconde fois par L25.C03** : le droit climatique nomme des « pertes autres qu'économiques », qui ne se convertissent pas davantage. **Trois régimes, et non un.**
 
@@ -79,7 +84,7 @@ renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04
 
 ## 3. Les trois résultats que le corpus n'attendait pas
 
-::hypothese:: **PREMIER — LA JUSTICE CONTRAINT PLUS QUE LA SÉCURITÉ, ET ELLE COÛTE DE LA MATIÈRE.** Un dispositif qui se réclame de la justice ne peut pas se calibrer sur la seule stabilité planétaire [L24.C02] ; **et viser 1,5 °C plutôt que 2 °C « to maximize climate justice would mean EVEN GREATER DEMAND » de minéraux** [L24.C03]. **Les deux objectifs ne sont pas convergents, et le corpus ne peut pas les présenter comme tels.**
+::hypothese:: **PREMIER — LA JUSTICE CONTRAINT PLUS QUE LA SÉCURITÉ, ET ELLE COÛTE DE LA MATIÈRE.** Un dispositif qui se réclame de la justice ne peut pas se calibrer sur la seule stabilité planétaire [L24.C02] ; **et viser 1,5 °C plutôt que 2 °C « to maximize climate justice would mean even greater demand » de minéraux** [L24.C03]. **Les deux objectifs ne sont pas convergents, et le corpus ne peut pas les présenter comme tels.**
 
 ::hypothese:: **DEUXIÈME — PAS D'UNITÉ COMMUNE, MAIS UN DÉTERMINANT COMMUN.** L'extraction et la transformation des ressources matérielles déterminent **plus de 55 % des émissions de gaz à effet de serre**, **40 % des effets sanitaires des particules**, et la biomasse seule **plus de 90 % de la perte de biodiversité et du stress hydrique liés aux terres** [L24.C03]. **L'absence d'unité commune n'implique pas l'absence de levier commun**, et ce levier se compte en tonnes.
 
@@ -91,7 +96,7 @@ renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04
 
 ::etat:: **Une définition quantitative de « régénératif », que L11.C13 n'avait pas : est régénérative une activité qui rapproche une variable de contrôle de sa limite** [L24.C01]. **La graduation que L22.C04 déclarait manquante a enfin une échelle — neuf échelles, plutôt.**
 
-::etat:: **Sa raison d'être physique, écrite dans la source la plus citée du domaine** : « The NPP required to support future societies must [...] increasingly be generated through **ADDITIONAL PRODUCTION OF NPP above the Holocene baseline** » [L24.C01]. **La science ne demande pas seulement de cesser de prélever : elle demande de produire davantage.**
+::etat:: **Sa raison d'être physique, écrite dans la source la plus citée du domaine** : « The NPP required to support future societies must [...] increasingly be generated through **additional production of NPP above the Holocene baseline** » [L24.C01]. **La science ne demande pas seulement de cesser de prélever : elle demande de produire davantage.**
 
 ::etat:: **Et la règle des gains nets, confirmée par la physique** — la même phrase excluant la production affectée aux puits de carbone. **Le droit positif l'écrivait déjà [L22.C04] ; la tranche l'établit par une autre voie.**
 
@@ -99,13 +104,13 @@ renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04
 
 ::etat:: **L'émission d'un scalaire contre un vecteur à neuf composantes sans métrique** [L24.C01]. **Trois issues, et la seule praticable exige d'assumer la clé d'agrégation comme une décision politique explicite, révisable et attaquable — non comme un fait scientifique.**
 
-::etat:: **F10 dans sa forme la plus documentée, par une source qui ne lui est pas hostile** [L24.C03] : **mobilité −50 % de stocks matériels, bâtiment −25 %, alimentation −5 % de terre, sans monnaie nouvelle.** **Et la même source dit ce qui bloque — subventions dommageables, financiarisation des marchés de matières premières, concentration du pouvoir de décision — ce qui DÉPLACE F10 plutôt que de le confirmer simplement.**
+::etat:: **F10 dans sa forme la plus documentée, par une source qui ne lui est pas hostile** [L24.C03] : **mobilité −50 % de stocks matériels, bâtiment −25 %, alimentation −5 % de terre, sans monnaie nouvelle.** **Et la même source dit ce qui bloque — subventions dommageables, financiarisation des marchés de matières premières, concentration du pouvoir de décision — ce qui DÉPLACE F10 plutôt que de le confirmer simplement.** Ces gains sont des sorties de scénarios à l'horizon 2060. Et la même source tient le découplage pour possible avec la croissance, ce que L24.C03 § 2 porte depuis le 2026-12-20, sur la pièce ouverte là-bas.
 
 ::etat:: **La contrainte de lieu, qui interdit d'arbitrer l'émission par le coût** [L24.C04] — **le contraire d'un raisonnement d'efficacité, et une complication sérieuse pour L11.C24.**
 
 ## 6. Ce qui reste
 
-::etat:: **L'ACQUISITION DE RANG 1 N'EST TOUJOURS PAS FAITE, ET LE RISQUE EST DÉCLARÉ.** **Les deux sources principales partagent plusieurs auteurs et un même programme de recherche.** **Le corpus tient deux étages d'une même école et aucune contradiction**, et il doit le dire chaque fois qu'il s'en sert.
+::etat:: **L'ACQUISITION DE RANG 1 N'EST TOUJOURS PAS FAITE, ET LE RISQUE EST DÉCLARÉ.** **Les deux sources principales partagent plusieurs auteurs et un même programme de recherche.** **Le corpus tient deux étages d'une même école et aucune contradiction**, et il doit le dire chaque fois qu'il s'en sert. Mention du 2026-12-20 : l'acquisition est faite depuis, L24.C06 ayant lu en entier une revue critique du cadre, ouverte là-bas. Et les deux pièces, relues dans le lot 1, n'ont en commun que deux auteurs relevés par nom ; elles divergent sur l'échelle pertinente et sur la limite du climat, ce que L24.C02 porte en tête.
 
 ::etat:: **Aucune donnée de STOCK.** La tranche tient des flux — extraction, recharge, excédents — **et aucune réserve.** **La contrainte physique y reste une contrainte de débit et non d'épuisement**, et ce chapitre en renvoyait l'établissement au Livre 26.
 
