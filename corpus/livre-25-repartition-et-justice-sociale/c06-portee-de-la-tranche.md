@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-07
+revision_de_fond: 2026-12-20
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -16,6 +16,12 @@ sources_primaires:
     reference: "**Les cinq chapitres de la tranche et les cinq textes qu'ils ont ouverts de première main. L25.C01** — Pacte international relatif aux droits économiques, sociaux et culturels, en vigueur depuis le 3 janvier 1976 : **le plancher social est une obligation juridique, et son contenu est énuméré.** **L25.C02** — Observation générale n° 3 du Comité, lue sur une reproduction académique et non sur le document original : **noyau dur, charge de la preuve renversée, non-régression.** **L25.C03** — Accord de Paris, articles 8 et 9 : **une obligation de donner sans créance, et aucune obligation de réparer.** **L25.C04** — Règlement (UE) 2023/955 instituant le Fonds social pour le climat : **A34 écrit par un législateur, et le critère du seuil d'exemption.** **L25.C05** — Accord de Paris, articles 2 et 4 : **l'équité et la différenciation gouvernent l'application entière, et elles ne calculent pas**"
     etat_lecture: a_requalifier
 verifications_en_attente:
+  # PASSE DU 2026-12-20, lot 3 du Livre 25, sur le mot de l'auteur du même jour « Oui, lot 3 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé, balises d'état et entrée de source inchangés.
+  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR. Ce chapitre récapitule cinq chapitres dont la passe a inscrit vingt-cinq points de doctrine, cinq par chapitre ; il en hérite. Les énoncés qui en dépendent ici : « une clause absolue placée avant tout le reste », « opposable sans considération de richesse », « la charge de la preuve est renversée », « l'obligation de donner sans créance existe », « le droit ordonne les instruments », « critère d'exemption », « le droit donne les catégories, pas les chiffres », « produit de l'exigibilité », « au même rang ». Le rédacteur n'en a réécrit aucun ; il a daté ceux que la pièce dément. La conclusion, « elle est largement écrite, elle est opposable, et elle ne contient aucun chiffre », est à relire après ces décisions."
+  - "PASSE DU 2026-12-20, DETTE INSCRITE, NON CORRIGÉE. L'entrée S1, interne et à requalifier, dit encore l'observation générale n° 3 « lue sur une reproduction académique » et le Pacte « en vigueur depuis le 3 janvier 1976 ». Elle n'est pas corrigée : en changer le texte lui ferait perdre son état (E-L6). À corriger avec sa requalification."
+  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Un paragraphe daté en tête, qui renvoie sept énoncés à leur chapitre ; la lettre de l'article 9, paragraphe 4, en section 1 ; deux mentions datées, sections 2 et 5. Capitales d'insistance ôtées des citations."
+  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. Des trois pièces demandées à l'auteur, la décision 1/CP.21 est tenue. Les autres vérifications restent exactes."
+  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L5.C09, L11.C09, L11.C18, L25.C01, L25.C02, L25.C03, L25.C05 : brouillon, sources à requalifier ou candidates pour partie. L24.C02, L25.C04 : brouillon, sources ouvertes."
   - "**LA TRANCHE N'A OUVERT AUCUNE DONNÉE DE RÉPARTITION.** Elle tient cinq
      corps de règles et **aucune distribution de revenus, de patrimoines ou
      d'accès aux besoins essentiels.** **Le livre ne peut donc pas dire de
@@ -43,6 +49,8 @@ renvois: [L5.C09, L11.C09, L11.C18, L24.C02, L25.C01, L25.C02, L25.C03, L25.C04,
 
 ::etat:: **Six chapitres, cinq textes ouverts de première main, deux traités et un règlement lus dans leur texte.** **Et un résultat que le corpus n'attendait pas : presque tout ce que ce livre devait construire existe déjà en droit.**
 
+::etat:: Mention du 2026-12-20 : les cinq chapitres ont été repris sur pièce, et ce récapitulatif, écrit le 2026-09-07, ne l'a pas été. Les cinq pièces y sont à l'état ouvert, à l'entrée S1 de chacun. Sept de ses énoncés ne tiennent plus à la lettre, et chacun se lit désormais dans le chapitre qui le porte. La date du 3 janvier 1976 n'est pas lue sur pièce (L25.C01 § 1). La phrase « In no case may a people be deprived of its own means of subsistence » a pour sujet un peuple et suit une réserve que la citation coupait (L25.C01 § 1). Le manquement au noyau dur est constaté prima facie, dans un paragraphe qui veut que l'appréciation tienne compte des contraintes de ressources (L25.C02 § 1). La démonstration exigée de l'État se fait dans un examen de rapports, sans requérant (L25.C02 § 2). La mesure « délibérément régressive » de l'observation générale vise un recul dans la réalisation des droits, et le texte ne parle pas de prélèvement (L25.C02 § 3). La décision qui accompagne l'Accord de Paris est lue : elle exclut que l'article 8 fonde une responsabilité ou une indemnisation, et elle porte un plancher de 100 milliards de dollars par an (L25.C03 § 1 et § 2). La formule de la clé de répartition du Fonds social pour le climat est lue, à l'annexe I du règlement (L25.C04 § 5).
+
 ## 1. Ce que la tranche a trouvé, et qui était déjà là
 
 ::etat:: **LE PLANCHER SOCIAL EST UNE OBLIGATION JURIDIQUE, PAS UN CHOIX DE MODÉLISATION.** En vigueur depuis le 3 janvier 1976, contenu énuméré — nourriture, habillement, logement, santé, sécurité sociale, éducation, travail — **et une clause absolue placée avant tout le reste : « In no case may a people be deprived of its own means of subsistence »** [L25.C01].
@@ -51,13 +59,13 @@ renvois: [L5.C09, L11.C09, L11.C18, L24.C02, L25.C01, L25.C02, L25.C03, L25.C04,
 
 ::etat:: **LA CHARGE DE LA PREUVE EST RENVERSÉE.** Un État qui impute son manquement au manque de ressources doit démontrer que **tout effort** a été fait pour employer **toutes** les ressources dont il dispose, **en priorité** pour ces obligations [L25.C02].
 
-::etat:: **L'OBLIGATION DE DONNER SANS CRÉANCE EXISTE.** L'article 9 § 1 de l'Accord de Paris écrit que les pays développés **fournissent** des ressources financières, et son § 4 que celles de l'adaptation doivent être **publiques et sous forme de dons** [L25.C03].
+::etat:: **L'OBLIGATION DE DONNER SANS CRÉANCE EXISTE.** L'article 9 § 1 de l'Accord de Paris écrit que les pays développés **fournissent** des ressources financières, et son § 4 dit la nécessité de prévoir, pour l'adaptation, des ressources **d'origine publique et sous forme de dons** [L25.C03].
 
 ::etat:: **ET A34 EST ÉCRIT PAR UN LÉGISLATEUR, QUI EN A TIRÉ UN FONDS.** Prélèvement finançant sa propre compensation ; critère d'exemption fondé sur le revenu **et l'incapacité d'agir sur la cause** ; aide directe **temporaire, décroissante et plafonnée à 37,5 %** ; **obligation contractuelle de transmission intégrale du bénéfice** [L25.C04].
 
 ## 2. Ce que la tranche n'a trouvé nulle part
 
-::etat:: **LE NOMBRE.** **Aucun des cinq textes ne dit combien chacun doit.** **Le seul exemple de clé chiffrée est intra-européen, et sa formule n'est pas ouverte** [L25.C04].
+::etat:: **LE NOMBRE.** **Aucun des cinq textes ne dit combien chacun doit.** **Le seul exemple de clé chiffrée est intra-européen, et sa formule n'est pas ouverte** [L25.C04]. Mention du 2026-12-20 : cette formule est lue depuis (L25.C04 § 5) ; elle calcule une clé entre États à partir de six variables.
 
 ::hypothese:: **Et le chapitre précédent a établi que ce n'est pas un accident.** **Le barème écologique certifie sans mesurer ; le noyau dur se constate sans être chiffré ; les limites planétaires se juxtaposent sans s'agréger ; le droit climatique différencie sans répartir.** **Quatre corps de règles, quatre refus du nombre** [L25.C05].
 
@@ -89,6 +97,6 @@ renvois: [L5.C09, L11.C09, L11.C18, L24.C02, L25.C01, L25.C02, L25.C03, L25.C04,
 
 ::etat:: **LA DETTE DÉCLARÉE PAR L5.C09 N'EST PAS SOLDÉE.** La contrainte de rédaction du 2026-09-04 exigeait des **coûts humains** ; **cette tranche n'en a chiffré aucun.** **Le manquement reste enregistré, et il est désormais porté par deux livres.**
 
-::etat:: **TROIS PIÈCES SONT DEMANDÉES À L'AUTEUR**, toutes derrière une vérification anti-robot que le corpus ne contourne pas — **l'avis consultatif de la Cour internationale de justice du 23 juillet 2025, la décision qui accompagne l'Accord de Paris, et la seule critique publiée du cadre des limites planétaires.** **La première décide de la question centrale de L25.C03.**
+::etat:: **TROIS PIÈCES SONT DEMANDÉES À L'AUTEUR**, toutes derrière une vérification anti-robot que le corpus ne contourne pas — **l'avis consultatif de la Cour internationale de justice du 23 juillet 2025, la décision qui accompagne l'Accord de Paris, et la seule critique publiée du cadre des limites planétaires.** **La première décide de la question centrale de L25.C03.** Mention du 2026-12-20 : la décision est tenue et lue (L25.C03 § 2) ; l'avis de la Cour ne l'est pas.
 
 ::hypothese:: **Et le corpus enregistre le renversement, qui est le troisième de la journée après ceux des Livres 21 et 22.** **Il est entré dans ce livre pour construire une théorie de la répartition ; il en sort en ayant constaté qu'elle est largement écrite, qu'elle est opposable, et qu'elle ne contient aucun chiffre.** **Ce qui reste à faire n'est pas de la fonder — c'est de la calculer, et personne ne l'a fait.**

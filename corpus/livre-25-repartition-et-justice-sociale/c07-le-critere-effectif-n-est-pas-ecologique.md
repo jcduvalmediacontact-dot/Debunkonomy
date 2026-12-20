@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-08
+revision_de_fond: 2026-12-20
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -16,6 +16,11 @@ sources_primaires:
     reference: "**Le corpus lui-même — les SEPT renforts versés à la commande de ce livre le 2026-09-08 par des chapitres qui ne se cherchaient pas : L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L26.C11 et L20.C24-C25.** **CE CHAPITRE N'OUVRE AUCUNE SOURCE NOUVELLE ET NE PRÉTEND PAS LE FAIRE.** **Chaque énoncé cité ici est adossé à la source ouverte par le chapitre qui l'a relevé, et à lui seul** — plateforme intergouvernementale sur la biodiversité (chapitres 3 et 4 de l'évaluation des valeurs, 2022), manuel Routledge sur la marchandisation (2023), résolution A/RES/70/1 dans ses deux versions authentiques, communication et article de revue sur les rendements exergétiques agrégés, statuts du Fonds monétaire international et de la Banque internationale pour la reconstruction et le développement (Recueil des traités, volume 2). **Ce chapitre les assemble ; il ne les rouvre pas.**"
     etat_lecture: a_requalifier
 verifications_en_attente:
+  # PASSE DU 2026-12-20, lot 3 du Livre 25, sur le mot de l'auteur du même jour « Oui, lot 3 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé, balises d'état et entrée de source inchangés.
+  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, trois points. Un, section 1, hypothèse : « la question n'y est presque jamais posée » ; L18.C13 § 5 porte désormais que 48 % des valorisations représentent des parties prenantes diverses, et que les buts se recouvrent. Deux, section 5 : le septième constat et la « réponse partielle » sur l'autorité tiennent sur quatre chapitres dont les sources ne sont pas rouvertes. Trois, la neuvième voie ci-dessous : la fourchette de contraction du produit est, en L26.C13, dans un paragraphe d'hypothèse."
+  - "PASSE DU 2026-12-20, DETTE INSCRITE, NON CORRIGÉE. L'entrée S1, interne et à requalifier, écrit que chaque énoncé est adossé à une source ouverte ; c'est vrai de six constats sur sept au jour de la passe. Elle n'est pas corrigée (E-L6)."
+  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Chaque citation reprise a été cherchée dans le chapitre qui la porte, et retrouvée. Section 1 : ce que mesurent les quatre pour cent. Section 7 : l'état de lecture derrière les sept constats. Trois chapitres cités au corps ajoutés aux renvois. Capitales d'insistance ôtées des citations."
+  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L11.C13, L18.C12, L18.C13, L18.C15, L26.C11, L18.C16, L26.C13, L18.C11, L18.C14, L26.C12 : brouillon, sources ouvertes. L11.C30, L12.C02, L12.C03, L20.C24, L20.C25, L25.C01 : brouillon, sources à requalifier ou candidates pour partie."
   - "**AUCUN DES SEPT CONSTATS N'EST MESURÉ SUR LE DISPOSITIF, ET LE CHAPITRE NE
      DOIT PAS ÊTRE LU COMME S'IL L'ÉTAIT.** Ils portent sur des paiements pour
      services écosystémiques, des certifications, un cadre onusien et deux
@@ -58,7 +63,7 @@ verifications_en_attente:
      **CE QUI MANQUE N'EST DONC PAS LE TAUX, C'EST LE CRITÈRE.**"
 resume: "Ce chapitre n'ouvre aucune source et assemble sept constats versés le même jour à la commande de ce livre par des chapitres qui ne se cherchaient pas. Il établit que ces sept voies indépendantes aboutissent au même endroit. Le premier constat est que le critère effectivement retenu par les dispositifs existants les plus proches n'est pas écologique mais économique, le niveau des paiements pour services écosystémiques étant fixé politiquement et principalement d'après le coût d'opportunité, c'est-à-dire le prix de la renonciation du détenteur. Le deuxième est que la justice n'est considérée que dans une valorisation sur vingt-cinq. Le troisième est que la capacité de mesure manque le plus là où les besoins sont le moins couverts. Le quatrième est que les dispositifs conçus à l'échelle internationale et non adaptés au contexte local excluent les pratiques locales et accroissent les inégalités. Le cinquième est que le coût de la preuve exclut par la taille. Le sixième est que les usages qui dégradent le rendement énergétique d'un pays sont ceux qui accompagnent la sortie de la pauvreté. Le septième est que dans les trois textes internationaux ouverts, la supranationalité n'est jamais une autonomie mais une compétence exercée sous condition de consentement national. Le chapitre en tire que le perdant est le même dans cinq de ces sept constats, à savoir celui dont la pratique n'entre pas dans la grille, et que la commande adressée à ce livre ne porte donc pas seulement sur un critère à choisir mais sur une asymétrie à corriger. Il expose enfin la réponse la plus sérieuse que le dispositif puisse opposer, à savoir qu'un barème publié et uniforme diffère d'un critère négocié au cas par cas, et déclare que le corpus n'a rien contre cette réponse et qu'aucun chapitre ne l'a éprouvée."
 concepts: [plancher_social, essentiel_insolvable, bareme, communs, polycentricite, dette_ecologique]
-renvois: [L11.C13, L11.C30, L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L20.C24, L20.C25, L25.C01, L26.C11, L18.C16, L26.C13]
+renvois: [L11.C13, L11.C30, L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L20.C24, L20.C25, L25.C01, L26.C11, L18.C16, L26.C13, L18.C11, L18.C14, L26.C12]
 ---
 
 # Le critère effectif n'est pas écologique
@@ -67,11 +72,13 @@ renvois: [L11.C13, L11.C30, L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L20.C24
 
 ## 1. Ce que les dispositifs existants retiennent effectivement
 
-::etat:: **PREMIER CONSTAT, ET IL EST EMPIRIQUE** [L18.C12]. La grande majorité des paiements pour services écosystémiques sont conduits par des États, financés par l'impôt, et *« the level of payments is **POLITICALLY SET, mainly based on OPPORTUNITY COSTS** or negotiations with concerned stakeholders »*.
+::etat:: **PREMIER CONSTAT, ET IL EST EMPIRIQUE** [L18.C12]. La grande majorité des paiements pour services écosystémiques sont conduits par des États, financés par l'impôt, et *« the level of payments is **politically set, mainly based on opportunity costs** or negotiations with concerned stakeholders »*.
 
 ::hypothese:: **Le coût d'opportunité est ce que le détenteur renonce à gagner. Ce n'est pas ce que la nature vaut.** **Le critère effectivement retenu par la famille d'instruments la plus proche du dispositif est donc économique et distributif, non écologique** — et il est indexé sur la position de celui qui détient.
 
 ::etat:: **DEUXIÈME CONSTAT** [L18.C13]. Dans la revue systématique de la plateforme intergouvernementale, **la justice est considérée dans 4 % des valorisations**, contre 65 % pour la soutenabilité écologique et 31 % pour le bien-être humain.
+
+::etat:: L18.C13 § 5 borne ce chiffre, sur une pièce qui y est à l'état ouvert. Les quatre pour cent sont les valorisations dont la justice est le but déclaré ; la figure avertit que les buts se recouvrent souvent. Le même résumé écrit par ailleurs qu'un nombre considérable de valorisations, 48 %, représentent des parties prenantes diverses.
 
 ::hypothese:: **Le corpus n'en conclut pas que les valorisations sont injustes.** **Il conclut que la question n'y est presque jamais posée** — et qu'un dispositif qui reprendrait les méthodes de ce champ hériterait de ce silence sans avoir à le décider.
 
@@ -85,7 +92,7 @@ renvois: [L11.C13, L11.C30, L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L20.C24
 
 ::etat:: **QUATRIÈME CONSTAT** [L18.C15]. Les dispositifs *« **designed at international scales and not adapted to the local context** can **exclude local management practices and increase inequalities** among stakeholders »*.
 
-::etat:: **CINQUIÈME CONSTAT, et le corpus ne l'avait pas instrumenté** [L18.C15]. Les incitations sont souvent insuffisantes *« given the **HIGH COSTS FOR CERTIFICATION AND TRANSPARENCY** mechanisms, **especially for small-scale farmers** »*.
+::etat:: **CINQUIÈME CONSTAT, et le corpus ne l'avait pas instrumenté** [L18.C15]. Les incitations sont souvent insuffisantes *« given the **high costs for certification and transparency** mechanisms, **especially for small-scale farmers** »*.
 
 ::hypothese:: **Un barème exige une vérification. La vérification a un coût fixe. Un coût fixe exclut par la TAILLE.** **Ce mécanisme est distinct des autres : il ne tient ni à la métrique, ni à l'échelle, ni au biais de visibilité, mais à ce qu'il en coûte de PROUVER qu'on remplit le critère.**
 
@@ -121,6 +128,6 @@ renvois: [L11.C13, L11.C30, L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L20.C24
 
 ::etat:: **Il ne répond pas à la commande. Il en établit l'état.** **Qui sélectionne, selon quel critère, par quelle autorité, dans un pays dont les besoins essentiels ne sont pas couverts : la question reste entière.** **Ce qui change est qu'elle n'est plus une question ouverte parmi d'autres : sept voies indépendantes y mènent, et aucune n'en sort.**
 
-::etat:: **Aucun des sept constats n'est mesuré sur le dispositif.** Ils portent sur d'autres instruments. **L'assemblage établit une convergence de FORME, non une prédiction.**
+::etat:: **Aucun des sept constats n'est mesuré sur le dispositif.** Ils portent sur d'autres instruments. **L'assemblage établit une convergence de FORME, non une prédiction.** Mention du 2026-12-20 : les sept constats ont été relus sur les chapitres qui les portent, et leurs citations s'y retrouvent. Les six premiers y reposent sur des entrées de source ouvertes ; le septième, celui de l'autorité, repose en L12.C02, L12.C03, L20.C24 et L20.C25 sur des entrées qui restent à requalifier.
 
 ::etat:: **Et le corpus ne dispose d'aucun pays à besoins essentiels non couverts dans la littérature physique** — trois pays, tous à revenu élevé ou en industrialisation rapide. **C'est précisément le cas que ce livre instruit, et c'est celui dont il n'a pas de données.**
