@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: verifie
-revision_de_fond: 2026-12-21
+revision_de_fond: 2026-10-01
 autorite: canonique
 citable: true
 regime: hybride
