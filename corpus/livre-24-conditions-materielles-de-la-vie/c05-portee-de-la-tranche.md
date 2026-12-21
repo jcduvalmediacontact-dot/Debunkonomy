@@ -16,6 +16,7 @@ sources_primaires:
     reference: "**Les quatre chapitres de la tranche et les trois sources qu'ils ont ouvertes de première main. L24.C01** — Richardson, Steffen, Lucht et al., Science Advances 2023, régime **`citation_seule`** : **neuf variables de contrôle, six limites dépassées, aucune unité commune** ; **F13 posé**. **L24.C02** — Rockström, Gupta, Qin, Lade et al., Nature 2023, régime **`libre`** : **une limite juste par domaine, plus stricte que la limite sûre pour le climat et les aérosols** ; **F13 restreint le jour même**. **L24.C03** — PNUE, Global Resources Outlook 2024, régime **`citation_seule`** : **l'extraction et la transformation des matières déterminent plus de 55 % des émissions et plus de 90 % de la pression foncière sur la biodiversité et l'eau** ; **F10 renforcé et déplacé**. **L24.C04** — relecture des deux premières sources : **l'agrégat mondial peut être tenu pendant que la limite est violée** ; **F13 reçoit une seconde face, spatiale**"
     etat_lecture: a_requalifier
 verifications_en_attente:
+  # ACCORD DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, accorde » : la formule reprise de L25.C05 suit celle que l'auteur y a arrêtée le même jour (« le droit climatique différencie sans répartir »). Rien d'autre n'est touché ; aucun état enregistré.
   # PASSE DU 2026-12-20, lot 3 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 3 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
   # APRÈS AUDIT TIERS DU LOT 3, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur la pièce par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
   - "APRÈS AUDIT TIERS DU LOT 3, DETTE NON CORRIGÉE. L'entrée S1 écrit que les matières déterminent « plus de 90 % de la pression foncière sur la biodiversité et l'eau » ; L24.C03 § 4 et sa pièce le disent de la seule biomasse agricole et forestière, pour la perte de biodiversité et le stress hydrique liés à l'usage des terres. L'entrée est une occurrence historique en a_requalifier : sa référence n'est pas retouchée, pour ne pas lui faire perdre son état."
@@ -47,7 +48,7 @@ verifications_en_attente:
      totaliser."
   - "**LA CLÉ DE RÉPARTITION N'EXISTE NULLE PART.** L24.C04 établit qu'un budget
      mondial n'est même pas partageable pour huit dimensions sur neuf ; **et
-     L25.C05 établit que le droit différencie sans calculer.** **Le corpus tient
+     L25.C05 établit que le droit climatique différencie sans répartir.** **Le corpus tient
      donc l'impossibilité de la question telle qu'il la posait, et pas la
      réponse à la question reformulée.**"
   - "**AUCUN RÉGIME JURIDIQUE DES RESSOURCES N'EST OUVERT** — ni pour l'eau, ni
@@ -122,6 +123,6 @@ renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04
 
 ::etat:: **Aucun régime juridique des ressources n'est ouvert** — ni pour l'eau, ni pour les sols, ni pour les minerais. **La tranche est entièrement scientifique et statistique, alors que les quatre livres écrits autour d'elle la même journée sont entièrement juridiques.** **C'est un déséquilibre à corriger, et il est déclaré.**
 
-::hypothese:: **Et la clé de répartition n'existe nulle part.** **L24.C04 établit qu'un budget mondial n'est même pas partageable pour huit dimensions sur neuf ; L25.C05 établit que le droit différencie sans calculer.** **Le corpus tient donc l'impossibilité de la question telle qu'il la posait, et pas la réponse à la question reformulée** — qui n'est plus « comment partager un budget » mais **« comment prioriser des lieux ».**
+::hypothese:: **Et la clé de répartition n'existe nulle part.** **L24.C04 établit qu'un budget mondial n'est même pas partageable pour huit dimensions sur neuf ; L25.C05 établit que le droit climatique différencie sans répartir.** **Le corpus tient donc l'impossibilité de la question telle qu'il la posait, et pas la réponse à la question reformulée** — qui n'est plus « comment partager un budget » mais **« comment prioriser des lieux ».**
 
 ::etat:: L24.C04 § 2 rapporte pourtant que sa pièce, ouverte là-bas, répartit à l'intérieur d'une même eau, entre les communautés, les secteurs ou les nations qui la partagent, et qu'elle tient la méthode des parts par acteur pour établie dans le seul cas du climat [L24.C04]. Ce que le corpus n'a pas est une clé choisie pour son dispositif, non toute clé.

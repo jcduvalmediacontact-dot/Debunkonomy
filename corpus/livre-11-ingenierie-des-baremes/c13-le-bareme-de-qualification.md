@@ -32,6 +32,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-10-01
 verifications_en_attente: []
+  # ACCORD DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, accorde » : la formule reprise de L25.C05 suit celle que l'auteur y a arrêtée le même jour (« le droit climatique différencie sans répartir »). Rien d'autre n'est touché ; aucun état enregistré.
   # 2026-10-01, CORRECTION DE FOND, sur la transmission de Fable inscrite à l'ordre du jour le 2026-10-01 à 20 h 21, au titre de l'ordre 8, avant le dossier d'audit :
   # aux § 4, § 5 et § 8, l'énoncé qu'il n'existe presque aucun instrument pour mesurer la régénération restait écrit sans ce que le bloc comptable du même chapitre en tient sur L1.C18 § 5 ; il est gardé, et la phrase de L1.C18 § 5 lui est attachée aux trois endroits.
   # Statut inchangé.
@@ -584,7 +585,7 @@ renvois: [L1.C18, L1.C20, L1.C22, L1.C27, L1.C29, L11.C03, L11.C05, L11.C06, L11
 
 ::hypothese:: **Quatre fois, le droit refuse le nombre et le remplace par une procédure, un constat, une juxtaposition ou un principe.** **Et quatre fois, ce barème a besoin d'un nombre** : un montant à émettre, un taux de fonte, une clé de répartition, une pondération entre dimensions.
 
-::etat:: **Ce n'est ni une objection ni une excuse : c'est la localisation de ce que le dispositif doit produire seul.** **Le droit lui donne les catégories, il ne lui donnera jamais les chiffres.** **Borne portée avec la régularité** : elle vaut pour la répartition d'un effort mondial entre souverainetés, **et le droit chiffre ailleurs** — ratios prudentiels, plafonds d'aide, enveloppes budgétaires.
+::etat:: **Ce n'est ni une objection ni une excuse : c'est la localisation de ce que le dispositif doit produire seul.** **Le droit lui donne les catégories ; il ne lui donne, à ce jour, aucun de ces quatre nombres.** **Borne portée avec la régularité** : elle vaut pour la répartition d'un effort mondial entre souverainetés, **et le droit chiffre ailleurs** — ratios prudentiels, plafonds d'aide, enveloppes budgétaires.
 
 ## BALAYAGE DU LIVRE 24, QUATRIÈME — 2026-09-07
 

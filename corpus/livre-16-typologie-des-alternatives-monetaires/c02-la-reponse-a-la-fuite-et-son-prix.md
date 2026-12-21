@@ -23,6 +23,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-10-01
 verifications_en_attente: []
+  # ACCORD DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, accorde » : la formule reprise de L25.C05 suit celle que l'auteur y a arrêtée le même jour (« le droit climatique différencie sans répartir »). Rien d'autre n'est touché ; aucun état enregistré.
   # PASSE DE SOURCES DU 2026-10-01 — lot 3 de l'anneau du Livre 1, sur le « On reprend » de
   # l'auteur du 2026-10-01 (compte rendu du Moteur de 7 h 34). Règles V2 et W2 de l'auteur
   # (2026-09-28), règle 12, règle éditoriale du 2026-09-08. STATUT INCHANGÉ. Sept sections,
@@ -146,7 +147,7 @@ renvois: [L1.C10, L11.C07, L11.C24, L16.C01, L16.C03, L19.C03, L19.C05, L25.C05,
 
 ::etat:: **La rente foncière est versée aux mères selon le nombre de leurs enfants, sans condition d'origine** [S2]. La traduction précise « young children » ; le texte allemand dit « restlos in Monatsbeträgen unter die Mütter nach der Zahl der Kinder verteilt », sans cette précision [S3].
 
-::hypothese:: **C'est une clé de répartition explicite, universelle et non négociée.** L19.C05 § 5, en brouillon, tient que la charge du dispositif se répartit selon la détention, c'est-à-dire selon un fait ; L25.C05, en brouillon, tient que le droit différencie sans calculer. Ici, une clé est choisie, et son critère n'est ni la détention, ni la responsabilité, ni la capacité : c'est la charge d'enfants.
+::hypothese:: **C'est une clé de répartition explicite, universelle et non négociée.** L19.C05 § 5, en brouillon, tient que la charge du dispositif se répartit selon la détention, c'est-à-dire selon un fait ; L25.C05, en brouillon, tient que le droit climatique différencie sans répartir. Ici, une clé est choisie, et son critère n'est ni la détention, ni la responsabilité, ni la capacité : c'est la charge d'enfants.
 
 ::etat:: **Le corpus ne l'adopte pas et ne la discute pas ici.** Il enregistre qu'une clé explicite existe dans la tradition dont il se réclame, et qu'elle n'est fondée sur aucun des critères qu'il a examinés.
 
