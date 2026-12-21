@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-20
+revision_de_fond: 2026-12-21
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -22,6 +22,7 @@ sources_primaires:
     reference: "**Le corpus lui-même, et ce livre naît d'un manque qu'il a déclaré. L18** explique **COMMENT MESURER** ; aucun livre ne dit **CE QU'IL FAUT MAINTENIR**. **L5.C08** raisonne sur des catégories vides. **L18.C04** : les grandeurs physiques, et le substitut vient du sous-sol. **L11.C13** : le barème de qualification, qui doit dire ce qui est régénératif. **L22.C04** : le droit positif certifie un procédé et ne mesure pas, de sorte que **la graduation reste à produire par le dispositif**. **L1.C15** : l'essentiel est insolvable. **CHAÎNE DES TROIS LIVRES BIOPHYSIQUES ARRÊTÉE PAR L'AUTEUR** : L26 établit les contraintes physiques, L24 détermine les conditions et seuils à maintenir, L18 organise leur mesure"
     etat_lecture: a_requalifier
 verifications_en_attente:
+  # ACCORD DU 2026-12-21 À L'ARBITRAGE DU 2026-09-09, sur le mot de l'auteur du 2026-12-21 « Oui, accorde ». L'arbitrage (F13 et CRITERE-L25 au registre des arbitrages ; repris par L1.C28 § 4, vérifié) : pas de score mondial unique, plusieurs seuils non compensables, pondération politique et contestable ; limites physiques en veto, priorité décidée politiquement, montant fixé par les coûts. Repris : § 2 (titre de section compris), § 3, deuxième point du § 6, et deux membres de phrase du résumé. Répond aux points « Un » de la passe du 2026-12-20 et « Deux », « Trois », « Cinq » d'après audit, qui restent écrits ci-dessous. L'exemple de la forêt et de l'aragonite sort du § 2 : la pièce insiste sur les interactions entre processus. Contrôle fait sur la pièce S1 le 2026-12-21, 17 pages de texte : aucune occurrence de « compensat », « offset », « substitut », « trade-off » ni « commensur » ; contrôle positif sur « Holocene-like », sept occurrences. Titre du chapitre et faits lus sur les pièces inchangés ; aucun état enregistré.
   # ── Méthode ────────────────────────────────────────────────────────────────
   # RÈGLE DE DROITS : la source est sous licence CC BY-NC 4.0, incompatible
   # avec la licence CC-BY-SA du corpus. Elle est CITÉE avec attribution et ne
@@ -72,7 +73,7 @@ verifications_en_attente:
      MONDE** : la même année a vu, pour cette limite, une nouvelle ligne de base
      et une limite RESSERRÉE. **Le corpus ne peut pas démêler, sur ce qu'il a
      lu, la part du monde et la part de la convention.**"
-resume: "Ce chapitre ouvre le livre en établissant ce qu'il doit établir, à savoir ce qui doit être maintenu, et il le fait par la source la plus citée sur ce point, l'actualisation de 2023 du cadre des limites planétaires, téléchargée et lue dans son texte. Il donne les neuf processus, leurs variables de contrôle, la valeur de la limite, la valeur holocène de référence et la valeur actuelle, et il enregistre que six des neuf limites sont dépassées. Il en tire trois résultats. Le premier est la réponse à la question que l'auteur a placée en tête du livre, celle de savoir quels seuils ne peuvent pas être compensés financièrement, et cette réponse ne tient pas à la morale mais à la métrologie, car les neuf variables de contrôle sont exprimées dans neuf unités sans aucune commune mesure, de sorte qu'il n'existe aucun taux de change entre elles et que payer pour du carbone ne rend pas d'azote. Le deuxième est que le dispositif émet une unité scalaire contre une régénération vectorielle, ce qui rend toute émission proportionnée à la régénération dépendante d'une agrégation que la science refuse de faire. Le troisième est favorable et le chapitre le porte comme tel, puisque le cadre fournit enfin une définition quantitative de ce que régénérer veut dire, à savoir rapprocher une variable de contrôle de sa limite, et puisqu'il énonce que la production primaire nette nécessaire aux sociétés futures devra être produite en supplément de la ligne de base holocène, ce qui est exactement l'objet du dispositif."
+resume: "Ce chapitre ouvre le livre en établissant ce qu'il doit établir, à savoir ce qui doit être maintenu, et il le fait par la source la plus citée sur ce point, l'actualisation de 2023 du cadre des limites planétaires, téléchargée et lue dans son texte. Il donne les neuf processus, leurs variables de contrôle, la valeur de la limite, la valeur holocène de référence et la valeur actuelle, et il enregistre que six des neuf limites sont dépassées. Il en tire trois résultats. Le premier est la réponse à la question que l'auteur a placée en tête du livre, celle de savoir quels seuils ne peuvent pas être compensés financièrement, et il y répond en deux temps : le tableau du cadre montre que les variables de contrôle sont exprimées dans des unités sans commune mesure et qu'il ne les agrège pas, ce qui est un fait de mesure ; tenir ces limites pour non compensables est un choix de conception, que l'auteur a arrêté le 9 septembre 2026 et que le cadre ne dicte pas. Le deuxième est que le dispositif émet une unité scalaire contre une régénération vectorielle, de sorte qu'une émission proportionnée à la régénération dépendrait d'une agrégation que le cadre ne fait pas ; la chaîne arrêtée par l'auteur n'en demande pas, puisque les limites y jouent en veto et que le montant y suit les coûts. Le troisième est favorable et le chapitre le porte comme tel, puisque le cadre fournit enfin une définition quantitative de ce que régénérer veut dire, à savoir rapprocher une variable de contrôle de sa limite, et puisqu'il énonce que la production primaire nette nécessaire aux sociétés futures devra être produite en supplément de la ligne de base holocène, ce qui est exactement l'objet du dispositif."
 concepts: [limites_planetaires, plafond_ecologique, entropie, decouplage, degeneratif, qualification_regenerative, essentiel_insolvable]
 renvois: [L1.C15, L5.C08, L11.C13, L18.C01, L18.C04, L22.C04, L26.C01, L24.C03, L24.C06, L24.C07]
 ---
@@ -93,15 +94,19 @@ renvois: [L1.C15, L5.C08, L11.C13, L18.C01, L18.C04, L22.C04, L26.C01, L24.C03, 
 
 ::etat:: Pour le phosphore, la pièce porte un écart et une seconde limite [S1]. Le flux mondial des eaux douces vers l'océan est de 22,6 téragrammes par an au tableau 1 et de 22 dans le texte. Et le tableau donne une limite régionale, 6,2 téragrammes par an apportés aux sols par les engrais, pour 17,5 aujourd'hui.
 
-## 2. La réponse à la question du livre, et elle est métrologique et non morale
+## 2. La réponse à la question du livre : un fait de mesure, puis un choix
 
-::etat:: **L'auteur demande quels seuils ne peuvent pas être compensés financièrement.** **La réponse tient dans la première colonne du tableau, et le corpus ne l'attendait pas là.**
+::etat:: L'auteur demande quels seuils ne peuvent pas être compensés financièrement. La première colonne du tableau donne un fait qui compte pour la réponse ; elle ne donne pas la réponse.
 
 ::etat:: **Les variables de contrôle des neuf processus sont exprimées dans des unités sans commune mesure** [S1]. Le tableau 1 en donne plus d'une pour plusieurs processus — deux pour le climat, deux pour la biosphère, deux pour l'eau douce. Parties par million. Watts par mètre carré. Extinctions par million d'espèces-années. Pourcentage d'une production primaire. Unités Dobson. État de saturation en aragonite. Téragrammes de phosphore par an. Téragrammes d'azote par an. Pourcentage de surface forestière. Pourcentage de surface terrestre. Différence d'épaisseur optique. Pourcentage de substances non testées.
 
-::hypothese:: **IL N'EXISTE AUCUN TAUX DE CHANGE ENTRE CES DIMENSIONS, et il n'en existe pas parce qu'il n'y a rien à échanger.** **Payer pour du carbone ne rend pas d'azote. Restaurer une forêt ne rétablit pas la saturation en aragonite. Réduire les aérosols ne teste pas une molécule.**
+::hypothese:: Le cadre ne donne aucun taux de change entre ces dimensions. Payer pour du carbone ne rend pas d'azote, et réduire les aérosols ne teste pas une molécule. Cela ne prouve pas qu'aucune équivalence ne puisse être convenue : des unités différentes n'interdisent pas une pondération, elles obligent à la choisir.
 
-::hypothese:: **La non-compensabilité n'est donc pas un principe éthique que le corpus poserait ; c'est une propriété du système décrit.** **Une compensation suppose une équivalence ; une équivalence suppose une unité commune ; il n'y en a pas.** **Le corpus enregistre que c'est la formulation la plus solide qu'il puisse donner de ce que le Livre 24 doit établir, et qu'elle ne dépend d'aucun jugement de valeur.**
+::norme:: La non-compensabilité est un choix de conception, non une propriété que le tableau démontrerait. L'auteur l'a arrêté le 9 septembre 2026 : le dispositif renonce au score mondial unique, emploie plusieurs seuils non compensables, et tient toute pondération pour politique et contestable. L1.C28 § 4, vérifié, donne cette forme pour celle que l'auteur a arrêtée pour la qualification des activités.
+
+::hypothese:: Le fait de mesure appuie ce choix sans le dicter. Il dit que rien, dans le cadre, ne fournit l'équivalence qu'une compensation supposerait ; il ne dit pas qu'en convenir une serait impossible. Refuser d'en convenir une est une position sur ce qui peut se substituer à quoi, et elle dépend d'un jugement de valeur : que la dégradation d'un processus ne se rachète pas par l'amélioration d'un autre.
+
+::etat:: La pièce ne tranche pas ce point : son texte ne parle ni de compensation ni de substitution entre processus [S1].
 
 ::etat:: **Et le cadre lui-même n'agrège pas.** **Le tableau 1 ne comporte aucune ligne « total », aucun indice composite, aucune pondération** [S1]. **La figure qui le représente normalise les valeurs pour les rendre lisibles ensemble, non pour les additionner** — le corpus le note et se garde de confondre une normalisation graphique avec une commensurabilité. La pièce ne dit pas pour autant que les processus s'ignorent : elle insiste sur leurs interactions et sur leurs *« aggregate effects »* sur l'état d'ensemble, et écrit que les quantifier *« remains a major challenge »* [S1].
 
@@ -109,11 +114,13 @@ renvois: [L1.C15, L5.C08, L11.C13, L18.C01, L18.C04, L22.C04, L26.C01, L24.C03, 
 
 ::hypothese:: **Le dispositif émet UNE unité, en UN montant, contre une régénération qui a NEUF dimensions.** **Une unité monétaire est un scalaire par définition ; les conditions à maintenir sont un vecteur sans métrique.**
 
-::hypothese:: **Toute émission proportionnée à « la régénération » suppose donc une agrégation, et l'agrégation est précisément ce que le cadre ne fait pas.** **Le corpus enregistre que c'est plus profond que F2.** **F2 dit qu'on mesure mal ; ceci dit qu'il n'y a rien vers quoi agréger.**
+::hypothese:: **Toute émission proportionnée à « la régénération » suppose donc une agrégation, et l'agrégation est précisément ce que le cadre ne fait pas.** **Le corpus enregistre que c'est plus profond que F2.** **F2 dit qu'on mesure mal ; ceci dit que le cadre ne donne rien vers quoi agréger.**
 
-::hypothese:: **Trois issues existent et le corpus les nomme sans trancher.** **Émettre par dimension** — une allocation par variable de contrôle, non convertibles entre elles, ce qui multiplie le dispositif par neuf et détruit la fongibilité qui fait une monnaie. **Émettre sur une seule dimension** — le carbone, ce que fait déjà le marché, et le corpus a établi ailleurs ce que cela coûte. **Ou émettre sur une agrégation assumée comme politique et non scientifique**, en le disant.
+::hypothese:: **Trois issues se présentent à qui veut proportionner l'émission à la régénération, et le corpus les nomme.** **Émettre par dimension** — une allocation par variable de contrôle, non convertibles entre elles, ce qui multiplie le dispositif par neuf et détruit la fongibilité qui fait une monnaie. **Émettre sur une seule dimension** — le carbone, ce que fait déjà le marché, et le corpus a établi ailleurs ce que cela coûte. **Ou émettre sur une agrégation assumée comme politique et non scientifique**, en le disant.
 
-::etat:: **La troisième est la seule praticable et elle a un prix que le dispositif doit accepter : la clé d'agrégation devient une décision politique explicite, révisable, et attaquable.** **Elle ne peut pas être présentée comme un fait scientifique**, et L11.C13 devra porter cette mention.
+::norme:: L'auteur n'a retenu aucune des trois telle quelle. Sa décision du 9 septembre 2026 ne proportionne pas l'émission à une quantité de régénération : les limites physiques jouent en veto, dimension par dimension, sans conversion de l'une dans l'autre ; la priorité entre les projets admis, sociale et territoriale, est décidée politiquement ; le montant est fixé par les coûts réels, les capacités disponibles et la contrainte macroéconomique.
+
+::hypothese:: Cette chaîne garde de la troisième issue ce qu'elle avait de juste : là où il faut pondérer, la pondération est une décision politique explicite, révisable et attaquable, et elle ne peut pas être présentée comme un fait scientifique. Elle laisse deux points que le registre des arbitrages tient ouverts. Le pas de la décision au montant n'est pas franchi. Et un veto appliqué projet par projet ne classe pas des lots de projets : les classer demanderait de pondérer une dimension contre une autre.
 
 ## 4. Le cas type du seuil non compensable, et le cadre le fournit
 
@@ -141,7 +148,7 @@ renvois: [L1.C15, L5.C08, L11.C13, L18.C01, L18.C04, L22.C04, L26.C01, L24.C03, 
 
 ::etat:: **Première question, et elle est soldée pour neuf processus : que faut-il maintenir ?** **Neuf processus, leurs variables de contrôle, leurs limites et leurs valeurs actuelles.** **Six dépassements en 2023.**
 
-::etat:: **Deuxième question, et elle est soldée dans son principe : quels seuils ne sont pas compensables ?** **Aucun ne l'est entre dimensions, faute d'unité commune ; et celui des entités nouvelles ne l'est pas même en son sein, étant fixé à zéro.**
+::etat:: Deuxième question : quels seuils ne sont pas compensables ? Elle reçoit une décision, non une démonstration. Le tableau montre l'absence d'unité commune et l'absence d'agrégat ; que les limites ne se compensent pas entre elles est le choix arrêté par l'auteur le 9 septembre 2026 (§ 2). Le cas des entités nouvelles, dont la limite est fixée à zéro, est tenu au § 4 par hypothèse.
 
 ::etat:: **Troisième question, ouverte : les matériaux.** **Le cadre ne les contient pas** — il porte sur des processus du système Terre, non sur des stocks extractibles — **alors que L18.C04 a établi que la transition exige plus de trois milliards de tonnes de minéraux.** **Le socle est incomplet, et la source qui le complète est déjà au Drive.** L24.C03 l'a ouverte depuis (son entrée S5, ouverte).
 

@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-20
+revision_de_fond: 2026-12-21
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-20
 verifications_en_attente:
+  # ACCORD DU 2026-12-21 À L'ARBITRAGE DU 2026-09-09, sur le mot de l'auteur du 2026-12-21 « Oui, accorde ». L'arbitrage (F13 et CRITERE-L25 au registre des arbitrages ; repris par L1.C28 § 4, vérifié) : pas de score mondial unique, plusieurs seuils non compensables, pondération politique et contestable ; limites physiques en veto, priorité décidée politiquement, montant fixé par les coûts. Repris : le paragraphe d'hypothèse du § 6. Titre du chapitre et faits lus sur les pièces inchangés ; aucun état enregistré.
   # PASSE DES SOURCES DU 2026-12-20, lot 2 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 2 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
   # APRÈS AUDIT TIERS DU LOT 2, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur les pièces par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
   - "APRÈS AUDIT TIERS DU LOT 2, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, section 4, hypothèse : allouer une part de l'espace de fonctionnement sûr serait « exactement » ce que fait une émission monétaire ; une part d'espace est un budget de pression, une émission un flux de pouvoir d'achat, et ni conversion ni plafond cumulé ne sont montrés. Deux, titre de la section 1 et hypothèse : « une limite n'est pas un seuil » ; la revue nie l'équivalence à un seuil global ou à un point de bascule (fol. 502), non tout emploi du mot, que le bilan de 2025 emploie. Trois, section 1 : « une décision, non une mesure », opposition plus absolue que la revue. Quatre, section 2 : « un barème ne peut pas être plus ferme que sa variable ». Cinq, section 6 : le résultat sur le mélange énergétique ne démontre pas que les dimensions ne se compensent pas ; la revue parle d'interactions à effets positifs ou négatifs (fol. 508). Six, objections de la revue non mobilisées : la crainte d'un permis de dégrader jusqu'à la limite (fol. 501) ; les normes locales qui se passent de la référence planétaire (fol. 505) ; la correction des incitations comme voie concurrente (fol. 509) ; la gouvernance de l'espace déjà hors limite (fol. 515)."
@@ -133,7 +134,7 @@ renvois: [L24.C01, L24.C02, L24.C04, L18.C19, L18.C21, L11.C30, L26.C12, L12.C01
 
 ::etat:: **Un second résultat est rapporté dans le même mouvement** [S1], celui d'une étude de 2018 que la revue cite et que le corpus n'a pas lue : *« no country meets basic needs for its citizens at a globally sustainable level of resource use »*. Il vaut pour les pays, les indicateurs et les années de cette étude.
 
-::hypothese:: **LE PREMIER EST L'ARGUMENT LE PLUS FORT QUE LE CORPUS AIT RENCONTRÉ CONTRE UN INSTRUMENT MONO-DIMENSIONNEL.** **Réussir sur le carbone n'est pas réussir.** **Cela soutient la thèse du corpus selon laquelle un instrument adossé au seul carbone est insuffisant — et cela renforce simultanément F13**, puisque la raison pour laquelle il faut plusieurs dimensions est précisément qu'elles ne se compensent pas. **Le même fait sert la thèse et le falsifieur, et le corpus doit l'écrire ainsi.**
+::hypothese:: Le premier est l'argument le plus fort que le corpus ait rencontré contre un instrument à une seule dimension : réussir sur le carbone n'est pas réussir. Il va dans le sens de ce que l'auteur a arrêté le 9 septembre 2026, plusieurs seuils tenus chacun pour soi plutôt qu'un score (L24.C01 § 2). Il ne montre pas que les dimensions ne peuvent pas se compenser : il montre qu'en tenir une ne dit rien des autres. Et il laisse F13, le falsifieur de l'incommensurabilité, où il est : un dispositif à plusieurs seuils doit encore passer de la décision au montant.
 
 ## 7. Ce que ce chapitre n'établit pas
 
