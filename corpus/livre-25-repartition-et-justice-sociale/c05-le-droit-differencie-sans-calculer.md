@@ -85,7 +85,7 @@ renvois: [L11.C13, L22.C04, L22.C06, L24.C01, L24.C02, L25.C01, L25.C02, L25.C03
 
 ::hypothese:: **Le traité lie donc le financement à l'ambition, et il le fait dans le sens qui intéresse le dispositif : plus d'appui, plus d'ambition atteignable.** **Un mécanisme qui augmente l'appui n'agit pas seulement sur des budgets — il augmente, par le texte même, le niveau d'ambition que le droit peut ensuite exiger.**
 
-::etat:: **Le corpus verse ce résultat à L25.C03, qui avait établi que le dispositif n'a pas à créer l'obligation de donner mais à en être un moyen.** **L'article 4 § 5 dit ce que ce moyen produirait : non pas de la charité, mais de l'exigibilité.**
+::etat:: **Le corpus verse ce résultat à L25.C03, qui avait établi que le dispositif n'a pas à créer l'obligation de fournir mais à en être un moyen.** **L'article 4 § 5 dit ce que ce moyen produirait : non pas de la charité, mais de l'exigibilité.**
 
 ::etat:: **Et l'article 2 § 1 c) donne au levier trouvé en L22.C06 son fondement conventionnel** [S1]. **L'Accord vise à renforcer la riposte mondiale notamment en « rendant les flux financiers compatibles avec un profil d'évolution vers un développement à faible émission [...] et résilient ».** **La réorientation des flux financiers est un OBJECTIF DE L'ACCORD, au même rang que la limitation de température.** **Le corpus ne le savait pas hier.**
 
