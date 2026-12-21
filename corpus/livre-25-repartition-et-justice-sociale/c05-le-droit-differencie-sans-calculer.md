@@ -116,7 +116,7 @@ renvois: [L11.C13, L22.C04, L22.C06, L24.C01, L24.C02, L25.C01, L25.C02, L25.C03
 
 ::etat:: **Le barème écologique en vigueur NE MESURE PAS la régénération : il CERTIFIE UN PROCÉDÉ** — état initial documenté, plan décennal, audit tiers, garantie de permanence, **et aucun seuil chiffré** (L22.C04 § 2).
 
-::etat:: **Le noyau dur des droits économiques et sociaux N'EST PAS CHIFFRÉ par l'observation générale n° 3 : elle procède par CONSTAT** de privation, et l'État qui invoque le manque de ressources doit démontrer son effort (L25.C02 § 1 et § 2). Les directives de rapport du même Comité demandent, elles, des grandeurs (L25.C02 § 4).
+::etat:: **Le noyau minimal des droits économiques et sociaux N'EST PAS CHIFFRÉ par l'observation générale n° 3 : elle procède par CONSTAT** de privation, et l'État qui invoque le manque de ressources doit démontrer son effort (L25.C02 § 1 et § 2). Les directives de rapport du même Comité demandent, elles, des grandeurs (L25.C02 § 4).
 
 ::etat:: **Le cadre des limites planétaires N'AGRÈGE PAS : il juxtapose neuf variables sans total, sans indice composite et sans pondération** (L24.C01 § 2).
 
