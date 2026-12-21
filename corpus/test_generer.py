@@ -308,6 +308,93 @@ def retour_absent_a_la_racine() -> list[str]:
     return []
 
 
+def arborescence(sortie: Path, pages: list[Path]) -> list[str]:
+    """Livres, chapitres, et les chemins entre eux (2026-12-21).
+
+    L'index présente les livres et ne déroule plus les chapitres ; chaque livre
+    liste les siens ; chaque chapitre ramène à son livre et mène à ses voisins ;
+    chaque page porte le menu du site. Ce contrôle suit les liens au lieu de les
+    croire : une adresse de navigation qui ne mène à aucune page émise est un
+    défaut, et un chapitre publié que son livre ne liste pas en est un autre.
+    """
+    echecs = []
+
+    def existe(href: str) -> bool:
+        if not href.startswith("/corpus/"):
+            return True
+        rel = href[len("/corpus/"):]
+        cible = sortie / rel
+        return (cible / "index.html").exists() if rel.endswith("/") or not rel else cible.exists()
+
+    for p in pages:
+        t = p.read_text(encoding="utf-8")
+        nom = f"{p.parent.name}/{p.name}"
+        menu = re.search(r'(?s)<nav class="menu".*?</nav>', t)
+        if not menu:
+            echecs.append(f"{nom} : pas de menu du site")
+        elif 'href="/articles/"' not in menu.group(0) or 'href="/corpus/"' not in menu.group(0):
+            echecs.append(f"{nom} : menu du site incomplet")
+        for bloc in re.findall(r'(?s)<nav class="(?:suite|fil)".*?</nav>', t):
+            for href in re.findall(r'href="([^"]+)"', bloc):
+                if not existe(href):
+                    echecs.append(f"{nom} : lien de navigation sans page — {href}")
+
+    index = (sortie / "index.html").read_text(encoding="utf-8")
+    livres = sorted(d for d in sortie.glob("livre-*") if d.is_dir())
+    for d in livres:
+        if index.count(f'href="/corpus/{d.name}/"') != 1:
+            echecs.append(f"index : {d.name} n'y figure pas une fois et une seule")
+    if re.search(r'href="/corpus/livre-\d+/c\d+/"', index):
+        echecs.append("index : il déroule encore des chapitres, il doit présenter les livres")
+
+    for d in livres:
+        table = (d / "index.html").read_text(encoding="utf-8")
+        if not re.search(rf"<h1>(Le livre|Livre) {d.name.split('-')[1]}\b", table):
+            echecs.append(f"{d.name} : le titre ne porte pas le numéro du livre")
+        chapitres = sorted((c for c in d.glob("c*") if c.is_dir()),
+                           key=lambda c: int(c.name[1:]))
+        for i, c in enumerate(chapitres):
+            adresse = f"/corpus/{d.name}/{c.name}/"
+            if f'href="{adresse}"' not in table:
+                echecs.append(f"{d.name} : ne liste pas {c.name}")
+            t = (c / "index.html").read_text(encoding="utf-8")
+            bas = re.search(r'(?s)<nav class="suite".*?</nav>', t)
+            if not bas:
+                echecs.append(f"{d.name}/{c.name} : pas de navigation en bas de page")
+                continue
+            bas = bas.group(0)
+            if f'href="/corpus/{d.name}/"' not in bas:
+                echecs.append(f"{d.name}/{c.name} : pas de retour au livre")
+            for j, quoi in ((i - 1, "précédent"), (i + 1, "suivant")):
+                voisin = chapitres[j] if 0 <= j < len(chapitres) else None
+                lien = voisin and f'href="/corpus/{d.name}/{voisin.name}/"'
+                if voisin and lien not in bas:
+                    echecs.append(f"{d.name}/{c.name} : chapitre {quoi} absent")
+            if i == 0 and "Chapitre précédent" in bas:
+                echecs.append(f"{d.name}/{c.name} : un précédent au premier chapitre")
+            if i == len(chapitres) - 1 and "Chapitre suivant" in bas:
+                echecs.append(f"{d.name}/{c.name} : un suivant au dernier chapitre")
+    return echecs
+
+
+def menu_absent_a_la_racine() -> list[str]:
+    """Sans préfixe il n'y a pas de site : pas de menu du site non plus."""
+    with tempfile.TemporaryDirectory(prefix="corpus-racine-menu-") as tmp:
+        r = subprocess.run([sys.executable, str(GENERER), "--base", "",
+                            "--sortie", tmp],
+                           capture_output=True, text=True, encoding="utf-8",
+                           errors="replace")
+        if r.returncode != 0:
+            return [f"génération à la racine en échec : {(r.stderr or '')[:120]}"]
+        fautives = [p.parent.name + "/" + p.name
+                    for p in sorted(Path(tmp).rglob("*.html"))
+                    if '<nav class="menu"' in p.read_text(encoding="utf-8")]
+        if fautives:
+            return [f"--base \"\" : {len(fautives)} page(s) portent le menu d'un site "
+                    f"qui n'existe pas — {fautives[:3]}"]
+    return []
+
+
 def main() -> int:
     echecs: list[str] = []
     attendus = publiables()
@@ -407,8 +494,10 @@ def main() -> int:
             echecs.append(f"{pages_chapitres} page(s) de chapitre pour {len(attendus)} publiable(s)")
 
         echecs += retour_au_site(sortie, pages)                       # 9 et 10
+        echecs += arborescence(sortie, pages)                         # 13
 
     echecs += retour_absent_a_la_racine()                             # 11
+    echecs += menu_absent_a_la_racine()                               # 14
     echecs += sitemap_sur_collection_vide()                           # 2 bis
     echecs += refus_d_identifiant()                                   # 8
 
@@ -420,8 +509,10 @@ def main() -> int:
     print(f"Sortie du générateur conforme : {len(attendus)} chapitre(s) émis, "
           "JSON et XML valides, aucun Markdown résiduel, appels de source résolus, "
           "fichiers .md identiques au dépôt, annoncés par leur page et liés depuis le llms.txt, "
-          "retour au site en tête et au pied "
-          "sous /corpus — et absent quand le corpus est la racine.")
+          "retour au site en tête et au pied, menu du site sur chaque page "
+          "sous /corpus — et absents quand le corpus est la racine ; "
+          "l'index présente les livres, chaque livre liste ses chapitres, "
+          "chaque chapitre ramène à son livre et mène à ses voisins.")
     return 0
 
 

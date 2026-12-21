@@ -319,13 +319,41 @@ th{background:rgba(125,125,125,.08);font-weight:600}
 .etiquette{display:inline-block;font:600 .66rem/1 ui-sans-serif,system-ui,sans-serif;
  text-transform:uppercase;letter-spacing:.05em;padding:.25em .5em;border-radius:3px;
  background:#e8f0e6;color:#33562f;margin-left:.4rem}
+.menu{border-bottom:1px solid var(--trait);font:600 .86rem/1.3 ui-sans-serif,system-ui,sans-serif}
+.menu__dedans{max-width:60rem;margin:0 auto;padding:.7rem 16px;display:flex;flex-wrap:wrap;
+ align-items:baseline;gap:.35rem 1.1rem}
+.menu a{color:var(--doux);text-decoration:none}
+.menu a:hover{color:var(--lien)}
+.menu .menu__marque{color:var(--encre);font-weight:700;margin-right:auto}
+.menu a[aria-current]{color:var(--encre);border-bottom:2px solid var(--lien)}
+.fil span[aria-current]{color:var(--encre)}
+.surtitre{font:600 .8rem/1.3 ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+ letter-spacing:.06em;color:var(--doux);margin:0 0 .5rem}
+.surtitre a{color:var(--doux);text-decoration:none}
+.surtitre a:hover{color:var(--lien)}
+.liste-livres{list-style:none;padding:0;margin:2rem 0 0}
+.liste-livres li{padding:1rem 0;border-top:1px solid var(--trait)}
+.liste-livres a{font-size:1.2rem;font-weight:600;text-decoration:none}
+.liste-livres a:hover{text-decoration:underline}
+.liste-livres .meta,.liste-chap .num{color:var(--doux);font-size:.85rem}
+.liste-chap .num{font:600 .8rem/1 ui-sans-serif,system-ui,sans-serif;margin-right:.5rem}
+.suite{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem 1.5rem;
+ margin-top:3.5rem;padding-top:1rem;border-top:2px solid var(--trait);font-size:.92rem}
+.suite a{text-decoration:none}
+.suite a:hover{text-decoration:underline}
+.suite .sens{display:block;color:var(--doux);font:600 .72rem/1.4 ui-sans-serif,system-ui,sans-serif;
+ text-transform:uppercase;letter-spacing:.06em}
+.suite .apres{text-align:right}
+.suite .milieu{text-align:center}
+@media(max-width:600px){.suite{grid-template-columns:1fr}
+ .suite .apres,.suite .milieu{text-align:left}.suite span:empty{display:none}}
 pre{white-space:pre-wrap;word-wrap:break-word;font-size:.78rem;line-height:1.45;
  background:rgba(125,125,125,.07);padding:1rem;border-radius:4px;overflow-x:auto}
 @media(max-width:480px){body{font-size:16px}.enveloppe{padding:1.5rem 16px 4rem}h1{font-size:1.55rem}}
 """.strip()
 
 
-def fil_ariane(base: str, *etapes: tuple[str, str]) -> str:
+def fil_ariane(base: str, *etapes: tuple[str, str], courant: str = "") -> str:
     """Le chemin de retour, en haut de chaque page émise.
 
     LE DÉFAUT QUE CELA CORRIGE. Depuis le 2026-09-27 le site mène au corpus —
@@ -340,23 +368,106 @@ def fil_ariane(base: str, *etapes: tuple[str, str]) -> str:
     le lien renverrait sur la page qu'on lit. La condition est `base`, non une
     supposition sur l'endroit où la sortie sera servie.
 
-    Le dernier élément du fil est la page courante : il n'y figure pas, un fil
-    d'Ariane donnant les ancêtres et non soi-même.
+    Les étapes sont les ancêtres. LA PAGE COURANTE Y FIGURE EN CLAIR, SANS LIEN,
+    quand `courant` est donné : depuis le 2026-12-21 un chapitre dit où il est
+    — « Corpus › Livre 1 — titre › C03 » —, et un lien vers soi-même n'apprend
+    rien au lecteur.
     """
     liens = []
     if base:
         liens.append('<a href="/">Debunk\'Onomy</a>')
     liens += [f'<a href="{html.escape(h, quote=True)}">{html.escape(t)}</a>'
               for t, h in etapes]
+    if courant:
+        liens.append(f'<span aria-current="page">{html.escape(courant)}</span>')
     if not liens:
         return ""
     return ('<nav class="fil" aria-label="Fil d\'Ariane">'
             + " › ".join(liens) + "</nav>")
 
 
+# Le menu principal du site, recopié de `index.html`. Il n'est pas lu dans ce
+# fichier : le générateur ne dépend que du corpus, et une page du corpus doit
+# pouvoir être émise sans le site. Si le menu du site change, cette liste se
+# corrige ici.
+MENU_SITE = (
+    ("Commencer ici", "/commencer-ici/"),
+    ("NEMO IMS", "/nemo-ims/"),
+    ("Articles", "/articles/"),
+    ("Médias", "/medias/"),
+    ("Livre", "/livre/"),
+    ("Corpus", None),            # la rubrique où l'on est : son adresse est `base`
+    ("Newsletter", "/newsletter/"),
+)
+
+
+def menu_site(base: str) -> str:
+    """Le menu principal du site, en tête de chaque page du corpus.
+
+    LE DÉFAUT QUE CELA CORRIGE. Jusqu'au 2026-12-21 une page du corpus ne
+    menait au site que par un lien, « Debunk'Onomy », dans le fil et au pied :
+    on en sortait par l'accueil ou pas du tout. Le lecteur arrivé par un moteur
+    sur un chapitre ne voyait ni les articles ni le livre.
+
+    COMME LE RETOUR DU FIL, IL N'APPARAÎT QUE SOUS UN PRÉFIXE : généré avec
+    `--base ""`, le corpus est la racine et il n'y a pas de site à montrer. La
+    marque n'y reprend pas le libellé du fil : c'est le fil et le pied qui
+    portent le retour que `test_generer.py` exige.
+    """
+    if not base:
+        return ""
+    liens = ['<a class="menu__marque" href="/" title="Accueil du site">Debunk’Onomy</a>']
+    for libelle, cible in MENU_SITE:
+        if cible is None:
+            liens.append(f'<a href="{base}/" aria-current="true">{html.escape(libelle)}</a>')
+        else:
+            liens.append(f'<a href="{cible}">{html.escape(libelle)}</a>')
+    return ('<nav class="menu" aria-label="Menu du site"><div class="menu__dedans">'
+            + "".join(liens) + "</div></nav>")
+
+
+def nom_livre(num: int, livre: dict) -> str:
+    """« Livre 1 — Monnaie, finance et limites planétaires ».
+
+    Le numéro est un matricule (§ 3) : c'est par lui qu'on cite, et le site ne
+    le montrait pas. Un titre qui porte déjà son numéro — « Le livre 0 — … » —
+    n'est pas préfixé une seconde fois.
+    """
+    titre = str((livre or {}).get("titre", "")).strip()
+    if not titre:
+        return f"Livre {num}"
+    if re.match(rf"(?i)(le\s+)?livre\s+{num}\b", titre):
+        return titre[0].upper() + titre[1:]
+    return f"Livre {num} — {titre}"
+
+
+def num_chapitre(ch: Chapitre) -> str:
+    """« C03 », tel que l'identifiant le porte."""
+    return ch.id.split(".", 1)[1]
+
+
+def suite(avant: tuple[str, str, str] | None, milieu: tuple[str, str, str],
+          apres: tuple[str, str, str] | None) -> str:
+    """Le bas d'une page : ce qui précède, où l'on remonte, ce qui suit.
+
+    Chaque élément est (sens, libellé, adresse). Un chapitre de quarante mille
+    signes se terminait sur ses sources et sur le pied : le lecteur arrivé au
+    bout n'avait ni le chapitre suivant ni le chemin du livre.
+    """
+    def bloc(classe: str, e: tuple[str, str, str] | None) -> str:
+        if not e:
+            return f'<span class="{classe}"></span>'
+        sens, libelle, cible = e
+        return (f'<a class="{classe}" href="{html.escape(cible, quote=True)}">'
+                f'<span class="sens">{html.escape(sens)}</span>{html.escape(libelle)}</a>')
+    return ('<nav class="suite" aria-label="Suite de la lecture">'
+            + bloc("avant", avant) + bloc("milieu", milieu) + bloc("apres", apres)
+            + "</nav>")
+
+
 def page(titre: str, contenu: str, base: str, description: str = "",
          jsonld: dict | None = None, canonique: str = "", fil: str = "",
-         markdown: str = "") -> str:
+         markdown: str = "", avant: str = "", apres: str = "") -> str:
     tete = [
         "<!doctype html>",
         '<html lang="fr">',
@@ -372,12 +483,16 @@ def page(titre: str, contenu: str, base: str, description: str = "",
     if markdown:
         # la même page en Markdown, en-tête YAML compris : ce qu'un lecteur machine doit prendre
         tete.append(f'<link rel="alternate" type="text/markdown" href="{html.escape(markdown, quote=True)}">')
+    if avant:
+        tete.append(f'<link rel="prev" href="{html.escape(avant, quote=True)}">')
+    if apres:
+        tete.append(f'<link rel="next" href="{html.escape(apres, quote=True)}">')
     tete.append(f'<link rel="license" href="{LICENCE_URL}">')
     tete.append(f"<style>{FEUILLE}</style>")
     if jsonld:
         charge = json.dumps(jsonld, ensure_ascii=False, indent=1).replace("</", "<\\/")
         tete.append(f'<script type="application/ld+json">{charge}</script>')
-    tete.append("</head><body><div class=enveloppe>")
+    tete.append("</head><body>" + menu_site(base) + "<div class=enveloppe>")
     # Le retour au site figure AUX DEUX BOUTS de la page : dans le fil en tête,
     # pour qui vient d'arriver, et ici pour qui vient de finir sa lecture.
     retour = '<a href="/">Debunk\'Onomy</a> — ' if base else ""
@@ -466,18 +581,32 @@ def chapeau(ch: Chapitre, livre: dict, empreintes: dict) -> str:
     return f'<p class="chapeau">{ligne}{emp}</p>'
 
 
-def emettre_chapitre(ch: Chapitre, livre: dict, base: str, etat: dict, sortie: Path) -> None:
+def emettre_chapitre(ch: Chapitre, livre: dict, base: str, etat: dict, sortie: Path,
+                     precedent: Chapitre | None = None,
+                     suivant: Chapitre | None = None) -> None:
     dossier = sortie / f"livre-{ch.livre}" / ch.slug
     dossier.mkdir(parents=True, exist_ok=True)
     empreintes = etat.get(ch.id, {})
     corps = ch.corps
     # le premier titre du corps répète le titre du chapitre : il devient le h1 de la page
     corps = re.sub(r"^#\s+.*?\n", "", corps.lstrip(), count=1)
+    du_livre = nom_livre(ch.livre, livre)
+    adresse_livre = f"{base}/livre-{ch.livre}/"
     contenu = (
+        f'<p class="surtitre"><a href="{adresse_livre}">{html.escape(du_livre)}</a>'
+        f" · chapitre {int(ch.slug[1:])}</p>"
         f"<h1>{html.escape(ch.titre)}</h1>"
         + chapeau(ch, livre, empreintes)
         + corps_vers_html(corps)
         + fiche_sources(ch)
+        + suite(
+            precedent and ("Chapitre précédent",
+                           f"{num_chapitre(precedent)} — {precedent.titre}",
+                           f"{base}/{precedent.url}"),
+            ("Retour au livre", du_livre, adresse_livre),
+            suivant and ("Chapitre suivant",
+                         f"{num_chapitre(suivant)} — {suivant.titre}",
+                         f"{base}/{suivant.url}"))
     )
     ecrire(dossier / "index.html",
            page(f"{ch.titre} — Corpus Debunk'Onomy", contenu, base,
@@ -486,20 +615,25 @@ def emettre_chapitre(ch: Chapitre, livre: dict, base: str, etat: dict, sortie: P
                 canonique=f"{SITE}{base}/{ch.url}",
                 markdown=f"{SITE}{base}/{ch.url}index.md",
                 fil=fil_ariane(base, ("Corpus", f"{base}/"),
-                               (f"Livre {ch.livre}", f"{base}/livre-{ch.livre}/"))))
+                               (du_livre, adresse_livre),
+                               courant=num_chapitre(ch)),
+                avant=f"{base}/{precedent.url}" if precedent else "",
+                apres=f"{base}/{suivant.url}" if suivant else ""))
     # le .md servi à côté de la page, à l'identique du dépôt
     ecrire(dossier / "index.md", ch.chemin.read_text(encoding="utf-8"))
 
 
 def emettre_livre(num: int, livre: dict, chapitres: list[Chapitre], base: str,
-                  sortie: Path) -> None:
+                  sortie: Path, precedent: tuple[int, dict] | None = None,
+                  suivant: tuple[int, dict] | None = None) -> None:
     dossier = sortie / f"livre-{num}"
     dossier.mkdir(parents=True, exist_ok=True)
-    titre = str(livre.get("titre", f"Livre {num}")) if livre else f"Livre {num}"
+    titre = nom_livre(num, livre)
     items = []
     for ch in chapitres:
         items.append(
-            f'<li><a href="{base}/{ch.url}">{html.escape(ch.titre)}</a>'
+            f'<li><span class="num">{html.escape(num_chapitre(ch))}</span>'
+            f'<a href="{base}/{ch.url}">{html.escape(ch.titre)}</a>'
             f'<span class="etiquette">{html.escape(str(ch.h.get("autorite")))}</span>'
             f'<div class="meta">{html.escape(ch.id)} · {len(ch.sources)} source(s) · '
             f'révision de fond {html.escape(str(ch.h.get("revision_de_fond")))}</div>'
@@ -508,10 +642,19 @@ def emettre_livre(num: int, livre: dict, chapitres: list[Chapitre], base: str,
                f'<p class="chapeau">Table des matières · {len(chapitres)} chapitre(s) publié(s)</p>'
                + (str(livre.get("fonction", "")).strip() and
                   f"<p>{_inline(str(livre['fonction']).strip())}</p>" or "")
-               + '<ul class="liste-chap">' + "".join(items) + "</ul>")
+               + '<ul class="liste-chap">' + "".join(items) + "</ul>"
+               + suite(
+                   precedent and ("Livre précédent", nom_livre(*precedent),
+                                  f"{base}/livre-{precedent[0]}/"),
+                   ("Retour au corpus", "Tous les livres", f"{base}/"),
+                   suivant and ("Livre suivant", nom_livre(*suivant),
+                                f"{base}/livre-{suivant[0]}/")))
     ecrire(dossier / "index.html", page(f"{titre} — Corpus Debunk'Onomy", contenu, base,
                                         description=str(livre.get("fonction", ""))[:300] if livre else "",
-                                        fil=fil_ariane(base, ("Corpus", f"{base}/"))))
+                                        fil=fil_ariane(base, ("Corpus", f"{base}/"),
+                                                       courant=f"Livre {num}"),
+                                        avant=f"{base}/livre-{precedent[0]}/" if precedent else "",
+                                        apres=f"{base}/livre-{suivant[0]}/" if suivant else ""))
     # index de recherche propre au livre — un index unique deviendrait trop lourd (§ 13)
     recherche = [{
         "id": ch.id,
@@ -529,16 +672,21 @@ def emettre_livre(num: int, livre: dict, chapitres: list[Chapitre], base: str,
 def emettre_index(par_livre: dict, livres: dict, base: str, sortie: Path,
                   refuses: list[tuple[Chapitre, list[str]]]) -> None:
     total = sum(len(v) for v in par_livre.values())
+    # LA PAGE DES LIVRES, depuis le 2026-12-21. L'index déroulait tous les
+    # chapitres publiés d'un seul tenant, sous le titre de leur livre : à
+    # quatre-vingts chapitres ce n'était plus une entrée, c'était une liste. Il
+    # présente désormais les livres ; chaque livre présente ses chapitres.
+    # Aucune adresse ne change, et `index.json` garde la liste complète.
     blocs = []
     for num in sorted(par_livre):
         livre = livres.get(num, {})
-        titre = str(livre.get("titre", f"Livre {num}"))
-        liens = "".join(
-            f'<li><a href="{base}/{ch.url}">{html.escape(ch.titre)}</a> '
-            f'<span class="meta">{html.escape(ch.id)}</span></li>'
-            for ch in par_livre[num])
-        blocs.append(f'<h2><a href="{base}/livre-{num}/">{html.escape(titre)}</a></h2>'
-                     f'<ul class="liste-chap">{liens}</ul>')
+        n = len(par_livre[num])
+        fonction = re.sub(r"\s+", " ", str(livre.get("fonction", ""))).strip()
+        blocs.append(
+            f'<li><a href="{base}/livre-{num}/">{html.escape(nom_livre(num, livre))}</a>'
+            f'<div class="meta">{n} chapitre{"s" if n > 1 else ""} en ligne</div>'
+            + (f"<div>{_inline(fonction)}</div>" if fonction else "")
+            + "</li>")
     avertissement = (
         "<p>Ce corpus publie <strong>ce qu'il a vérifié, et cela seulement</strong>. "
         f"À ce jour, <strong>{total} chapitre(s)</strong> remplissent les trois conditions de "
@@ -547,8 +695,9 @@ def emettre_index(par_livre: dict, livres: dict, base: str, sortie: Path,
         "ne sont pas publiés, parce qu'ils ne les remplissent pas encore. "
         f'Le <a href="{base}/diagnostic.html">diagnostic</a> dit lesquels et pourquoi.</p>')
     contenu = (f"<h1>Corpus Debunk'Onomy</h1>"
-               f'<p class="chapeau">Index général · {total} chapitre(s) publié(s)</p>'
-               + avertissement + "".join(blocs))
+               f'<p class="chapeau">{len(par_livre)} livre(s) · {total} chapitre(s) publié(s)</p>'
+               + avertissement
+               + '<ul class="liste-livres">' + "".join(blocs) + "</ul>")
     ecrire(sortie / "index.html",
            page("Corpus Debunk'Onomy", contenu, base,
                 description="Le corpus documentaire de Debunk'Onomy : ce qui a été vérifié, "
@@ -623,15 +772,14 @@ def emettre_llms(par_livre: dict, livres: dict, base: str, sortie: Path,
          "lues, date de révision) ; la page HTML est à la même adresse, sans « index.md ».",
          ""]
     for num in sorted(par_livre):
-        titre = str(livres.get(num, {}).get("titre", f"Livre {num}"))
-        L.append(f"## {titre}")
+        L.append(f"## {nom_livre(num, livres.get(num, {}))}")
         L.append("")
         for ch in par_livre[num]:
             resume = re.sub(r"\s+", " ", str(ch.h.get("resume", ""))).strip()
             L.append(f"- [{ch.titre}]({SITE}{base}/{ch.url}index.md): {resume}")
         L.append("")
     L += ["## Ressources", "",
-          f"- [Index général]({SITE}{base}/): la liste des chapitres publiés, par livre.",
+          f"- [Index général]({SITE}{base}/): la liste des livres publiés ; chaque livre liste ses chapitres.",
           f"- [Index lisible par machine]({SITE}{base}/index.json): identifiants, titres, résumés, concepts.",
           f"- [Glossaire]({SITE}{base}/glossaire.html): le vocabulaire du corpus, un nom par concept.",
           f"- [Diagnostic]({SITE}{base}/diagnostic.html): ce qui bloque la publication des autres chapitres.",
@@ -763,10 +911,17 @@ def main() -> int:
         # tri numérique, et non lexicographique : « c100 » précéderait « c11 »
         par_livre[num].sort(key=lambda c: int(c.slug[1:]))
 
-    for ch in publies:
-        emettre_chapitre(ch, livres.get(ch.livre, {}), base, etat, sortie)
-    for num, liste in par_livre.items():
-        emettre_livre(num, livres.get(num, {}), liste, base, sortie)
+    for liste in par_livre.values():
+        for i, ch in enumerate(liste):
+            emettre_chapitre(ch, livres.get(ch.livre, {}), base, etat, sortie,
+                             precedent=liste[i - 1] if i else None,
+                             suivant=liste[i + 1] if i + 1 < len(liste) else None)
+    rangs = sorted(par_livre)
+    for i, num in enumerate(rangs):
+        voisin = lambda n: (n, livres.get(n, {}))
+        emettre_livre(num, livres.get(num, {}), par_livre[num], base, sortie,
+                      precedent=voisin(rangs[i - 1]) if i else None,
+                      suivant=voisin(rangs[i + 1]) if i + 1 < len(rangs) else None)
     emettre_index(par_livre, livres, base, sortie, refuses)
     n_termes = emettre_glossaire(vocabulaire, {c.id for c in publies}, base, sortie)
     emettre_llms(par_livre, livres, base, sortie, refuses)
