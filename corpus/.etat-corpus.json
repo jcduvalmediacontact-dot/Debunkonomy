@@ -78,10 +78,10 @@
     "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
   },
   "L1.C03": {
-    "editoriale": "159d4b58e3ec804e",
-    "metadonnees": "673aa971e9236616",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "8aa41a2b0841e643",
+    "metadonnees": "207d9e4208543d86",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L1.C04": {
     "editoriale": "78996cc2c60f58b7",
@@ -108,10 +108,10 @@
     "qualification": "fond, revision_de_fond du 2026-09-11, enregistrée le 2026-09-11"
   },
   "L1.C08": {
-    "editoriale": "17d78229cafd738b",
-    "metadonnees": "dccc3dadb6d9f1b4",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, déclarée le 2026-10-01"
+    "editoriale": "b59109ddf4d11127",
+    "metadonnees": "652f2d695df62800",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L1.C09": {
     "editoriale": "2b9037e2ebcb55d2",
@@ -133,7 +133,7 @@
   },
   "L1.C12": {
     "editoriale": "2ee505ab0838c90a",
-    "metadonnees": "a7de5d4560be9d79",
+    "metadonnees": "839a1325b3b5ada0",
     "revision_de_fond": "2026-10-01",
     "qualification": "fond, déclarée le 2026-10-01"
   },
@@ -383,65 +383,329 @@
     "revision_de_fond": "2026-09-07",
     "qualification": "fond, déclarée le 2026-09-07"
   },
+  "L2.C23": {
+    "editoriale": "3455f1880c83fa27",
+    "metadonnees": "e56143dc2257b2a3",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C24": {
+    "editoriale": "da854cbc6ea3875f",
+    "metadonnees": "a3126e39c7f9be17",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C25": {
+    "editoriale": "08f0fcacc6f8c740",
+    "metadonnees": "f42109ee837eb439",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C26": {
+    "editoriale": "9261a77a812ee772",
+    "metadonnees": "e24cef39178cedaf",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C27": {
+    "editoriale": "1105c9b4e6f0a3ab",
+    "metadonnees": "139c8b1cb6829fce",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C28": {
+    "editoriale": "533993ee25c02e9a",
+    "metadonnees": "e49b25d10e56ba93",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C29": {
+    "editoriale": "b5cf6803a0699374",
+    "metadonnees": "4384528e94d08760",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C30": {
+    "editoriale": "585d1014f5891288",
+    "metadonnees": "b02bafaddba6322e",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C31": {
+    "editoriale": "2a0bc9f157e19c3c",
+    "metadonnees": "f5da605924a9585c",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C32": {
+    "editoriale": "6eb55766f1f5e67e",
+    "metadonnees": "b353a77d6f4c0537",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C33": {
+    "editoriale": "c2b71609e5b518ba",
+    "metadonnees": "7f93a29cd5621741",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C34": {
+    "editoriale": "570870c8da646a70",
+    "metadonnees": "44a7275d09a3816b",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C35": {
+    "editoriale": "8eb12a857c03ff11",
+    "metadonnees": "3de048c5be25762c",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C36": {
+    "editoriale": "936867791c03552c",
+    "metadonnees": "edb949b82a051681",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C37": {
+    "editoriale": "8a99ae635b9fc43b",
+    "metadonnees": "0d90e8e48408331c",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C38": {
+    "editoriale": "16f5415c7c6a0a01",
+    "metadonnees": "514f12f1266c7b9b",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C39": {
+    "editoriale": "c4197dcc120f9dc4",
+    "metadonnees": "eaa58cf24e19926d",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C40": {
+    "editoriale": "1ca40f9e7558edc7",
+    "metadonnees": "0867d0780f7a7291",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C41": {
+    "editoriale": "037198ac934430cd",
+    "metadonnees": "efdd6ecf8a1b23f4",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C42": {
+    "editoriale": "f0e10efbc6ad6b39",
+    "metadonnees": "f81c16a8c59f7d00",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C43": {
+    "editoriale": "4753af6608a5b45c",
+    "metadonnees": "0bd00b1cb3b9f7c2",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C44": {
+    "editoriale": "a60440554794293b",
+    "metadonnees": "6813e6bb2febc8c3",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C45": {
+    "editoriale": "8a6e6b0579912cbc",
+    "metadonnees": "5df0754941d579ef",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C46": {
+    "editoriale": "6ce8131855d11048",
+    "metadonnees": "628d040c9365daa1",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C47": {
+    "editoriale": "e068071039a5c135",
+    "metadonnees": "19093a28b1fb593a",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C48": {
+    "editoriale": "433bd1408bc95e97",
+    "metadonnees": "6f526245c036b174",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C49": {
+    "editoriale": "31a8a5c45d1b4bf5",
+    "metadonnees": "3158d9d06f075d1e",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C50": {
+    "editoriale": "ec9231e5d09018b4",
+    "metadonnees": "2c9c7c78fd089d05",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C51": {
+    "editoriale": "48f84cccdfa41fed",
+    "metadonnees": "0c5552a98596ac0e",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C52": {
+    "editoriale": "a3fcde0a7d952722",
+    "metadonnees": "d10ab8c5e620a399",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C53": {
+    "editoriale": "414a9483e7b27f44",
+    "metadonnees": "3d325fdc2c2558fc",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C54": {
+    "editoriale": "979ec4aeeec0ed1e",
+    "metadonnees": "72c9472d34c36812",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C55": {
+    "editoriale": "f1c62e1671bd0c8b",
+    "metadonnees": "c0b9bc1971b90ef8",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C56": {
+    "editoriale": "656b45e9b066bebd",
+    "metadonnees": "22d23aa918e965ea",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C57": {
+    "editoriale": "58c45c1417e59999",
+    "metadonnees": "19bdd3b175c66625",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C58": {
+    "editoriale": "cbec7d4bf006423b",
+    "metadonnees": "fed2df9f52eb2fb3",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C59": {
+    "editoriale": "a8c9f5906726da7b",
+    "metadonnees": "00ae0295c622f705",
+    "revision_de_fond": "2026-12-14",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C60": {
+    "editoriale": "be781c0dcdba460f",
+    "metadonnees": "948c994f2a2d3db4",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C61": {
+    "editoriale": "bf0a44e580317bd7",
+    "metadonnees": "5c6e0ac06cd518b0",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C62": {
+    "editoriale": "3ba9bdbcf87258a1",
+    "metadonnees": "04f0e6a7824ccfd6",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C63": {
+    "editoriale": "5024ba802434daa2",
+    "metadonnees": "5e6b12447f62eafa",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C64": {
+    "editoriale": "5c1b5402845e1db2",
+    "metadonnees": "56e312d1c2ad7b48",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C65": {
+    "editoriale": "b0aa18ea8b38c8ba",
+    "metadonnees": "aef0b6755c591c9a",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L2.C66": {
+    "editoriale": "ce5cd160f20480b3",
+    "metadonnees": "1b96e6f8bd8a0020",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
   "L3.C01": {
-    "editoriale": "d70564256ae8d330",
-    "metadonnees": "6e09ebcb83932dd6",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "bc49dfd079451cad",
+    "metadonnees": "6eaabe1ebdd122ed",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C02": {
-    "editoriale": "9a35ac4df8fe1772",
-    "metadonnees": "0111e5babdd46e35",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "39439bdd808e95c7",
+    "metadonnees": "ba6f1b2723f5f29a",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C03": {
-    "editoriale": "dfd9d313ec5355a5",
-    "metadonnees": "1dc64058251b4583",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "editorial, déclaré le 2026-10-01"
+    "editoriale": "9ce739ee3faa5ac1",
+    "metadonnees": "8fb0fd45dbddb02d",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C04": {
-    "editoriale": "03f9f0cf2dd44cfc",
-    "metadonnees": "00f9df1c967db00c",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "editorial, déclaré le 2026-11-30"
+    "editoriale": "78038217dc55ff3f",
+    "metadonnees": "64e43aebc83d35e4",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C05": {
-    "editoriale": "32039ff60a54e9c0",
-    "metadonnees": "a2d6cf0fccda64d5",
-    "revision_de_fond": "2026-10-02",
-    "qualification": "fond, revision_de_fond du 2026-10-02, enregistrée le 2026-10-02"
+    "editoriale": "7adef2617220c230",
+    "metadonnees": "3f908f498b88ddc5",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C06": {
-    "editoriale": "fc9f7543ed904207",
-    "metadonnees": "ffcd694abe03d529",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "991a6ce7b32d8057",
+    "metadonnees": "a12ffc6da01d5cfc",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C07": {
-    "editoriale": "c9c0f23d2499ab67",
-    "metadonnees": "92b7afc6754522ed",
-    "revision_de_fond": "2026-10-02",
-    "qualification": "editorial, déclaré le 2026-11-30"
+    "editoriale": "204c7381e7db45a1",
+    "metadonnees": "3c97a3e59fa8a9f7",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C08": {
-    "editoriale": "219986d68ba263a6",
-    "metadonnees": "418ec37f7a9dbca8",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "e6b042a26eddc875",
+    "metadonnees": "a7182e3364fceb2b",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C09": {
-    "editoriale": "2d5c0424780134f2",
-    "metadonnees": "0e30e7ff41a83a8f",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "775b8d9ab0b97377",
+    "metadonnees": "ab26b3ba42bd19fc",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L3.C10": {
-    "editoriale": "f71ff9b248ef5ebc",
-    "metadonnees": "295729716e041eb3",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "5d4a4ea096887cfd",
+    "metadonnees": "c8ef1b89c1665adf",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L4.C01": {
     "editoriale": "9e70746d68f938ea",
@@ -1049,6 +1313,318 @@
     "revision_de_fond": "2026-10-02",
     "qualification": "fond, revision_de_fond du 2026-10-02, enregistrée le 2026-10-02"
   },
+  "L8.C42": {
+    "editoriale": "fcf445c3754b3a05",
+    "metadonnees": "52ef19b2e44be0ad",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C43": {
+    "editoriale": "2aad031996838e1e",
+    "metadonnees": "2b067a5c3f538814",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C44": {
+    "editoriale": "71955cbc15b558ef",
+    "metadonnees": "0ed4809391c346ec",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C45": {
+    "editoriale": "d21870f4637eb34e",
+    "metadonnees": "b11d5968021e6d0e",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C46": {
+    "editoriale": "9bf81926c12c5a16",
+    "metadonnees": "578b66ba84e0be86",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C47": {
+    "editoriale": "18bc16f560948c83",
+    "metadonnees": "e6ce60868b32a7ff",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C48": {
+    "editoriale": "27cbdce385e60d4a",
+    "metadonnees": "d0ffd78ab6e2e69a",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C49": {
+    "editoriale": "9c5660f4b187c2ba",
+    "metadonnees": "d4a8cbfa0264e6e1",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C50": {
+    "editoriale": "19852642d71d767c",
+    "metadonnees": "ae042852bbd87b4f",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C51": {
+    "editoriale": "c97e113510d1b75c",
+    "metadonnees": "4f5628d62a0e985c",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C52": {
+    "editoriale": "b6c4dbc022a15fe1",
+    "metadonnees": "965d64bd723fa842",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C53": {
+    "editoriale": "450d6ece8dc77d37",
+    "metadonnees": "f778a90bcacd4281",
+    "revision_de_fond": "2026-12-15",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C54": {
+    "editoriale": "4dc8bb27071860bb",
+    "metadonnees": "5ce46ef920bccb09",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C55": {
+    "editoriale": "b227de7b941d884d",
+    "metadonnees": "a8160bd75903caf7",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C56": {
+    "editoriale": "48205f1d605d66ce",
+    "metadonnees": "d5cd711b5596a37d",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C57": {
+    "editoriale": "27c8603c195f1817",
+    "metadonnees": "1db9ecb794c1a006",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C58": {
+    "editoriale": "f2a6f430e22c7161",
+    "metadonnees": "3a24e76eca393440",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C59": {
+    "editoriale": "2290e912b25283ea",
+    "metadonnees": "f188c1d1c5c6ad61",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C60": {
+    "editoriale": "fe4b2f8389c22dc6",
+    "metadonnees": "798be4c393998c86",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C61": {
+    "editoriale": "ab34b8f5eaad62e1",
+    "metadonnees": "96efef58f4782c20",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C62": {
+    "editoriale": "cf191e27e13cbb1b",
+    "metadonnees": "3727c378812bd820",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C63": {
+    "editoriale": "1127411b135139c0",
+    "metadonnees": "b6006258cd544e60",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C64": {
+    "editoriale": "5d7ca7c5c33c09ce",
+    "metadonnees": "29844ea0b82e28f3",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C65": {
+    "editoriale": "f2cc17bfbcdf59f8",
+    "metadonnees": "23bf5a46544f611a",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C66": {
+    "editoriale": "023949b94d6d0061",
+    "metadonnees": "78dc900588adc2b2",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C67": {
+    "editoriale": "df20350ce281b2fe",
+    "metadonnees": "16ff6b902a7c6c2e",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C68": {
+    "editoriale": "97a87c3d0b51eda3",
+    "metadonnees": "857a4f39ed965b96",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C69": {
+    "editoriale": "cb51b5dc2feab510",
+    "metadonnees": "95c739ec8a59c77c",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C70": {
+    "editoriale": "2a73f79d643dae9b",
+    "metadonnees": "2800c43fefbe0b57",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C71": {
+    "editoriale": "7647dd61536dba48",
+    "metadonnees": "32ec22149e46c5e9",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C72": {
+    "editoriale": "20d0136caf090a8c",
+    "metadonnees": "6318aaa4fd147271",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C73": {
+    "editoriale": "445b904119a2bb3d",
+    "metadonnees": "823ef7b29ce0504f",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C74": {
+    "editoriale": "9bea5916ddddcc6a",
+    "metadonnees": "38d25495cc0bf8f3",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C75": {
+    "editoriale": "0e2a1cebdc70adb6",
+    "metadonnees": "d246e0352ed90649",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C76": {
+    "editoriale": "777395d17d583d1f",
+    "metadonnees": "0e04df66f444b19d",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C77": {
+    "editoriale": "4137bffbb4fa1958",
+    "metadonnees": "f95bdb160c98e989",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C78": {
+    "editoriale": "4b02cd6ad3bb5600",
+    "metadonnees": "abfe5590c049356a",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C79": {
+    "editoriale": "e36f5b981e93cfa5",
+    "metadonnees": "cd715aa00d2e2764",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C80": {
+    "editoriale": "f08eea53f8bd73bc",
+    "metadonnees": "34d18783c03c041c",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C81": {
+    "editoriale": "4944df6927437fc1",
+    "metadonnees": "5aeacd466a311e14",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C82": {
+    "editoriale": "c2a1a7a64e27d7ff",
+    "metadonnees": "fcc26354224214bb",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C83": {
+    "editoriale": "d1dbc8115003edc5",
+    "metadonnees": "72dcbbb46c281fa7",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C84": {
+    "editoriale": "b08d5ded2d05ec25",
+    "metadonnees": "9a129de53b58b765",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C85": {
+    "editoriale": "9690be41554bd9ce",
+    "metadonnees": "654337c9c62e1175",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C86": {
+    "editoriale": "b6a1551a1dae94c7",
+    "metadonnees": "880c32ba46681a8e",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C87": {
+    "editoriale": "ce490b674e205a8b",
+    "metadonnees": "b27d63e269a57da8",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C88": {
+    "editoriale": "2de23d70447bb4c4",
+    "metadonnees": "e596b411e11bf228",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C89": {
+    "editoriale": "a30b24951920dd9d",
+    "metadonnees": "f7f8a567f689453d",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C90": {
+    "editoriale": "c92e17566706af91",
+    "metadonnees": "60ed6c8885c674c1",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C91": {
+    "editoriale": "1da4dbb2282677e3",
+    "metadonnees": "3a80d1be67403e61",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C92": {
+    "editoriale": "d53ae9e995e3c600",
+    "metadonnees": "2a3980bb06fc5f24",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L8.C93": {
+    "editoriale": "d5f27990cb2409d5",
+    "metadonnees": "059e595c421756e9",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
   "L9.C01": {
     "editoriale": "b98ee2773a142beb",
     "metadonnees": "2eddb8aad1fd9d2e",
@@ -1554,10 +2130,10 @@
     "qualification": "fond, revision_de_fond du 2026-11-29, enregistrée tardivement le 2026-11-30"
   },
   "L18.C02": {
-    "editoriale": "5e5e87e0e0b0adf2",
-    "metadonnees": "eeca6741b3e6a7d7",
-    "revision_de_fond": "2026-09-13",
-    "qualification": "fond, déclarée le 2026-10-02"
+    "editoriale": "26211c52d8a7a6df",
+    "metadonnees": "c12c7e9c6ee18b52",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "fond, revision_de_fond du 2026-12-18, enregistrée tardivement le 2026-12-21"
   },
   "L18.C03": {
     "editoriale": "fb9a02ff8bc2d30c",
@@ -1566,10 +2142,10 @@
     "qualification": "editorial, déclaré le 2026-11-30"
   },
   "L18.C04": {
-    "editoriale": "9e0c835b237699e2",
-    "metadonnees": "3aefa8e263f09618",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "editorial, déclaré le 2026-11-30"
+    "editoriale": "8986c321e06c1afb",
+    "metadonnees": "b7f52773dbd13d8e",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "fond, revision_de_fond du 2026-12-18, enregistrée tardivement le 2026-12-21"
   },
   "L18.C05": {
     "editoriale": "5bfdf94eb3e4342d",
@@ -1584,16 +2160,16 @@
     "qualification": "editorial, déclaré le 2026-11-30"
   },
   "L18.C07": {
-    "editoriale": "90fd929da55b3647",
-    "metadonnees": "12495404f5135b58",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "d91d31230bfaf1ff",
+    "metadonnees": "e38822912f43cc93",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "fond, revision_de_fond du 2026-12-18, enregistrée tardivement le 2026-12-21"
   },
   "L18.C08": {
-    "editoriale": "5e55b173d409aac7",
-    "metadonnees": "d737b126032386e9",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "e91a2d850e3247b5",
+    "metadonnees": "27ffde8a175e3461",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "fond, revision_de_fond du 2026-12-18, enregistrée tardivement le 2026-12-21"
   },
   "L18.C09": {
     "editoriale": "5cf55701fc47e4bc",
@@ -1602,100 +2178,100 @@
     "qualification": "fond, revision_de_fond du 2026-09-30, enregistrée le 2026-09-30"
   },
   "L18.C10": {
-    "editoriale": "8e24b7299f034005",
-    "metadonnees": "9962f0a322eca17f",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "6da60c6201183ad3",
+    "metadonnees": "aea9ff67f1481625",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C11": {
-    "editoriale": "76bb685166c4aa03",
-    "metadonnees": "e1f57660f739c60f",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "af494b8e667dfc09",
+    "metadonnees": "a2772154a3e6530e",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C12": {
-    "editoriale": "d8cf6f5d6aaf0f4c",
-    "metadonnees": "46f1cbb65634bf82",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "737110d33ab09b7e",
+    "metadonnees": "e59a09e9d2773c99",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C13": {
-    "editoriale": "1849381c5f53ee55",
-    "metadonnees": "f9baed13d4307964",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "48b16bd7264e1105",
+    "metadonnees": "41fffd4f4f584f88",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C14": {
-    "editoriale": "7e342590c8cb5a17",
-    "metadonnees": "0c6f7b45b0169234",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "97c5cfa2fc372dfa",
+    "metadonnees": "bf2d66dfc77edfa0",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C15": {
-    "editoriale": "90591eaee8b1057d",
-    "metadonnees": "3eb543595df40b3e",
-    "revision_de_fond": "2026-10-02",
-    "qualification": "fond, revision_de_fond du 2026-10-02, enregistrée le 2026-10-02"
+    "editoriale": "770987e6dc999f22",
+    "metadonnees": "c2e8e3e1ee7b2de5",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C16": {
-    "editoriale": "ecc2872e53446de1",
-    "metadonnees": "4a1615fa4094eeda",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "939b1b055e3b4720",
+    "metadonnees": "6bff46ad0e469d88",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C17": {
-    "editoriale": "3fe22151580e4862",
-    "metadonnees": "64bd87e03a6206be",
-    "revision_de_fond": "2026-10-02",
-    "qualification": "fond, revision_de_fond du 2026-10-02, enregistrée le 2026-10-02"
+    "editoriale": "f0462887e555b37b",
+    "metadonnees": "c0b7205a5e773084",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C18": {
-    "editoriale": "1a156b3f0dd613d2",
-    "metadonnees": "9dce84ff705732d5",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "f02b19d07aedf20e",
+    "metadonnees": "edd1758547985ac0",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C19": {
-    "editoriale": "f72bb1f7998328f6",
-    "metadonnees": "28d9a7e17d06f7a2",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "a74f9b7dd28c2880",
+    "metadonnees": "b6d26a6da4fd9eb2",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C20": {
-    "editoriale": "3cab48557514d510",
-    "metadonnees": "a73c40f39a377d16",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "e1982a0afc8d4953",
+    "metadonnees": "212545370671626d",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C21": {
-    "editoriale": "dd47fefb0e0f7865",
-    "metadonnees": "b20ab0f855102a75",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "1924fe5920b6773b",
+    "metadonnees": "602b2d9c855d6ce6",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C22": {
-    "editoriale": "ffe52d26c7e1eb99",
-    "metadonnees": "fe424bb040a754c1",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "faff6e732276b1c3",
+    "metadonnees": "95b697033841916f",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C23": {
-    "editoriale": "f1dfa219ebb28a2b",
-    "metadonnees": "4ac88fe18855f6bb",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "9a35406f16ff2e12",
+    "metadonnees": "ef799f258c9ebd7d",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C24": {
-    "editoriale": "f0c4f26b2ea7d060",
-    "metadonnees": "98b59332ae2c3b3d",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "ce52dde0304c3462",
+    "metadonnees": "420fe68dd79f2605",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C25": {
-    "editoriale": "838c8c9af8d77a68",
-    "metadonnees": "8305a06836e369c4",
-    "revision_de_fond": "2026-09-09",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "c104abb5ce871c37",
+    "metadonnees": "915e4d05b82e8ead",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C26": {
     "editoriale": "a374786f9399ca79",
@@ -1704,16 +2280,16 @@
     "qualification": "fond, revision_de_fond du 2026-09-30, enregistrée le 2026-09-30"
   },
   "L18.C27": {
-    "editoriale": "8cbb1e68fbd706ca",
-    "metadonnees": "b050e1b7d4a5abd9",
-    "revision_de_fond": "2026-09-09",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "701e24d6c2a317ea",
+    "metadonnees": "feb6ab8a41f9498f",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C28": {
-    "editoriale": "85923847459e0543",
-    "metadonnees": "447be8542c9e851b",
-    "revision_de_fond": "2026-09-09",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "253c08dd3cb34329",
+    "metadonnees": "8e691f5931b36cd0",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
   },
   "L18.C29": {
     "editoriale": "0b594c9062b45f57",
@@ -1728,70 +2304,112 @@
     "qualification": "fond, revision_de_fond du 2026-09-30, enregistrée le 2026-09-30"
   },
   "L18.C31": {
-    "editoriale": "afb42dfc1c689142",
-    "metadonnees": "50589a5034a8d39a",
-    "revision_de_fond": "2026-09-09",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "62bf6a07813796cf",
+    "metadonnees": "0e308c3f714668ad",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "fond, revision_de_fond du 2026-12-19, enregistrée tardivement le 2026-12-21"
+  },
+  "L18.C32": {
+    "editoriale": "d25656cf1c9645fa",
+    "metadonnees": "55132fe55680a864",
+    "revision_de_fond": "2026-12-19",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L18.C33": {
+    "editoriale": "1d4648a04393e5f6",
+    "metadonnees": "cd6e0b7430e8e45d",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L18.C34": {
+    "editoriale": "8fb44dc4b3aaa1e1",
+    "metadonnees": "d30f4a651921d7d3",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L18.C35": {
+    "editoriale": "dc7c28d1dabf0150",
+    "metadonnees": "5dd3d4b2948f3f31",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L18.C36": {
+    "editoriale": "cb5064c2e66df60e",
+    "metadonnees": "30c79605d6580847",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L18.C37": {
+    "editoriale": "bbddce9113ec8865",
+    "metadonnees": "d07c68a38c5fb862",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L18.C38": {
+    "editoriale": "572d3a737558c942",
+    "metadonnees": "91b68460e2915d6e",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
   },
   "L19.C01": {
-    "editoriale": "6a043970e420cdf1",
-    "metadonnees": "62ee147f4ae638ba",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "d865ca0501d90194",
+    "metadonnees": "714518c432f786ea",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C02": {
-    "editoriale": "dcc9ffabfefa4ad4",
-    "metadonnees": "c3c7be0d515f349f",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "0620e09063732ab7",
+    "metadonnees": "7a64cff5cb9dd77b",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C03": {
-    "editoriale": "9f2eb955319543c9",
-    "metadonnees": "d55fec853ea0711d",
-    "revision_de_fond": "2026-10-02",
-    "qualification": "fond, revision_de_fond du 2026-10-02, enregistrée le 2026-10-02"
+    "editoriale": "3e5b72ec56270071",
+    "metadonnees": "4ed7384bfc0e6896",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C04": {
-    "editoriale": "3897a53df89bb1f8",
-    "metadonnees": "41610889b14e6f21",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "97df4eeb4bb1bb28",
+    "metadonnees": "a2100a334a018c63",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C05": {
-    "editoriale": "1e597678734261b9",
-    "metadonnees": "b9374778be76d139",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "6f630ed1562c6dfa",
+    "metadonnees": "76d75bc56e16c4bb",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C06": {
-    "editoriale": "85045a7aa762ae3f",
-    "metadonnees": "b28ff94e6e689b81",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "a1cd130c8adbb1a9",
+    "metadonnees": "a9b7ec9f0989901e",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C07": {
-    "editoriale": "83e74808505c2a80",
-    "metadonnees": "eb52ae2b8cc4e146",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "6e5c82a044c417e6",
+    "metadonnees": "923260a9b9b782e2",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C08": {
-    "editoriale": "e87a6eb676bc306c",
-    "metadonnees": "2343b1f211f9cd1d",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "a0e2690a8b216711",
+    "metadonnees": "80fda4572982577c",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C09": {
-    "editoriale": "4a8e3714a082608e",
-    "metadonnees": "4255875f6361fba9",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "369a8a1822a9eacb",
+    "metadonnees": "0d5d183b31c58a4d",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L19.C10": {
-    "editoriale": "9869a819897a231b",
-    "metadonnees": "6db3cd17a663bdca",
+    "editoriale": "50400e84579f66a1",
+    "metadonnees": "d2f7217ad434848b",
     "revision_de_fond": "2026-09-30",
-    "qualification": "fond, revision_de_fond du 2026-09-30, enregistrée le 2026-09-30"
+    "qualification": "editorial, déclaré le 2026-12-21"
   },
   "L20.C01": {
     "editoriale": "7f9eddf06a28e49a",
@@ -1950,40 +2568,40 @@
     "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
   },
   "L21.C01": {
-    "editoriale": "99b69cf45f35b624",
-    "metadonnees": "9e48f8b0fa077f7d",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "06f089408d710b06",
+    "metadonnees": "6dc807ca90aaa818",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L21.C02": {
-    "editoriale": "e10a31bdfdfd04b5",
-    "metadonnees": "976323b39481518b",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "7977555728d9ff5f",
+    "metadonnees": "d892ee1fa8154462",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L21.C03": {
-    "editoriale": "fa645ca2b4e94d9e",
-    "metadonnees": "6784b4e17e42e4a2",
-    "revision_de_fond": "2026-09-20",
-    "qualification": "fond, revision_de_fond du 2026-09-20, enregistrée le 2026-09-20"
+    "editoriale": "38ccec42d53f9cec",
+    "metadonnees": "82d8644003671a62",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L21.C04": {
-    "editoriale": "348043b0a408925e",
-    "metadonnees": "063cf1f70f797815",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "59e296286d6ff013",
+    "metadonnees": "299dde3a3577ea98",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L21.C05": {
-    "editoriale": "9e8e42208f046b44",
-    "metadonnees": "242df5196a0fdcc3",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "73eb241409b2edc1",
+    "metadonnees": "8e549ca3ae89ae80",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L21.C06": {
-    "editoriale": "53ac19713bd26ac9",
-    "metadonnees": "00c5fcafc67cf191",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "0537a121d4503505",
+    "metadonnees": "ac68fa63ac711a42",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L21.C07": {
     "editoriale": "97a9eff39f65d9bb",
@@ -1992,52 +2610,184 @@
     "qualification": "fond, déclarée le 2026-09-07"
   },
   "L21.C08": {
-    "editoriale": "9dfefb349d2e057d",
-    "metadonnees": "06310a7ef117f086",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "a11ef711f4d01e87",
+    "metadonnees": "d5411544b2481673",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
+  },
+  "L21.C09": {
+    "editoriale": "dc809e6eee8ef97e",
+    "metadonnees": "739ed3cca2f49a48",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C10": {
+    "editoriale": "bf70fc5d315cf6cb",
+    "metadonnees": "80a25c0f15f201b8",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C11": {
+    "editoriale": "00e397e62781c426",
+    "metadonnees": "16c3f0e2210e8ce2",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C12": {
+    "editoriale": "7332b2ffb13c2313",
+    "metadonnees": "da04865358aeb129",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C13": {
+    "editoriale": "54d672632459831f",
+    "metadonnees": "fdb21e4dc9480cec",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C14": {
+    "editoriale": "57f8bf65e010c538",
+    "metadonnees": "0c5d49d527be2878",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C15": {
+    "editoriale": "3de47dbad50f89ba",
+    "metadonnees": "50ef4aad517fb356",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C16": {
+    "editoriale": "21db6317d1199244",
+    "metadonnees": "2322454efea77215",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C17": {
+    "editoriale": "b4f2e05bd8b83987",
+    "metadonnees": "da71fbc2f557eda7",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C18": {
+    "editoriale": "7a4a09232e1c4d04",
+    "metadonnees": "0bf8ed1edf2b343d",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L21.C19": {
+    "editoriale": "6ead56b0729f6991",
+    "metadonnees": "a4a33c11f789580b",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
   },
   "L22.C01": {
-    "editoriale": "c708f5034eb74a18",
-    "metadonnees": "606a8506d0fca62c",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "6fc325d079d252a2",
+    "metadonnees": "4f2af6a2c211f270",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L22.C02": {
-    "editoriale": "81de2cee7b7c9ec7",
-    "metadonnees": "faffe5fc46abf630",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "73e53289f7c9fe36",
+    "metadonnees": "1a5eb11cc2433140",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "fond, revision_de_fond du 2026-12-18, enregistrée tardivement le 2026-12-21"
   },
   "L22.C03": {
-    "editoriale": "9164f5981b4bf338",
-    "metadonnees": "896b1ad2b002ee17",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "935662adc17a9847",
+    "metadonnees": "0cfd1c47d924d530",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L22.C04": {
-    "editoriale": "7b2de04575905bf5",
-    "metadonnees": "60be299dfe429d99",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "editorial, déclaré le 2026-11-30"
+    "editoriale": "2ce32427b2341323",
+    "metadonnees": "8ee1d86015e1bc97",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L22.C05": {
-    "editoriale": "db3d750b276f06f4",
-    "metadonnees": "62a2f4bf3ba3bccb",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "9aef118a5f43bce5",
+    "metadonnees": "e57a30b9de90e7e7",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "fond, revision_de_fond du 2026-12-18, enregistrée tardivement le 2026-12-21"
   },
   "L22.C06": {
-    "editoriale": "fa20bb6bdefb5017",
-    "metadonnees": "9cfc6c23b7f039a3",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "522a718190208fa3",
+    "metadonnees": "959f3f21c31ec3aa",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L22.C07": {
-    "editoriale": "bfc58ab67f05ad4c",
-    "metadonnees": "c983e6e219665556",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "51b14dfe65d9910b",
+    "metadonnees": "42cab3ab9a91c6f0",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
+  },
+  "L22.C08": {
+    "editoriale": "83414cc3e7cbc150",
+    "metadonnees": "4e2fc89c29d3c885",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C09": {
+    "editoriale": "66be9b441296d30e",
+    "metadonnees": "396ea7ea6e145aeb",
+    "revision_de_fond": "2026-12-17",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C10": {
+    "editoriale": "818d8ab780cfa2a5",
+    "metadonnees": "3320f91622a4c332",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C11": {
+    "editoriale": "2a9de73c71b4372d",
+    "metadonnees": "77c2eb447f432bc5",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C12": {
+    "editoriale": "d1cfb66e574800e5",
+    "metadonnees": "fedb04decf4d96aa",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C13": {
+    "editoriale": "a974463cd1cf6f8f",
+    "metadonnees": "7634e68485cb1606",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C14": {
+    "editoriale": "56176ba92c5afa07",
+    "metadonnees": "b6f10af27a2f4767",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C15": {
+    "editoriale": "3463d0170e106c7d",
+    "metadonnees": "5590557e26182757",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C16": {
+    "editoriale": "e3899bf77dc92784",
+    "metadonnees": "47530fbfdda335a4",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C17": {
+    "editoriale": "53b5221170cbc4ea",
+    "metadonnees": "843dc7bc3ad96353",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
+  },
+  "L22.C18": {
+    "editoriale": "933b957082d62217",
+    "metadonnees": "9a640e29ef6d69e7",
+    "revision_de_fond": "2026-12-18",
+    "qualification": "initialisation, enregistrée le 2026-12-21"
   },
   "L23.C01": {
     "editoriale": "e102dcea262c7f7c",
@@ -2046,10 +2796,10 @@
     "qualification": "fond, déclarée le 2026-09-07"
   },
   "L23.C02": {
-    "editoriale": "091dfd13a676a920",
-    "metadonnees": "4d5987f8796722e5",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "9464739ba59d3ebd",
+    "metadonnees": "6d7a626ce701591a",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L23.C03": {
     "editoriale": "67b71335e071629e",
@@ -2058,16 +2808,16 @@
     "qualification": "fond, déclarée le 2026-09-07"
   },
   "L23.C04": {
-    "editoriale": "ed390d7afafb206c",
-    "metadonnees": "68c9d23e5d1897c8",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "3a2a9982ffbda0cc",
+    "metadonnees": "cea1ebb683a1a242",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L23.C05": {
-    "editoriale": "429a08cc48714cb3",
-    "metadonnees": "30e962c7565f8b10",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "431057f5294a6a82",
+    "metadonnees": "0798266a8147bf67",
+    "revision_de_fond": "2026-12-16",
+    "qualification": "fond, revision_de_fond du 2026-12-16, enregistrée tardivement le 2026-12-21"
   },
   "L23.C06": {
     "editoriale": "ef0c932bf9f738db",
@@ -2082,88 +2832,88 @@
     "qualification": "fond, déclarée le 2026-09-07"
   },
   "L24.C01": {
-    "editoriale": "fd380997b83b566d",
-    "metadonnees": "c71c71b03958064a",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "351a75145de55802",
+    "metadonnees": "eda69eed4283c218",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L24.C02": {
-    "editoriale": "327ac3ec9d3b4cbb",
-    "metadonnees": "308e087b22e9b5c6",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "b792eb2001b9a153",
+    "metadonnees": "834c0aca04cd2631",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L24.C03": {
-    "editoriale": "007ef0f78205288a",
-    "metadonnees": "1523389a05890b1b",
-    "revision_de_fond": "2026-09-30",
-    "qualification": "fond, revision_de_fond du 2026-09-30, enregistrée le 2026-09-30"
+    "editoriale": "cd9926668d044df9",
+    "metadonnees": "32cef5cb4a196136",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L24.C04": {
-    "editoriale": "d1d22f101f3a3ee2",
-    "metadonnees": "e9829ecd02797bc8",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "4c7f225b7f395661",
+    "metadonnees": "6749e24728ac3c82",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L24.C05": {
-    "editoriale": "84fe6577bb3dc61a",
-    "metadonnees": "bc1d75bccd36ea4a",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "85853917587ea901",
+    "metadonnees": "a97e8bdd69921fb7",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L24.C06": {
-    "editoriale": "64e02f5c1b9d71b9",
-    "metadonnees": "5ee4f7188bcec4b9",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "2f176f5265d31922",
+    "metadonnees": "0ad81be561c395cd",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L24.C07": {
-    "editoriale": "a87ea80a663eb67b",
-    "metadonnees": "30e6ca61ccff7e66",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "bb68a01dcd6d4fd7",
+    "metadonnees": "e6b96d473b1293a4",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L25.C01": {
-    "editoriale": "4b540fe357dd67d5",
-    "metadonnees": "897c24f026531fdd",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "53d0b700617d2511",
+    "metadonnees": "450dfa860d278b89",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L25.C02": {
-    "editoriale": "35893e0fdbadb63d",
-    "metadonnees": "2ee0f0106cdc0b88",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "e4dd6d5602d43c83",
+    "metadonnees": "2630c73f46677033",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L25.C03": {
-    "editoriale": "0a4fc468f971430f",
-    "metadonnees": "b8a7134040d6575b",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "8b10b207602bd5e8",
+    "metadonnees": "9361a842c0aa517e",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L25.C04": {
-    "editoriale": "49537ba363339717",
-    "metadonnees": "3f4c0b1bced0f39a",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "3ec54ad1d9e1f9c0",
+    "metadonnees": "51caf3e8870966b7",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L25.C05": {
-    "editoriale": "79f5b6521d7a8708",
-    "metadonnees": "4de12b7598932e54",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "ddcc05ae8acb85c4",
+    "metadonnees": "a54c349fa02b3e7d",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L25.C06": {
-    "editoriale": "dc53221a99d7a3a4",
-    "metadonnees": "7fcccd8b29bbec03",
-    "revision_de_fond": "2026-09-07",
-    "qualification": "fond, déclarée le 2026-09-07"
+    "editoriale": "113637d4eb9421b2",
+    "metadonnees": "e177eb9e9f1128ed",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L25.C07": {
-    "editoriale": "ffb3f7e20e51b5be",
-    "metadonnees": "b5f8e435908ad36b",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "e9790b784719d0d6",
+    "metadonnees": "30f41104a8d076bd",
+    "revision_de_fond": "2026-12-21",
+    "qualification": "fond, revision_de_fond du 2026-12-21, enregistrée le 2026-12-21"
   },
   "L26.C01": {
     "editoriale": "ad745ebead213611",
@@ -2172,16 +2922,16 @@
     "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
   },
   "L26.C02": {
-    "editoriale": "41227f5a07a286c2",
-    "metadonnees": "6f2a5de6667b48cc",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "1eefa8d0dbb0861b",
+    "metadonnees": "ac30640fd25f2de3",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C03": {
-    "editoriale": "d0eb82d390a035ed",
-    "metadonnees": "cbad5daafa6f6b7a",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "fe9ccf436226b503",
+    "metadonnees": "1fac7e9170ee2a88",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C04": {
     "editoriale": "4505fbc468eb3971",
@@ -2190,10 +2940,10 @@
     "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
   },
   "L26.C05": {
-    "editoriale": "79158231fc205340",
-    "metadonnees": "85e2c721fcac7a71",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "741eec83e6820d99",
+    "metadonnees": "3f3edaebf3fed2ee",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C06": {
     "editoriale": "cac1dec876462ee1",
@@ -2208,39 +2958,39 @@
     "qualification": "fond, déclarée le 2026-10-01"
   },
   "L26.C08": {
-    "editoriale": "226a885869d16c58",
-    "metadonnees": "99e05ba92ea3396a",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "b16cb0d39efc7e1c",
+    "metadonnees": "b653fd2822a2a4b8",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C09": {
-    "editoriale": "b5edf95ed282e14c",
-    "metadonnees": "8abd8e386324c24e",
-    "revision_de_fond": "2026-10-01",
-    "qualification": "fond, revision_de_fond du 2026-10-01, enregistrée le 2026-10-01"
+    "editoriale": "a971c9c78b5a324c",
+    "metadonnees": "c492bfd95607ce20",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C10": {
-    "editoriale": "385c55285736a9a5",
-    "metadonnees": "a1fa10618bdc2253",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "f3b0403a88b963c4",
+    "metadonnees": "27b2463881ede6c5",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C11": {
-    "editoriale": "60dd3ea0f9252d23",
-    "metadonnees": "a2c2c93103078d56",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "e022d43c8190ba3d",
+    "metadonnees": "bbecabed29801601",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C12": {
-    "editoriale": "62abc31fba03a7df",
-    "metadonnees": "a69f547515916567",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "e3a7c1da56d7c4c5",
+    "metadonnees": "bed36c7c16207aa8",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   },
   "L26.C13": {
-    "editoriale": "d25df1e1fbdf0ca4",
-    "metadonnees": "43a3f5b79fe30eee",
-    "revision_de_fond": "2026-09-08",
-    "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
+    "editoriale": "8cf4e42e4981a4b6",
+    "metadonnees": "6a6313fe9d3bf37b",
+    "revision_de_fond": "2026-12-20",
+    "qualification": "fond, revision_de_fond du 2026-12-20, enregistrée tardivement le 2026-12-21"
   }
 }
