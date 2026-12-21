@@ -347,12 +347,32 @@ def arborescence(sortie: Path, pages: list[Path]) -> list[str]:
     if re.search(r'href="/corpus/livre-\d+/c\d+/"', index):
         echecs.append("index : il déroule encore des chapitres, il doit présenter les livres")
 
+    # LE SQUELETTE (2026-12-21) : tout livre du registre a sa page. Celle d'un
+    # livre sans chapitre publié dit « En cours de réalisation » et ne mène à
+    # aucun chapitre ; celle d'un livre qui en a ne le dit pas à leur place.
+    import yaml
+    registre = {int(l["livre"]) for l in
+                yaml.safe_load((RACINE / "livres.yaml").read_text(encoding="utf-8"))["livres"]}
+    emis = {int(d.name.split("-")[1]) for d in livres}
+    for n in sorted(registre - emis):
+        echecs.append(f"livre {n} : au registre, sans page dans l'arborescence")
+
     for d in livres:
         table = (d / "index.html").read_text(encoding="utf-8")
         if not re.search(rf"<h1>(Le livre|Livre) {d.name.split('-')[1]}\b", table):
             echecs.append(f"{d.name} : le titre ne porte pas le numéro du livre")
         chapitres = sorted((c for c in d.glob("c*") if c.is_dir()),
                            key=lambda c: int(c.name[1:]))
+        en_cours = '<p class="chapeau">En cours de réalisation</p>' in table
+        if chapitres and en_cours:
+            echecs.append(f"{d.name} : dit en cours de réalisation alors qu'il publie des chapitres")
+        if not chapitres:
+            if not en_cours:
+                echecs.append(f"{d.name} : squelette sans la mention « En cours de réalisation »")
+            if re.search(r'href="/corpus/livre-\d+/c\d+/"', table):
+                echecs.append(f"{d.name} : un squelette mène à un chapitre")
+            if (d / "recherche.json").exists():
+                echecs.append(f"{d.name} : un squelette porte un index de recherche")
         for i, c in enumerate(chapitres):
             adresse = f"/corpus/{d.name}/{c.name}/"
             if f'href="{adresse}"' not in table:

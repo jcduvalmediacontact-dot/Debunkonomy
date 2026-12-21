@@ -336,6 +336,9 @@ th{background:rgba(125,125,125,.08);font-weight:600}
 .liste-livres a{font-size:1.2rem;font-weight:600;text-decoration:none}
 .liste-livres a:hover{text-decoration:underline}
 .liste-livres .meta,.liste-chap .num{color:var(--doux);font-size:.85rem}
+.liste-livres .attente a{color:var(--encre);font-weight:400}
+.liste-livres .attente .meta{font-style:italic}
+p.attente{color:var(--doux);font-style:italic;margin-top:2rem}
 .liste-chap .num{font:600 .8rem/1 ui-sans-serif,system-ui,sans-serif;margin-right:.5rem}
 .suite{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem 1.5rem;
  margin-top:3.5rem;padding-top:1rem;border-top:2px solid var(--trait);font-size:.92rem}
@@ -623,9 +626,22 @@ def emettre_chapitre(ch: Chapitre, livre: dict, base: str, etat: dict, sortie: P
     ecrire(dossier / "index.md", ch.chemin.read_text(encoding="utf-8"))
 
 
+EN_COURS = "En cours de réalisation"
+
+
 def emettre_livre(num: int, livre: dict, chapitres: list[Chapitre], base: str,
                   sortie: Path, precedent: tuple[int, dict] | None = None,
-                  suivant: tuple[int, dict] | None = None) -> None:
+                  suivant: tuple[int, dict] | None = None, en_cours: int = 0) -> None:
+    """La page d'un livre : sa table des matières, ou son squelette.
+
+    LE SQUELETTE, depuis le 2026-12-21, sur décision de l'auteur : tout livre du
+    registre a sa page, même quand aucun de ses chapitres n'est publiable. Elle
+    porte alors le numéro, le titre, la fonction que le registre lui donne, et
+    la mention « En cours de réalisation ». ELLE NE NOMME AUCUN CHAPITRE : la
+    règle du § 13 tient, un chapitre non vérifié n'est ni émis ni annoncé.
+    `en_cours` compte les chapitres du dépôt que ce livre ne publie pas encore ;
+    il est calculé, jamais écrit à la main.
+    """
     dossier = sortie / f"livre-{num}"
     dossier.mkdir(parents=True, exist_ok=True)
     titre = nom_livre(num, livre)
@@ -638,11 +654,22 @@ def emettre_livre(num: int, livre: dict, chapitres: list[Chapitre], base: str,
             f'<div class="meta">{html.escape(ch.id)} · {len(ch.sources)} source(s) · '
             f'révision de fond {html.escape(str(ch.h.get("revision_de_fond")))}</div>'
             f'<div class="meta">{html.escape(str(ch.h.get("resume", ""))[:260])}…</div></li>')
+    if chapitres:
+        sous_titre = f"Table des matières · {len(chapitres)} chapitre(s) publié(s)"
+        if en_cours:
+            sous_titre += f" · {en_cours} autre(s) en cours de réalisation"
+        table = '<ul class="liste-chap">' + "".join(items) + "</ul>"
+    else:
+        sous_titre = EN_COURS
+        table = ('<p class="attente">Aucun chapitre de ce livre n\'est encore publié. '
+                 "Le corpus ne met en ligne que ce qu'il a vérifié : les chapitres "
+                 "paraîtront ici un par un, à mesure que leurs sources auront été lues "
+                 "dans leur texte.</p>")
     contenu = (f"<h1>{html.escape(titre)}</h1>"
-               f'<p class="chapeau">Table des matières · {len(chapitres)} chapitre(s) publié(s)</p>'
+               f'<p class="chapeau">{sous_titre}</p>'
                + (str(livre.get("fonction", "")).strip() and
                   f"<p>{_inline(str(livre['fonction']).strip())}</p>" or "")
-               + '<ul class="liste-chap">' + "".join(items) + "</ul>"
+               + table
                + suite(
                    precedent and ("Livre précédent", nom_livre(*precedent),
                                   f"{base}/livre-{precedent[0]}/"),
@@ -655,6 +682,8 @@ def emettre_livre(num: int, livre: dict, chapitres: list[Chapitre], base: str,
                                                        courant=f"Livre {num}"),
                                         avant=f"{base}/livre-{precedent[0]}/" if precedent else "",
                                         apres=f"{base}/livre-{suivant[0]}/" if suivant else ""))
+    if not chapitres:
+        return                       # un squelette n'a rien à chercher
     # index de recherche propre au livre — un index unique deviendrait trop lourd (§ 13)
     recherche = [{
         "id": ch.id,
@@ -677,14 +706,21 @@ def emettre_index(par_livre: dict, livres: dict, base: str, sortie: Path,
     # quatre-vingts chapitres ce n'était plus une entrée, c'était une liste. Il
     # présente désormais les livres ; chaque livre présente ses chapitres.
     # Aucune adresse ne change, et `index.json` garde la liste complète.
+    # TOUS LES LIVRES DU REGISTRE Y FIGURENT, dans l'ordre de leur matricule :
+    # ceux qui n'ont encore aucun chapitre publié mènent à leur squelette et
+    # portent « En cours de réalisation ». Le lecteur voit la collection
+    # entière et ce qui en est lisible aujourd'hui, sans qu'aucun chapitre non
+    # vérifié soit nommé.
     blocs = []
-    for num in sorted(par_livre):
+    for num in sorted(set(livres) | set(par_livre)):
         livre = livres.get(num, {})
-        n = len(par_livre[num])
+        n = len(par_livre.get(num, []))
         fonction = re.sub(r"\s+", " ", str(livre.get("fonction", ""))).strip()
+        etat_livre = (f'{n} chapitre{"s" if n > 1 else ""} en ligne' if n else EN_COURS)
         blocs.append(
-            f'<li><a href="{base}/livre-{num}/">{html.escape(nom_livre(num, livre))}</a>'
-            f'<div class="meta">{n} chapitre{"s" if n > 1 else ""} en ligne</div>'
+            f'<li{"" if n else ' class="attente"'}>'
+            f'<a href="{base}/livre-{num}/">{html.escape(nom_livre(num, livre))}</a>'
+            f'<div class="meta">{etat_livre}</div>'
             + (f"<div>{_inline(fonction)}</div>" if fonction else "")
             + "</li>")
     avertissement = (
@@ -695,7 +731,8 @@ def emettre_index(par_livre: dict, livres: dict, base: str, sortie: Path,
         "ne sont pas publiés, parce qu'ils ne les remplissent pas encore. "
         f'Le <a href="{base}/diagnostic.html">diagnostic</a> dit lesquels et pourquoi.</p>')
     contenu = (f"<h1>Corpus Debunk'Onomy</h1>"
-               f'<p class="chapeau">{len(par_livre)} livre(s) · {total} chapitre(s) publié(s)</p>'
+               f'<p class="chapeau">{len(set(livres) | set(par_livre))} livre(s), dont '
+               f'{len(par_livre)} ont des chapitres en ligne · {total} chapitre(s) publié(s)</p>'
                + avertissement
                + '<ul class="liste-livres">' + "".join(blocs) + "</ul>")
     ecrire(sortie / "index.html",
@@ -916,12 +953,17 @@ def main() -> int:
             emettre_chapitre(ch, livres.get(ch.livre, {}), base, etat, sortie,
                              precedent=liste[i - 1] if i else None,
                              suivant=liste[i + 1] if i + 1 < len(liste) else None)
-    rangs = sorted(par_livre)
+    au_depot: dict[int, int] = {}
+    for ch in chapitres:
+        au_depot[ch.livre] = au_depot.get(ch.livre, 0) + 1
+    rangs = sorted(set(livres) | set(par_livre))
     for i, num in enumerate(rangs):
         voisin = lambda n: (n, livres.get(n, {}))
-        emettre_livre(num, livres.get(num, {}), par_livre[num], base, sortie,
+        liste = par_livre.get(num, [])
+        emettre_livre(num, livres.get(num, {}), liste, base, sortie,
                       precedent=voisin(rangs[i - 1]) if i else None,
-                      suivant=voisin(rangs[i + 1]) if i + 1 < len(rangs) else None)
+                      suivant=voisin(rangs[i + 1]) if i + 1 < len(rangs) else None,
+                      en_cours=au_depot.get(num, 0) - len(liste))
     emettre_index(par_livre, livres, base, sortie, refuses)
     n_termes = emettre_glossaire(vocabulaire, {c.id for c in publies}, base, sortie)
     emettre_llms(par_livre, livres, base, sortie, refuses)
@@ -935,6 +977,7 @@ def main() -> int:
     print(f"  {len(publies)} chapitre(s) publié(s), sur {len(chapitres)} dans le dépôt")
     print(f"  {len(par_livre)} livre(s) : " +
           ", ".join(f"livre {n} ({len(v)})" for n, v in sorted(par_livre.items())))
+    print(f"  {len(rangs) - len(par_livre)} livre(s) en squelette, sans chapitre publié")
     print(f"  {n_termes} terme(s) au glossaire")
     print(f"  {len(ECRITS)} fichier(s) écrit(s)")
     print(f"  {len(refuses)} chapitre(s) non publiés, nommés dans diagnostic.html")
