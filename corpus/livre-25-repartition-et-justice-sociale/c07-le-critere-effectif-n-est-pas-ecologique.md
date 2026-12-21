@@ -1,6 +1,6 @@
 ---
 chapitre: L25.C07
-titre: "Le prix payé n'est pas écologique"
+titre: "Le prix payé suit surtout le coût d'opportunité"
 livre: 25
 langue: fr
 licence: CC-BY-SA-4.0
@@ -17,7 +17,7 @@ sources_primaires:
     etat_lecture: candidate
 verifications_en_attente:
   # CORRECTION DU 2026-12-21 d'après le rapport de contrôle adverse du même jour, sur le mot de l'auteur « Oui, corrige ». Chaque constat est relu sur la pièce avant d'être porté. Titre inchangé ; aucun état enregistré.
-  - "CORRECTION DU 2026-12-21. L'entrée S1 est refaite ; une référence corrigée n'hérite pas de l'état historique, elle passe donc de à requalifier à candidate. Le tableau 4 de la communication sur le rendement exergétique est lu, page 11 du fichier : la vérification qui le demandait est soldée. CE QUI RESTE À L'AUTEUR. Un : le titre, « Le prix payé n'est pas écologique » ; la pièce du premier constat écrit « mainly », et une seconde pièce donne la valeur de marché du carbone pour moyen de fixer la compensation dans deux cas ; le corps porte désormais ces deux bornes, le titre non. Deux : l'hypothèse des cinq mécanismes qui écarteraient le même acteur, section 3, qu'aucune pièce ne croise. RESTE DE FAIT : la page d'auteurs du rapport technique sur l'eau n'est pas lue ; la figure 3.29 du chapitre 3 n'est lue que par sa légende ; les lectures de la section 5 ne sont relues sur aucune pièce."
+  - "CORRECTION DU 2026-12-21. L'entrée S1 est refaite ; une référence corrigée n'hérite pas de l'état historique, elle passe donc de à requalifier à candidate. Le tableau 4 de la communication sur le rendement exergétique est lu, page 11 du fichier : la vérification qui le demandait est soldée. TITRE CHANGÉ le 2026-12-21, sur le mot de l'auteur du même jour « Oui ce titre » : l'ancien, « Le prix payé n'est pas écologique », ne portait ni la borne « mainly » de la pièce du premier constat, ni la valeur de marché du carbone qu'une seconde pièce donne pour moyen de fixer la compensation dans deux cas. CE QUI RESTE À L'AUTEUR : l'hypothèse des cinq mécanismes qui écarteraient le même acteur, section 3, qu'aucune pièce ne croise. RESTE DE FAIT : la page d'auteurs du rapport technique sur l'eau n'est pas lue ; la figure 3.29 du chapitre 3 n'est lue que par sa légende ; les lectures de la section 5 ne sont relues sur aucune pièce."
   - "REPRISE D'ENSEMBLE DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, reprends ». Corps et résumé récrits ; les mentions datées sont fondues dans les énoncés ; le titre, décidé par l'auteur, est inchangé. Chaque citation est reprise du texte qui précédait, où elle avait été cherchée dans la pièce ; aucune pièce n'est rouverte par cette reprise. Ce qui change, et que l'auteur peut renverser : sept voies indépendantes devient six constats qui se recoupent ; le septième constat, sans pièce ouverte, redescend en question ouverte (section 5) ; coût fixe devient coût élevé ; le même perdant, la sortie de la pauvreté et la pénalité mécanique sont dits pour ce qu'ils sont, des pas du corpus au-delà des pièces ; la section 6 reçoit la troisième voie, règle uniforme à références locales ; les titres des sections 1 à 6 sont refaits. Les lignes à décider ci-dessous sont traitées par cette reprise. Restent : les objections qui visent L18.C12 à C15, L26.C11 et L26.C12, à reprendre dans ces chapitres ; le tableau 4 de la pièce de L26.C11, à voir sur l'image ; l'entrée S1, non réécrite (E-L6), qui dit encore sept renforts ; les lignes anciennes ci-dessous sur une huitième et une neuvième voie, laissées telles quelles. Aucun état enregistré."
   # DÉCISION DE L'AUTEUR DU 2026-12-21 sur le premier nœud de doctrine du Livre 25. Rédaction seule, instance 02 ; aucun état enregistré.
   - "TITRE RESSERRÉ LE 2026-12-21, DÉCISION DE L'AUTEUR. À la question posée sur le titre, l'auteur a répondu Resserrer, puis Oui, ce titre. Le titre, la première hypothèse de la section 1 et la phrase du résumé sur le premier constat portent désormais sur le montant payé, non sur le critère de sélection. Le point Un des lignes À DÉCIDER ci-dessous est réglé ; les autres restent ouverts. Le nom du fichier porte encore l'ancien titre."
@@ -79,7 +79,7 @@ concepts: [plancher_social, essentiel_insolvable, bareme, communs, polycentricit
 renvois: [L11.C13, L11.C30, L12.C02, L12.C03, L18.C12, L18.C13, L18.C15, L20.C24, L20.C25, L25.C01, L26.C11, L18.C16, L26.C13, L18.C11, L18.C14, L26.C12]
 ---
 
-# Le prix payé n'est pas écologique
+# Le prix payé suit surtout le coût d'opportunité
 
 ::etat:: **Ce chapitre ne répond pas à la commande adressée à ce livre ; il en établit l'état.** La commande, posée le 2026-09-08, porte sur trois choses : qui sélectionne, selon quel critère, et par quelle autorité, dans un pays dont les besoins essentiels ne sont pas couverts. Le chapitre n'ouvre aucune pièce. Il assemble six constats pris à des chapitres d'autres livres, tous en brouillon, où ils reposent sur des pièces à l'état ouvert, et une question sur l'autorité que ne porte aucune pièce ouverte.
 
