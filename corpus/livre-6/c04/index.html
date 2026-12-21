@@ -7,6 +7,8 @@
 <meta name="description" content="Ce chapitre appelle rapport de défrichage un texte produit par un modèle sur commande, pour reconnaître un territoire mal connu, dont le corpus n&#x27;a ouvert aucune des sources qu&#x27;il invoque, et il pose deux règles de méthode de l&#x27;auteur : un tel rapport ne sert qu&#x27;à nommer des pistes, ne se cite jamai">
 <link rel="canonical" href="https://debunkonomy.org/corpus/livre-6/c04/">
 <link rel="alternate" type="text/markdown" href="https://debunkonomy.org/corpus/livre-6/c04/index.md">
+<link rel="prev" href="/corpus/livre-6/c03/">
+<link rel="next" href="/corpus/livre-6/c05/">
 <link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/">
 <style>:root{--encre:#16181d;--papier:#fffdf9;--trait:#ddd6ca;--doux:#6a6357;--lien:#7a3b2e}
 @media(prefers-color-scheme:dark){:root{--encre:#e8e4dc;--papier:#16181d;--trait:#3a3b40;--doux:#9b958a;--lien:#d98b72}}
@@ -52,6 +54,37 @@ th{background:rgba(125,125,125,.08);font-weight:600}
 .etiquette{display:inline-block;font:600 .66rem/1 ui-sans-serif,system-ui,sans-serif;
  text-transform:uppercase;letter-spacing:.05em;padding:.25em .5em;border-radius:3px;
  background:#e8f0e6;color:#33562f;margin-left:.4rem}
+.menu{border-bottom:1px solid var(--trait);font:600 .86rem/1.3 ui-sans-serif,system-ui,sans-serif}
+.menu__dedans{max-width:60rem;margin:0 auto;padding:.7rem 16px;display:flex;flex-wrap:wrap;
+ align-items:baseline;gap:.35rem 1.1rem}
+.menu a{color:var(--doux);text-decoration:none}
+.menu a:hover{color:var(--lien)}
+.menu .menu__marque{color:var(--encre);font-weight:700;margin-right:auto}
+.menu a[aria-current]{color:var(--encre);border-bottom:2px solid var(--lien)}
+.fil span[aria-current]{color:var(--encre)}
+.surtitre{font:600 .8rem/1.3 ui-sans-serif,system-ui,sans-serif;text-transform:uppercase;
+ letter-spacing:.06em;color:var(--doux);margin:0 0 .5rem}
+.surtitre a{color:var(--doux);text-decoration:none}
+.surtitre a:hover{color:var(--lien)}
+.liste-livres{list-style:none;padding:0;margin:2rem 0 0}
+.liste-livres li{padding:1rem 0;border-top:1px solid var(--trait)}
+.liste-livres a{font-size:1.2rem;font-weight:600;text-decoration:none}
+.liste-livres a:hover{text-decoration:underline}
+.liste-livres .meta,.liste-chap .num{color:var(--doux);font-size:.85rem}
+.liste-livres .attente a{color:var(--encre);font-weight:400}
+.liste-livres .attente .meta{font-style:italic}
+p.attente{color:var(--doux);font-style:italic;margin-top:2rem}
+.liste-chap .num{font:600 .8rem/1 ui-sans-serif,system-ui,sans-serif;margin-right:.5rem}
+.suite{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem 1.5rem;
+ margin-top:3.5rem;padding-top:1rem;border-top:2px solid var(--trait);font-size:.92rem}
+.suite a{text-decoration:none}
+.suite a:hover{text-decoration:underline}
+.suite .sens{display:block;color:var(--doux);font:600 .72rem/1.4 ui-sans-serif,system-ui,sans-serif;
+ text-transform:uppercase;letter-spacing:.06em}
+.suite .apres{text-align:right}
+.suite .milieu{text-align:center}
+@media(max-width:600px){.suite{grid-template-columns:1fr}
+ .suite .apres,.suite .milieu{text-align:left}.suite span:empty{display:none}}
 pre{white-space:pre-wrap;word-wrap:break-word;font-size:.78rem;line-height:1.45;
  background:rgba(125,125,125,.07);padding:1rem;border-radius:4px;overflow-x:auto}
 @media(max-width:480px){body{font-size:16px}.enveloppe{padding:1.5rem 16px 4rem}h1{font-size:1.55rem}}</style>
@@ -77,8 +110,8 @@ pre{white-space:pre-wrap;word-wrap:break-word;font-size:.78rem;line-height:1.45;
  },
  "keywords": "rapport_de_defrichage"
 }</script>
-</head><body><div class=enveloppe>
-<nav class="fil" aria-label="Fil d'Ariane"><a href="/">Debunk'Onomy</a> › <a href="/corpus/">Corpus</a> › <a href="/corpus/livre-6/">Livre 6</a></nav><h1>Les rapports de défrichage : deux règles de méthode, et ce que l&#x27;auteur dit y avoir trouvé de faux</h1><p class="chapeau"><strong>L6.C04</strong> · Droits de la nature et des écosystèmes — débunker les verrous juridiques de l&#x27;ordre extractif · statut : verifie · autorité : canonique · révision de fond : 2026-12-03 · 0 source(s), toutes ouvertes<br>empreintes enregistrées — éditoriale <code>369928d0536e1192</code>, métadonnées <code>9e185496761921b6</code></p><p class="regime regime-etat"><span class="marqueur" title="Ce paragraphe décrit un état de fait.">état</span> Ce chapitre pose deux règles de méthode de l'auteur sur l'usage des rapports de défrichage et rapporte, en hypothèse, les erreurs que l'auteur dit y avoir relevées. Il appelle rapport de défrichage, et c'est la définition de ce chapitre, un texte produit par un modèle sur commande, pour reconnaître un territoire mal connu, dont le corpus n'a ouvert aucune des sources qu'il invoque. La première règle borne un tel rapport à nommer des pistes : il ne se cite jamais pour établir un fait du monde, et il peut être montré comme pièce de ce qu'un modèle a écrit, et seulement de cela. La seconde sépare deux opérations : dire qu'une affirmation est fausse demande le même niveau de preuve que la dire vraie ; dire qu'elle n'est pas établie demande seulement de montrer que la preuve manque. Ce chapitre n'a ouvert ni cherché aucun de ces rapports, n'a constaté aucune de ces erreurs, ne donne aucun compte d'erreurs et n'ouvre aucune pièce : ce qu'il dit du corpus tient aux deux chapitres qu'il nomme, L6.C02 et L7.C21, à la convention du corpus et au fichier `CLAUDE.md`, qu'il cite, et c'est cela seul qui a été confronté à un texte.</p>
+</head><body><nav class="menu" aria-label="Menu du site"><div class="menu__dedans"><a class="menu__marque" href="/" title="Accueil du site">Debunk’Onomy</a><a href="/commencer-ici/">Commencer ici</a><a href="/nemo-ims/">NEMO IMS</a><a href="/articles/">Articles</a><a href="/medias/">Médias</a><a href="/livre/">Livre</a><a href="/corpus/" aria-current="true">Corpus</a><a href="/newsletter/">Newsletter</a></div></nav><div class=enveloppe>
+<nav class="fil" aria-label="Fil d'Ariane"><a href="/">Debunk'Onomy</a> › <a href="/corpus/">Corpus</a> › <a href="/corpus/livre-6/">Livre 6 — Droits de la nature et des écosystèmes — débunker les verrous juridiques de l&#x27;ordre extractif</a> › <span aria-current="page">C04</span></nav><p class="surtitre"><a href="/corpus/livre-6/">Livre 6 — Droits de la nature et des écosystèmes — débunker les verrous juridiques de l&#x27;ordre extractif</a> · chapitre 4</p><h1>Les rapports de défrichage : deux règles de méthode, et ce que l&#x27;auteur dit y avoir trouvé de faux</h1><p class="chapeau"><strong>L6.C04</strong> · Droits de la nature et des écosystèmes — débunker les verrous juridiques de l&#x27;ordre extractif · statut : verifie · autorité : canonique · révision de fond : 2026-12-03 · 0 source(s), toutes ouvertes<br>empreintes enregistrées — éditoriale <code>369928d0536e1192</code>, métadonnées <code>9e185496761921b6</code></p><p class="regime regime-etat"><span class="marqueur" title="Ce paragraphe décrit un état de fait.">état</span> Ce chapitre pose deux règles de méthode de l'auteur sur l'usage des rapports de défrichage et rapporte, en hypothèse, les erreurs que l'auteur dit y avoir relevées. Il appelle rapport de défrichage, et c'est la définition de ce chapitre, un texte produit par un modèle sur commande, pour reconnaître un territoire mal connu, dont le corpus n'a ouvert aucune des sources qu'il invoque. La première règle borne un tel rapport à nommer des pistes : il ne se cite jamais pour établir un fait du monde, et il peut être montré comme pièce de ce qu'un modèle a écrit, et seulement de cela. La seconde sépare deux opérations : dire qu'une affirmation est fausse demande le même niveau de preuve que la dire vraie ; dire qu'elle n'est pas établie demande seulement de montrer que la preuve manque. Ce chapitre n'a ouvert ni cherché aucun de ces rapports, n'a constaté aucune de ces erreurs, ne donne aucun compte d'erreurs et n'ouvre aucune pièce : ce qu'il dit du corpus tient aux deux chapitres qu'il nomme, L6.C02 et L7.C21, à la convention du corpus et au fichier `CLAUDE.md`, qu'il cite, et c'est cela seul qui a été confronté à un texte.</p>
 <h3 id="1-la-liste">1. La liste</h3>
 <p class="regime regime-hypothese"><span class="marqueur" title="Ce paragraphe défend une hypothèse du corpus.">hypothèse</span> L'auteur rapporte avoir relevé, dans des rapports de défrichage commandés à des modèles externes, des erreurs de plusieurs sortes. Ce chapitre n'a ouvert aucun de ces rapports et n'a pas refait le constat : ce qui suit est ce que l'auteur rapporte, non un fait vérifié.</p>
 <p class="regime regime-hypothese"><span class="marqueur" title="Ce paragraphe défend une hypothèse du corpus.">hypothèse</span> Les sortes d'erreurs rapportées sont les suivantes : une décision de justice inexistante ; le sens d'arrêts inversé ; une étude fabriquée ; une procédure racontée comme ayant abouti ; une échéance de transposition périmée ; un motif d'irrecevabilité déplacé d'une affaire à l'autre ; un pourvoi annoncé dans une affaire déjà jugée ; des numéros de décision, des juridictions, des années, des noms de parties et des articles de code faux.</p>
@@ -121,4 +154,4 @@ pre{white-space:pre-wrap;word-wrap:break-word;font-size:.78rem;line-height:1.45;
 <p class="regime regime-norme"><span class="marqueur" title="Ce paragraphe énonce une prescription.">norme</span> Dire qu'une affirmation est fausse demande le même niveau de preuve que la dire vraie ; dire qu'elle n'est pas établie demande seulement de montrer que la preuve manque.</p>
 <p class="regime regime-etat"><span class="marqueur" title="Ce paragraphe décrit un état de fait.">état</span> Le chapitre n'a ouvert ni cherché aucun des rapports de défrichage et rapporte un constat qu'il n'a pas refait. Il ne donne aucun compte, ni des erreurs relevées, ni des affirmations examinées, ni des rapports, et il n'ouvre aucune pièce.</p>
 <p class="regime regime-hypothese"><span class="marqueur" title="Ce paragraphe défend une hypothèse du corpus.">hypothèse</span> Ce que l'auteur rapporte des rapports de défrichage établirait des sortes d'erreurs, non leur fréquence, et ces sortes ne sont pas contrôlées par ce chapitre, aucun de ces rapports n'ayant été ouvert.</p>
-<p class="regime regime-hypothese"><span class="marqueur" title="Ce paragraphe défend une hypothèse du corpus.">hypothèse</span> Pour les autres livres du corpus, ce chapitre ne connaît aucun relevé semblable et n'en a pas cherché : il ne sait pas si leurs recherches assistées ont produit des erreurs semblables à celles que l'auteur rapporte des rapports de défrichage. L7.C21, chapitre en brouillon, non citable, au 2026-12-03, enregistre lui-même, sans un relevé de ce genre, une erreur d'attribution, qu'il numérote comme la quinzième autocorrection du corpus.</p><footer class="pied"><p><a href="/">Debunk'Onomy</a> — <a href="/corpus/">Corpus Debunk'Onomy</a> — <a href="/corpus/glossaire.html">glossaire</a> — <a href="/corpus/diagnostic.html">diagnostic</a><br>Publié sous <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>. Page produite par <code>corpus/generer.py</code> : ne pas la modifier à la main.</p></footer></div></body></html>
+<p class="regime regime-hypothese"><span class="marqueur" title="Ce paragraphe défend une hypothèse du corpus.">hypothèse</span> Pour les autres livres du corpus, ce chapitre ne connaît aucun relevé semblable et n'en a pas cherché : il ne sait pas si leurs recherches assistées ont produit des erreurs semblables à celles que l'auteur rapporte des rapports de défrichage. L7.C21, chapitre en brouillon, non citable, au 2026-12-03, enregistre lui-même, sans un relevé de ce genre, une erreur d'attribution, qu'il numérote comme la quinzième autocorrection du corpus.</p><nav class="suite" aria-label="Suite de la lecture"><a class="avant" href="/corpus/livre-6/c03/"><span class="sens">Chapitre précédent</span>C03 — Le sixième état et l&#x27;exhaustivité négative</a><a class="milieu" href="/corpus/livre-6/"><span class="sens">Retour au livre</span>Livre 6 — Droits de la nature et des écosystèmes — débunker les verrous juridiques de l&#x27;ordre extractif</a><a class="apres" href="/corpus/livre-6/c05/"><span class="sens">Chapitre suivant</span>C05 — Qui agit quand le représentant est le défendeur</a></nav><footer class="pied"><p><a href="/">Debunk'Onomy</a> — <a href="/corpus/">Corpus Debunk'Onomy</a> — <a href="/corpus/glossaire.html">glossaire</a> — <a href="/corpus/diagnostic.html">diagnostic</a><br>Publié sous <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license">CC BY-SA 4.0</a>. Page produite par <code>corpus/generer.py</code> : ne pas la modifier à la main.</p></footer></div></body></html>
