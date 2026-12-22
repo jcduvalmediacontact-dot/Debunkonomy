@@ -5,10 +5,10 @@ livre: 24
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-20
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -17,46 +17,8 @@ sources_primaires:
     url: "https://publications.pik-potsdam.de/pubman/item/item_32589_5/component/file_33151/PlanetaryHealthCheck2025.pdf"
     etat_lecture: ouverte
     date_verification: 2026-12-20
-verifications_en_attente:
-  # PASSE DES SOURCES DU 2026-12-20, lot 2 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 2 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  # APRÈS AUDIT TIERS DU LOT 2, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur les pièces par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
-  - "APRÈS AUDIT TIERS DU LOT 2, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, section 2, hypothèse : l'évaluation de soutenabilité absolue « EST une qualification régénérative, à la monnaie près » ; tenir dans une part de pression n'est pas améliorer un état, et la pièce distingue elle-même respect d'une part et trajectoires de restauration (p. 75 à 77). Deux, section 2 : « exactement ce que le dispositif suppose fait », balisé état. Trois, section 2 : les entreprises nommées (p. 74) ne sont pas dites utilisatrices des méthodes de l'encadré 6 (p. 75). Quatre, titre de la section 1 et résumé : « tous les ans » tiré d'une publication annuelle ; le tableau des nouveautés porte « no boundary change » pour les aérosols. Cinq, section 3 : une amélioration relative financerait des trajectoires hors limites ; la pièce demande des mesures absolues « alongside relative ones ». Six, section 2 : « aucun n'émet », négation que l'extrait ne permet pas d'établir. Sept, objections non mobilisées : séries non comparables d'une édition à l'autre (azote de 190 à 165, phosphore mondial de 22,6 à 4,4 au tableau 3, alors que la p. 15 parle de tendances qui s'aggravent) ; fermeture de la somme des parts allouées ; additionnalité."
-  - "APRÈS AUDIT TIERS DU LOT 2, ALIGNEMENTS APPLIQUÉS, pour information. En tête : les aérosols pour la seule différence entre hémisphères ; l'azote « industrielle et intentionnelle » ; les entités nouvelles en pourcentage. Section 1 : l'azote d'origine fossile comme proposition ; un indice et des cartes prototypes ; 2,84 daté de 2024 et les deux colonnes dites deux évaluations ; la phrase sur l'eau douce, ajoutée au lot 2, corrigée ; les deux niveaux de haut risque de l'acidification portés au corps. Section 3 : « deviennent » pour les cibles climatiques. Section 4 : la commission de l'auteur invité distinguée de l'éditeur du bilan."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, le titre et l'hypothèse de la section 2 : « se fait déjà », « faite, outillée, et adoptée » vont au-delà de la pièce, qui parle d'outils en cours de développement, d'une adoption trop lente et d'une question du partage non résolue. Deux, l'hypothèse du type B en section 1 : pour l'acidification, la règle n'a pas changé, c'est l'estimation de la référence préindustrielle qui a été révisée ; savoir si cela est une dérive de convention de mesure au sens de L11.C30 ou une révision d'estimation est à l'auteur. Trois, l'énoncé à l'état de la section 3 selon lequel l'attention des acteurs reproduit exactement l'ordre des dimensions faciles à mesurer : c'est une lecture du corpus, que la pièce ne porte pas. Quatre, le résumé, non touché : il ne connaît ni l'écart sur le phosphore ni ce que la fiche dit de l'acidification."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. L'entrée est refaite sur l'exemplaire, lu par sections nommées ; la licence, que l'entrée disait non lue, est en page 5. Les citations du corps se retrouvent dans la pièce, sans retouche. En tête : l'écart interne de la pièce sur le phosphore. Section 1 : deux paragraphes tirés de la fiche et du tableau 3, sur l'acidification et sur l'eau douce ; mention datée sous l'hypothèse qui disait ne pas pouvoir démêler. Section 2 : ce que la pièce dit de l'état d'avancement des outils et de la question du partage. Section 3 : origine et légende de la figure des cibles d'entreprise. Section 4 : la ligne sur les fiches non lues est mise à jour, et l'avertissement du rapport sur ses propres limites est ajouté."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première est soldée pour une fiche sur neuf et pour les tableaux 3 et 4 ; huit fiches restent non lues. La deuxième reste exacte. La troisième reste due : aucune des méthodes citées n'est ouverte. La quatrième est soldée par la lecture de la fiche et du tableau 3 : le franchissement vient de la révision de la référence préindustrielle."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L24.C01, L11.C30, L12.C01 : brouillon, sources à requalifier ou candidates pour partie. L24.C02, L18.C19, L18.C21, L15.C04 : brouillon, sources ouvertes. L24.C06 : passés dans le même lot."
-  - "**LES FICHES PAR LIMITE NE SONT PAS LUES, ET CE SONT ELLES QUI PORTENT LES
-     VARIABLES DE CONTRÔLE ET LEURS VALEURS.** Le corpus tient le TABLEAU
-     RÉCAPITULATIF des changements de l'année et l'état de transgression ; **il
-     ne tient ni la construction des variables, ni les incertitudes déclarées
-     par limite, ni les données sous-jacentes.** **ACQUISITION DE RANG 2, SUR LE
-     DISQUE : le chapitre 4 du même rapport.**"
-  - "**LE CHAPITRE DE MISE EN PRATIQUE EST UN ARTICLE INVITÉ, ET SES AUTEURS NE
-     SONT PAS NEUTRES.** Il est signé de deux chercheurs du centre de résilience
-     de Stockholm, **dont l'un est directeur scientifique de la commission qui
-     porte la version la plus récente du cadre.** **Ce n'est pas une évaluation
-     indépendante de l'adoption du cadre : c'est un état des lieux par ceux qui
-     le promeuvent.** **Le corpus retient les FAITS qu'il rapporte — noms de
-     dispositifs, méthodes, tendances — et non son APPRÉCIATION de leur
-     portée.** **Cette réserve rejoint celle de L24.C06 sur le défaut de
-     légitimité du cadre.**"
-  - "**LE CORPUS N'A OUVERT AUCUNE DES MÉTHODES CITÉES**, et ce sont elles qui
-     décident. L'évaluation de soutenabilité absolue par analyse de cycle de
-     vie, les variables essentielles d'impact environnemental, le score d'impact
-     sur le système terrestre : **tous sont nommés dans une note d'encadré, avec
-     un renvoi bibliographique, et aucun n'est lu.** **ACQUISITION DE RANG 1 :
-     elle recoupe exactement celle qu'a inscrite L24.C06 pour la pièce
-     DESCENTE-D-ECHELLE, et celle qu'a inscrite L18.C19 pour la consommation
-     matérielle pondérée. TROIS CHAPITRES RÉCLAMENT DÉSORMAIS LA MÊME
-     LITTÉRATURE.**"
-  - "**LE FRANCHISSEMENT DE L'ACIDIFICATION DES OCÉANS RÉSULTE POUR PARTIE D'UN
-     CHANGEMENT DE MÉTHODE, ET LE CORPUS NE PEUT PAS DÉMÊLER LES DEUX.** Le
-     tableau des nouveautés indique pour cette limite une NOUVELLE LIGNE DE BASE
-     et une LIMITE RESSERRÉE, puis le constat de franchissement « pour la
-     première fois ». **La part du monde qui a changé et la part de la convention
-     qui a changé ne sont pas séparées dans ce qui est lu.** **La fiche de cette
-     limite, non lue, le dirait peut-être.**"
+verifications_en_attente: []
+  # 2026-12-22 : 10 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre la deuxième édition d'un bilan annuel du cadre des limites planétaires, publié par l'institut qui en porte la science. Il en tire trois résultats. Le premier est un changement d'état : sept des neuf limites sont désormais déclarées franchies, contre six dans la révision de deux mille vingt-trois sur laquelle le corpus s'appuyait, l'acidification des océans étant évaluée comme transgressée pour la première fois ; seules restent dans l'espace de fonctionnement sûr la charge en aérosols et l'ozone stratosphérique. Le deuxième, et c'est celui qui commande le dispositif, est que ce cadre change chaque année dans ses conventions autant que dans ses constats, le tableau des nouveautés de l'année portant pour l'acidification une nouvelle ligne de base et une limite resserrée, pour l'eau douce une nouvelle base de référence et des seuils actualisés, pour les flux biogéochimiques une proposition de changer de variable de contrôle, et pour plusieurs autres des indicateurs nouveaux ou recommandés, en sorte que la dérive de convention de mesure que le corpus tenait pour un risque à anticiper est une échéance annuelle documentée. Le troisième est que la descente d'échelle que le cadre déclare ne pas avoir prévue se fait néanmoins, industriellement et sans monnaie, une famille de méthodes fondées sur l'analyse de cycle de vie traduisant les limites à l'échelle de produits, de services et de systèmes et permettant à une entreprise d'évaluer si ses impacts tiennent dans la part qui lui est allouée de chaque limite. Le chapitre en conclut que l'objection de superfluité se déplace une troisième fois, la couche de qualification existant déjà, en sorte que ce que le dispositif doit justifier n'est plus la mesure mais l'ajout monétaire. Il relève enfin que les cibles d'entreprise sont courantes pour le carbone et rares pour les autres limites."
 concepts: [limites_planetaires, qualification_regenerative, bareme, plafond_ecologique, indicateur_de_progres]
 renvois: [L24.C01, L24.C02, L24.C06, L18.C19, L18.C21, L11.C30, L15.C04, L12.C01]

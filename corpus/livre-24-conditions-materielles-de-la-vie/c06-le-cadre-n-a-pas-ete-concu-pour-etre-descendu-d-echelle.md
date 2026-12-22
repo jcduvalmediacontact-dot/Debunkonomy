@@ -5,10 +5,10 @@ livre: 24
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-21
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -17,44 +17,8 @@ sources_primaires:
     url: "https://doi.org/10.1146/annurev-environ-012320-080337"
     etat_lecture: ouverte
     date_verification: 2026-12-20
-verifications_en_attente:
-  # ACCORD DU 2026-12-21 À L'ARBITRAGE DU 2026-09-09, sur le mot de l'auteur du 2026-12-21 « Oui, accorde ». L'arbitrage (F13 et CRITERE-L25 au registre des arbitrages ; repris par L1.C28 § 4, vérifié) : pas de score mondial unique, plusieurs seuils non compensables, pondération politique et contestable ; limites physiques en veto, priorité décidée politiquement, montant fixé par les coûts. Repris : le paragraphe d'hypothèse du § 6. Titre du chapitre et faits lus sur les pièces inchangés ; aucun état enregistré.
-  # PASSE DES SOURCES DU 2026-12-20, lot 2 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 2 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  # APRÈS AUDIT TIERS DU LOT 2, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur les pièces par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
-  - "APRÈS AUDIT TIERS DU LOT 2, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, section 4, hypothèse : allouer une part de l'espace de fonctionnement sûr serait « exactement » ce que fait une émission monétaire ; une part d'espace est un budget de pression, une émission un flux de pouvoir d'achat, et ni conversion ni plafond cumulé ne sont montrés. Deux, titre de la section 1 et hypothèse : « une limite n'est pas un seuil » ; la revue nie l'équivalence à un seuil global ou à un point de bascule (fol. 502), non tout emploi du mot, que le bilan de 2025 emploie. Trois, section 1 : « une décision, non une mesure », opposition plus absolue que la revue. Quatre, section 2 : « un barème ne peut pas être plus ferme que sa variable ». Cinq, section 6 : le résultat sur le mélange énergétique ne démontre pas que les dimensions ne se compensent pas ; la revue parle d'interactions à effets positifs ou négatifs (fol. 508). Six, objections de la revue non mobilisées : la crainte d'un permis de dégrader jusqu'à la limite (fol. 501) ; les normes locales qui se passent de la référence planétaire (fol. 505) ; la correction des incitations comme voie concurrente (fol. 509) ; la gouvernance de l'espace déjà hors limite (fol. 515)."
-  - "APRÈS AUDIT TIERS DU LOT 2, ALIGNEMENTS APPLIQUÉS, pour information. Section 2 : « la plus attaquée » devient la lettre de la revue. Section 3 : la question n'est plus prêtée à CRITERE-L25 ; un paragraphe donne l'exception de l'ozone ; « marginalisées » retrouve « seem » et sa date ; « plus transdisciplinaire » rétabli. Section 4 : un paragraphe sur l'approche à deux niveaux de 2015 ; l'application chinoise non intégrée à la décision. Section 6 : la citation d'une étude de 2018 reçoit son appel et sa provenance. Section 7 : le rôle d'alerte que la revue accorde au cadre ; l'origine du constat sur les pays du Nord ; une phrase périmée sur le bilan de 2025."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, le titre : « le barème en est une descente » est une hypothèse du corpus, balisée telle en section 4, que le titre donne pour acquise ; et la revue, lue en entier, cite à côté du refus du partage de charge plusieurs travaux qu'elle dit plus optimistes. Deux, l'hypothèse de la section 3, « le seuil n'est pas scientifique » et « deux littératures indépendantes » : la revue écrit que les points de bascule doivent être étudiés par la science et que ce sont les cibles qui relèvent du politique ; elle distingue ce que l'hypothèse fond. Trois, l'hypothèse de la section 5 : « la seule réponse rapportée » ne tient pas à la lettre, la revue renvoyant à trois études semblables ; et dire la fuite propriété de toute limite sous-globale va au-delà de ce que la revue écrit, qui parle d'une incitation possible. Quatre, le résumé, non touché : il dit six résultats et ne connaît pas la section de gouvernance."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. L'entrée est refaite sur l'exemplaire, lu en entier ; la licence, que l'entrée disait non lue, est en page de titre. Une citation est rétablie dans sa lettre, l'article « a » sorti des guillemets. Section 1 : la définition que la revue donne d'une limite, et la défense du cadre sur les processus sous-globaux. Section 3 : ce que la revue nuance sur la commission, la défense qu'elle rapporte, et sa conclusion sur ce qui revient à la science. Section 4 : les travaux plus optimistes que la revue cite après le refus du partage, et après l'appel sur l'allocation. Section 5 : le renvoi à trois études semblables. Section 7 : la ligne qui disait la section de gouvernance non lue est remplacée par ce qu'elle porte ; mention de l'ouverture de l'édition 2025 par L24.C07."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première reste exacte : aucune des études citées n'est ouverte. La deuxième est soldée : la section est lue. La troisième reste exacte, et L24.C07 a ouvert depuis l'édition 2025. La quatrième reste due à l'auteur."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L24.C01, L24.C04, L11.C30, L12.C01 : brouillon, sources à requalifier ou candidates pour partie. L24.C02, L18.C19, L18.C21, L26.C12 : brouillon, sources ouvertes. L24.C07 : passés dans le même lot."
-  - "**LE CORPUS N'A OUVERT AUCUNE DES ÉTUDES CITÉES, ET ELLES SONT PLUS DE CENT
-     CINQUANTE.** Les résultats rapportés ici — la part des travaux couplant
-     limites planétaires et analyse de cycle de vie, le franchissement de cinq
-     limites sur huit par le mélange énergétique américain compatible avec deux
-     degrés, l'absence de pays satisfaisant les besoins de base à un niveau
-     mondialement soutenable — **sont rapportés par les auteurs de la revue, non
-     lus dans les travaux d'origine.** **Le corpus tient une SYNTHÈSE, non des
-     résultats.** **Un chiffre qui déciderait devrait être ouvert à sa source.**"
-  - "**LA SECTION SUR LES IMPLICATIONS DE GOUVERNANCE N'EST PAS LUE**, et c'est
-     la plus longue de la revue. Elle porte les propositions institutionnelles —
-     nouveaux arrangements de gouvernance, effets sur les paradigmes dominants —
-     **qui sont précisément le terrain de la pièce CRITERE-L25.** **ACQUISITION
-     DE RANG 2, SUR LE DISQUE.**"
-  - "**LA REVUE DATE DE 2020, ET LE CADRE A ÉTÉ RÉVISÉ DEPUIS.** Elle commente
-     l'état de 2009 et la mise à jour de 2015 ; **elle est antérieure à la
-     révision de 2023 sur laquelle L24.C01 s'appuie**, et antérieure à la mise à
-     jour annuelle dont le corpus a acquis l'édition 2025 sans l'ouvrir. **Les
-     critiques rapportées ici peuvent avoir été traitées depuis, et le corpus ne
-     peut pas dire qu'elles restent valables.** **Ce qu'il tient est qu'elles ONT
-     ÉTÉ FAITES.**"
-  - "**L'OBJECTION DE DESCENTE D'ÉCHELLE N'EST PAS TRANCHÉE PAR CE CHAPITRE,
-     ET ELLE VISE LA CONSTRUCTION MÊME DU DISPOSITIF.** Les auteurs du cadre
-     déclarent qu'il n'a pas été conçu pour être désagrégé ; une part importante
-     de la littérature le désagrège néanmoins, jusqu'aux produits et aux
-     entreprises ; et la question de l'allocation du droit d'usage de l'espace
-     de fonctionnement sûr est déclarée non résolue. **Le corpus doit dire si sa
-     qualification régénérative est une telle descente d'échelle — et si oui,
-     comment il répond à ce qui est déclaré ouvert.** **À PORTER À L'AUTEUR.**"
+verifications_en_attente: []
+  # 2026-12-22 : 10 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre la revue de synthèse que le falsifieur de l'incommensurabilité réclamait depuis sa proposition, à savoir une critique publiée du cadre des neuf limites planétaires sur lequel le corpus s'appuie. Il en tire six résultats. Le premier est que la réserve du corpus est levée dans sa forme, puisqu'il tient désormais un état du débat et non un cadre seul, mais que ce qu'il tient est l'existence des critiques et non leur validité présente, la revue datant de deux mille vingt et le cadre ayant été révisé depuis. Le deuxième est qu'une limite planétaire n'est pas un seuil, la mise à jour de deux mille quinze ayant explicitement écrit qu'une limite telle qu'originellement définie n'équivaut pas à un seuil global ni à un point de bascule, et que tous les processus retenus n'ont pas de seuil unique à l'échelle globale. Le troisième est que plusieurs des variables retenues sont déclarées provisoires par le cadre lui-même, notamment pour la biosphère, et qu'une publication est allée jusqu'à soutenir que ces notions n'apportent aucune compréhension et sont trop vagues pour ceux qui gèrent la biodiversité, ce que les auteurs du cadre ont rejeté. Le quatrième est que la question de savoir qui décide de la valeur des limites est posée dans la littérature comme un déplacement de responsabilité et de pouvoir politique du décideur vers l'expert, et que le degré d'aversion au risque qu'une limite incorpore ne relève pas selon ces critiques des sciences de la nature. Le cinquième, et c'est le plus lourd pour le dispositif, est que le cadre n'a pas été conçu pour être descendu d'échelle, ses auteurs l'ayant écrit en deux mille quinze, qu'une tentative pionnière de partage de charge a conclu qu'un tel partage n'est ni faisable ni souhaitable, et que la question de l'allocation du droit d'usage de l'espace de fonctionnement sûr est déclarée non résolue par la littérature qui s'y essaie. Le sixième est qu'une descente d'échelle régionale peut créer une incitation à exporter la dégradation, ce qui rejoint par un autre chemin l'objection de fuite que le corpus tient ouverte. Le chapitre relève enfin qu'un mélange énergétique de moindre coût compatible avec la cible climatique de deux degrés franchit néanmoins cinq limites sur huit selon une étude citée."
 concepts: [limites_planetaires, bareme, qualification_regenerative, plafond_ecologique, externalisation]
 renvois: [L24.C01, L24.C02, L24.C04, L18.C19, L18.C21, L11.C30, L26.C12, L12.C01, L24.C07]

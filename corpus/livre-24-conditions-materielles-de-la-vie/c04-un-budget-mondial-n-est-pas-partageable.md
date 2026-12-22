@@ -5,10 +5,10 @@ livre: 24
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-20
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -23,44 +23,8 @@ sources_primaires:
     url: "https://www.science.org/doi/10.1126/sciadv.adh2458"
     etat_lecture: ouverte
     date_verification: 2026-12-20
-  - ref: S4
-    nature: theorie
-    reference: "**Le corpus lui-même. L24.C01** : les neuf variables de contrôle n'ont **aucune unité commune**, et **F13 est posé sur ce fondement**. **L24.C02 § 3** relevait que plusieurs limites sont sous-globales sans en tirer la conséquence. **L22.C04** : le barème écologique en vigueur exclut la compensation — « **la compensation des incidences d'une autre activité économique est EXCLUE** [...] **seuls les GAINS NETS** [...] peuvent être considérés comme une contribution substantielle ». **L25.C05** : le droit différencie sans calculer, et aucun texte ne dit combien chacun doit. **L11.C13** : le barème de qualification. **L11.C24** : le barème aux frontières"
-    etat_lecture: a_requalifier
-verifications_en_attente:
-  # ── Méthode ────────────────────────────────────────────────────────────────
-  # Ce chapitre n'ouvre aucune source nouvelle : il exploite ce que les deux
-  # sources de L24.C01 et L24.C02 contenaient et que ces chapitres n'avaient pas
-  # relevé. C'est un travail de relecture, et il est déclaré comme tel.
-  #
-  # PASSE DES SOURCES DU 2026-12-20, lot 1 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 1 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  # APRÈS AUDIT TIERS DU LOT 1, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur les pièces par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
-  - "APRÈS AUDIT TIERS DU LOT 1, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, section 3 : « le respect du chiffre mondial suppose donc un déplacement physique » est balisé état ; la pièce dit seulement que les études tiennent compte d'une redistribution des nutriments. Deux, section 6 : « un budget mondial n'est donc pas une quantité partageable » est balisé état et généralise deux limites de l'eau ; la pièce emploie « global alteration budget ». Trois, section 4 : la tonne de dioxyde de carbone, balisée état et sans appel. Quatre, objection à la conclusion : une monnaie fongible n'implique pas un droit de dégrader ailleurs ; le risque viendrait d'une règle de compensation, non du paiement. Cinq, section 4 : deux débits ont la même unité sans être substituables ; « aucune unité commune entre les lieux » confond les deux. Six, section 5 : un euro dans un bassin en excédent « ne produit rien », et l'efficacité opposée à la contrainte de lieu."
-  - "APRÈS AUDIT TIERS DU LOT 1, ALIGNEMENTS APPLIQUÉS, pour information. Section 1 : un paragraphe d'état donne les deux sommes du tableau 1 pour les nappes et l'emploi du mot de budget par la pièce. Section 2 : « relatively » rétabli pour la méthode de partage du climat."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, le titre : la pièce le soutient en écrivant que le total mondial est un point de repère et que la limite se lit au niveau local ; elle le borne en parlant de répartir les altérations permises entre ceux qui partagent une même eau et de traduire les limites en parts par acteur. Deux, « pour huit d'entre elles », à l'état en section 4 : les pièces le portent pour l'eau de surface, les nappes, l'intégrité fonctionnelle, les nutriments et les terres ; le compte de huit sur neuf mêle les neuf processus d'un cadre et les huit limites de l'autre. Trois, l'énoncé à l'état, sans appel, qu'une tonne de dioxyde de carbone a le même effet partout et qu'un marché mondial y est concevable : la pièce dit seulement que le climat est une limite définie mondialement. Quatre, le résumé, non touché."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Les deux entrées de la pièce des limites sûres et justes sont ramenées à une ; celle du cadre des limites planétaires est refaite ; toutes deux sur les exemplaires. Les capitales d'insistance sont ôtées des citations ; la phrase décisive est rétablie dans sa lettre, avec l'agrégat présent du tableau 1. Section 2 : deux paragraphes, ce que les méthodes et la conclusion disent de l'échelle, puis ce que la pièce dit de la répartition. Section 3 : les limites des nutriments ne « supposent » plus la redistribution, ce sont les études sources qui en tiennent compte ; ce que le cadre dit de sa propre échelle. Section 4 : l'intégrité fonctionnelle, non transférable selon la pièce."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première reste exacte : ni les cartes ni le code n'ont été ouverts ; la pièce donne leurs adresses en fin de méthodes. Les trois autres restent dues."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L11.C13, L22.C04, L24.C03 : brouillon, sources ouvertes. L11.C24, L25.C05 : brouillon, sources à requalifier ou candidates pour partie. L24.C01, L24.C02 : passés dans le même lot."
-  - "**LES DONNÉES SOUS-GLOBALES NE SONT PAS TENUES.** Le chapitre s'appuie sur
-     des CONCLUSIONS — 66 % des terres, 47 % des bassins — **et non sur les
-     cartes ni sur le code qui les produisent**, que les auteurs déclarent
-     pourtant publics. **Le corpus ne peut donc vérifier aucun de ces
-     pourcentages.**"
-  - "**AUCUN RÉGIME JURIDIQUE DE L'EAU N'EST OUVERT.** Le chapitre établit qu'un
-     plafond hydrique se respecte bassin par bassin ; **il ne dit rien du droit
-     qui répartit l'eau d'un bassin, ni des conventions sur les cours d'eau
-     transfrontaliers.** **C'est l'acquisition de rang 1 de ce chapitre**, et
-     elle décide de la faisabilité de ce qu'il décrit."
-  - "**LE CAS DU CLIMAT N'EST PAS TRAITÉ ICI, ET IL EST L'EXCEPTION QUI COMPTE.**
-     Une tonne de dioxyde de carbone a le même effet quel que soit le lieu
-     d'émission, **ce qui rend le budget climatique authentiquement fongible
-     dans l'espace** — c'est pourquoi un marché mondial y est concevable. **Le
-     chapitre porte sur les huit autres, et il doit le dire pour ne pas
-     surgénéraliser.**"
-  - "**LA CONSÉQUENCE SUR LE BARÈME AUX FRONTIÈRES N'EST PAS INSTRUITE.**
-     L11.C24 conçoit un ajustement aux frontières fondé sur l'impact incorporé.
-     **Si l'impact n'est pas fongible dans l'espace, l'ajustement ne peut pas
-     être un prix unique** — et le corpus n'a pas repris ce chapitre."
+verifications_en_attente: []
+  # 2026-12-22 : 10 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre n'ouvre aucune source nouvelle : il relit celles des deux chapitres précédents et y trouve un résultat qu'ils avaient laissé passer. Les auteurs des limites sûres et justes écrivent que l'agrégat mondial des altérations de débit est aujourd'hui inférieur au budget mondial, et que le monde est néanmoins hors de la limite, parce que la limite sous-globale n'est respectée que sur deux tiers des terres et pour moins de la moitié de la population. Le même constat vaut pour les nappes, où la somme des recharges est respectée alors que la moitié des bassins décline. Le chapitre en tire que le budget mondial n'est pas une quantité partageable mais la somme arithmétique d'une conjonction de contraintes locales, et que cette somme peut être tenue pendant que la conjonction est violée. Il en tire ensuite la conséquence pour le dispositif, qui est une seconde face du falsifieur sur l'incommensurabilité, désormais spatiale et non plus dimensionnelle. Une amélioration en un lieu ne compense pas une dégradation en un autre, pour huit des neuf dimensions, et le chapitre nomme l'exception qui compte, le climat, où une tonne a le même effet partout. Il conclut que le dispositif ne peut pas verser un montant fongible contre un effet non fongible sans devenir un instrument de déplacement des dommages, et que la règle des gains nets rencontrée dans le droit positif est la forme réduite du même principe."
 concepts: [limites_planetaires, plafond_ecologique, communs, qualification_regenerative, externalisation, polycentricite]
 renvois: [L11.C13, L11.C24, L22.C04, L24.C01, L24.C02, L24.C03, L25.C05]

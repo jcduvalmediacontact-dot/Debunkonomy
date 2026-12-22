@@ -5,10 +5,10 @@ livre: 24
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-21
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: descriptif
 sources_primaires:
   - ref: S1
@@ -17,62 +17,8 @@ sources_primaires:
     url: "https://www.science.org/doi/10.1126/sciadv.adh2458"
     etat_lecture: ouverte
     date_verification: 2026-12-20
-  - ref: S4
-    nature: theorie
-    reference: "**Le corpus lui-même, et ce livre naît d'un manque qu'il a déclaré. L18** explique **COMMENT MESURER** ; aucun livre ne dit **CE QU'IL FAUT MAINTENIR**. **L5.C08** raisonne sur des catégories vides. **L18.C04** : les grandeurs physiques, et le substitut vient du sous-sol. **L11.C13** : le barème de qualification, qui doit dire ce qui est régénératif. **L22.C04** : le droit positif certifie un procédé et ne mesure pas, de sorte que **la graduation reste à produire par le dispositif**. **L1.C15** : l'essentiel est insolvable. **CHAÎNE DES TROIS LIVRES BIOPHYSIQUES ARRÊTÉE PAR L'AUTEUR** : L26 établit les contraintes physiques, L24 détermine les conditions et seuils à maintenir, L18 organise leur mesure"
-    etat_lecture: a_requalifier
-verifications_en_attente:
-  # ACCORD DU 2026-12-21 À L'ARBITRAGE DU 2026-09-09, sur le mot de l'auteur du 2026-12-21 « Oui, accorde ». L'arbitrage (F13 et CRITERE-L25 au registre des arbitrages ; repris par L1.C28 § 4, vérifié) : pas de score mondial unique, plusieurs seuils non compensables, pondération politique et contestable ; limites physiques en veto, priorité décidée politiquement, montant fixé par les coûts. Repris : § 2 (titre de section compris), § 3, deuxième point du § 6, et deux membres de phrase du résumé. Répond aux points « Un » de la passe du 2026-12-20 et « Deux », « Trois », « Cinq » d'après audit, qui restent écrits ci-dessous. L'exemple de la forêt et de l'aragonite sort du § 2 : la pièce insiste sur les interactions entre processus. Contrôle fait sur la pièce S1 le 2026-12-21, 17 pages de texte : aucune occurrence de « compensat », « offset », « substitut », « trade-off » ni « commensur » ; contrôle positif sur « Holocene-like », sept occurrences. Titre du chapitre et faits lus sur les pièces inchangés ; aucun état enregistré.
-  # ── Méthode ────────────────────────────────────────────────────────────────
-  # RÈGLE DE DROITS : la source est sous licence CC BY-NC 4.0, incompatible
-  # avec la licence CC-BY-SA du corpus. Elle est CITÉE avec attribution et ne
-  # sera PAS versée au dépôt ni reproduite. Régime `citation_seule`, comme les
-  # documents IPSAS.
-  #
-  # RÈGLE « LIRE LE CORPUS AVANT D'OUVRIR LA NORME » : ce chapitre s'applique à
-  # toute forme du dispositif. Il porte sur l'objet même de l'émission.
-  #
-  # PASSE DES SOURCES DU 2026-12-20, lot 1 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 1 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  # APRÈS AUDIT TIERS DU LOT 1, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur les pièces par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
-  - "APRÈS AUDIT TIERS DU LOT 1, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, section 5, troisième apport : le rapprochement avec la règle des gains nets est balisé état ; la pièce exclut la production affectée aux puits de carbone pour protéger la réponse du système Terre (p. 4 et 6), non par une règle de compensation. Deux, section 6 : « soldée dans son principe » est balisé état et repose sur les hypothèses des sections 2 à 4. Trois, objection à la thèse de la section 2 : des unités différentes n'établissent pas qu'on ne peut pas compenser, la pièce écrivant que le franchissement d'une limite peut changer le gradient de risque d'une autre (p. 3) et simulant les effets conjoints du climat et des forêts (p. 9 et 10). Quatre, section 5, premier apport : « rapprocher une variable de sa limite » se retourne selon le sens de la limite et la position de départ ; et le tableau ne donne pas de niveau de haut risque pour les entités nouvelles. Cinq, section 3 : les trois issues sont données pour exhaustives ; un auditeur en propose une quatrième, un filtre d'éligibilité sans conversion et un montant calculé sur les coûts. Six, le résumé attribue au cadre une définition de « régénérer » et à la science une demande de produire."
-  - "APRÈS AUDIT TIERS DU LOT 1, ALIGNEMENTS APPLIQUÉS, pour information. Section 1 : les aérosols avec la réserve de la pièce (p. 8) ; l'état de la source de L24.C07 mis à jour ; un paragraphe sur l'écart 22,6 / 22 et la limite régionale du phosphore. Section 3 : « ce que la science refuse de faire » devient « ce que le cadre ne fait pas », comme en section 2. Section 4 : « especially biosphere integrity » rétabli. Section 5 : un paragraphe d'état donne la phrase qui suit la citation sur la production primaire. Une correction d'auditeur n'est pas reprise : le tableau 1 porte treize variables de contrôle, non douze."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, la thèse de la section 2, « métrologique et non morale » : la pièce ne dit rien de ce qui se compense ; elle écrit que son cadre ne traite que de la stabilité du système Terre, et elle insiste sur des interactions entre processus qu'elle ne sait pas encore quantifier. L'absence d'unité commune se constate sur le tableau ; l'impossibilité de compenser est une inférence du corpus, déjà balisée hypothèse, que le titre de la section donne pour acquise. Deux, le résumé, non touché : il compte neuf variables de contrôle là où le tableau en donne davantage. Trois, le troisième apport de la section 5, à l'état : le rapprochement avec la règle des gains nets de L22.C04 est une lecture du corpus, non un énoncé de la pièce, qui parle de protéger le puits dû à la fertilisation par le carbone. Quatre, le mot « seuil » : la pièce écrit qu'une limite ne marque ni ne prédit un seuil, et le chapitre parle de seuils non compensables."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Les trois entrées de la même pièce sont ramenées à une, refaite sur l'exemplaire. Les capitales d'insistance sont ôtées des citations. Section 1 : l'état de six limites est daté de 2023 avec le renvoi à L24.C07 ; deux positions sont dites provisoires comme la pièce les donne. Section 2 : « neuf variables, neuf unités » devient les variables des neuf processus, le tableau en donnant plus de neuf ; « refuse l'agrégation » devient « n'agrège pas », avec ce que la pièce dit des interactions. Section 4 : la part mondiale de substances non testées est inconnue, et le constat de franchissement vient d'un sous-ensemble européen. Section 6 : trois mentions de ce que L24.C03 et L24.C06 ont ouvert depuis."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première : une revue critique a été ouverte par L24.C06, où sa source reste à requalifier. La deuxième : L24.C03 a ouvert le rapport, source ouverte. La troisième : L24.C02 tient une limite juste, non le plancher. La quatrième : L24.C04 la reprend. La cinquième reste exacte."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L1.C15 : verifie, sources ouvertes. L5.C08, L18.C01, L18.C04, L24.C06, L24.C07 : brouillon, sources à requalifier ou candidates pour partie. L11.C13, L22.C04, L26.C01, L24.C03 : brouillon, sources ouvertes."
-  - "**CE CHAPITRE TIENT UN CADRE, PAS UN CONSENSUS.** Le cadre des limites
-     planétaires est discuté dans la littérature — sur le choix des variables de
-     contrôle, sur l'existence de seuils globaux pour des processus régionaux,
-     et sur la place du social. **Le corpus n'a ouvert aucune critique**, et il
-     s'interdit donc de présenter ces neuf limites comme l'état établi de la
-     science plutôt que comme la proposition, très citée, d'une équipe.
-     **Acquisition de rang 1 : au moins deux critiques publiées du cadre.**"
-  - "**LES MATÉRIAUX NE SONT PAS DANS CE CADRE.** Minerais, métaux, matériaux de
-     construction n'y figurent pas — les neuf limites portent sur des processus
-     du système Terre, non sur des stocks extractibles. **Or L18.C04 a établi
-     que la transition exige plus de trois milliards de tonnes de minéraux.**
-     **Le socle biophysique de ce livre est donc incomplet après ce chapitre**,
-     et la source qui le complète est au Drive : le rapport du PNUE sur les
-     ressources mondiales, instruit en partie seulement."
-  - "**AUCUN SEUIL SOCIAL N'EST TENU.** Le cadre définit un plafond écologique
-     et ne dit rien du plancher social. **Le corpus tient le concept, pas la
-     source**, et le Livre 25 en dépend."
-  - "**LA DÉCLINAISON TERRITORIALE N'EST PAS TENUE.** Les limites sont globales
-     ; plusieurs des variables de contrôle sont explicitement dites régionales
-     dans leurs effets — phosphore, azote, aérosols, eau. **Le corpus ne sait
-     pas comment une limite globale s'alloue entre pays**, et c'est la question
-     que le dispositif devra trancher pour émettre."
-  - "**L'ÉTAT RAPPORTÉ ICI EST CELUI DE 2023, ET IL EST DÉPASSÉ DEPUIS LE
-     2026-09-08 PAR L24.C07.** Le bilan annuel publié par l'institut qui porte
-     cette science compte désormais **SEPT limites franchies sur neuf** :
-     **l'ACIDIFICATION DES OCÉANS**, que la source lue ici disait « en
-     approche », est évaluée comme transgressée **pour la première fois**.
-     **CE CHAPITRE N'EST PAS FAUX** — il rapporte exactement ce que disait la
-     révision de 2023 — **mais aucun de ses chiffres d'état ne doit être cité
-     comme l'état présent.** **ET LA CAUSE DU BASCULEMENT N'EST PAS SEULEMENT LE
-     MONDE** : la même année a vu, pour cette limite, une nouvelle ligne de base
-     et une limite RESSERRÉE. **Le corpus ne peut pas démêler, sur ce qu'il a
-     lu, la part du monde et la part de la convention.**"
+verifications_en_attente: []
+  # 2026-12-22 : 11 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre le livre en établissant ce qu'il doit établir, à savoir ce qui doit être maintenu, et il le fait par la source la plus citée sur ce point, l'actualisation de 2023 du cadre des limites planétaires, téléchargée et lue dans son texte. Il donne les neuf processus, leurs variables de contrôle, la valeur de la limite, la valeur holocène de référence et la valeur actuelle, et il enregistre que six des neuf limites sont dépassées. Il en tire trois résultats. Le premier est la réponse à la question que l'auteur a placée en tête du livre, celle de savoir quels seuils ne peuvent pas être compensés financièrement, et il y répond en deux temps : le tableau du cadre montre que les variables de contrôle sont exprimées dans des unités sans commune mesure et qu'il ne les agrège pas, ce qui est un fait de mesure ; tenir ces limites pour non compensables est un choix de conception, que l'auteur a arrêté le 9 septembre 2026 et que le cadre ne dicte pas. Le deuxième est que le dispositif émet une unité scalaire contre une régénération vectorielle, de sorte qu'une émission proportionnée à la régénération dépendrait d'une agrégation que le cadre ne fait pas ; la chaîne arrêtée par l'auteur n'en demande pas, puisque les limites y jouent en veto et que le montant y suit les coûts. Le troisième est favorable et le chapitre le porte comme tel, puisque le cadre fournit enfin une définition quantitative de ce que régénérer veut dire, à savoir rapprocher une variable de contrôle de sa limite, et puisqu'il énonce que la production primaire nette nécessaire aux sociétés futures devra être produite en supplément de la ligne de base holocène, ce qui est exactement l'objet du dispositif."
 concepts: [limites_planetaires, plafond_ecologique, entropie, decouplage, degeneratif, qualification_regenerative, essentiel_insolvable]
 renvois: [L1.C15, L5.C08, L11.C13, L18.C01, L18.C04, L22.C04, L26.C01, L24.C03, L24.C06, L24.C07]

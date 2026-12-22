@@ -4,67 +4,17 @@ titre: "Portée de la tranche"
 livre: 24
 langue: fr
 licence: CC-BY-SA-4.0
-type: chapitre
-statut: brouillon
+type: synthese
+statut: verifie
 revision_de_fond: 2026-12-21
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: descriptif
-sources_primaires:
-  - ref: S1
-    nature: theorie
-    reference: "**Les quatre chapitres de la tranche et les trois sources qu'ils ont ouvertes de première main. L24.C01** — Richardson, Steffen, Lucht et al., Science Advances 2023, régime **`citation_seule`** : **neuf variables de contrôle, six limites dépassées, aucune unité commune** ; **F13 posé**. **L24.C02** — Rockström, Gupta, Qin, Lade et al., Nature 2023, régime **`libre`** : **une limite juste par domaine, plus stricte que la limite sûre pour le climat et les aérosols** ; **F13 restreint le jour même**. **L24.C03** — PNUE, Global Resources Outlook 2024, régime **`citation_seule`** : **l'extraction et la transformation des matières déterminent plus de 55 % des émissions et plus de 90 % de la pression foncière sur la biodiversité et l'eau** ; **F10 renforcé et déplacé**. **L24.C04** — relecture des deux premières sources : **l'agrégat mondial peut être tenu pendant que la limite est violée** ; **F13 reçoit une seconde face, spatiale**"
-    etat_lecture: a_requalifier
-verifications_en_attente:
-  # ACCORD DU 2026-12-21 À L'ARBITRAGE DU 2026-09-09, sur le mot de l'auteur du 2026-12-21 « Oui, accorde ». L'arbitrage (F13 et CRITERE-L25 au registre des arbitrages ; repris par L1.C28 § 4, vérifié) : pas de score mondial unique, plusieurs seuils non compensables, pondération politique et contestable ; limites physiques en veto, priorité décidée politiquement, montant fixé par les coûts. Repris : premier paragraphe du § 2, premier paragraphe du § 5, et un membre de phrase du résumé. Le chapitre reste à reprendre en entier. Titre du chapitre et faits lus sur les pièces inchangés ; aucun état enregistré.
-  # ACCORD DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, accorde » : la formule reprise de L25.C05 suit celle que l'auteur y a arrêtée le même jour (« le droit climatique différencie sans répartir »). Rien d'autre n'est touché ; aucun état enregistré.
-  # PASSE DU 2026-12-20, lot 3 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 3 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  # APRÈS AUDIT TIERS DU LOT 3, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur la pièce par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
-  - "APRÈS AUDIT TIERS DU LOT 3, DETTE NON CORRIGÉE. L'entrée S1 écrit que les matières déterminent « plus de 90 % de la pression foncière sur la biodiversité et l'eau » ; L24.C03 § 4 et sa pièce le disent de la seule biomasse agricole et forestière, pour la perte de biodiversité et le stress hydrique liés à l'usage des terres. L'entrée est une occurrence historique en a_requalifier : sa référence n'est pas retouchée, pour ne pas lui faire perdre son état."
-  - "APRÈS AUDIT TIERS DU LOT 3, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, ouverture et résumé : « les deux fonctions sont remplies dans leur principe », verdict que L24.C01 § 6, L24.C02 § 5 et L24.C04 § 6 ne portent pas. Deux, section 3, hypothèse : « la justice contraint plus que la sécurité, et elle coûte de la matière », appuyée sur le couple 2 °C et 1,5 °C de la pièce de L24.C03 et non sur celui de L24.C02. Trois, section 3 : « un budget mondial n'est pas partageable » et « sous peine de devenir un instrument de déplacement des dommages », le risque tenant aux règles d'éligibilité plus qu'à la fongibilité. Quatre, section 5 : « trois issues, et la seule praticable » ; une quatrième est objectée, choisir les projets par un vecteur de contraintes physiques et de lieu puis payer leur coût admissible, sans convertir les dimensions en un prix. Cinq, section 5 : « le contraire d'un raisonnement d'efficacité », l'efficacité sous contraintes restant possible. Six, section 1 : les valeurs données sans leur définition (production primaire nette, flux de phosphore vers l'océan, substances non testées), ni les limites dites provisoires ou la valeur inconnue que L24.C01 porte ; « une seconde couche, sociale », sans la réserve de L24.C02 sur une condition nécessaire et non suffisante. Sept, section 2 : la compensation d'un dommage économique « possible et déclarée nécessaire », condition de L24.C02 § 4 omise. Huit, section 4 : la définition de régénératif se retourne quand la variable est dans l'espace sûr."
-  - "APRÈS AUDIT TIERS DU LOT 3, ALIGNEMENTS APPLIQUÉS, pour information. Section 1 : la limite juste du climat seul, à 1,0 °C ou moins. Section 3 : un paragraphe sur les répartitions que L24.C04 rapporte. Section 4 : l'objet et la condition de la phrase sur la production primaire nette. Section 5 : « par le seul coût », mot de L24.C04 ; les bases de comparaison des trois gains et ce que la pièce dit de la finance. Section 6 : l'acquisition de rang 1 dite au passé ; les stocks en scénario distingués des réserves."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, le type du chapitre : il récapitule cinq chapitres sur sept et pourrait relever du type synthèse, que la convention ouvre depuis sa révision 15 ; s'il le devient, il doit couvrir L24.C06 et L24.C07. Deux, « métrologique et non morale, et c'est ce qui la rend solide », à l'état en section 2, déjà tempéré par la dernière vérification ci-dessous : les pièces lues ne disent rien de ce qui se compense. Trois, « pour huit dimensions sur neuf », repris de L24.C04 où il est inscrit à décider. Quatre, deux énoncés à l'état de la section 4 qui sont des lectures du corpus : la définition quantitative de régénératif, et la règle des gains nets dite confirmée par la physique. Le résumé, non touché, garde les formulations d'avant la passe."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. L'entrée S1, qui renvoie au corpus lui-même, est laissée en l'état et à requalifier, selon la méthode retenue ; ce qu'elle dit de L24.C01 est périmé depuis le lot 1. Au corps : « neuf variables, neuf unités » aligné deux fois sur L24.C01 ; deux citations rendues à leur casse ; quatre mentions datées — le livre a sept chapitres, l'état de 2023 est dépassé par L24.C07, les gains du rapport des ressources sont des scénarios et la même source tient le découplage pour possible, l'acquisition de la critique est faite par L24.C06."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première est soldée : L24.C06 a ouvert la critique. Les quatre autres restent en l'état."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L11.C13, L22.C04, L24.C02, L26.C01, L26.C02, L24.C06, L24.C07 : brouillon, sources ouvertes. L11.C24, L18.C01, L24.C01, L24.C04, L25.C05, L17.C05 : brouillon, sources à requalifier ou candidates pour partie. L24.C03 : passés dans le même lot."
-  - "**LE CORPUS TIENT UN CADRE, PAS UN CONSENSUS, ET L'ACQUISITION DE RANG 1
-     RESTE OUVERTE.** Les deux sources principales **partagent plusieurs auteurs
-     et un même programme de recherche.** **La seule critique publiée que le
-     corpus ait identifiée est hébergée derrière une vérification anti-robot
-     qu'il ne contourne pas**, et elle est demandée à l'auteur. **Tant qu'elle
-     n'est pas ouverte, chaque emploi de ces limites doit porter la mention.**"
-  - "**AUCUNE DONNÉE DE STOCK — ET LA RÉPONSE EST REVENUE NÉGATIVE LE 2026-09-08.**
-     La tranche tient des FLUX et aucune donnée de réserves, et elle avait
-     renvoyé au Livre 26 le soin d'établir le stock. **L26.C02 a ouvert la seule
-     série mondiale qui existe et établi que L'OBJET DEMANDÉ N'A PAS CETTE
-     FORME** : une réserve est « that part of the reserve base that could be
-     ECONOMICALLY extracted [...] AT THE TIME OF DETERMINATION », « a working
-     inventory of mining companies' supplies » indexé sur le prix et la demande.
-     **La source administre elle-même la démonstration sur le cuivre : le monde a
-     extrait deux fois et demie ses réserves de 1970 et en détient trois fois et
-     demie davantage.** **LA CONTRAINTE RESTE DONC UNE CONTRAINTE DE DÉBIT, ET CE
-     N'EST PAS FAUTE D'ACQUISITION : AUCUNE ACQUISITION NE LA CONVERTIRA.** **Le
-     renvoi est soldé ; ce qui reste à chercher est l'encours EN SERVICE et AU
-     REBUT, que la même source désigne comme approvisionnement futur sans le
-     totaliser."
-  - "**LA CLÉ DE RÉPARTITION N'EXISTE NULLE PART.** L24.C04 établit qu'un budget
-     mondial n'est même pas partageable pour huit dimensions sur neuf ; **et
-     L25.C05 établit que le droit climatique différencie sans répartir.** **Le corpus tient
-     donc l'impossibilité de la question telle qu'il la posait, et pas la
-     réponse à la question reformulée.**"
-  - "**AUCUN RÉGIME JURIDIQUE DES RESSOURCES N'EST OUVERT** — ni pour l'eau, ni
-     pour les sols, ni pour les minerais. **La tranche est entièrement
-     scientifique et statistique**, alors que les quatre livres écrits autour
-     d'elle la même journée sont entièrement juridiques."
-  - "**L'ÉNONCÉ « MÉTROLOGIQUE ET NON MORALE, ET C'EST CE QUI LA REND SOLIDE » EST
-     TEMPÉRÉ LE 2026-09-08 PAR L17.C05.** La solidité invoquée tenait à ce que la
-     position paraissait tirée des données. **Elle est en réalité une position
-     THÉORIQUE DISPUTÉE ET NOMMÉE** : c'est la SOUTENABILITÉ FORTE, opposée depuis
-     longtemps à la soutenabilité FAIBLE, qui tient que « **good performance in some
-     dimensions can compensate for low performance in others** ». **Neuf unités
-     hétérogènes n'INTERDISENT pas d'agréger : elles obligent à CHOISIR une clé, et
-     le refus de choisir est lui-même un choix.** **Le corpus n'a lu aucun texte des
-     deux écoles**, et F13 est amendé en conséquence au protocole."
+sources_primaires: []
+chapitres_sources: [L11.C13, L11.C24, L17.C05, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04, L24.C06, L24.C07, L25.C05, L26.C01, L26.C02]
+verifiee_le: 2026-12-22
+verifications_en_attente: []
+  # 2026-12-22 : 12 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre clôt la première tranche du livre à cinq chapitres et en donne le verdict. La tranche a ouvert trois sources de première main et elle a rempli les deux fonctions que l'auteur avait assignées au livre. Elle établit ce qui doit être maintenu, par neuf variables de contrôle assorties de leur limite, de leur valeur de référence et de leur valeur actuelle, dont six sont dépassées. Et elle répond à la question des seuils non compensables par un fait et par un choix : les variables de contrôle sont exprimées dans des unités sans commune mesure et le cadre ne comporte ni total ni pondération, et l'auteur a arrêté le 9 septembre 2026 que ces limites ne se compensent pas entre elles. Elle ajoute trois résultats que le corpus n'attendait pas. Le premier est que la limite juste est plus stricte que la limite sûre pour le climat et les aérosols, ce qui signifie qu'un dispositif se réclamant de la justice ne peut pas se calibrer sur la seule sécurité planétaire. Le deuxième est que les neuf dimensions, faute d'unité commune, ont néanmoins un déterminant commun qui se compte en tonnes, de sorte que le reflux trouve une assiette là où l'émission ne trouve pas d'échelle. Le troisième est qu'un budget mondial n'est pas partageable pour huit dimensions sur neuf, l'agrégat pouvant être tenu pendant que la limite est violée, ce qui oblige le dispositif à émettre sous contrainte de lieu."
 concepts: [limites_planetaires, plafond_ecologique, plancher_social, decouplage, qualification_regenerative, entropie]
 renvois: [L11.C13, L11.C24, L18.C01, L22.C04, L24.C01, L24.C02, L24.C03, L24.C04, L25.C05, L26.C01, L26.C02, L17.C05, L24.C06, L24.C07]

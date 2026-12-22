@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-22T09:00:28Z",
+ "genere_le": "2026-12-22T09:15:01Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 89,
- "non_publies": 410,
+ "publies": 96,
+ "non_publies": 403,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -1359,6 +1359,140 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-12-14",
    "sources": 0
+  },
+  {
+   "id": "L24.C01",
+   "titre": "Ce que ce livre doit établir",
+   "livre": 24,
+   "url": "/corpus/livre-24/c01/",
+   "resume": "Ce chapitre ouvre le livre en établissant ce qu'il doit établir, à savoir ce qui doit être maintenu, et il le fait par la source la plus citée sur ce point, l'actualisation de 2023 du cadre des limites planétaires, téléchargée et lue dans son texte. Il donne les neuf processus, leurs variables de contrôle, la valeur de la limite, la valeur holocène de référence et la valeur actuelle, et il enregistre que six des neuf limites sont dépassées. Il en tire trois résultats. Le premier est la réponse à la question que l'auteur a placée en tête du livre, celle de savoir quels seuils ne peuvent pas être compensés financièrement, et il y répond en deux temps : le tableau du cadre montre que les variables de contrôle sont exprimées dans des unités sans commune mesure et qu'il ne les agrège pas, ce qui est un fait de mesure ; tenir ces limites pour non compensables est un choix de conception, que l'auteur a arrêté le 9 septembre 2026 et que le cadre ne dicte pas. Le deuxième est que le dispositif émet une unité scalaire contre une régénération vectorielle, de sorte qu'une émission proportionnée à la régénération dépendrait d'une agrégation que le cadre ne fait pas ; la chaîne arrêtée par l'auteur n'en demande pas, puisque les limites y jouent en veto et que le montant y suit les coûts. Le troisième est favorable et le chapitre le porte comme tel, puisque le cadre fournit enfin une définition quantitative de ce que régénérer veut dire, à savoir rapprocher une variable de contrôle de sa limite, et puisqu'il énonce que la production primaire nette nécessaire aux sociétés futures devra être produite en supplément de la ligne de base holocène, ce qui est exactement l'objet du dispositif.",
+   "concepts": [
+    "limites_planetaires",
+    "plafond_ecologique",
+    "entropie",
+    "decouplage",
+    "degeneratif",
+    "qualification_regenerative",
+    "essentiel_insolvable"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-21",
+   "sources": 1
+  },
+  {
+   "id": "L24.C02",
+   "titre": "Le seuil juste est plus strict que le seuil sûr",
+   "livre": 24,
+   "url": "/corpus/livre-24/c02/",
+   "resume": "Ce chapitre ouvre la source qui prolonge le cadre du chapitre précédent en y ajoutant ce que celui-ci déclarait manquant, à savoir la dimension sociale. Elle propose pour chaque domaine deux limites, l'une sûre qui protège la stabilité du système Terre, l'autre juste qui minimise l'exposition des humains à un dommage significatif, et elle retient la plus stricte des deux. Le résultat central est que pour le climat et pour les aérosols, la limite juste est plus stricte que la limite sûre, ce qui signifie que les gens subissent un dommage significatif avant que le système Terre ne se déstabilise. Pour le climat, la limite sûre est fixée à un degré et demi et la limite juste à un degré ou moins, laquelle est déjà franchie. Le chapitre en tire trois conséquences pour le dispositif. La première est que celui-ci, s'il se justifie par la justice, ne peut pas se calibrer sur la seule sécurité planétaire, sous peine de manquer son propre motif. La deuxième est que les auteurs eux-mêmes écrivent que le retour en deçà de la limite juste pourrait ne pas être atteignable, de sorte que des adaptations et des compensations deviennent nécessaires, ce qui oblige le corpus à distinguer deux objets que son barème confond, la régénération d'un milieu et la réparation d'un dommage subi par des personnes. La troisième est que cette distinction restreint le falsifieur sur l'incommensurabilité posé le jour même, car l'impossibilité d'un taux de change vaut entre dimensions du système Terre et non pour la réparation d'un préjudice humain, qui se compte en une unité commune.",
+   "concepts": [
+    "limites_planetaires",
+    "plafond_ecologique",
+    "plancher_social",
+    "dette_ecologique",
+    "essentiel_insolvable",
+    "qualification_regenerative"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-20",
+   "sources": 1
+  },
+  {
+   "id": "L24.C03",
+   "titre": "La matière, et le levier commun que les neuf dimensions n'avaient pas",
+   "livre": 24,
+   "url": "/corpus/livre-24/c03/",
+   "resume": "Ce chapitre lit le rapport de deux mille vingt-quatre du Panel international des ressources sur l'usage mondial des ressources matérielles, dans ses messages clés, son avant-propos, le tableau de ses obstacles et son chapitre des scénarios, et il y vérifie le chiffre que le corpus portait depuis un autre livre, plus de trois milliards de tonnes de minéraux pour la transition, auquel le rapport ajoute que viser la limite la plus juste en demanderait davantage. L'extraction et la transformation des ressources comptent pour plus de la moitié des émissions de gaz à effet de serre et pour une part majeure des effets sanitaires des particules, et la biomasse pour plus de neuf dixièmes de la perte de biodiversité et du stress hydrique liés à l'usage des terres ; l'usage de matière a plus que triplé en cinquante ans, la pièce ne constate à ce jour aucun découplage absolu généralisé à l'échelle mondiale, et les pays à haut revenu consomment six fois plus de matière par habitant que les pays à faible revenu, pour dix fois plus d'impacts climatiques. Le chapitre en tire que les dimensions des limites planétaires n'ont pas d'unité commune mais un déterminant commun, qui se compte en tonnes, et que le dispositif y trouve une assiette pour son reflux, graduée par l'intensité matérielle de la consommation comme l'auteur l'écrivait en arrêtant A35, mais aucune échelle pour son émission, réduire un tonnage n'étant pas restaurer un milieu. Il enregistre enfin, contre le dispositif, que la même source chiffre par scénario, à l'horizon de deux mille soixante, des gains considérables obtenus sans monnaie nouvelle, par un ensemble de mesures où entrent un prélèvement mondial sur les ressources vierges, un prix mondial du carbone et un dividende égal par habitant, et où le découplage n'est absolu que pour les émissions de gaz à effet de serre, relatif pour la matière ; elle dit ces mesures bloquées par les subventions dommageables et la financiarisation des marchés de matières premières, ce qui déplace le falsifieur de la superfluité vers ce qui débloque des mesures dont l'effet est chiffré.",
+   "concepts": [
+    "limites_planetaires",
+    "decouplage",
+    "effet_rebond",
+    "sobriete",
+    "entropie",
+    "plafond_ecologique",
+    "externalisation",
+    "degeneratif"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-21",
+   "sources": 1
+  },
+  {
+   "id": "L24.C04",
+   "titre": "Un budget mondial n'est pas partageable",
+   "livre": 24,
+   "url": "/corpus/livre-24/c04/",
+   "resume": "Ce chapitre n'ouvre aucune source nouvelle : il relit celles des deux chapitres précédents et y trouve un résultat qu'ils avaient laissé passer. Les auteurs des limites sûres et justes écrivent que l'agrégat mondial des altérations de débit est aujourd'hui inférieur au budget mondial, et que le monde est néanmoins hors de la limite, parce que la limite sous-globale n'est respectée que sur deux tiers des terres et pour moins de la moitié de la population. Le même constat vaut pour les nappes, où la somme des recharges est respectée alors que la moitié des bassins décline. Le chapitre en tire que le budget mondial n'est pas une quantité partageable mais la somme arithmétique d'une conjonction de contraintes locales, et que cette somme peut être tenue pendant que la conjonction est violée. Il en tire ensuite la conséquence pour le dispositif, qui est une seconde face du falsifieur sur l'incommensurabilité, désormais spatiale et non plus dimensionnelle. Une amélioration en un lieu ne compense pas une dégradation en un autre, pour huit des neuf dimensions, et le chapitre nomme l'exception qui compte, le climat, où une tonne a le même effet partout. Il conclut que le dispositif ne peut pas verser un montant fongible contre un effet non fongible sans devenir un instrument de déplacement des dommages, et que la règle des gains nets rencontrée dans le droit positif est la forme réduite du même principe.",
+   "concepts": [
+    "limites_planetaires",
+    "plafond_ecologique",
+    "communs",
+    "qualification_regenerative",
+    "externalisation",
+    "polycentricite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-20",
+   "sources": 2
+  },
+  {
+   "id": "L24.C05",
+   "titre": "Portée de la tranche",
+   "livre": 24,
+   "url": "/corpus/livre-24/c05/",
+   "resume": "Ce chapitre clôt la première tranche du livre à cinq chapitres et en donne le verdict. La tranche a ouvert trois sources de première main et elle a rempli les deux fonctions que l'auteur avait assignées au livre. Elle établit ce qui doit être maintenu, par neuf variables de contrôle assorties de leur limite, de leur valeur de référence et de leur valeur actuelle, dont six sont dépassées. Et elle répond à la question des seuils non compensables par un fait et par un choix : les variables de contrôle sont exprimées dans des unités sans commune mesure et le cadre ne comporte ni total ni pondération, et l'auteur a arrêté le 9 septembre 2026 que ces limites ne se compensent pas entre elles. Elle ajoute trois résultats que le corpus n'attendait pas. Le premier est que la limite juste est plus stricte que la limite sûre pour le climat et les aérosols, ce qui signifie qu'un dispositif se réclamant de la justice ne peut pas se calibrer sur la seule sécurité planétaire. Le deuxième est que les neuf dimensions, faute d'unité commune, ont néanmoins un déterminant commun qui se compte en tonnes, de sorte que le reflux trouve une assiette là où l'émission ne trouve pas d'échelle. Le troisième est qu'un budget mondial n'est pas partageable pour huit dimensions sur neuf, l'agrégat pouvant être tenu pendant que la limite est violée, ce qui oblige le dispositif à émettre sous contrainte de lieu.",
+   "concepts": [
+    "limites_planetaires",
+    "plafond_ecologique",
+    "plancher_social",
+    "decouplage",
+    "qualification_regenerative",
+    "entropie"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-21",
+   "sources": 0
+  },
+  {
+   "id": "L24.C06",
+   "titre": "Le cadre n'a pas été conçu pour être descendu d'échelle, et le barème en est une descente",
+   "livre": 24,
+   "url": "/corpus/livre-24/c06/",
+   "resume": "Ce chapitre ouvre la revue de synthèse que le falsifieur de l'incommensurabilité réclamait depuis sa proposition, à savoir une critique publiée du cadre des neuf limites planétaires sur lequel le corpus s'appuie. Il en tire six résultats. Le premier est que la réserve du corpus est levée dans sa forme, puisqu'il tient désormais un état du débat et non un cadre seul, mais que ce qu'il tient est l'existence des critiques et non leur validité présente, la revue datant de deux mille vingt et le cadre ayant été révisé depuis. Le deuxième est qu'une limite planétaire n'est pas un seuil, la mise à jour de deux mille quinze ayant explicitement écrit qu'une limite telle qu'originellement définie n'équivaut pas à un seuil global ni à un point de bascule, et que tous les processus retenus n'ont pas de seuil unique à l'échelle globale. Le troisième est que plusieurs des variables retenues sont déclarées provisoires par le cadre lui-même, notamment pour la biosphère, et qu'une publication est allée jusqu'à soutenir que ces notions n'apportent aucune compréhension et sont trop vagues pour ceux qui gèrent la biodiversité, ce que les auteurs du cadre ont rejeté. Le quatrième est que la question de savoir qui décide de la valeur des limites est posée dans la littérature comme un déplacement de responsabilité et de pouvoir politique du décideur vers l'expert, et que le degré d'aversion au risque qu'une limite incorpore ne relève pas selon ces critiques des sciences de la nature. Le cinquième, et c'est le plus lourd pour le dispositif, est que le cadre n'a pas été conçu pour être descendu d'échelle, ses auteurs l'ayant écrit en deux mille quinze, qu'une tentative pionnière de partage de charge a conclu qu'un tel partage n'est ni faisable ni souhaitable, et que la question de l'allocation du droit d'usage de l'espace de fonctionnement sûr est déclarée non résolue par la littérature qui s'y essaie. Le sixième est qu'une descente d'échelle régionale peut créer une incitation à exporter la dégradation, ce qui rejoint par un autre chemin l'objection de fuite que le corpus tient ouverte. Le chapitre relève enfin qu'un mélange énergétique de moindre coût compatible avec la cible climatique de deux degrés franchit néanmoins cinq limites sur huit selon une étude citée.",
+   "concepts": [
+    "limites_planetaires",
+    "bareme",
+    "qualification_regenerative",
+    "plafond_ecologique",
+    "externalisation"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-21",
+   "sources": 1
+  },
+  {
+   "id": "L24.C07",
+   "titre": "Sept limites sur neuf, et la descente d'échelle se fait déjà sans monnaie",
+   "livre": 24,
+   "url": "/corpus/livre-24/c07/",
+   "resume": "Ce chapitre ouvre la deuxième édition d'un bilan annuel du cadre des limites planétaires, publié par l'institut qui en porte la science. Il en tire trois résultats. Le premier est un changement d'état : sept des neuf limites sont désormais déclarées franchies, contre six dans la révision de deux mille vingt-trois sur laquelle le corpus s'appuyait, l'acidification des océans étant évaluée comme transgressée pour la première fois ; seules restent dans l'espace de fonctionnement sûr la charge en aérosols et l'ozone stratosphérique. Le deuxième, et c'est celui qui commande le dispositif, est que ce cadre change chaque année dans ses conventions autant que dans ses constats, le tableau des nouveautés de l'année portant pour l'acidification une nouvelle ligne de base et une limite resserrée, pour l'eau douce une nouvelle base de référence et des seuils actualisés, pour les flux biogéochimiques une proposition de changer de variable de contrôle, et pour plusieurs autres des indicateurs nouveaux ou recommandés, en sorte que la dérive de convention de mesure que le corpus tenait pour un risque à anticiper est une échéance annuelle documentée. Le troisième est que la descente d'échelle que le cadre déclare ne pas avoir prévue se fait néanmoins, industriellement et sans monnaie, une famille de méthodes fondées sur l'analyse de cycle de vie traduisant les limites à l'échelle de produits, de services et de systèmes et permettant à une entreprise d'évaluer si ses impacts tiennent dans la part qui lui est allouée de chaque limite. Le chapitre en conclut que l'objection de superfluité se déplace une troisième fois, la couche de qualification existant déjà, en sorte que ce que le dispositif doit justifier n'est plus la mesure mais l'ajout monétaire. Il relève enfin que les cibles d'entreprise sont courantes pour le carbone et rares pour les autres limites.",
+   "concepts": [
+    "limites_planetaires",
+    "qualification_regenerative",
+    "bareme",
+    "plafond_ecologique",
+    "indicateur_de_progres"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-20",
+   "sources": 1
   },
   {
    "id": "L25.C01",

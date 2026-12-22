@@ -5,10 +5,10 @@ livre: 24
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-20
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -17,47 +17,8 @@ sources_primaires:
     url: "https://doi.org/10.1038/s41586-023-06083-8"
     etat_lecture: ouverte
     date_verification: 2026-12-20
-verifications_en_attente:
-  # ── Méthode ────────────────────────────────────────────────────────────────
-  # ACQUISITION DE RANG 1 DU LIVRE 24 : NON FAITE, ET L'ÉCHEC EST DÉCLARÉ. Le
-  # corpus a cherché une critique publiée du cadre des limites planétaires —
-  # Biermann et Kim, Annual Review of Environment and Resources, 2020. Le
-  # fichier est hébergé sur un dépôt institutionnel PROTÉGÉ PAR UNE VÉRIFICATION
-  # ANTI-BOT. Le corpus NE CONTOURNE PAS une détection de robot : c'est une
-  # règle tenue le 2026-09-06 contre un pare-feu applicatif et contre une preuve
-  # de travail. L'acquisition reste ouverte, et la source ouverte ici N'EST PAS
-  # une critique du cadre mais son prolongement par une partie des mêmes auteurs.
-  #
-  # PASSE DES SOURCES DU 2026-12-20, lot 1 du Livre 24, sur le mot de l'auteur du même jour « Oui, lot 1 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  # APRÈS AUDIT TIERS DU LOT 1, 2026-12-20, sur le mot de l'auteur du même jour « Oui, applique ». Trois rapports (Gemini, Grok, ChatGPT) relus sur les pièces par l'instance 02 ; seuls les alignements de fait sont appliqués. Titre, résumé et balises d'état inchangés ; aucun état enregistré.
-  - "APRÈS AUDIT TIERS DU LOT 1, À DÉCIDER PAR L'AUTEUR, points neufs que le rédacteur n'a pas tranchés. Un, section 6 : la réparation d'un dommage humain « se compte en une unité commune » est balisé état ; la pièce demande des compensations et nomme des pertes de vies, de moyens d'existence, des déplacements (folio 103), sans dire qu'elles ont une mesure commune. Deux, le résumé donne la limite juste du climat sans la réserve « may not be achievable in the foreseeable future » que la section 4 cite. Trois, section 3 : « la justice n'ajoute une contrainte que pour le climat et l'air » ; le tableau 1 ajoute pour l'eau des normes de qualité, et la pièce resserre l'azote. Quatre, « huit domaines » : la pièce compte cinq domaines et huit limites mondiales quantifiées, l'eau verte n'étant pas évaluée pour la limite juste. Cinq, section 2 : « limite de stabilité » et un écart de 0,5 °C donné pour une mesure ; la limite sûre est « at or below 1.5 °C », la juste « at or below 1.0 °C ». Six, section 4 : réparatrice opposée à régénérative, que la pièce n'oppose pas."
-  - "APRÈS AUDIT TIERS DU LOT 1, ALIGNEMENTS APPLIQUÉS, pour information. Sections 1 et 6 : « mêmes méthodes » devient « mêmes unités », comme la pièce. Section 2 : la phrase sur la population de 2010, ajoutée au lot 1 et trop large, est bornée ; la citation perd ses capitales restantes et les décès sont rendus à l'exposition en général. Section 3 : la limite retenue de l'azote, 57, à côté de 61 ; phosphore et part de l'agriculture précisés. Section 6 : « à ce niveau » devient « à 1,5 °C » ; un paragraphe daté sur la critique que la pièce porte et sur L24.C06. Entrée S1 : pages 16 et 18 vues sur l'image."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points que le rédacteur n'a pas tranchés. Un, le titre emploie « seuil » ; la pièce écrit que ses limites ne doivent pas être lues comme des points de bascule. Deux, l'hypothèse de la section 2 selon laquelle le corpus tient, documentée et chiffrée, que ceux qui subissent ne sont pas ceux qui causent : la pièce le porte pour les particules fines, par renvoi à une autre étude non lue, et déclare que son agrégation interdit l'analyse par groupe. Trois, « deux étages d'une même école et aucune contradiction » : deux auteurs et deux instituts communs, deux divergences relevées ; la formule reste au corps avec sa mention datée. Quatre, le résumé, non touché, garde les formulations d'avant la passe."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Les quatre entrées de la même pièce sont ramenées à une, refaite sur l'exemplaire. Les capitales d'insistance sont ôtées des citations. Deux citations sont rétablies : « could be exposed », que la coupe faisait disparaître, et « safe and just (NSH) ESB ceiling ». En tête : mention datée sur la critique ouverte depuis par L24.C06, sur les auteurs communs et sur deux divergences entre les pièces. Section 1 : ce que la pièce dit de son propre statut et de sa confiance ; « juridique et non moral » devient « les auteurs l'adossent au droit », les méthodes disant que la notion vient de la littérature sur la justice. Section 2 : population de 2010, limite sûre à forte probabilité de bascule, réchauffement présent ; le demi-degré n'est plus dit valoir deux cents millions de personnes, ce nombre étant celui du niveau de 1,5 °C ; les bornes que la pièce met à son analyse de qui subit. Section 3 : deux nuances sur l'azote et l'aire naturelle. Section 4 : l'appel des méthodes à la compensation. Portée : même correction du demi-degré."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première est soldée dans sa moitié d'acquisition par L24.C06, source à requalifier. La troisième cite un « shall » que la pièce ne porte pas ; elle parle de l'allocation des altérations permises entre ceux qui partagent une même eau. La deuxième et la quatrième restent exactes : le plancher n'est pas quantifié, et ni les cartes ni le code n'ont été ouverts."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L1.C15 : verifie, sources ouvertes. L11.C13 : brouillon, sources ouvertes. L12.C01, L18.C01, L25.C01, L24.C06 : brouillon, sources à requalifier ou candidates pour partie. L24.C01 : passés dans le même lot."
-  - "**LA CRITIQUE DU CADRE N'EST TOUJOURS PAS TENUE, ET C'EST TOUJOURS
-     L'ACQUISITION DE RANG 1.** La source ouverte ici prolonge le cadre au lieu
-     de le contester, et plusieurs de ses auteurs sont ceux de L24.C01. **Le
-     corpus tient donc DEUX ÉTAGES D'UNE MÊME ÉCOLE et aucune contradiction.**
-     **À obtenir autrement : Biermann et Kim 2020, par une voie qui ne
-     demande pas de franchir une vérification anti-robot** — bibliothèque,
-     tirage à part demandé aux auteurs, ou version déposée ailleurs."
-  - "**LES DEUX SEUILS D'ACCÈS MINIMAL NE SONT PAS TENUS.** L'article pose un
-     couloir entre un plancher d'accès minimal à l'eau, à l'alimentation, à
-     l'énergie et aux infrastructures et un plafond de pression. **Il quantifie
-     le plafond ; le corpus n'a pas ouvert ce qui quantifie le plancher**, et
-     c'est le Livre 25 qui en dépend."
-  - "**LA RÉPARTITION DU BUDGET N'EST PAS TENUE.** L'article donne des budgets
-     mondiaux — 7 630 km³ par an d'altération de débit, 16 000 km³ de recharge,
-     61 Tg d'azote — **et il ne dit pas comment ils s'allouent entre pays.** Il
-     indique seulement que l'allocation « shall » tenir compte de la
-     distribution multiniveau. **Le dispositif doit allouer pour émettre**, et
-     le corpus n'a aucune clé."
-  - "**LES DONNÉES SOUS-GLOBALES NE SONT PAS OUVERTES.** L'article s'appuie sur
-     des cartes de transgression par pixel et sur du code public. **Le corpus
-     tient les conclusions, pas les données**, et il ne peut donc pas vérifier
-     la carte des points chauds."
+verifications_en_attente: []
+  # 2026-12-22 : 10 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre la source qui prolonge le cadre du chapitre précédent en y ajoutant ce que celui-ci déclarait manquant, à savoir la dimension sociale. Elle propose pour chaque domaine deux limites, l'une sûre qui protège la stabilité du système Terre, l'autre juste qui minimise l'exposition des humains à un dommage significatif, et elle retient la plus stricte des deux. Le résultat central est que pour le climat et pour les aérosols, la limite juste est plus stricte que la limite sûre, ce qui signifie que les gens subissent un dommage significatif avant que le système Terre ne se déstabilise. Pour le climat, la limite sûre est fixée à un degré et demi et la limite juste à un degré ou moins, laquelle est déjà franchie. Le chapitre en tire trois conséquences pour le dispositif. La première est que celui-ci, s'il se justifie par la justice, ne peut pas se calibrer sur la seule sécurité planétaire, sous peine de manquer son propre motif. La deuxième est que les auteurs eux-mêmes écrivent que le retour en deçà de la limite juste pourrait ne pas être atteignable, de sorte que des adaptations et des compensations deviennent nécessaires, ce qui oblige le corpus à distinguer deux objets que son barème confond, la régénération d'un milieu et la réparation d'un dommage subi par des personnes. La troisième est que cette distinction restreint le falsifieur sur l'incommensurabilité posé le jour même, car l'impossibilité d'un taux de change vaut entre dimensions du système Terre et non pour la réparation d'un préjudice humain, qui se compte en une unité commune."
 concepts: [limites_planetaires, plafond_ecologique, plancher_social, dette_ecologique, essentiel_insolvable, qualification_regenerative]
 renvois: [L1.C15, L11.C13, L12.C01, L18.C01, L24.C01, L25.C01, L24.C06]
