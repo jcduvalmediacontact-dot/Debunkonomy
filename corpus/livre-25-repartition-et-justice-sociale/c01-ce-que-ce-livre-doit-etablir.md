@@ -5,10 +5,10 @@ livre: 25
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-22
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: descriptif
 sources_primaires:
   - ref: S1
@@ -17,166 +17,14 @@ sources_primaires:
     url: "https://treaties.un.org/doc/Treaties/1976/01/19760103%2009-57%20PM/Ch_IV_03.pdf"
     etat_lecture: ouverte
     date_verification: 2026-12-22
-  - ref: S4
-    nature: theorie
-    reference: "**Le corpus lui-même, et ce livre reçoit son objet de deux chapitres écrits le jour même. L24.C02** verse le **couloir** : « a foundation that enables **minimum access to water, food, energy and infrastructure for all humans** alongside a safe and just ESB **ceiling** [...] could constitute a safe and just **corridor** over time » ; **les trois critères de justice** — interespèces, intergénérationnelle, intragénérationnelle ; **la définition du dommage significatif** ; **et la disproportion chiffrée** — 85 % de la population mondiale exposée aux particules fines au-delà de la limite, **4,2 millions de morts par an, les groupes vulnérables étant affectés davantage tout en polluant moins**. **L24.C03** verse l'inégalité matérielle : **six fois plus de matière et dix fois plus d'impacts climatiques par habitant** dans les pays à haut revenu, avec déplacement documenté par le commerce. **L24.C02** verse enfin l'objet manquant : **une part de ce qu'il faut financer RÉPARE et ne régénère pas**, et le corpus n'a aucun barème pour cela"
-    etat_lecture: a_requalifier
   - ref: S5
     nature: normatif
     reference: "Comité des droits économiques, sociaux et culturels, rapport sur sa cinquième session (26 novembre – 14 décembre 1990), document E/1991/23 – E/C.12/1990/8, Documents officiels du Conseil économique et social, 1991, supplément n° 3, Nations unies, New York, 1991 : chapitre II, section A, paragraphe 1, et annexe IV, « Revised guidelines regarding the form and contents of reports to be submitted by States parties under articles 16 and 17 of the Covenant ». ENTRÉE AJOUTÉE le 2026-12-21 : la pièce est celle que L25.C02 porte en S1 pour son annexe III ; les passages lus ici sont autres. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-12-20 depuis la Bibliothèque numérique des Nations unies, notice 114868. Exemplaire : 2026-12-20/livre-25/observation-generale-3/E-1991-23-rapport-cinquieme-session-en.pdf, 123 pages, 5 650 747 octets, SHA-256 8D73EA1E3BFB6BB90F75AE4238A00E6A829712CADE82655F74F8D954EA29702D. NATURE DE L'EXEMPLAIRE : fac-similé ; sa couche de texte vient d'une reconnaissance de caractères, fautive par endroits. Toute citation se vérifie sur l'image. PAGES : la page du fichier vaut le folio plus 5. LU le 2026-12-21 : le chapitre II, paragraphes 1 à 5 (page 7 du fichier, vue sur l'image) ; le paragraphe 254 (page 70, couche de texte), selon lequel le Comité a adopté ces directives à sa cinquième session ; l'annexe IV en entier (pages 93 à 115), sur la couche de texte, les pages 104, 105, 106 et 109 vues sur l'image. NON LU pour ce chapitre : l'examen des rapports des États, les autres chapitres du rapport et ses autres annexes. PASSAGES QUI PORTENT LE CORPS. Entrée en vigueur du Pacte le 3 janvier 1976, et 97 États parties au 14 décembre 1990 : chapitre II, paragraphe 1, page 7. Durabilité écologique des mesures alimentaires : annexe IV, article 11, paragraphe 2, alinéa e), page 105. Répartition équitable en termes de production et de commerce : même paragraphe, alinéa h), page 106. CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT. Un : c'est le rapport d'un comité, non l'état du traité tenu par le dépositaire ; il donne la date d'entrée en vigueur et le nombre d'États parties à la fin de 1990, et ne dit rien de la situation d'aujourd'hui ni des réserves. Deux : l'annexe IV est une liste de questions pour les rapports des États, non une disposition conventionnelle ni une interprétation des droits. Trois, en sens inverse de ce que le chapitre écrit de l'eau et de l'énergie : les directives demandent le nombre de personnes sans accès à des « basic amenities such as water, heating (if necessary), waste disposal, sanitation facilities, electricity, postal services » (article 11, paragraphe 3, page 106) et la part de la population ayant accès à l'eau salubre (article 12, paragraphe 4, page 109) ; l'eau et l'électricité y sont donc nommées, comme éléments du logement et de la santé, sans y être données pour des droits distincts. RELECTURE DU 2026-12-22, sur l'image de la page 106 du fichier, folio 101 : la question sur les services de base vise les personnes et familles « currently inadequately housed and without ready access », et porte la réserve « in so far as you consider these amenities relevant in your country » ; ce n'est pas un critère uniforme."
     url: "https://digitallibrary.un.org/record/114868/files/E_1991_23--E_C.12_1990_8-EN.pdf"
     etat_lecture: ouverte
     date_verification: 2026-12-22
-verifications_en_attente:
-  - "DÉCISION DE L'AUTEUR, 2026-12-22 (« Oui, ramène »). À la section 4, « une règle de répartition mondiale explicite, indexée sur le besoin et non sur la capacité de payer » est ramenée à un critère, le besoin, que l'article 11, paragraphe 2, b), assigne comme but à des mesures ; l'intitulé devient « Un critère de répartition figure dans le texte : le besoin, pour les ressources alimentaires ». Le corps dit que l'alinéa ne donne ni règle ni clé, ne dit rien de la capacité de payer et porte sur les denrées, non sur la charge d'un financement. Les lignes antérieures qui donnaient ce point pour restant à l'auteur sont soldées par celle-ci. Reste à l'auteur : l'article 1, paragraphe 2, tenu pour une borne que l'article 4 ne lève pas ; l'hypothèse de la section 3 sur les ressources disponibles."
-  - "DÉCISION DE L'AUTEUR, 2026-12-22 (« Oui, de même »). À la section 5, la lecture reste, comme hypothèse du corpus ; son attribution au Pacte est retirée. L'intitulé devient « La clause de limitation, et ce que le corpus en tire pour l'instrument du dispositif » ; « met en cause » et « doit satisfaire le test » passent au conditionnel, « le test » devient les conditions que l'article 4 pose ; le seuil d'exemption n'est une condition de licéité que dans la lecture du corpus. Le résumé perd « est opposable » et « test de proportionnalité ». Les lignes antérieures qui donnaient ce point pour restant à l'auteur sont soldées par celle-ci. Reste à l'auteur : l'article 1, paragraphe 2, tenu pour une borne que l'article 4 ne lève pas ; « une règle de répartition mondiale explicite » à la section 4 ; l'hypothèse de la section 3 sur les ressources disponibles."
-  - "CORRECTION DU 2026-12-22, APRÈS LE TROISIÈME TOUR D'AUDIT. Corrigé sur l'image des pages 4 et 13 du Pacte et de la page 106 du rapport du Comité. Un : la question des directives sur les services de base est citée à la lettre, avec son champ et sa réserve nationale. Deux : la phrase qui tirait un argument de l'absence de l'article 2, paragraphe 1, dans une liste d'exemples est retirée. Trois : la non-discrimination et l'engagement d'agir, d'effet immédiat, bornent l'opposition entre niveau et trajectoire. Quatre : l'énumération est dite ouverte par « including », le nom de plancher social est rendu au corpus, et la réserve de l'article 2, paragraphe 3, sur les non-ressortissants entre au corps. Cinq : l'article 23 entre à la section 3. Six : le plafond de l'usage des terres n'est plus donné pour une obligation du Pacte. RESTE À L'AUTEUR : « une règle de répartition mondiale explicite » à la section 4 et son intitulé ; l'intitulé de la section 5, « opposable à l'instrument », le « test de proportionnalité » du résumé et le seuil d'exemption dit condition de licéité ; l'hypothèse qu'un dispositif qui crée des ressources modifie les ressources disponibles d'un État ; l'article 1, paragraphe 2, tenu pour une borne que l'article 4 ne lève pas. RESTE DE FAIT : les articles 5 et 25 du Pacte ne sont pas au corps."
-  # CORRECTION DU 2026-12-21 d'après le rapport de contrôle adverse du même jour, sur le mot de l'auteur « Oui, corrige ». Chaque constat est relu sur la pièce avant d'être porté. Titre inchangé ; aucun état enregistré.
-  - "CORRECTION DU 2026-12-21, CE QUI RESTE À L'AUTEUR. Un, TRANCHÉ par l'auteur le 2026-12-21 (« Minimal ») : « noyau minimal » est le nom unique dans le Livre 25, et L25.C02 l'emploie désormais. Deux : « une règle de répartition mondiale explicite », section 4, est bornée par la lettre du texte et non retirée. Trois : les titres des sections 2, 4 et 5 sont inchangés. Quatre : les lignes du 2026-09-08 ci-dessous affirment encore ce que les chapitres qu'elles citent ne disent plus depuis leur reprise (des renforts qui convergent, cinq mécanismes, une voie indépendante, un critère qui n'est pas écologique) ; elles sont à récrire ou à retirer. RESTE DE FAIT : les trois chiffres du plafond et celui de la biomasse sont repris de L24.C01 § 1 et de L24.C03 § 4 sans relecture de leurs pièces ici."
-  # DÉCISION DE L'AUTEUR DU 2026-12-21 sur le deuxième nœud de doctrine du Livre 25, le plancher. Rédaction seule, instance 02 ; aucun état enregistré.
-  - "PLANCHER RESSERRÉ LE 2026-12-21, DÉCISION DE L'AUTEUR. À la question posée, l'auteur a répondu Resserrer les deux, puis Oui, cette lettre. Sections 1 et 5 : l'article 1, paragraphe 2, est rendu à son sujet, un peuple ; le plancher de la personne s'appuie sur l'article 11 et sur le noyau minimal de L25.C02. Le point Un des lignes À DÉCIDER ci-dessous est réglé ; les autres restent ouverts. Le résumé ne nommait pas l'article 1 et n'est pas touché."
-  # ALIGNEMENTS DU 2026-12-21 après trois rapports d'audit tiers du lot 1 (Gemini, Grok, ChatGPT), sur le mot de l'auteur du même jour « Oui, applique ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé, balises et phrases d'hypothèse inchangés. Un rapport d'audit est une piste : chaque point retenu a été relu sur la pièce.
-  - "ALIGNEMENTS APPLIQUÉS LE 2026-12-21, pour information. Un : la tâche de fait du 2026-12-20 sur la date d'entrée en vigueur est soldée ; la date est lue dans le rapport E/1991/23, chapitre II, paragraphe 1, porté par une entrée nouvelle, S5, et la phrase de la section 1 est scindée entre S1 (adoption) et S5 (entrée en vigueur). Les deux auditeurs qui l'ont trouvée sont Gemini et ChatGPT. L'état du traité chez le dépositaire reste utile pour la liste actuelle des États parties et leurs réserves, non pour cette date. Deux : la règle de l'article 27, paragraphe 2, est ajoutée, la date générale n'étant pas celle de chaque État. Trois : un alinéa daté, en section 4, rend ce que les directives de rapport de 1990 demandent sur la durabilité écologique et sur la répartition alimentaire. La mention de l'entrée S1, selon laquelle la date n'est pas lue sur pièce, reste vraie de cette pièce-là et n'est pas réécrite."
-  - "AUDIT TIERS DU LOT 1, 2026-12-21, À DÉCIDER PAR L'AUTEUR. Les trois rapports recoupent les cinq points inscrits le 2026-12-20 et les tiennent pour sérieux ou bloquants : l'article 1, paragraphe 2, lu comme plancher absolu, et à l'état en section 5 ; la règle de répartition explicite ; le lien avec le plafond écologique, à l'état en section 4 ; le mot justiciables ; l'article 4 appliqué à un prélèvement. ChatGPT ajoute quatre points que le rédacteur ne tranche pas. Un : l'énumération de l'article 11 est ouverte par including, et le Pacte reconnaît d'autres droits (articles 7, 8, 10, 15) que le chapitre ne compte pas dans le plancher. Deux : le seuil d'exemption est donné pour condition de licéité, alors que ni l'article 4 ni l'observation générale ne prescrivent ce moyen. Trois : l'article 25, sur le droit des peuples à user de leurs ressources naturelles, et l'article 5, sur les limitations, ne sont pas employés là où le chapitre parle de conflit d'obligations et de borne aux limitations. Quatre : le résumé donne pour résultat, sur la création de ressources, ce que la section 3 laisse ouvert."
-  - "AUDIT TIERS DU LOT 1, RESTE DE FAIT. Lire sur l'image les articles 5, 23 et 25 du Pacte (pages 5 et 13 du fichier) avant tout emploi au corps : ils ne sont lus que sur la couche de texte. La section 2 oppose encore un niveau à une trajectoire, que L25.C02, section 1, corrige ; les deux chapitres se contredisent si on les lit séparément, et la reprise de la section 2 attend la décision de l'auteur sur ce point."
-  # ── Méthode ────────────────────────────────────────────────────────────────
-  # RÈGLE « LIRE LE CORPUS AVANT D'OUVRIR LA NORME » : ce chapitre s'applique à
-  # toute forme du dispositif. Il porte sur ce que le dispositif ne peut pas
-  # faire subir, quelle que soit son architecture.
-  #
-  # PASSE DES SOURCES DU 2026-12-20, lot 1 du Livre 25, sur le mot de l'auteur du même jour « Oui, passe C01 ». Rédaction seule, instance 02 ; aucun état enregistré. Titre, résumé et balises d'état inchangés.
-  - "PASSE DU 2026-12-20, TÂCHE DE FAIT, SOLDÉE le 2026-12-21 par l'entrée S5. Lire sur l'état du traité tenu par le dépositaire la date d'entrée en vigueur du Pacte : la copie certifiée de 1967 ne la porte pas, et le 3 janvier 1976 que le chapitre écrit en ouverture, en section 1 et au résumé n'est lu sur aucune pièce."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, cinq points que le rédacteur n'a pas tranchés. Un, sections 1 et 5 : l'article 1, paragraphe 2, est lu comme un plancher absolu sur le versant social, et la section 5 écrit à l'état qu'aucune limitation ne peut aller jusque-là ; la phrase a pour sujet un peuple, dans la partie sur l'autodétermination, et le même paragraphe réserve les obligations nées de la coopération économique internationale et du droit international. Deux, section 4 : « une règle de répartition mondiale explicite » ; l'article oblige à prendre des mesures pour une distribution équitable en fonction des besoins, sans clé ni mesure du besoin ; et « le lien entre le plancher social et le plafond écologique est donc dans le texte », balisé état, alors que l'alinéa parle d'utilisation efficace des ressources naturelles. Trois, section 2 : la formule rendrait les ressources disponibles « justiciables » ; le Pacte n'institue qu'un régime de rapports. Quatre, section 5 : appliquer l'article 4 à un prélèvement est une lecture du corpus, déjà balisée hypothèse ; « une condition de licéité » en dépend. Cinq, le résumé, non touché : il donne l'entrée en vigueur et les quatre résultats sans ces bornes."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Les trois entrées de la même pièce sont ramenées à une, refaite sur un exemplaire. Les capitales d'insistance sont ôtées des citations. Section 1 : ce que la copie certifiée porte des dates, et ce qu'elle ne porte pas ; la citation de l'article 1, paragraphe 2, rendue entière, et son sujet. Section 3 : le régime de rapports du Pacte, et l'état de la lecture faite par L25.C02. Section 5 : l'objet de l'article 4. Section 6 : l'ancre et l'état de lecture des chiffres repris du Livre 24."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. L1.C15 : verifie, sources ouvertes. L11.C09, L11.C18, L12.C01, L24.C01, L12.C02, L12.C03, L25.C07, L25.C02 : brouillon, sources à requalifier ou candidates pour partie. L24.C02, L24.C03, L26.C11, L18.C12, L18.C13 : brouillon, sources ouvertes."
-  - "**LES OBSERVATIONS GÉNÉRALES DU COMITÉ, SAUF LA N° 3, NE SONT PAS OUVERTES, ET C'EST
-     L'ACQUISITION DE RANG 1.** L'observation générale n° 3 est lue en L25.C02 depuis le 2026-12-20. Le Pacte énonce des droits ; **c'est le Comité
-     des droits économiques, sociaux et culturels qui en précise le contenu
-     minimal**, notamment l'observation générale n° 3 sur la nature des
-     obligations, la n° 12 sur le droit à une nourriture suffisante, la n° 15
-     sur le droit à l'eau et la n° 14 sur la santé. **Sans elles, le corpus
-     tient un plancher NOMMÉ et non QUANTIFIÉ**, ce qui est précisément ce que
-     L24.C02 lui reprochait de ne pas avoir."
-  - "**LA PORTÉE EXTRATERRITORIALE DE L'ARTICLE 2 § 1 N'EST PAS INSTRUITE.** Le
-     texte oblige à agir « individually AND THROUGH INTERNATIONAL ASSISTANCE AND
-     CO-OPERATION ». **Le corpus ne sait pas ce que cette obligation impose
-     réellement à un État riche envers une population étrangère**, ni comment
-     elle a été interprétée. **C'est la question qui décide si le Pacte fonde
-     ou non un devoir de transfert**, donc tout ce livre."
-  - "**LA LISTE DES ÉTATS PARTIES N'EST PAS TENUE.** Le Pacte n'oblige que ceux
-     qui l'ont ratifié. **Le corpus ne sait pas lesquels ne l'ont pas fait**,
-     et un dispositif mondial ne peut pas raisonner sur un instrument dont il
-     ignore la couverture."
-  - "**AUCUNE DONNÉE DE RÉPARTITION N'EST TENUE.** Ce chapitre pose un cadre
-     juridique ; **il n'apporte aucun chiffre sur la distribution des revenus,
-     des patrimoines ou de l'accès aux besoins essentiels.** **Il ne peut donc
-     pas dire de combien le plancher est manqué, ni où.**"
-  - "**A42 EST ARBITRÉ LE 2026-09-08 : LA POSITION DU DISPOSITIF EST CELLE D'UNE
-     CROISSANCE ET D'UNE DÉCROISSANCE SÉLECTIVES.** **Le dispositif ne poursuit ni
-     la croissance générale du produit intérieur brut ni sa diminution
-     générale.** Il cherche **la CROISSANCE des activités nécessaires à
-     l'atteinte des besoins essentiels et du plancher social** ; **la DÉCROISSANCE
-     des activités qui provoquent les dépassements écologiques ou dont l'utilité
-     sociale ne justifie pas les dommages** ; **et le MAINTIEN OU LA
-     TRANSFORMATION des activités compatibles avec les deux bornes.** **La
-     sélection s'effectue PAR ACTIVITÉ, TERRITOIRE ET PÉRIODE.** Elle peut donc
-     produire une hausse du produit là où les besoins essentiels restent
-     insatisfaits et une contraction de certaines productions dans les économies
-     en dépassement. **LE MOUVEMENT DU PRODUIT EST UN RÉSULTAT POSSIBLE DE LA
-     TRANSFORMATION, PAS SON OBJECTIF.** **Pour les pays les moins avancés, une
-     croissance matérielle ciblée reste possible et souvent nécessaire.**
-     **CE QUE CELA CHANGE À LA COMMANDE ADRESSÉE À CE LIVRE, ET ELLE SE
-     RESSERRE.** La question n'est plus « que donne-t-on aux pays les plus
-     pauvres à la place de la croissance ? » — **la doctrine y répond : une
-     croissance matérielle ciblée reste possible et souvent nécessaire.** **CE
-     QUI SUBSISTE EST PLUS ÉTROIT ET PLUS DUR : QUI SÉLECTIONNE, ET SELON QUEL
-     CRITÈRE ?** La sélection s'opère par activité, territoire et période. **Dans
-     un pays dont les besoins essentiels ne sont pas couverts, décider quelles
-     activités croissent et lesquelles décroissent est une décision de
-     répartition avant d'être une décision technique** — et c'est ce livre qui en
-     instruit les critères. **La commande porte donc sur le CRITÈRE DE SÉLECTION
-     et son AUTORITÉ, non sur un substitut à la croissance.**"
-  - "**LA COMMANDE REÇUE LE 2026-09-08 EST RENFORCÉE LE MÊME JOUR PAR L12.C02, ET
-     ELLE VIENT CETTE FOIS DU CADRE LUI-MÊME.** La commande porte sur **le critère
-     de sélection et son autorité**. **La résolution qui fonde les objectifs de
-     développement durable a déjà tranché la question pour ce qui la concerne** :
-     les stratégies sont « **NATIONALLY OWNED** », « **each country has PRIMARY
-     RESPONSIBILITY for its own economic and social development** », et le
-     dispositif de suivi est « **VOLUNTARY** », « **country-led** », devant
-     « **RESPECT POLICY SPACE AND PRIORITIES** ». **LE PRINCIPE ORGANISATEUR DU
-     CADRE EST LA DÉCISION NATIONALE ; CELUI DU DISPOSITIF EST UNE QUALIFICATION
-     SUPRANATIONALE.** **Ce n'est pas une impossibilité — une résolution de
-     l'Assemblée générale n'est pas contraignante — mais c'est un déplacement
-     d'autorité que le cadre invoqué ne prévoit pas**, et ce livre doit dire à
-     quelles conditions il se défend."
-  - "**LA COMMANDE REÇOIT SA FORME PHYSIQUE LE 2026-09-08 PAR L26.C11, ET C'EST
-     LA TROISIÈME FOIS EN UN JOUR QU'ELLE EST RENFORCÉE PAR UNE VOIE
-     INDÉPENDANTE.** Une comptabilité en exergie établit que **les usages qui
-     DILUENT le rendement énergétique d'un pays sont ceux qui accompagnent la
-     sortie de la pauvreté** : report modal vers l'automobile, électricité
-     résidentielle, chaleur résidentielle à basse température. **Ce ne sont pas
-     des activités marginales : ce sont les usages du confort domestique.**
-     **LA QUESTION — qui sélectionne, selon quel critère, dans un pays dont les
-     besoins essentiels ne sont pas couverts — DEVIENT DONC AUSSI UNE QUESTION
-     PHYSIQUE** : les besoins essentiels, une fois couverts, se couvrent par des
-     usages à faible rendement exergétique. **Le corpus ne peut pas conclure de là
-     qu'il faut les refuser. Il constate que l'arbitrage est là, et qu'aucun
-     chapitre ne le tient.** **RÉSERVE : le corpus ne dispose d'AUCUN PAYS PAUVRE
-     dans cette littérature** — trois pays, tous à revenu élevé ou en
-     industrialisation rapide."
-  - "**QUATRIÈME RENFORCEMENT DE LA COMMANDE EN UN JOUR, PAR UNE VOIE
-     INDÉPENDANTE, LE 2026-09-08 PAR L18.C12 — ET CELUI-CI APPORTE UNE RÉPONSE
-     EMPIRIQUE, NON UNE QUESTION DE PLUS.** **CE QUE FONT LES DISPOSITIFS
-     EXISTANTS DE LA MÊME FAMILLE :** « the **vast majority** of Payments for
-     Ecosystem Services schemes are **run by states** under public regulation
-     frameworks. Funds are typically **collected through taxes** and the level of
-     payments is **POLITICALLY SET, mainly based on OPPORTUNITY COSTS** or
-     negotiations with concerned stakeholders. » **LE CRITÈRE EMPIRIQUEMENT
-     RETENU N'EST DONC PAS ÉCOLOGIQUE : C'EST LE PRIX DE LA RENONCIATION DU
-     DÉTENTEUR.** **ET L'EFFET DE RÉPARTITION EST DOCUMENTÉ** : « increased
-     inequalities », accès privilégié pour « those with **ability to pay** »,
-     conflit avec les « customary rights of access to land and resources »,
-     bénéfice allant « **primarily landowners and rural elites** ». **ALLOUER
-     CONTRE UNE QUALIFICATION, C'EST ALLOUER À QUI DÉTIENT CE QUI EST
-     QUALIFIABLE**, et ce livre doit dire ce qu'il en fait."
-  - "**LA COMMANDE EST PRÉCISÉE — ET NON SEULEMENT RENFORCÉE — LE 2026-09-08 PAR
-     L12.C03.** L12.C02 avait établi que le cadre confie la décision aux États.
-     **La version française officielle montre que cette décision est une CIBLE
-     (17.15) — « Respecter la marge de manœuvre et l'autorité de chaque pays » —
-     ET QU'ELLE EST ASSORTIE D'UNE RÉSERVE**, deux fois : la marge de manœuvre vaut
-     « while remaining consistent with relevant international rules and
-     commitments ». **CE QUE CELA CHANGE POUR CE LIVRE : la question n'est plus
-     seulement QUI SÉLECTIONNE, mais SOUS QUELLE FORME une sélection supranationale
-     peut se présenter pour être reçue par un cadre qui protège l'autorité
-     nationale par une cible ET qui la subordonne par une clause.** **Le cadre
-     indique la porte : être un engagement international pertinent.**"
-  - "**CINQUIÈME RENFORCEMENT DE LA COMMANDE EN UN JOUR, ET LE PREMIER QUI PORTE
-     SUR LES MOYENS, LE 2026-09-08 PAR L18.C13.** **(1) LA JUSTICE EST TRAITÉE
-     DANS 4 % DES VALORISATIONS RECENSÉES** par la plateforme intergouvernementale,
-     contre 65 % pour la soutenabilité écologique et 31 % pour le bien-être
-     humain. **Le corpus n'en conclut pas que les valorisations sont injustes : il
-     conclut que la question n'y est presque jamais posée**, et qu'un dispositif
-     reprenant les méthodes du champ hériterait de ce silence. **(2) ET LA
-     CAPACITÉ DE MESURE MANQUE LÀ OÙ CE LIVRE PORTE SON CAS** : l'information
-     biophysique de qualité est inégalement disponible, « **particularly in less
-     wealthy nations** », en raison du « **relatively high cost and skills
-     requirements** ». **UN BARÈME MONDIAL SUPPOSE UNE INFORMATION COMPARABLE
-     PARTOUT ; ELLE EST LE MOINS DISPONIBLE LÀ OÙ LES BESOINS ESSENTIELS SONT LES
-     MOINS COUVERTS.** **Ce livre doit dire ce qu'il advient d'un pays que le
-     barème ne sait pas mesurer.**"
-  - "**LES SEPT RENFORTS REÇUS LE 2026-09-08 SONT ASSEMBLÉS LE MÊME JOUR PAR
-     L25.C07, ET ILS CONVERGENT.** **Cinq mécanismes différents désignent LE MÊME
-     PERDANT** : le biais de visibilité écarte ce qui n'est pas mesurable, l'échelle
-     internationale écarte ce qui n'est pas standard, le coût de la preuve écarte
-     ce qui est petit, l'inégalité de mesure écarte ce qui est pauvre, et le coût
-     d'opportunité sert d'abord qui détient. **LA COMMANDE NE PORTE DONC PAS
-     SEULEMENT SUR UN CRITÈRE À CHOISIR MAIS SUR UNE ASYMÉTRIE À CORRIGER**, et
-     cette asymétrie ne vient pas d'un mauvais critère : **elle vient de ce qu'un
-     critère, quel qu'il soit, doit être PROUVÉ par celui qui le revendique.**
-     **ET LA MEILLEURE OBJECTION EST EXPOSÉE : un barème PUBLIÉ ET UNIFORME diffère
-     d'un critère négocié au cas par cas, et pourrait être le remède. Le corpus
-     n'a rien contre cette réponse** — mais trois des sept constats ne sont pas
-     des effets de la négociation et survivraient à un barème publié."
+verifications_en_attente: []
+  # 2026-12-22 : 23 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre le livre en établissant que le plancher social dont le corpus manquait n'est pas un choix de modélisation à faire mais une obligation juridique, portée par un traité entré en vigueur en 1976 et qui n'oblige que les États qui y sont parties. Le pacte international relatif aux droits économiques, sociaux et culturels est ouvert et lu dans son texte, et il énumère le contenu de ce plancher, à savoir un niveau de vie suffisant incluant la nourriture, l'habillement et le logement, le droit d'être à l'abri de la faim, le meilleur état de santé physique et mentale possible, la sécurité sociale, l'éducation et le travail. Le chapitre en tire quatre lectures, que le corps donne pour des hypothèses. La première est une asymétrie de nature entre les deux bords du couloir que le livre précédent avait nommé, car le plafond écologique est un niveau tandis que le plancher social est, au-dessus d'un noyau minimal, une trajectoire, l'obligation étant de réalisation progressive au maximum des ressources disponibles. La deuxième est que cette formule constitue la charnière que le dispositif cherchait, puisqu'un dispositif qui crée des ressources modifie ce que les ressources disponibles d'un État désignent, et que la question devient alors juridique et non seulement économique. La troisième est que le pacte porte, pour un besoin essentiel, une obligation de prendre des mesures en vue d'une distribution équitable des ressources alimentaires mondiales en fonction des besoins, sans clé ni mesure du besoin. La quatrième est que la clause de limitation du pacte, qui ne parle d'aucun prélèvement, vaudrait pour l'instrument même que le dispositif emploie, puisqu'un prélèvement qui réduirait l'accès des plus pauvres à une nourriture ou à un logement suffisants mettrait en cause un droit protégé et devrait satisfaire les conditions que cette clause pose."
 concepts: [plancher_social, plafond_ecologique, essentiel_insolvable, dette_ecologique, communs, solvabilite_anticipee]
 renvois: [L1.C15, L11.C09, L11.C18, L12.C01, L24.C01, L24.C02, L24.C03, L12.C02, L26.C11, L18.C12, L12.C03, L18.C13, L25.C07, L25.C02, L22.C02]
@@ -252,7 +100,7 @@ renvois: [L1.C15, L11.C09, L11.C18, L12.C01, L24.C01, L24.C02, L24.C03, L12.C02,
 
 ::etat:: **Première question, et le cadre est désormais tenu : quel est le contenu du plancher ?** **Le Pacte l'énumère ; le Comité le précise ; et le corpus n'a ouvert du second que l'observation générale n° 3, en L25.C02.** **Les observations propres à chaque droit restent à ouvrir, et sans elles le plancher reste nommé et non quantifié.**
 
-::etat:: **Deuxième question : que doit à qui celui qui a causé ?** **L24.C02 et L24.C03 ont documenté la disproportion — 85 % de la population mondiale exposée aux particules fines, 4,2 millions de morts par an, les groupes vulnérables affectés davantage tout en polluant moins ; six fois plus de matière et dix fois plus d'impacts climatiques par habitant dans les pays à haut revenu** [S4]. **Le corpus tient les faits ; il ne tient aucune règle qui les convertisse en obligation.** Mention du 2026-12-20 : L24.C02 § 2 et L24.C03 § 3 portent ces chiffres sur leurs pièces, ouvertes là-bas. L24.C02 y précise que les 4,2 millions de décès tiennent à l'exposition aux particules en général, et que le membre de phrase sur ceux qui polluent moins renvoie à une étude non lue.
+::etat:: **Deuxième question : que doit à qui celui qui a causé ?** **L24.C02 et L24.C03 ont documenté la disproportion — 85 % de la population mondiale exposée aux particules fines, 4,2 millions de morts par an, les groupes vulnérables affectés davantage tout en polluant moins ; six fois plus de matière et dix fois plus d'impacts climatiques par habitant dans les pays à haut revenu**. **Le corpus tient les faits ; il ne tient aucune règle qui les convertisse en obligation.** Mention du 2026-12-20 : L24.C02 § 2 et L24.C03 § 3 portent ces chiffres sur leurs pièces, ouvertes là-bas. L24.C02 y précise que les 4,2 millions de décès tiennent à l'exposition aux particules en général, et que le membre de phrase sur ceux qui polluent moins renvoie à une étude non lue.
 
 ::etat:: **Troisième question, et elle est propre à ce livre : la réparation.** **L24.C02, en brouillon, tient qu'une part de ce qu'il faut financer RÉPARE et ne régénère pas** — adaptation, réduction de la vulnérabilité, indemnisation d'un dommage déjà subi. **Le dispositif n'a aucun barème pour cela**, et A35, l'arbitrage de l'auteur sur le porteur juridique et comptable du passif, y conduisait sans que le corpus le voie.
 
