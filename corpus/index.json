@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-21T13:11:57Z",
+ "genere_le": "2026-12-22T09:00:28Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 82,
- "non_publies": 417,
+ "publies": 89,
+ "non_publies": 410,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -1358,6 +1358,137 @@
    "statut": "verifie",
    "autorite": "canonique",
    "revision_de_fond": "2026-12-14",
+   "sources": 0
+  },
+  {
+   "id": "L25.C01",
+   "titre": "Ce que ce livre doit établir",
+   "livre": 25,
+   "url": "/corpus/livre-25/c01/",
+   "resume": "Ce chapitre ouvre le livre en établissant que le plancher social dont le corpus manquait n'est pas un choix de modélisation à faire mais une obligation juridique, portée par un traité entré en vigueur en 1976 et qui n'oblige que les États qui y sont parties. Le pacte international relatif aux droits économiques, sociaux et culturels est ouvert et lu dans son texte, et il énumère le contenu de ce plancher, à savoir un niveau de vie suffisant incluant la nourriture, l'habillement et le logement, le droit d'être à l'abri de la faim, le meilleur état de santé physique et mentale possible, la sécurité sociale, l'éducation et le travail. Le chapitre en tire quatre lectures, que le corps donne pour des hypothèses. La première est une asymétrie de nature entre les deux bords du couloir que le livre précédent avait nommé, car le plafond écologique est un niveau tandis que le plancher social est, au-dessus d'un noyau minimal, une trajectoire, l'obligation étant de réalisation progressive au maximum des ressources disponibles. La deuxième est que cette formule constitue la charnière que le dispositif cherchait, puisqu'un dispositif qui crée des ressources modifie ce que les ressources disponibles d'un État désignent, et que la question devient alors juridique et non seulement économique. La troisième est que le pacte porte, pour un besoin essentiel, une obligation de prendre des mesures en vue d'une distribution équitable des ressources alimentaires mondiales en fonction des besoins, sans clé ni mesure du besoin. La quatrième est que la clause de limitation du pacte, qui ne parle d'aucun prélèvement, vaudrait pour l'instrument même que le dispositif emploie, puisqu'un prélèvement qui réduirait l'accès des plus pauvres à une nourriture ou à un logement suffisants mettrait en cause un droit protégé et devrait satisfaire les conditions que cette clause pose.",
+   "concepts": [
+    "plancher_social",
+    "plafond_ecologique",
+    "essentiel_insolvable",
+    "dette_ecologique",
+    "communs",
+    "solvabilite_anticipee"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 2
+  },
+  {
+   "id": "L25.C02",
+   "titre": "Le noyau minimal, et l'effort que l'État doit démontrer",
+   "livre": 25,
+   "url": "/corpus/livre-25/c02/",
+   "resume": "Ce chapitre ferme à moitié l'acquisition que le précédent avait déclarée en rang un, en ouvrant l'observation générale qui interprète l'obligation centrale du pacte. Il en tire trois résultats, dont le premier borne l'opposition que le chapitre précédent pose entre un plafond qui est un niveau et un plancher qui est une trajectoire. Le plancher social n'est pas seulement une trajectoire, car il comporte un noyau minimal, une obligation d'assurer au moins des niveaux essentiels minimaux de chaque droit, et le texte donne pour exemple qu'un État où un nombre significatif de personnes est privé de nourriture essentielle, de soins de santé primaires essentiels, d'un abri et d'un logement de base ou des formes les plus élémentaires d'éducation manque prima facie à ses obligations. Le plancher est donc une trajectoire au-dessus d'un niveau. Le deuxième résultat est que la démonstration pèse sur l'État, dans un examen de rapports où le Comité rend un avis, puisqu'un État qui impute son manquement au manque de ressources doit démontrer que tout effort a été fait pour employer toutes les ressources dont il dispose, en priorité pour ces obligations minimales. Le troisième porte directement sur l'instrument du dispositif, car toute mesure délibérément régressive exige la plus grande attention et doit être pleinement justifiée dans le contexte du plein emploi du maximum des ressources disponibles, ce dont le corpus tire, par hypothèse et sans que le texte parle d'aucun prélèvement, qu'un prélèvement à incidence régressive vient après les autres leviers plutôt qu'avant eux. Le chapitre relève enfin que le noyau minimal est un niveau en droit sans être chiffré, le texte de l'observation procédant par constat de privation quand les directives de rapport du même Comité demandent des grandeurs ; le corpus y lit une régularité avec ce qu'il avait observé du côté écologique.",
+   "concepts": [
+    "plancher_social",
+    "essentiel_insolvable",
+    "plafond_ecologique",
+    "solvabilite_anticipee",
+    "regle_contre_discretion"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L25.C03",
+   "titre": "Une obligation de fournir par hypothèse, et ce que l'Accord de Paris ne répare pas",
+   "livre": 25,
+   "url": "/corpus/livre-25/c03/",
+   "resume": "Ce chapitre ouvre l'Accord de Paris dans l'édition des Nations unies, avec la décision qui l'accompagne, et il y trouve deux choses opposées. La première est un précédent que le corpus cherchait depuis longtemps sans savoir qu'il existait, puisque l'article 9 écrit, à l'indicatif présent, que les pays développés fournissent des ressources financières aux pays en développement, dans la continuité de leurs obligations au titre de la convention-cadre, que le corpus n'a pas lue, et son quatrième paragraphe dit, au conditionnel, qu'il faut tenir compte des priorités et des besoins des pays en développement, notamment des plus vulnérables, et de la nécessité de prévoir pour l'adaptation des ressources d'origine publique et sous forme de dons. Le corpus lit cet indicatif comme l'énoncé d'une obligation de fournir, par hypothèse, puisque la pièce ne porte pas cette règle de lecture, que l'Accord écrit « doivent » ailleurs et non ici, et que la version anglaise n'est pas lue ; si l'obligation tient, l'article ne l'assortit d'aucune obligation en retour pour le pays aidé et n'en fixe pas la forme, et le dispositif n'aurait pas à la créer, ce qui déplacerait sa justification : il lui resterait à établir qu'il la remplit mieux, et que le don est la forme qui convient. La seconde est que le même accord, sur les pertes et préjudices, ne contient ni responsabilité, ni indemnisation, ni montant, ni débiteur désigné, et qu'il traite la question dans le cadre de la coopération et de la facilitation. L'objet que le livre précédent avait révélé comme manquant au dispositif, la réparation, manque donc aussi, au sens d'une responsabilité et d'une indemnisation, à l'Accord de Paris et à la décision qui l'accompagne, seuls textes du droit climatique que ce corpus a lus. Le chapitre relève enfin que l'accord range parmi les domaines de coopération les pertes autres qu'économiques, ce qui apporte une nuance à la restriction que le corpus avait apportée le jour même à son falsifieur sur l'incommensurabilité, puisque le traité nomme des pertes autres qu'économiques, sans dire qu'elles sont humaines ni qu'elles ne se convertissent pas. Il déclare ce qu'il ne tient pas, dont l'avis de la Cour internationale de justice, le site de la Cour étant protégé par une vérification anti-robot que le corpus ne contourne pas.",
+   "concepts": [
+    "dette_ecologique",
+    "plancher_social",
+    "creation_monetaire",
+    "reflux_collectif",
+    "essentiel_insolvable",
+    "solvabilite_anticipee"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L25.C04",
+   "titre": "A34 reconnu au conditionnel par un règlement, et un critère de soutien",
+   "livre": 25,
+   "url": "/corpus/livre-25/c04/",
+   "resume": "Ce chapitre ouvre le règlement qui institue le fonds social pour le climat de l'Union et il y trouve, reconnu par un législateur dans ses considérants et au conditionnel, un risque voisin du problème que le corpus avait posé sous le numéro trente-quatre, à savoir qu'un barème qui dit vrai frappe le plus durement ceux qui ne peuvent pas répondre au signal. Le considérant onze énonce que la hausse des prix peut affecter de manière disproportionnée les ménages, les microentreprises et les usagers des transports qui consacrent une grande part de leur revenu à l'énergie et aux transports, qui n'ont pas accès à des solutions alternatives et qui pourraient ne pas disposer des moyens d'investir pour réduire leur consommation. Le chapitre en tire quatre résultats. Le premier est qu'une recette d'enchères de quotas est affectée à la compensation, pour un montant maximal de soixante-cinq milliards d'euros mis à disposition sur sept ans, ramené à cinquante-quatre virgule six milliards en cas de report, les États y ajoutant au moins un quart du coût de leurs plans ; de quels quotas vient cette recette se lit dans une directive que le corpus n'a pas ouverte. Le deuxième est un critère de soutien, et non d'exemption : la définition du ménage vulnérable ne fait pas du revenu une condition, elle retient la précarité énergétique, ou le fait d'être sensiblement touché par le prix sans avoir les moyens de rénover le logement occupé, et le ménage ainsi désigné n'est pas exempté du prix et peut recevoir une aide, que les États ne sont pas tenus de verser. Le troisième est une règle de conception en deux temps, l'aide directe au revenu étant temporaire, décroissante et plafonnée à trente-sept virgule cinq pour cent du plan, le reste allant aux mesures et aux investissements, assistance technique comprise. Le quatrième est une règle anti-capture qui oblige les États, quand le soutien passe par un intermédiaire, à garantir par des dispositions légales et contractuelles que l'intégralité du bénéfice parvient aux ménages, aux microentreprises ou aux usagers des transports visés.",
+   "concepts": [
+    "plancher_social",
+    "bareme",
+    "essentiel_insolvable",
+    "sobriete",
+    "affectation_des_instruments",
+    "reflux_transactionnel"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L25.C05",
+   "titre": "Le droit climatique différencie sans répartir",
+   "livre": 25,
+   "url": "/corpus/livre-25/c05/",
+   "resume": "Ce chapitre ouvre les articles de l'accord climatique qui convertissent des faits en obligations différenciées, et il en tire une régularité qui dépasse le livre. L'accord pose que son application entière est gouvernée par l'équité et par le principe des responsabilités communes mais différenciées et des capacités respectives, principe que le préambule porte aussi et que l'article 2 donne pour règle d'application de l'Accord. Il ajoute que chaque contribution nationale représentera une progression et correspondra au niveau d'ambition le plus élevé possible du pays concerné, et que les pays développés devraient continuer de montrer la voie par des objectifs en chiffres absolus. Il écrit enfin qu'un appui est fourni aux pays en développement, étant entendu qu'un appui renforcé leur permettra de prendre des mesures plus ambitieuses ; le texte relie ainsi l'appui à l'ambition, sans faire de l'un la condition de l'autre ni rendre cette ambition exigible. Le chapitre relève ensuite, par hypothèse, que le corpus tient quatre corps de règles, sur les deux bords du couloir, et que tous procèdent de la même façon. Ces quatre corps de règles qualifient, certifient, constatent et différencient, et aucun ne donne de clé à l'échelle du monde ; le droit sait en calculer une ailleurs, et l'Union européenne le fait entre ses États. Or le dispositif doit produire un montant, une clé et un taux. L'écart entre ce que ces textes donnent et ce que le dispositif exige est donc le même dans les quatre cas, et le chapitre propose de l'inscrire comme une règle de méthode plutôt que de le redécouvrir à chaque livre.",
+   "concepts": [
+    "dette_ecologique",
+    "plancher_social",
+    "plafond_ecologique",
+    "bareme",
+    "indicateur_de_progres",
+    "polycentricite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L25.C06",
+   "titre": "Portée de la tranche",
+   "livre": 25,
+   "url": "/corpus/livre-25/c06/",
+   "resume": "Ce chapitre clôt la première tranche du Livre 25 en récapitulant cinq chapitres en brouillon, sans ouvrir de pièce. Les textes de droit qu'ils ont lus portent un plancher social énuméré, un noyau minimal qui, de l'avis d'un comité, incombe à tout État partie, une fourniture de ressources financières que le corpus ne lit comme une obligation que par hypothèse et dont le traité ne fixe pas la forme, une différenciation des obligations climatiques et, dans un règlement européen, un soutien aux ménages vulnérables financé par une recette d'enchères de quotas. Ils ne portent ni clé mondiale de répartition, ni création de ressources, ni responsabilité pour les dommages, ni l'instrument du dispositif, et le règlement européen répond à l'effet régressif d'un prix du carbone sans émission de monnaie, objection que la tranche ne lève pas. La fonction déclarée du livre, dire qui paie et qui reçoit, n'est pas remplie, faute de données sur les revenus, les patrimoines et l'accès aux besoins essentiels, et aucun coût humain n'est chiffré.",
+   "concepts": [
+    "plancher_social",
+    "plafond_ecologique",
+    "dette_ecologique",
+    "essentiel_insolvable",
+    "bareme"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 0
+  },
+  {
+   "id": "L25.C07",
+   "titre": "Le niveau payé est fixé politiquement, d'après le coût d'opportunité ou la négociation",
+   "livre": 25,
+   "url": "/corpus/livre-25/c07/",
+   "resume": "Ce chapitre n'ouvre aucune pièce : il assemble six constats pris à des chapitres d'autres livres, qui ne sont pas indépendants entre eux, et une question ouverte sur l'autorité. Le premier est que, dans la famille d'instruments que le corpus tient pour la plus proche du dispositif, le niveau des paiements pour services écosystémiques est fixé politiquement, principalement d'après le coût d'opportunité ou par négociation, ce que le corpus lit, par hypothèse, comme un montant qui ne suit pas ce que la nature vaut ; la pièce ne dit pas sur quel critère les bénéficiaires sont choisis. Les autres portent sur la rareté de la justice distributive parmi les buts déclarés des valorisations, sur une information biophysique dont le défaut, pour une famille de méthodes, freine davantage l'entrée dans la décision dans les pays moins riches, sur des certifications internationales qui peuvent exclure les pratiques locales et coûtent cher aux petits producteurs, et sur des usages domestiques dont une pièce projette, sous condition, des effets de dilution du rendement exergétique de la Chine, rendement qu'elle projette pourtant en hausse jusqu'en 2030. Le chapitre en tire, par hypothèse et sans qu'aucune pièce croise les groupes en cause, que ces mécanismes écartent souvent le même acteur et que la commande adressée à ce livre porte aussi sur la charge de la preuve ; il expose la réponse qu'un barème publié et uniforme peut opposer, et déclare qu'aucun des chapitres qu'il reprend ne l'a éprouvée.",
+   "concepts": [
+    "plancher_social",
+    "essentiel_insolvable",
+    "bareme",
+    "communs",
+    "polycentricite",
+    "dette_ecologique"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
    "sources": 0
   }
  ]
