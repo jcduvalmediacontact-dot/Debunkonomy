@@ -1,6 +1,6 @@
 ---
 chapitre: L26.C02
-titre: "Le stock n'existe pas sous la forme demandée"
+titre: "La série de réserves n'est pas le stock demandé"
 livre: 26
 langue: fr
 licence: CC-BY-SA-4.0
@@ -23,6 +23,7 @@ verifications_en_attente:
   # Statut inchangé.
   # PASSE DES SOURCES DU 2026-12-20, lot 3 du Livre 26, sur les mots de l'auteur du même jour « Oui, cette méthode » et « Oui, lot 3 ».
   # Rédaction seule, instance 02 ; aucun état enregistré. S1 dépasse deux cents pages : sections nommées, celles qui ne sont pas lues sont dites dans l'entrée.
+  - "DÉCISION DE L'AUTEUR DU 2026-12-22, cochée le soir même, portée le même jour : le titre du chapitre devient celui que l'en-tête porte, la série de réserves n'est pas le stock demandé ; l'adresse publique ne change pas. La section 4 porte la même formule dans son titre, qui n'est pas touché. Le point laissé à l'auteur par les lignes à décider du 2026-12-20, ci-dessous, est soldé ; elles ne sont pas réécrites. Restent les objections inscrites non résolues."
   - "CORRECTION DU 2026-12-22 D'APRÈS LE RAPPORT D'UN TROISIÈME MODÈLE TIERS SUR LE LOT, relu sur la pièce par le rédacteur, sur le mot de l'auteur du même jour, pour information. Chaque citation du rapport a été retrouvée dans la pièce. Ouverture et section 4 : le chapitre ne dit plus que la contrainte ne peut pas devenir une contrainte d'épuisement ; il dit que la série de réserves ne fait pas cette conversion et que la pièce ne tranche pas. Section 1 : la distinction entre débit et épuisement passe en hypothèse. Section 2 : la réserve est dite un tonnage sous critère économique ; l'inventaire de travail retrouve sa modalité ; ce que le compilateur ne mesure pas est borné aux réserves et aux ressources ; la tentative d'accord entre pays est rendue. Section 3 : les deux rapports du cuivre sont dits sur des estimations datées ; les entrées qui font croître la réserve sont rendues ; les totaux sont dits arrondis ; les évaluations de 1970 et de 2015 ne sont plus comparées comme une croissance. Section 5 : les deux conséquences sont bornées à la réserve déclarée, la rétroaction devient un risque dont le sens n'est pas donné, le dernier paragraphe passe en hypothèse. Section 6 : la convergence dite acquise avec L26.C01 devient un rapprochement du chapitre, en hypothèse ; les deux flux de recyclage et le stock commercial de la fiche sont rendus. Section 7 : la définition générale est distinguée des définitions nationales ; la phrase sur les teneurs est rendue entière ; les substituts sont nommés. Résumé récrit, en quatre phrases. Titres des sections 2 à 6 changés. Le titre du chapitre n'est pas touché."
   - "CE QUE LES DEUX LIGNES À DÉCIDER DU 2026-12-20 CI-DESSOUS DEVIENNENT, sans être réécrites. Point un : le corps est ramené à ce que la pièce porte ; reste à l'auteur le titre du chapitre, que le rapport ne tient pour défendable que si « sous la forme demandée » désigne la seule série de réserves, sens que le corps lui donne désormais. Point deux et ajout sur le résumé : l'hypothèse de la section 5 et le résumé sont rendus conditionnels. Point trois : la convergence n'est plus dite acquise."
   - "OBJECTIONS DU MÊME RAPPORT NON RÉSOLUES, inscrites sans être dites levées. Les renvois vers L24.C01, L24.C03, L11.C13, L11.C24 et L17.C02 n'étaient pas dans le dossier de l'auditeur ; la session n'a relu que L24.C05 section 6 et L26.C01 section 2. Hors dossier, aucune pièce ouverte : une comptabilité des stocks miniers et des stocks en usage, avec son incertitude ; le coût énergétique de la baisse des teneurs ; la comparabilité des évaluations de 1970 et de 2015. Les figures C1 et C2 de l'appendice, des images, ne sont toujours pas lues."
@@ -77,7 +78,7 @@ concepts: [entropie, bareme, limites_planetaires, decouplage, sobriete, fausse_r
 renvois: [L1.C15, L11.C13, L11.C24, L18.C04, L22.C04, L24.C03, L24.C05, L26.C01, L17.C02]
 ---
 
-# Le stock n'existe pas sous la forme demandée
+# La série de réserves n'est pas le stock demandé
 
 ::etat:: **Ce chapitre répond à une commande passée par un autre livre : la série mondiale de réserves minérales qu'il ouvre ne fournit pas le stock demandé.** **L24.C05 écrit que la tranche biophysique ne tient que des flux et qu'elle renvoyait ici l'établissement des stocks** : « La contrainte physique y reste une contrainte de débit et non d'épuisement » (L24.C05 § 6, vérifié). **Cette série ne permet pas la conversion, parce qu'une réserve n'est pas un reste physique.** La pièce tient par ailleurs qu'un fond géologique existe ; elle ne le chiffre pas dans les sections lues.
 
