@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-10-01
+revision_de_fond: 2026-12-22
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -23,6 +23,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-10-01
 verifications_en_attente: []
+  # ACCORD DU 2026-12-22, sur la décision de l'auteur cochée le même jour (« Accorder ») : le renvoi à L26.C05 § 4 suit le texte que l'auteur y a fait récrire le même jour ; la phrase citée entre guillemets n'y est plus, et le dispositif y a des instruments de composition, qui agissent par le prix. La réforme foncière est dite instrument de composition d'une autre sorte. Rien d'autre n'est touché ; la date de révision de fond suit.
   # ACCORD DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, accorde » : la formule reprise de L25.C05 suit celle que l'auteur y a arrêtée le même jour (« le droit climatique différencie sans répartir »). Rien d'autre n'est touché ; aucun état enregistré.
   # PASSE DE SOURCES DU 2026-10-01 — lot 3 de l'anneau du Livre 1, sur le « On reprend » de
   # l'auteur du 2026-10-01 (compte rendu du Moteur de 7 h 34). Règles V2 et W2 de l'auteur
@@ -107,7 +108,7 @@ renvois: [L1.C10, L11.C07, L11.C24, L16.C01, L16.C03, L19.C03, L19.C05, L25.C05,
 
 ::hypothese:: **Le sol cesse d'être un refuge, parce qu'il cesse d'être un objet de propriété.** On ne peut plus que le louer, aux enchères, et la rente est aussitôt redistribuée. C'est en ce sens que la réforme répond à la fuite vers l'immobilier que L1.C10 nomme.
 
-::hypothese:: **C'est un instrument de composition : il retire un droit au lieu de moduler un prix.** L26.C05 § 4, en brouillon, tient que le dispositif « dispose d'instruments de niveau et d'aucun instrument de composition ».
+::hypothese:: **C'est un instrument de composition d'une autre sorte : il retire un droit au lieu de moduler un prix.** L26.C05 § 4, en brouillon, tient que les instruments du dispositif qu'il a lus, l'émission qualifiée et le reflux transactionnel, agissent sur la composition par ce qu'ils financent et par le prix, et qu'aucun ne désigne un actif à fermer.
 
 ::etat:: **La première version de ce chapitre écrivait qu'il n'y a plus de refuge parce qu'il n'y a plus rien à acheter. La pièce ne le permet pas.** La réforme foncière ferme le sol ; elle ne ferme ni les devises ni les matières premières, que L1.C10 nomme aussi. Le métal lui-même reste détenable : dans la partie sur la monnaie, l'auteur écrit que celui qui ne veut pas se séparer de son or « may keep it » [S2], l'or n'étant plus qu'une marchandise.
 

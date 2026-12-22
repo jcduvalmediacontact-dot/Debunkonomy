@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-10-01
+revision_de_fond: 2026-12-22
 autorite: preparatoire
 citable: false
 regime: conception
@@ -32,6 +32,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-10-01
 verifications_en_attente: []
+  # ACCORD DU 2026-12-22, sur la décision de l'auteur cochée le même jour (« Accorder ») : au § 8, le renvoi à L26.C05 § 4 et à L26.C04 § 5 suit le texte que l'auteur y a fait récrire le même jour ; le dispositif y a des instruments de composition, l'émission qualifiée et le reflux transactionnel, et aucun ne désigne un actif à fermer. La pièce de L26.C05 n'est plus dite à requalifier : elle est ouverte. Rien d'autre n'est touché ; la date de révision de fond suit.
   # ACCORD DU 2026-12-21, sur le mot de l'auteur du même jour « Oui, accorde » : la formule reprise de L25.C05 suit celle que l'auteur y a arrêtée le même jour (« le droit climatique différencie sans répartir »). Rien d'autre n'est touché ; aucun état enregistré.
   # 2026-10-01, CORRECTION DE FOND, sur la transmission de Fable inscrite à l'ordre du jour le 2026-10-01 à 20 h 21, au titre de l'ordre 8, avant le dossier d'audit :
   # aux § 4, § 5 et § 8, l'énoncé qu'il n'existe presque aucun instrument pour mesurer la régénération restait écrit sans ce que le bloc comptable du même chapitre en tient sur L1.C18 § 5 ; il est gardé, et la phrase de L1.C18 § 5 lui est attachée aux trois endroits.
@@ -405,7 +406,7 @@ renvois: [L1.C18, L1.C20, L1.C22, L1.C27, L1.C29, L11.C03, L11.C05, L11.C06, L11
 
 ::etat:: **Ce que d'autres chapitres ont versé sur ce barème, et qu'il n'instruit pas.** Ces contraintes sont nommées ici pour que la passe 2 les trouve ; aucune ne modifie ce qui précède, et toutes viennent de brouillons.
 
-::hypothese:: **Le barème qualifie et ne ferme rien.** L26.C05, sur une pièce à requalifier, tient qu'aucun instrument du dispositif ne désigne un actif à mettre à l'arrêt : ce sont des instruments de niveau, non de composition, et c'est la même limite que L26.C04 rencontre sur le second tour de la dépense. Une conditionnalité négative — refuser l'accès au régime à qui n'arrête pas — est concevable et n'est instruite nulle part ; elle est à reprendre avec F14.
+::hypothese:: **Le barème qualifie et ne ferme rien.** L26.C05 § 4, en brouillon, source ouverte, tient qu'aucun instrument du dispositif, parmi ceux qu'il a lus, ne désigne un actif à mettre à l'arrêt : l'émission qualifiée et le reflux transactionnel agissent sur la composition des activités, par ce qu'ils financent et par le prix, sans rien fermer. L26.C04 § 5, en brouillon, tient de même que le reflux modulé atteint le second tour de la dépense, à une ampleur qui reste à établir. Une conditionnalité négative — refuser l'accès au régime à qui n'arrête pas — est concevable et n'est instruite nulle part ; elle est à reprendre avec F14.
 
 ::hypothese:: **Le barème fait dépendre une décision normative d'une évaluation descriptive.** L26.C07, sur des pièces ouvertes, lit une critique qui tient, au conditionnel, que coupler une mesure physique et une comptabilité de coûts fusionne deux approches qualitativement différentes, et qui refuse par avance toute théorie de la valeur fondée sur l'exergie. Le barème qualifie une activité et ne dérive pas une valeur d'une grandeur physique ; **c'est néanmoins à lui d'établir qu'il échappe à l'objection.**
 
