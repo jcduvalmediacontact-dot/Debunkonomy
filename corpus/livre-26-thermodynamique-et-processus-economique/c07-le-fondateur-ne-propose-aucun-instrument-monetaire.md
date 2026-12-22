@@ -1,6 +1,6 @@
 ---
 chapitre: L26.C07
-titre: "Le fondateur ne propose aucun instrument monétaire"
+titre: "Le programme de 1975 du fondateur ne porte aucun instrument monétaire"
 livre: 26
 langue: fr
 licence: CC-BY-SA-4.0
@@ -23,6 +23,7 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-10-01
 verifications_en_attente:
+  - "DÉCISIONS DE L'AUTEUR DU 2026-12-22, cochées le soir même, portées le même jour. Un : les restrictions de la ligne restreint par le rédacteur, ci-dessous, sont validées par l'auteur. Deux : le titre du chapitre devient celui que l'en-tête porte, borné au programme de 1975 ; l'adresse publique ne change pas. Trois : les titres des sections 1, 5 et 7 sont alignés sur le corps, le programme minimal de 1975, un vocabulaire à éprouver, un apport favorable. La ligne à décider par l'auteur, ci-dessous, est soldée pour les titres ; elle n'est pas réécrite. Reste en hypothèse, comme elle le dit, la question de savoir si les deux ressorts du dispositif relèvent des taxes et subventions que l'auteur de 1975 écartait ; restent les objections inscrites non résolues."
   - "CORRECTION DU 2026-12-22, APRÈS AUDIT TIERS, sur le mot de l'auteur du même jour. Trois rapports de modèles tiers sur le lot ont été déposés ; ce sont des pistes, et chaque point porté ici a été relu sur la pièce par le rédacteur. Trois citations coupées avant une condition sont rendues entières : les prix justes (section 2), la durée finie de l'état stationnaire sauf stock inépuisable (section 4), la quatrième mesure du programme, valable jusqu'au solaire direct ou à la fusion (section 1). La section IV de l'article de 1975, non lue jusqu'ici, est lue et portée à la section 7 : l'impossibilité du recyclage complet y est dite pratique, non tirée directement de la loi de l'entropie. La pièce de 2009 s'appuie sur l'article d'Ayres de 1999, non sur le document de travail de 1998 : corrigé à la section 7. Portés au corps : le caractère minimal du programme, les mesures d'aide supplémentaires, la note sur l'agriculture, le passage sur le taux d'intérêt, la raison de répartition contre les taxes et subventions, le refus d'un plan de salut, les outils thermodynamiques que la critique tient pour utiles. Résumé récrit."
   - "RESTREINT PAR LE RÉDACTEUR D'APRÈS LES RAPPORTS, À RELIRE PAR L'AUTEUR. Ouverture : les deux textes ne sont plus dits aller dans le même sens. Sections 2 et 3 : les deux ressorts du dispositif ne sont plus dits appartenir à la famille des taxes et subventions, ils lui sont rapprochés par ce chapitre. Section 5 : le défaut nommé est l'emploi vague du mot. Section 6 : l'objection à la conception du dispositif est dite par analogie, et une quatrième réserve est ajoutée. Section 8 : l'hypothèse finale est bornée à ce que le chapitre instruit. Aucune objection des rapports n'est rejetée."
   - "À DÉCIDER PAR L'AUTEUR. Le titre du chapitre et ceux des sections 1, 5 et 7 ne sont pas touchés. Deux rapports jugent le titre plus large que la pièce : le programme de 1975 est dit minimal, et les autres textes de l'auteur ne sont pas lus. Le titre de la section 5 dit que le vocabulaire ne se transporte pas, alors que la critique demande prudence et épreuve empirique ; celui de la section 7 dit un seul apport favorable. La question de savoir si les deux ressorts du dispositif relèvent des taxes et subventions que l'auteur de 1975 écartait reste une hypothèse."
@@ -83,13 +84,13 @@ concepts: [entropie, sobriete, affectation_des_instruments, qualification_regene
 renvois: [L1.C03, L1.C06, L1.C17, L8.C34, L11.C13, L16.C01, L16.C02, L16.C05, L17.C02, L17.C03, L26.C01, L26.C03, L26.C06]
 ---
 
-# Le fondateur ne propose aucun instrument monétaire
+# Le programme de 1975 du fondateur ne porte aucun instrument monétaire
 
 ::etat:: **Ce chapitre lit le texte de synthèse de l'auteur qui a introduit la loi de l'entropie en économie, Nicholas Georgescu-Roegen, « Energy and Economic Myths » (1975) [S3], et une critique interdisciplinaire écrite par un thermodynamicien et un économiste de l'environnement, Geoffrey Hammond et Adrian Winnett (2009) [S4].** L1.C17 § 4, vérifié, écrit que les deux pièces de la réfutation de la quatrième loi sont portées par L26.C01 et par ce chapitre ; la seconde est ici. **Sur la quatrième loi les deux textes s'opposent ; sur l'usage que le corpus fait d'eux, chacun lui retire un appui.**
 
 ::etat:: **Ce chapitre a d'abord été écrit quand le corpus ne tenait aucun texte de cet auteur.** L1.C06, vérifié, tient depuis le livre de 1971 ouvert, pour l'appartenance de l'auteur au champ de l'économie écologique ; ce chapitre ne le lit pas.
 
-## 1. Le programme du fondateur a huit points, et aucun n'est monétaire
+## 1. Le programme minimal de 1975 a huit points, et aucun n'est monétaire
 
 ::etat:: L'article se termine par ce que l'auteur appelle « a minimal bioeconomic program », en huit points, qu'il annonce comme une liste minimale : « there are a few points that may be included in a minimal bioeconomic program » [S3].
 
@@ -127,7 +128,7 @@ renvois: [L1.C03, L1.C06, L1.C17, L8.C34, L11.C13, L16.C01, L16.C02, L16.C05, L1
 
 ::hypothese:: **L'échappatoire du corpus se rétrécit une seconde fois.** Après L17.C02, elle ne valait que dans un état stationnaire ; l'auteur de la tradition soutient que cet état ne dure qu'un temps fini si les ressources accessibles sont finies, et lui préfère le déclin, sans le dire durable non plus. Le corpus n'est pas tenu de le suivre — c'est une thèse contestée, et L26.C01, en brouillon, tient que la physique n'interdit pas le recyclage d'un stock constant —, mais il ne peut plus présenter l'état stationnaire comme un refuge acquis dans la tradition dont il se réclame.
 
-## 5. La critique interdisciplinaire : le vocabulaire ne se transporte pas
+## 5. La critique interdisciplinaire : un vocabulaire à éprouver, non à transporter tel quel
 
 ::etat:: **La seconde source conclut en cinq points numérotés, dont trois portent sur l'usage que le corpus fait de ces notions.** Le comportement de l'énergie et celui de la matière « are not equally mirrored by thermodynamic laws » ; les apports de la thermodynamique à l'économie et à la rareté des ressources « are simply analogues or metaphors of reality » ; et « such insights should therefore be empirically tested against the real world » [S4].
 
@@ -153,7 +154,7 @@ renvois: [L1.C03, L1.C06, L1.C17, L8.C34, L11.C13, L16.C01, L16.C02, L16.C05, L1
 
 ::hypothese:: **Ce qui subsiste après ces trois réserves est une charge de la preuve.** Le dispositif fait dépendre une décision normative — combien émettre, et pour qui — d'une évaluation descriptive. Il doit établir que ce couplage-là échappe à l'objection ; que le dispositif appartienne à la famille d'opérations que la source tient pour exposée est le rapprochement de ce chapitre, non un énoncé de la pièce. L11.C13, en brouillon, qualifie des activités dont le prix physique reste inconnu : c'est le même point, atteint par un autre chemin.
 
-## 7. Le seul apport favorable, et il appuie une rétractation
+## 7. Un apport favorable, et il appuie une rétractation
 
 ::etat:: **Un résultat de la source va dans le sens du corpus, et il faut le compter.** La quatrième loi, que l'auteur de 1975 a formulée plus tard et que L1.C17 avait un temps adoptée, est jugée sans détour : la « Fourth Law of matter entropy represents dubious physics, let alone economics » [S4].
 
