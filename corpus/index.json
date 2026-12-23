@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-22T09:20:23Z",
+ "genere_le": "2026-12-23T09:20:20Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 96,
- "non_publies": 403,
+ "publies": 109,
+ "non_publies": 390,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -1624,6 +1624,240 @@
    "autorite": "canonique",
    "revision_de_fond": "2026-12-22",
    "sources": 0
+  },
+  {
+   "id": "L26.C01",
+   "titre": "Ce que ce livre doit établir",
+   "livre": 26,
+   "url": "/corpus/livre-26/c01/",
+   "resume": "Ce chapitre ouvre le livre par une réfutation de la quatrième loi de la thermodynamique que Georgescu-Roegen avait avancée : un document de travail de Robert Ayres, de 1998, qui se dit préliminaire, lu en entier. Ayres accorde que chaque cycle de recyclage perd de la matière, mais montre par un modèle stationnaire à une seule ressource critique qu'un recyclage intégral de cette ressource est compatible avec le second principe pourvu qu'un flux d'exergie extérieur suffisant soit disponible, le rebut étant exploité comme un gisement ; la proposition que le corpus avait un temps adoptée, l'impossibilité du recyclage complet, est retirée. Le modèle déplace la contrainte sans la supprimer : il faut un réservoir de matière inactive, qui ne peut pas être vidé et que la source dit vraisemblablement très grand, et l'exergie requise par unité de ressource active croît comme le logarithme du rapport de concentration ; il ne vaut que pour un état stationnaire, ne soutient aucune croissance matérielle, et son auteur dit le monde réel bien plus complexe. Le chapitre propose en hypothèse que le falsifieur de la contrainte physique perde sa branche matérielle comme impossibilité de principe et reçoive celle d'un stock inactif à mesurer, et il tient pour non démontrée l'économie future, peu intensive en matière, que la source oppose à la seule proposition qu'elle conteste.",
+   "concepts": [
+    "entropie",
+    "decouplage",
+    "effet_rebond",
+    "limites_planetaires",
+    "sobriete",
+    "degeneratif",
+    "qualification_regenerative"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L26.C02",
+   "titre": "La série de réserves n'est pas le stock demandé",
+   "livre": 26,
+   "url": "/corpus/livre-26/c02/",
+   "resume": "Ce chapitre répond à une commande d'un autre livre, qui renvoyait ici l'établissement des stocks pour que la contrainte physique puisse se dire en épuisement et non seulement en débit, et il y répond que la série mondiale de réserves minérales publiée par l'agence géologique des États-Unis ne fournit pas ce stock. Une réserve y est la part récupérable de la base de réserves, ressource démontrée en place, dont l'extraction est rentable au moment où on la détermine, que la source propose de considérer comme un inventaire de travail des entreprises minières, borné entre autres par le coût de forage, la fiscalité, le prix et la demande, et qu'elle dit ne pas mesurer directement ; sur le cuivre, la production cumulée depuis mille neuf cent soixante-dix vaut environ deux fois et demie les réserves estimées alors, et les réserves estimées pour deux mille vingt-quatre plus de trois fois et demie. La même source tient qu'un fond géologique existe, nomme la baisse des réserves par l'extraction et, à côté des besoins des entreprises, des limites géologiques de teneur et de tonnage économiques, et ne tranche pas entre débit et épuisement, de sorte que le chapitre établit seulement que cette série n'est pas le reste physique cherché. Il en tire en hypothèse qu'un barème ne peut pas lire la seule rareté physique dans la réserve déclarée et qu'il s'exposerait, en s'y indexant, à une rétroaction dont la source ne donne pas le sens, et il relève que les stocks en usage et les matières au rebut, que la source nomme parmi les approvisionnements futurs, ne sont pas chiffrés dans les sections lues.",
+   "concepts": [
+    "entropie",
+    "bareme",
+    "limites_planetaires",
+    "decouplage",
+    "sobriete",
+    "fausse_richesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L26.C03",
+   "titre": "La frontière, la conversion et les données séparent les deux harmonisations",
+   "livre": 26,
+   "url": "/corpus/livre-26/c03/",
+   "resume": "Ce chapitre ouvre les deux harmonisations mondiales publiées du taux de retour énergétique et constate qu'elles donnent, sur les mêmes technologies, des rapports qui diffèrent fortement sans avoir été ramenés aux mêmes conventions, ce qui laisse indécidable sur ces pièces la branche énergétique du falsifieur de la contrainte physique. La première conclut que la plupart des combustibles thermiques, une fois comptée toute la chaîne qui va du gisement au point d'usage, tombent nettement sous dix, son tableau donnant dix pour le plafond du charbon, tandis que l'électricité hydraulique, éolienne et photovoltaïque se tient à dix ou au-dessus en équivalent d'énergie primaire, convention sous laquelle l'électricité fossile se tient entre dix et douze ; la seconde conclut qu'à son périmètre étendu, calculé par technologie et que ses auteurs disent plus proche de l'échelle du système, seule la grande hydroélectricité dépasse six, l'éolien terrestre valant deux virgule neuf, l'éolien en mer deux virgule trois, le photovoltaïque un virgule huit à son résumé, un virgule six à son tableau et un virgule sept à sa conclusion, et le solaire à concentration moins de un. Trois écarts les séparent, la frontière où l'on ferme le système, le facteur de conversion de l'électricité et les données retenues, dont le chapitre ne sait pas dire les parts : les deux premiers relèvent de conventions déclarées, le troisième est un désaccord de fait. Le chapitre en tire une règle de méthode, nommer la frontière et le facteur de conversion de tout taux de retour cité, retire sa proposition d'une frontière unique devant l'arbitrage de l'auteur, qui demande plusieurs frontières, une analyse de sensibilité et des conventions publiées, et verse deux résultats latéraux : le taux de retour varie du simple au quintuple selon le pays pour une même technologie, et une pénétration rapide des renouvelables peut, à l'échelle du système, réduire l'énergie discrétionnaire qui parvient à la société pendant qu'augmente la consommation d'énergie primaire, ce que la seconde source rapporte d'un travail antérieur de ses auteurs.",
+   "concepts": [
+    "entropie",
+    "decouplage",
+    "sobriete",
+    "limites_planetaires",
+    "robustesse",
+    "bareme",
+    "taux_de_retour_energetique"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-23",
+   "sources": 2
+  },
+  {
+   "id": "L26.C04",
+   "titre": "L'effet rebond, et ce que le dispositif pourrait en hériter sans être une politique d'efficacité",
+   "livre": 26,
+   "url": "/corpus/livre-26/c04/",
+   "resume": "Ce chapitre lit une revue de 2021 des effets rebond à l'échelle de l'économie entière, qui examine trente-trois études, vingt et une d'équilibre général et douze d'autres méthodes, dont les moyennes, données comme indicateur grossier, sont de cinquante-huit et de soixante et onze pour cent des économies d'énergie attendues ; ses auteurs écrivent que ces effets peuvent éroder plus de la moitié des économies, bornent eux-mêmes la confiance qu'on peut accorder à leurs résultats, et disent la comparaison des études difficile. La revue relève aussi que les modèles qui produisent les scénarios énergétiques mondiaux ne captent qu'une partie de ces mécanismes, et présente le rebond comme une explication possible du lien observé entre la consommation d'énergie et le produit intérieur brut. Cette littérature mesure ce qui arrive quand un service énergétique devient moins cher, et le dispositif n'est pas une politique d'efficacité : le transfert de l'effet de revenu à une émission monétaire est une inférence du chapitre, non une lecture. Le chapitre pose en hypothèse que le dispositif hériterait de cet effet dans une forme plus défavorable si le pouvoir d'achat émis s'ajoute sans rien déplacer, condition qui reste à établir, relève que le reflux transactionnel, modulé selon ce qui est acheté, atteint la dépense de second tour à des taux que le corpus ne chiffre pas, et n'établit aucune ampleur.",
+   "concepts": [
+    "effet_rebond",
+    "jevons_monetaire",
+    "decouplage",
+    "sobriete",
+    "entropie",
+    "reflux_transactionnel"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L26.C05",
+   "titre": "L'addition n'est pas la substitution",
+   "livre": 26,
+   "url": "/corpus/livre-26/c05/",
+   "resume": "Ce chapitre ouvre la version de synthèse de la publication statistique annuelle de l'Energy Institute sur l'énergie mondiale ; il n'y trouve pas la réponse à la première question de la grille du livre, qui demandait un flux d'énergie utile comparé à un besoin, et il en tire une autre question, celle du retrait. L'approvisionnement total en énergie a dépassé six cents exajoules en deux mille vingt-cinq, en hausse de un virgule sept pour cent, les renouvelables, comptées hors hydraulique et nucléaire, ont été pour la première fois hors récession la première source de cette hausse, le solaire portant, à lire le graphique de la pièce, sept dixièmes de la hausse des renouvelables, et les combustibles fossiles ont continué de croître en valeur absolue en gardant quatre-vingt-six pour cent de l'ensemble, toutes les sources ayant augmenté. L'une des préfaces, signée d'un partenaire, parle d'un système où l'électricité propre se substitue de plus en plus aux fossiles et nomme elle-même la tension avec ce constat ; le chapitre lit les deux ensemble et retient qu'à l'échelle mondiale et sur l'année le renouvelable s'est ajouté au total, sans nier les substitutions locales que la pièce rapporte. Il en tire en hypothèse que financer le neuf ne suffit pas à faire reculer l'ancien et qu'aucun instrument du dispositif, parmi ceux qu'il a lus, ne désigne un actif à fermer, en bornant ce que la pièce porte : elle mesure un approvisionnement d'une année, non un parc d'installations ni un financement, et n'établit ni retrait ni absence de retrait.",
+   "concepts": [
+    "decouplage",
+    "effet_rebond",
+    "sobriete",
+    "degeneratif",
+    "affectation_des_instruments",
+    "reflux_transactionnel"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 1
+  },
+  {
+   "id": "L26.C06",
+   "titre": "Portée de la tranche",
+   "livre": 26,
+   "url": "/corpus/livre-26/c06/",
+   "resume": "Ce chapitre récapitule les cinq premiers chapitres du livre dans leur état du vingt-trois décembre deux mille vingt-six, sans ouvrir de pièce. Il en retient qu'un document de travail d'Ayres refuse tout statut physique à la quatrième loi de la thermodynamique avancée par Georgescu-Roegen et déplace, dans un modèle simple d'état stationnaire, la contrainte du recyclage vers un flux d'énergie utile et un encours de matière inactive, qu'une réserve minérale n'est pas le reste physique total mais une part de ce reste, rentable à une date, et que l'approvisionnement mondial en énergie a augmenté en deux mille vingt-cinq sur toutes ses sources, chacun de ces résultats valant dans les bornes que son chapitre écrit. Il rapporte que deux harmonisations du taux de retour énergétique donnent des rapports qui diffèrent fortement, pour trois raisons que le chapitre qui les lit ne sait pas pondérer, de sorte que la branche énergétique du falsifieur de la contrainte physique y est dite indécidable. Il rapproche enfin, en hypothèse, deux objections au dispositif, à savoir que le pouvoir d'achat émis s'ajouterait à la dépense, si l'émission ne déplace rien, sans que le barème qualifie un second tour que le reflux transactionnel modulé atteint à des taux non chiffrés, et qu'aucun instrument lu ne désigne une capacité à fermer, sans qu'aucune ampleur soit établie.",
+   "concepts": [
+    "entropie",
+    "decouplage",
+    "effet_rebond",
+    "limites_planetaires",
+    "sobriete",
+    "affectation_des_instruments"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-23",
+   "sources": 0
+  },
+  {
+   "id": "L26.C07",
+   "titre": "Le programme de 1975 du fondateur ne porte aucun instrument monétaire",
+   "livre": 26,
+   "url": "/corpus/livre-26/c07/",
+   "resume": "Ce chapitre lit, en partie, l'article de synthèse de 1975 de Nicholas Georgescu-Roegen, qui a introduit la loi de l'entropie en économie, et une critique interdisciplinaire de 2009 écrite par un thermodynamicien et un économiste. Le programme minimal que l'article propose compte huit points, interdictions, régulations, aide et changements de mœurs, dont aucun n'est monétaire ; l'auteur y tient que le marché ne peut pas protéger les générations futures même avec des prix justes, demande des régulations quantitatives de préférence aux taxes et subventions, et range parmi les mythes un état stationnaire qui ne durerait qu'un temps fini si les ressources accessibles sont finies. La critique tient les notions thermodynamiques pour des analogies à éprouver en économie, juge peut-être largement incompatibles l'analyse de l'exergie et la comptabilité des coûts qu'on voudrait fondre, juge douteuse la quatrième loi en s'appuyant sur un article d'Ayres de 1999 que le corpus n'a pas ouvert, et tient le recyclage parfait pour impraticable. Le chapitre en tire, en hypothèse, que le corpus ne peut pas se réclamer de cette filiation pour un levier monétaire, que l'état stationnaire n'est pas un refuge acquis dans cette tradition, et que le couplage d'une évaluation descriptive à une émission doit être défendu contre une objection voisine ; l'article de 1975 dit déjà que l'impossibilité d'un recyclage complet est pratique et non une conséquence directe de la loi de l'entropie.",
+   "concepts": [
+    "entropie",
+    "sobriete",
+    "affectation_des_instruments",
+    "qualification_regenerative"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-22",
+   "sources": 2
+  },
+  {
+   "id": "L26.C08",
+   "titre": "Même un puits gratuit ne dépasse pas dix",
+   "livre": 26,
+   "url": "/corpus/livre-26/c08/",
+   "resume": "Ce chapitre répond dans sa forme à l'arbitrage rendu sur la frontière de calcul du taux de retour énergétique, en construisant l'échelle de frontières demandée plutôt qu'un coefficient unique. Il établit d'abord, à partir du tableau d'harmonisation d'une revue de 2022, que la chaîne postérieure à l'extraction suffit à elle seule à plafonner le taux de retour livré, puisque ce tableau donne pour chaque combustible le taux de retour maximal atteignable à chaque étape en supposant un taux de retour infini à l'extraction, et que ce plafond vaut moins de neuf pour le pétrole et moins de deux pour les granulés de bois ; il en tire que la qualité du gisement ne suffit plus à déterminer le résultat, puisque la transformation, le transport et la distribution imposent un plafond indépendant d'elle, sans que l'énergie dépensée à l'extraction cesse pour autant d'abaisser le taux de retour réel en dessous de ce plafond. Il montre ensuite que le même écart se retrouve dans les chiffres réels, un gaz de schiste passant, dans les estimations que la revue harmonise, de quatre-vingt-trois à l'extraction à un peu plus de cinq au point d'usage, et que la seule convention de conversion vers l'électricité primaire déplace le niveau de toutes les valeurs de l'électricité, ce pour quoi les auteurs publient deux jeux de résultats et non un ; il ouvre enfin la revue historique cosignée par celui qui a forgé le terme, qui donne une baisse séculaire non monotone, une dispersion de deux ordres de grandeur pour le nucléaire, que la revue n'attribue aux frontières de système qu'en partie, un écart entre l'ensemble des études et les seules études d'exploitation pour l'éolien, et surtout un jugement des auteurs sur leur propre grandeur, à savoir que les travaux disponibles relèvent souvent du plaidoyer et que les décisions se prennent sur une base analytique très maigre. Le chapitre conclut que le falsifieur physique cesse d'être indécidable sans devenir décidable, puisqu'il devient conditionnel à la publication des conventions et d'une plage de sensibilité, et il verse cette exigence comme contrainte de conception sur le barème et sur le simulateur.",
+   "concepts": [
+    "bareme",
+    "qualification_regenerative",
+    "decouplage",
+    "taux_de_retour_energetique"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-23",
+   "sources": 2
+  },
+  {
+   "id": "L26.C09",
+   "titre": "Le coefficient de rebond dépend d'abord de la méthode",
+   "livre": 26,
+   "url": "/corpus/livre-26/c09/",
+   "resume": "Ce chapitre lit un rapport commandé par le ministère britannique de l'énergie, daté de décembre deux mille vingt-quatre, qui classe dix-sept études de l'effet rebond dans l'industrie par famille de méthode, et le rapport de synthèse de deux mille sept ; il en tire que le coefficient de rebond dépend d'abord de la méthode qui le produit. Les modèles d'équilibre général calculable donnent des rebonds de dix-huit à cent trente-quatre pour cent, les modèles macroéconométriques de un à vingt-cinq pour cent et les analyses économétriques de vingt à plus de deux cents pour cent, la deuxième fourchette s'écartant des deux autres ; la source attribue l'écart d'abord au périmètre du rebond évalué et aux hypothèses de chaque méthode, en écrivant qu'elle n'a pas pu le séparer de ce qui tient au réel. Le rapport de deux mille sept jugeait, sur les preuves disponibles, le rebond économique d'au moins dix pour cent, borne inférieure qui ne se compare pas aux moyennes de la revue de deux mille vingt et un, prises sur d'autres périmètres, de sorte qu'aucune révision ne s'en déduit, et il dit le retour de flamme plus probable pour des technologies d'usage général, précédent que le chapitre ne transporte pas au dispositif. Dans les dix études, sur dix-sept, qui chiffrent l'effet sur le produit intérieur brut, toutes des simulations, l'efficacité prise seule va avec un produit plus élevé, une étude donnant un effet négatif sous un bouquet de politiques et une autre des baisses de valeur ajoutée dans deux branches, et le chapitre verse comme contrainte de conception qu'un coefficient de rebond déclare sa méthode comme un taux de retour énergétique déclare sa frontière.",
+   "concepts": [
+    "effet_rebond",
+    "jevons_monetaire",
+    "decouplage",
+    "bareme"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-20",
+   "sources": 2
+  },
+  {
+   "id": "L26.C10",
+   "titre": "Un découplage peut n'être qu'apparent : substitution, financiarisation, déplacement",
+   "livre": 26,
+   "url": "/corpus/livre-26/c10/",
+   "resume": "Ce chapitre ouvre la moitié manquante de la revue systématique du découplage ainsi qu'un modèle concluant à l'impossibilité d'un découplage permanent ; la revue juge que la très grande majorité des huit cent trente-cinq études empiriques du champ aborde la question d'un point de vue statistique et économétrique en ne reconnaissant guère les principes thermodynamiques, ce qui pèse sur ce que le champ regarde. Le chapitre tient en hypothèse que le modèle ne contredit pas la source du premier chapitre du livre, l'une traitant du recyclage d'un stock constant en régime permanent et l'autre d'une croissance permanente butant sur un plancher d'intensité, et que le régime permanent est le seul état satisfaisant les deux propositions, lecture du corpus qu'aucune des deux pièces n'écrit, le modèle étant conditionnel à un pays, à un scénario et à un plancher que ses auteurs disent posé arbitrairement. Le modèle, et non la revue, énumère en une phrase, en les attribuant à un autre travail, trois mécanismes par lesquels un découplage peut n'être qu'apparent, la substitution d'une ressource à une autre, la financiarisation de composantes du produit intérieur brut et l'exportation de l'impact, et il donne à part la montée des inégalités, mécanisme de découplage relatif ; le chapitre ne transporte pas le deuxième au dispositif, faute de savoir par quelle rubrique comptable l'activité qualifiée entrerait dans le produit. Il retient une règle de publication simultanée de la pression physique absolue, en tableau couvrant climat, matières, eau, sols, biodiversité et pollutions, de l'empreinte importée et du ratio de pression sur activité, règle qui traite la substitution et l'exportation de l'impact, non la financiarisation.",
+   "concepts": [
+    "decouplage",
+    "fausse_richesse",
+    "jevons_monetaire",
+    "indicateur_de_progres"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-23",
+   "sources": 2
+  },
+  {
+   "id": "L26.C11",
+   "titre": "La composition des usages reprend une partie des gains d'efficacité",
+   "livre": 26,
+   "url": "/corpus/livre-26/c11/",
+   "resume": "Ce chapitre lit une communication de conférence qui ouvre la quatrième frontière que le chapitre huit de ce livre déclarait manquante, jusqu'au travail utile, dernier stade mesuré par une comptabilité en exergie, qui précède le service rendu ; le rendement exergétique agrégé d'une économie entière y est de l'ordre de onze pour cent aux États-Unis, quinze au Royaume-Uni et douze en Chine, de sorte que près de neuf dixièmes de l'exergie primaire sont dissipés avant ce stade. Les auteurs nomment dilution d'efficacité le déplacement de la composition des usages vers des usages moins efficaces et le mesurent par décomposition : pour les deux économies matures le facteur structurel est inférieur à un pendant que le rendement par tâche progresse, sans qu'aucun rendement agrégé baisse sur la période, celui des États-Unis restant stable et celui du Royaume-Uni montant. Le chapitre tient en hypothèse que ce mécanisme se distingue par sa définition de l'effet rebond économique, puisqu'il ne suppose pas de réponse à un prix, sans que leur indépendance soit établie, les auteurs ne séparant pas les deux. Il en tire qu'un barème adossé à un rendement énergétique doit dire à quelle frontière il se place, relève que les auteurs jugent que les politiques d'efficacité au niveau des appareils peuvent manquer leur cible si le rendement national stagne, et déclare que la composition des quatre frontières n'est pas faite ; les valeurs américaines et britanniques sont reprises et précisées par l'article de revue que porte le chapitre suivant, seules les valeurs chinoises restant portées par cette communication.",
+   "concepts": [
+    "bareme",
+    "qualification_regenerative",
+    "decouplage"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-20",
+   "sources": 1
+  },
+  {
+   "id": "L26.C12",
+   "titre": "La même économie, la même année, du simple au double",
+   "livre": 26,
+   "url": "/corpus/livre-26/c12/",
+   "resume": "Ce chapitre ouvre l'article de revue dont le chapitre précédent citait les valeurs de seconde main : le rendement exergétique agrégé des États-Unis y est stable autour de onze pour cent de mille neuf cent soixante à deux mille dix, celui du Royaume-Uni monte de neuf à quinze pour cent, et les auteurs avancent que la dilution observée, si une décomposition la confirme, suggère que le rendement agrégé ne progresse plus dans aucun des deux pays. La source écrit que ce résultat apparaît sous ses propres changements de méthode, la série antérieure donnant un rendement américain en hausse de huit à quatorze pour cent, et elle nomme le mécanisme, un déplacement vers des usages moins efficaces, la climatisation étant passée de dix à vingt pour cent de l'usage final d'électricité aux États-Unis. Elle compare ses résultats à des travaux antérieurs, une estimation du rendement américain de mille neuf cent soixante-dix valant vingt-deux pour cent contre onze pour cent ici, et en déclare les motifs, des conventions, à savoir l'apport alimentaire attribué au travail musculaire, les rendements retenus pour les véhicules et la température de service de la chaleur industrielle, et une omission qu'elle tient pour une erreur de l'étude la plus ancienne ; elle relève aussi, parmi ce qui reste à harmoniser, le facteur de conversion appliqué aux renouvelables, pris entre sept et treize centièmes par les analyses exergétiques et égal à un par l'agence internationale de l'énergie. Le chapitre en tire, en hypothèse, qu'un barème adossé à une grandeur physique doit publier ses facteurs de conversion et son allocation entre usages, et relève qu'un accord sur l'agrégat peut masquer un désaccord sur ses composantes, deux études s'accordant sur un total britannique par compensation d'écarts opposés.",
+   "concepts": [
+    "bareme",
+    "qualification_regenerative",
+    "decouplage"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-20",
+   "sources": 1
+  },
+  {
+   "id": "L26.C13",
+   "titre": "La majorité des baisses d'émissions de l'Union a eu lieu en quasi-stagnation",
+   "livre": 26,
+   "url": "/corpus/livre-26/c13/",
+   "resume": "Ce chapitre lit un document de travail de février deux mille vingt-quatre sur le lien entre le produit intérieur brut et les émissions territoriales de dioxyde de carbone de l'Union européenne à vingt-huit, de mille neuf cent quatre-vingt-dix à deux mille dix-huit, prolongé par simulation jusqu'en deux mille trente ; sa conclusion avance qu'il est peut-être temps pour l'Europe de passer à une stratégie de décroissance ou d'après-croissance, ce qui le place dans le camp du corpus et impose de lui opposer des objections. La série se divise en trois phases, une baisse lente des émissions sous forte croissance jusqu'en deux mille six, qui est déjà un découplage absolu, une baisse nette pendant la quasi-stagnation de deux mille sept à deux mille quatorze, où l'étude situe la majorité des baisses, puis une quasi-stabilité au retour de la croissance, sur quatre années, des pays échappant au schéma. Aux rythmes de décarbonation observés, la simulation n'atteint la cible de moins cinquante-cinq pour cent, que l'étude applique à sa propre série, qu'avec une contraction du produit de deux pour cent par an, de un pour cent si la décarbonation retrouve son rythme des années mille neuf cent quatre-vingt-dix, et l'atteindre en croissance demanderait des rythmes que les moyennes par décennie de l'Union n'ont jamais montrés. Le chapitre borne ces résultats par trois objections, la frontière territoriale des émissions, le caractère comptable et non causal de la décomposition, et le fait qu'une comparaison au passé chiffre une rupture sans dire si une politique peut la produire ; d'autres pièces, qui comptent les matières ou le carbone importations comprises, mesurent pour les matières, de mille neuf cent quatre-vingt-dix à deux mille huit, une empreinte qui suit le produit quand la consommation intérieure s'en écarte, pour le carbone des transferts nets vers les pays riches qui montent jusqu'en deux mille six puis reculent neuf ans, et depuis deux mille dix des baisses du carbone, importations comprises, que la seule pièce qui les confronte à un budget juge très insuffisantes.",
+   "concepts": [
+    "decouplage",
+    "externalisation",
+    "sobriete",
+    "limites_planetaires",
+    "fausse_richesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-23",
+   "sources": 9
   }
  ]
 }
