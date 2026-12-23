@@ -1,6 +1,6 @@
 ---
 chapitre: L26.C11
-titre: "La composition des usages reprend une partie du gain de chaque appareil"
+titre: "La composition des usages reprend une partie des gains d'efficacité"
 livre: 26
 langue: fr
 licence: CC-BY-SA-4.0
@@ -19,6 +19,7 @@ sources_primaires:
 verifications_en_attente:
   # PASSE DES SOURCES DU 2026-12-20, lot 1 du Livre 26, sur les mots de l'auteur du même jour « Oui, cette méthode » et « Oui, télécharge ».
   # Rédaction seule, instance 02 ; aucun état enregistré. S1 refaite sur l'exemplaire, lue en entier hors références.
+  - "DÉCISIONS DE L'AUTEUR DU 2026-12-23, portées le même jour sur son mot. Le titre du chapitre devient La composition des usages reprend une partie des gains d'efficacité, la décomposition de la pièce donnant un facteur agrégé par tâche et non par appareil ; le titre de la section 4 devient Ce mécanisme se définit autrement que l'effet rebond, le corps écrivant que l'indépendance des deux mécanismes n'est pas établie. Le nom du fichier ne change pas. Les lignes anciennes ci-dessous gardent l'ancien titre et ne sont pas réécrites."
   - "CORRECTIONS DU 2026-12-23 D'APRÈS TROIS RAPPORTS D'AUDIT TIERS SUR LE LOT, relus sur la pièce par le rédacteur, sur le mot de l'auteur du même jour, pour information. Section 1 : la décomposition est dite identité comptable et non modèle causal, en hypothèse et sans pièce. Section 2 : les trois arrondis de la série chinoise sont dits, 5 % et 12 % au résumé et page 6 du fichier, 5,5 % au tableau 1, 12,5 % au tableau 4, 6 % à 13 % page 8 ; le recul du travail musculaire n'est plus dit seul moteur, la pièce donnant d'abord la progression des rendements de la force motrice et de la chaleur (page 6). Section 3 : la citation est rendue avec son exception, la force motrice, et le chapitre n'écrit plus que les appareils chinois sont moins efficaces sans réserve (page 8). Section 4 : ce sont les rendements par tâche qui restent constants, non les usages ; les 13 % sont ceux du texte, le tableau 5 donnant 4 409 et 4 908, soit 11,3 %, et 4 360 pour la projection de l'agence (page 12), avec la réserve de la pièce sur une proximité peut-être fortuite. Section 6 : la décomposition est un apport propre de la communication (page 8) ; les séries nationales sous-estimeraient l'énergie primaire chinoise d'environ 10 % (page 3). Non touchés et encore ouverts, à la décision de l'auteur : le titre du chapitre et celui de la section 4, que deux rapports visent ; les objections de portée du troisième rapport que le rédacteur n'a pas instruites."
   - "DÉCISIONS DE L'AUTEUR DU 2026-12-22, cochées le soir même, portées le même jour. Un : le titre du chapitre devient celui que l'en-tête porte, la composition des usages reprend une partie du gain de chaque appareil ; dans la pièce aucun rendement agrégé ne baisse. L'ouverture et la section 1 disent le travail utile, dernier stade mesuré, et non plus le service final ; le résumé est récrit, en quatre phrases. L'adresse publique ne change pas. Deux : l'hypothèse de la section 4 garde la distinction de définition entre dilution et rebond, comme lecture du corpus, et retire l'indépendance et l'additivité ; la conséquence pour le dispositif devient conditionnelle. Trois : l'auteur tient la règle de l'arbitrage A41 pour satisfaite par le réfutateur de la section 1, déclaré comme posé par le corpus ; le corps n'est pas touché sur ce point. Les quatre points de la ligne à décider du 2026-12-20, ci-dessous, sont soldés ; elle n'est pas réécrite. Aucun auditeur tiers n'a vu ces passages récrits."
   - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points de doctrine que le rédacteur n'a pas tranchés. Un, le titre : il dit que l'efficacité agrégée baisse. Dans la pièce, aucun rendement agrégé ne baisse : celui des États-Unis est stable, ceux du Royaume-Uni et de la Chine montent ; c'est un facteur de décomposition qui est inférieur à un. Le titre n'est pas touché ; le résumé écrit encore « stagner ou baisser ». Deux, la quatrième frontière : le chapitre l'assimile au service final. Les auteurs, dans leur article de 2014, distinguent le travail utile du service énergétique, qu'ils ne mesurent pas. Le corps le dit désormais à la section 1 ; l'ouverture et le résumé gardent « service final ». Trois, l'indépendance de la dilution et du rebond, posée en hypothèse à la section 4 : les auteurs ne séparent pas les deux, emploient le mot de rebond pour le glissement vers les procédés moins efficaces et demandent ailleurs si la dilution en est un indice. Le corps le rapporte ; les hypothèses ne sont pas touchées. Quatre, le réfutateur de la section 1 : la pièce n'en nomme pas, c'est le corpus qui le pose. Le corps le dit ; savoir si la règle A41 s'en satisfait reste à l'auteur."
@@ -93,7 +94,7 @@ concepts: [bareme, qualification_regenerative, decouplage]
 renvois: [L11.C13, L17.C01, L25.C01, L26.C01, L26.C03, L26.C04, L26.C08, L26.C09, L26.C10, L26.C12, L18.C17, L26.C13]
 ---
 
-# La composition des usages reprend une partie du gain de chaque appareil
+# La composition des usages reprend une partie des gains d'efficacité
 
 ::etat:: **L26.C08 a déclaré une absence** : *« La quatrième frontière demandée — le service final — n'est couverte par aucune des deux sources, qui s'arrêtent au point d'usage. »* **Ce chapitre l'ouvre jusqu'au travail utile, dernier stade mesuré en unités d'énergie, qui précède le service** [S1]. **Il en rapporte un ordre de grandeur, et un résultat qui vaut davantage que l'ordre de grandeur.**
 
@@ -129,7 +130,7 @@ renvois: [L11.C13, L17.C01, L25.C01, L26.C01, L26.C03, L26.C04, L26.C08, L26.C09
 
 ::hypothese:: **La conséquence que les auteurs en tirent est l'inverse d'une bonne nouvelle : à mesure que la Chine deviendra une économie mature, sa composition se rapprochera de celle des économies matures, et ce rapprochement DILUERA son rendement.** Ils énumèrent les canaux : report modal vers l'automobile, électricité résidentielle, chaleur résidentielle à basse température. **Le développement lui-même dilue.**
 
-## 4. Ce mécanisme n'est pas l'effet rebond, et c'est ce qui le rend lourd
+## 4. Ce mécanisme se définit autrement que l'effet rebond
 
 ::hypothese:: **L26.C04 et L26.C09 tiennent l'effet rebond, qui est un mécanisme ÉCONOMIQUE** : l'efficacité abaisse le coût du service, la demande de service augmente, une partie du gain est reprise. **La dilution d'efficacité est un mécanisme de COMPOSITION** : elle ne suppose **aucun changement de comportement en réponse à un prix**. Elle se produit même si le rendement de chaque tâche reste constant, dès lors que la part des usages peu efficaces augmente.
 
