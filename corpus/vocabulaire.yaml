@@ -841,3 +841,8 @@
   libelle: "Rapport de défrichage"
   definition: "Texte produit par un modèle sur commande, pour reconnaître un territoire mal connu, dont le corpus n'a ouvert aucune des sources qu'il invoque ; c'est la définition que L6.C04 en donne. Une règle de méthode de l'auteur pour le Livre 6 en borne l'usage : il ne sert qu'à nommer des pistes dans un territoire mal connu ; il ne se cite jamais pour établir un fait du monde, une décision, un chiffre, une date, ni en source primaire, ni en source secondaire, ni en bibliographie ; il peut être montré comme pièce de ce qu'un modèle a écrit, et seulement de cela. La convention du corpus ne porte pas cette règle."
   premiere_occurrence: L6.C04
+
+- terme: taux_de_retour_energetique
+  libelle: "Taux de retour énergétique"
+  definition: "Rapport entre l'énergie livrée par une filière et l'énergie dépensée pour la livrer, que la littérature de langue anglaise nomme energy return on investment (EROI). Sans autre mention, le rapport est brut : l'énergie dépensée n'est pas retranchée de l'énergie livrée ; le rapport net vaut le rapport brut moins un. Sa valeur dépend de la frontière à laquelle il est calculé et du facteur de conversion employé : le corpus ne le cite pas sans les nommer et ne compare pas deux valeurs calculées à des frontières différentes (L26.C03 § 4). Ce n'est pas un rendement de conversion, qui rapporte l'énergie utile sortant d'un procédé à l'énergie qui y entre."
+  premiere_occurrence: L26.C03
