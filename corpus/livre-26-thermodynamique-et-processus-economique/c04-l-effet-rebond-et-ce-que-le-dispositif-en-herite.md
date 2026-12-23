@@ -5,10 +5,10 @@ livre: 26
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-22
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S2
@@ -17,111 +17,8 @@ sources_primaires:
     url: "https://doi.org/10.1016/j.rser.2021.110781"
     etat_lecture: ouverte
     date_verification: 2026-10-01
-verifications_en_attente:
-  - "DÉCISION DE L'AUTEUR DU 2026-12-23, portée le même jour sur son mot : en section 4, le rapport de 2007 que L26.C09 lit est dit rapport de synthèse de 2007 et non rapport fondateur, comme dans L26.C09. Changement de formulation seul ; le commentaire d'en-tête qui porte l'ancien mot n'est pas réécrit."
-  - "DÉCISIONS DE L'AUTEUR DU 2026-12-22, cochées le soir même, portées le même jour. Un : la formule de la section 5 est récrite. Le vocabulaire définit le reflux transactionnel comme un prélèvement modulé selon l'empreinte de ce qui est acheté, et L1.C29 section 3, vérifié, le lit aussi : c'est un instrument de composition, qui atteint la dépense de second tour ; l'objection devient une question d'ampleur, de taux et de mesure de l'empreinte. Deux : les restrictions de la ligne restreint par le rédacteur, ci-dessous, sont validées par l'auteur. Trois : le titre du chapitre devient celui que l'en-tête porte, le dispositif pourrait en hériter ; l'adresse publique ne change pas. Quatre : le titre de la section 1 devient ce que la revue rapporte, et dans quelles limites. La ligne à décider par l'auteur, ci-dessous, est soldée sur ses trois points ; elle n'est pas réécrite. Restent les objections inscrites non résolues."
-  - "CORRECTION DU 2026-12-22, APRÈS AUDIT TIERS, sur le mot de l'auteur du même jour. Trois rapports de modèles tiers sur le lot ont été déposés ; ce sont des pistes, et chaque point porté ici a été relu sur la pièce par le rédacteur. Erreur de la version du 2026-10-01, corrigée à la section 1 : la réserve de la conclusion ne se perd pas dans la discussion, la section des conclusions écrit could erode. Citation rendue entière : Barker et al. Portés au corps : les moyennes sont données comme indicateur grossier ; le tableau des douze études porte deux fois la même publication et deux résultats que les auteurs disent difficiles à interpréter ou peu plausibles ; les bornes du tableau sont plus basses que la phrase sur la sensibilité ; plus de 70 % des études simulent une amélioration sans coût ; les mécanismes ne s'additionnent pas nécessairement et peuvent jouer dans les deux sens ; le rebond est une explication possible parmi d'autres ; l'exception du scénario de faible demande ; la taxe sur les carburants employée contre un rebond. Résumé récrit."
-  - "RESTREINT PAR LE RÉDACTEUR D'APRÈS LES RAPPORTS, À RELIRE PAR L'AUTEUR. Section 2 : le résultat n'est plus dit renforcer L18.C04, il lui offre une explication possible. Section 3 : la forme aggravée dont le dispositif hériterait est conditionnée à une émission qui s'ajoute sans rien déplacer, condition que L26.C05 § 4 dit à établir ; la formulation du problème passe de constat à hypothèse. Section 4 : le pourcentage du gain repris suppose une unité commune ; le simulateur n'est plus dit seul capable du chiffrage. Section 5 : le premier point est mis au conditionnel. Aucune objection des rapports n'est rejetée."
-  - "À DÉCIDER PAR L'AUTEUR. Le titre du chapitre et celui de la section 1 (robuste par convergence) ne sont pas touchés ; un rapport juge le premier affirmatif pour une inférence, deux jugent le second plus fort que la pièce. La formule de la section 5 selon laquelle le dispositif n'aurait contre le second tour que des instruments de niveau, jamais de composition, n'est pas touchée : un rapport lui oppose la taxe sur les carburants que la pièce rapporte et le but que l'auteur donne à la fonte, et la question reste ouverte."
-  - "OBJECTIONS DES RAPPORTS NON RÉSOLUES, inscrites sans être dites levées. Le transfert de l'effet de revenu à une émission n'a ni scénario de comparaison ni mesure. L'intensité matérielle de la dépense induite n'est portée par aucune pièce ouverte ici. Rien n'établit que l'effet induit croisse avec la longueur de la chaîne des paiements. Hors dossier, aucune pièce ouverte : les trente-trois études, le supplément en ligne de la revue, la littérature critique de la mesure du rebond, toute étude d'un transfert monétaire conditionné. Renvois et états, relevés le 2026-12-22 : L1.C17 vérifié ; L26.C01, L26.C05, L26.C09, L26.C11, L11.C13, L13.C01, L18.C04 et L22.C02 en brouillon."
-  # PASSE DE SOURCES DU 2026-10-01 — lot 5 de l'anneau du Livre 1, sur l'ordre de l'auteur du
-  # même jour (« passe au lot 5 »). Règles V2 et W2 de l'auteur (2026-09-28), règle 12, règle
-  # éditoriale du 2026-09-08. STATUT ET TITRE INCHANGÉS. Cinq sections numérotées conservées.
-  # FERMETURES : aucune ne vise cette pièce.
-  # CE QUE LE LIVRE 1 ÉCRIT DE CE CHAPITRE : L1.C17, vérifié, le porte dans sa liste de
-  # renvois, sans phrase qui le sollicite.
-  # UNE ENTRÉE RETIRÉE (S1, `a_requalifier`) ; aucun numéro réattribué. UNE ENTRÉE CRÉÉE ET
-  # OUVERTE : S2, la version publiée de la revue, lue en entier.
-  # CE QUE LA LECTURE A CHANGÉ, avec trace au corps : § 1, la conclusion porte « may erode »
-  # après chaque revue ; les rebonds des ménages et des producteurs sont dits comparables ; les
-  # trois catégories sont celles de la pièce ; § 2, les modèles intégrés captent une partie des
-  # mécanismes ; la proposition d'Ayres n'est pas contredite, comme L26.C01 l'a établi ; § 3,
-  # l'effet de revenu n'est pas dit le plus documenté.
-  # CORRECTIONS DE RÉDACTION, dont la trace est ici : « depuis onze livres » devient « depuis le
-  # premier livre » ; la définition du vocabulaire est rendue sans guillemets, la citation
-  # n'étant pas exacte ; les renvois donnent l'ancre et l'état ; le § 4 et le § 5 reçoivent ce
-  # que portaient les vérifications sur L26.C09, L13.C01 et L26.C11 ; les capitales
-  # d'insistance sont ramenées au gras et les citations rendues dans la casse de la pièce.
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 4 l'écrit.
-  # Texte d'origine :
-  #   - "**LE TRANSFERT DE L'EFFICACITÉ À L'ALLOCATION EST UNE INFÉRENCE DU CORPUS,
-  #   PAS UN RÉSULTAT DE LA SOURCE.** La littérature ouverte mesure ce qui se
-  #   passe quand un service énergétique DEVIENT MOINS CHER. **Elle ne mesure
-  #   nulle part ce qui se passe quand un pouvoir d'achat est ÉMIS.** **Le corpus
-  #   tient donc enfin l'argument physique de l'effet rebond, et il le tient pour
-  #   un autre objet que le sien.** **`jevons_monetaire` reste une ANALOGIE**, et
-  #   ce chapitre ne la fonde pas — il la rend seulement plus précise et plus
-  #   testable."
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 4 l'écrit ; Barker et autres et Bruns et autres ne sont pas au dossier.
-  # Texte d'origine :
-  #   - "**AUCUNE DES TRENTE-TROIS ÉTUDES N'EST OUVERTE.** Le corpus tient une revue
-  #   et lui fait confiance sur ce qu'elle rapporte. **Les deux études que les
-  #   auteurs distinguent — Barker et al. à 50 %, Bruns et al. à 100 % — ne sont
-  #   pas lues**, et ce sont précisément celles dont le résultat compte."
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 4 le dit, et cite sur pièce les deux réserves que la revue fait elle-même (page 11) [S2].
-  # Texte d'origine :
-  #   - "**AUCUNE CONTRADICTION N'EST OUVERTE, ET IL EN EXISTE UNE.** Les auteurs
-  #   signalent eux-mêmes que certaines des études employées reposent sur des
-  #   fonctions de production agrégées « **which some economists consider
-  #   invalid** », et que la comptabilité de la croissance sous-estime
-  #   probablement le rebond. **La critique de la mesure du rebond est un débat
-  #   ouvert du champ, et le corpus n'en tient qu'un côté.**"
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 4 écrit que le chapitre n'établit aucune ampleur.
-  # Texte d'origine :
-  #   - "**LE CORPUS NE TIENT AUCUNE MESURE DE L'EFFET DE SECOND TOUR DU DISPOSITIF
-  #   LUI-MÊME**, alors que L1.C17 § 4 l'a nommé dès l'ouverture de la seconde
-  #   partie et que L22.C02 en a établi le trajet. **Ce chapitre établit que
-  #   l'objection a un nom et une littérature ; il n'établit pas son ampleur, et
-  #   c'est un chiffrage que seul le simulateur du Livre 13 pourrait produire.**"
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 4 renvoie à L26.C09 § 2, en brouillon, et cite sur pièce « an earlier review in 2007 » (page 7) [S2].
-  # Texte d'origine :
-  #   - "**LA SOURCE DE CE CHAPITRE EST REPLACÉE DANS SON CHAMP LE 2026-09-08 PAR
-  #   L26.C09, ET LE RÉSULTAT EN SORT AFFAIBLI DANS SON STATUT, NON DANS SON SENS.**
-  #   Ce chapitre s'appuie sur une revue de 2021 concluant que le rebond érode plus de
-  #   la moitié des économies attendues. **Le rapport fondateur du champ, publié en
-  #   2007, concluait à un rebond économique « AT LEAST 10 % and often higher », et à un
-  #   rebond direct « LESS THAN 30 % » sur les usages domestiques et le transport.**
-  #   **CES DEUX QUANTITÉS NE SONT PAS COMPARABLES ET AUCUNE RÉVISION N'EN EST
-  #   DÉDUCTIBLE.** « Au moins 10 % » est une **BORNE INFÉRIEURE** ; 58 % et 71 % sont
-  #   des **MOYENNES**, portant en outre sur d'autres périmètres. **Une borne
-  #   inférieure de 10 % est compatible avec une moyenne de 71 % : les deux énoncés
-  #   peuvent être exacts en même temps sans qu'aucune correction ait eu lieu.**
-  #   **CE QUI SUBSISTE EST UNE RÉSERVE D'INDÉPENDANCE, ET ELLE EST RÉELLE** : l'auteur
-  #   unique du rapport de 2007 figure parmi les auteurs de la revue de 2021, **ce qui fonde une
-  #   DÉPENDANCE PARTIELLE : les deux travaux ne sont pas deux observations
-  #   indépendantes, mais ils restent distincts par leurs périmètres, leurs méthodes et
-  #   leurs équipes — leur convergence SE PONDÈRE, elle ne s'annule pas.** **Deux règles
-  #   de méthode en découlent** : compter les sources PAR AUTEURS et non par références,
-  #   **et vérifier la nature des quantités avant de les comparer.**"
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 5 renvoie à L13.C01 § 4, en brouillon.
-  # Texte d'origine :
-  #   - "**L'EFFET RECENSÉ PAR CE CHAPITRE EST PRODUIT À L'INTÉRIEUR D'UN MODÈLE LE
-  #   2026-09-08, PAR L13.C01.** Dans le modèle stock-flux-fonds ouvert par ce
-  #   chapitre, un programme monétaire à fin écologique réduit les dommages, **ce
-  #   qui laisse l'activité croître plus vite** — « **this higher economic
-  #   activity places upward pressures on CO₂ emissions** ». **Le rebond n'y est
-  #   donc pas ajouté après coup : il est ENDOGÈNE.** **Un second canal, plus
-  #   retors, s'y ajoute** : des dommages plus faibles donnent « **LESS INCENTIVES
-  #   for the materialisation of green investment projects** ». **Le corpus tient
-  #   là sa quatrième occurrence d'une même forme — le succès érode sa propre
-  #   base — et le chiffrage demandé par ce chapitre reste dû.**"
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 5 renvoie à L26.C11 § 4, en brouillon.
-  # Texte d'origine :
-  #   - "**UN SECOND MÉCANISME, INDÉPENDANT DE L'EFFET REBOND ET QUI S'Y AJOUTE, EST
-  #   ÉTABLI LE 2026-09-08 PAR L26.C11.** **L'effet rebond est ÉCONOMIQUE** :
-  #   l'efficacité abaisse le coût du service, la demande augmente, une part du
-  #   gain est reprise. **LA DILUTION D'EFFICACITÉ EST UN MÉCANISME DE
-  #   COMPOSITION** : le rendement exergétique agrégé d'un pays peut stagner ou
-  #   baisser **alors que chaque appareil pris séparément s'améliore**, parce que
-  #   la part des usages peu efficaces augmente — automobile, électricité
-  #   résidentielle, chaleur à basse température. **ELLE NE SUPPOSE AUCUN
-  #   CHANGEMENT DE COMPORTEMENT EN RÉPONSE À UN PRIX.** Mesurée par décomposition,
-  #   elle donne pour deux économies matures un facteur structurel **inférieur à 1
-  #   (0,91 et 0,90)** alors que le rendement par tâche progresse (1,56 et 1,28).
-  #   **CONSÉQUENCE POUR CE CHAPITRE : les deux mécanismes sont ADDITIFS et le
-  #   corpus ne peut pas traiter l'un comme une version de l'autre.** **Un
-  #   dispositif qui aurait neutralisé le rebond économique — par le prix, le quota
-  #   ou le barème — N'AURAIT RIEN FAIT CONTRE LA DILUTION.**"
+verifications_en_attente: []
+  # 2026-12-23 : 6 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre lit une revue de 2021 des effets rebond à l'échelle de l'économie entière, qui examine trente-trois études, vingt et une d'équilibre général et douze d'autres méthodes, dont les moyennes, données comme indicateur grossier, sont de cinquante-huit et de soixante et onze pour cent des économies d'énergie attendues ; ses auteurs écrivent que ces effets peuvent éroder plus de la moitié des économies, bornent eux-mêmes la confiance qu'on peut accorder à leurs résultats, et disent la comparaison des études difficile. La revue relève aussi que les modèles qui produisent les scénarios énergétiques mondiaux ne captent qu'une partie de ces mécanismes, et présente le rebond comme une explication possible du lien observé entre la consommation d'énergie et le produit intérieur brut. Cette littérature mesure ce qui arrive quand un service énergétique devient moins cher, et le dispositif n'est pas une politique d'efficacité : le transfert de l'effet de revenu à une émission monétaire est une inférence du chapitre, non une lecture. Le chapitre pose en hypothèse que le dispositif hériterait de cet effet dans une forme plus défavorable si le pouvoir d'achat émis s'ajoute sans rien déplacer, condition qui reste à établir, relève que le reflux transactionnel, modulé selon ce qui est acheté, atteint la dépense de second tour à des taux que le corpus ne chiffre pas, et n'établit aucune ampleur."
 concepts: [effet_rebond, jevons_monetaire, decouplage, sobriete, entropie, reflux_transactionnel]
 renvois: [L1.C03, L1.C12, L1.C17, L1.C29, L11.C10, L13.C01, L18.C04, L22.C02, L24.C03, L26.C01, L26.C03, L26.C05, L26.C09, L26.C11]
@@ -163,7 +60,7 @@ renvois: [L1.C03, L1.C12, L1.C17, L1.C29, L11.C10, L13.C01, L18.C04, L22.C02, L2
 
 ::etat:: **Ce résultat offre au constat de L18.C04 une explication possible, que la pièce donne pour l'une parmi d'autres.** L18.C04, en brouillon, cite d'une évaluation internationale l'absence de découplage absolu généralisé à l'échelle mondiale, *no evidence of widespread absolute decoupling at the global level* ; sa pièce y est à requalifier. La revue l'écrit aussi : « there is no historical global experience of absolute decoupling » [S2].
 
-::etat:: **La première version écrivait que ce résultat contredisait une seconde fois la proposition qu'Ayres opposait à Georgescu-Roegen.** L26.C01, en brouillon, a établi depuis que les mesures du présent ne la contredisent pas, Ayres l'énonçant pour une économie future — *there is no definable upper limit to the service output of a given material product* ; sa pièce y est ouverte. **L'explication de ces mesures ne la contredit pas davantage. Elle en nomme l'obstacle** : les auteurs écrivent que de larges rebonds « may make it more difficult to decouple energy consumption from GDP the future » [S2].
+::etat:: **La première version écrivait que ce résultat contredisait une seconde fois la proposition qu'Ayres opposait à Georgescu-Roegen.** L26.C01 a établi depuis que les mesures du présent ne la contredisent pas, Ayres l'énonçant pour une économie future — *there is no definable upper limit to the service output of a given material product* ; sa pièce y est ouverte. **L'explication de ces mesures ne la contredit pas davantage. Elle en nomme l'obstacle** : les auteurs écrivent que de larges rebonds « may make it more difficult to decouple energy consumption from GDP the future » [S2].
 
 ## 3. Pourquoi cela ne s'applique pas au dispositif, et pourquoi cela le touche quand même
 
@@ -171,7 +68,7 @@ renvois: [L1.C03, L1.C12, L1.C17, L1.C29, L11.C10, L13.C01, L18.C04, L22.C02, L2
 
 ::etat:: **Mais l'un des mécanismes se transporte : l'effet de revenu.** La revue en donne l'exemple : l'économie de carburant d'une voiture plus sobre peut se dépenser en autres biens et services, qui demandent eux aussi de l'énergie — c'est le rebond indirect [S2]. **La première version disait l'effet de revenu le mécanisme le plus documenté de la revue ; la pièce ne le dit pas, elle dit le rebond direct « well established »** [S2]. **Le corpus a nommé ce trajet en L1.C17 § 4, vérifié, où il est posé en hypothèse** : le pouvoir d'achat versé aux travailleurs et aux fournisseurs d'activités régénératives se dépense dans l'économie ordinaire, à forte intensité matérielle. **Et L22.C02, en brouillon, en tient le parcours : le reflux suit la dépense, pas la monnaie.**
 
-::hypothese:: **La forme que le dispositif en hérite pourrait être plus défavorable que celle de l'efficacité, sous une condition qui n'est pas établie.** **Sous une politique d'efficacité, le revenu qui se dépense est un revenu libéré : il vient d'une économie physique déjà réalisée, et le rebond en reprend une part.** Le solde reste positif tant que le rebond est inférieur à cent. **Sous le dispositif, le pouvoir d'achat versé n'est pas libéré : il est émis.** **Si cette émission s'ajoute à la dépense sans rien déplacer, elle ne reprend rien, elle s'ajoute.** La condition reste à établir : L26.C05 § 4, en brouillon, écrit qu'un financement peut déplacer du capital, du travail ou une demande d'une activité vers une autre, que le reflux et la fonte retirent de la monnaie, et que les conditions sous lesquelles l'émission s'ajouterait sans rien déplacer restent à établir. La revue mesure le rebond contre un scénario où les ajustements n'ont pas lieu ; ce chapitre ne construit pas le scénario équivalent pour une émission.
+::hypothese:: **La forme que le dispositif en hérite pourrait être plus défavorable que celle de l'efficacité, sous une condition qui n'est pas établie.** **Sous une politique d'efficacité, le revenu qui se dépense est un revenu libéré : il vient d'une économie physique déjà réalisée, et le rebond en reprend une part.** Le solde reste positif tant que le rebond est inférieur à cent. **Sous le dispositif, le pouvoir d'achat versé n'est pas libéré : il est émis.** **Si cette émission s'ajoute à la dépense sans rien déplacer, elle ne reprend rien, elle s'ajoute.** La condition reste à établir : L26.C05 § 4 écrit qu'un financement peut déplacer du capital, du travail ou une demande d'une activité vers une autre, que le reflux et la fonte retirent de la monnaie, et que les conditions sous lesquelles l'émission s'ajouterait sans rien déplacer restent à établir. La revue mesure le rebond contre un scénario où les ajustements n'ont pas lieu ; ce chapitre ne construit pas le scénario équivalent pour une émission.
 
 ::hypothese:: **Si la condition tient, la conséquence est la suivante.** Une politique d'efficacité produit un gain physique dont le rebond retranche une fraction. **Le dispositif produit un gain physique — la régénération — et un flux monétaire nouveau dont la dépense induite retranche, elle aussi.** **Les deux termes ne se compensent pas dans la même unité** : le premier se compte en état de milieux, le second en tonnes prélevées ailleurs. **L'incommensurabilité posée en F13 se retrouve ici, au cœur du bilan net de l'instrument.**
 
@@ -187,7 +84,7 @@ renvois: [L1.C03, L1.C12, L1.C17, L1.C29, L11.C10, L13.C01, L18.C04, L22.C02, L2
 
 ::etat:: **Il lit une revue, non les études qu'elle rapporte.** Aucune des trente-trois n'est ouverte, et les deux que les auteurs distinguent, Barker et autres et Bruns et autres, ne le sont pas. **Et il n'ouvre pas la critique du champ**, que la revue signale sans la trancher : certaines études reposent sur des fonctions de production agrégées « which some economists consider invalid », et les études de comptabilité de la croissance « almost certainly underestimate rebound effects » [S2].
 
-::etat:: **Et la revue a un prédécesseur, que L26.C09, en brouillon, met en regard.** Les auteurs eux-mêmes situent leur travail après « an earlier review in 2007 » [S2]. L26.C09 § 2 tient que le rapport de synthèse de 2007 ne se compare pas à ce chiffre récent, et qu'un auteur est commun aux deux travaux, ce qui les rend partiellement dépendants ; ses pièces y sont à requalifier.
+::etat:: **Et la revue a un prédécesseur, que L26.C09 met en regard.** Les auteurs eux-mêmes situent leur travail après « an earlier review in 2007 » [S2]. L26.C09 § 2 tient que le rapport de synthèse de 2007 ne se compare pas à ce chiffre récent, et qu'un auteur est commun aux deux travaux, ce qui les rend partiellement dépendants ; ses pièces y sont à requalifier.
 
 ## 5. Ce qui en résulte pour la conception
 
@@ -199,6 +96,6 @@ renvois: [L1.C03, L1.C12, L1.C17, L1.C29, L11.C10, L13.C01, L18.C04, L22.C02, L2
 
 ::hypothese:: **Le rebond reparaît à l'intérieur d'un modèle.** L13.C01 § 4, en brouillon, sur une pièce qu'il tient ouverte, lit dans un modèle stock-flux-fonds qu'un programme monétaire à fin écologique, en réduisant les dommages, laisse l'activité croître et pousse les émissions à la hausse, et que des dommages plus faibles affaiblissent le motif de l'investissement vert. **Le chiffrage que demande ce chapitre reste dû.**
 
-::hypothese:: **Et un second mécanisme s'y ajoute sans en être une forme.** L26.C11 § 4, en brouillon, tient que la dilution d'efficacité — le rendement agrégé qui stagne pendant que chaque appareil s'améliore, parce que les usages peu efficaces prennent de la part — est un effet de composition qui ne suppose aucune réponse à un prix ; sa pièce y est à requalifier. **Un dispositif qui neutraliserait le rebond économique n'aurait rien fait contre elle.**
+::hypothese:: **Et un second mécanisme s'y ajoute sans en être une forme.** L26.C11 § 4 tient que la dilution d'efficacité — le rendement agrégé qui stagne pendant que chaque appareil s'améliore, parce que les usages peu efficaces prennent de la part — est un effet de composition qui ne suppose aucune réponse à un prix ; sa pièce y est à requalifier. **Un dispositif qui neutraliserait le rebond économique n'aurait rien fait contre elle.**
 
 ::etat:: **Ce n'est pas une objection nouvelle : c'est l'objection de L1.C17 § 4, restée sans réponse chiffrée depuis l'ouverture de la seconde partie du livre.** **Ce que ce chapitre ajoute est qu'elle porte un nom dans la littérature, qu'elle y est mesurée pour un objet voisin, et que les ordres de grandeur qu'on y trouve ne sont pas petits, sous les réserves que les auteurs posent eux-mêmes.**

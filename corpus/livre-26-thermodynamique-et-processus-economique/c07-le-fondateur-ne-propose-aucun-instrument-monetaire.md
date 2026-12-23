@@ -5,10 +5,10 @@ livre: 26
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-22
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S3
@@ -22,63 +22,8 @@ sources_primaires:
     url: "https://doi.org/10.3390/su1041195"
     etat_lecture: ouverte
     date_verification: 2026-10-01
-verifications_en_attente:
-  - "DÉCISIONS DE L'AUTEUR DU 2026-12-22, cochées le soir même, portées le même jour. Un : les restrictions de la ligne restreint par le rédacteur, ci-dessous, sont validées par l'auteur. Deux : le titre du chapitre devient celui que l'en-tête porte, borné au programme de 1975 ; l'adresse publique ne change pas. Trois : les titres des sections 1, 5 et 7 sont alignés sur le corps, le programme minimal de 1975, un vocabulaire à éprouver, un apport favorable. La ligne à décider par l'auteur, ci-dessous, est soldée pour les titres ; elle n'est pas réécrite. Reste en hypothèse, comme elle le dit, la question de savoir si les deux ressorts du dispositif relèvent des taxes et subventions que l'auteur de 1975 écartait ; restent les objections inscrites non résolues."
-  - "CORRECTION DU 2026-12-22, APRÈS AUDIT TIERS, sur le mot de l'auteur du même jour. Trois rapports de modèles tiers sur le lot ont été déposés ; ce sont des pistes, et chaque point porté ici a été relu sur la pièce par le rédacteur. Trois citations coupées avant une condition sont rendues entières : les prix justes (section 2), la durée finie de l'état stationnaire sauf stock inépuisable (section 4), la quatrième mesure du programme, valable jusqu'au solaire direct ou à la fusion (section 1). La section IV de l'article de 1975, non lue jusqu'ici, est lue et portée à la section 7 : l'impossibilité du recyclage complet y est dite pratique, non tirée directement de la loi de l'entropie. La pièce de 2009 s'appuie sur l'article d'Ayres de 1999, non sur le document de travail de 1998 : corrigé à la section 7. Portés au corps : le caractère minimal du programme, les mesures d'aide supplémentaires, la note sur l'agriculture, le passage sur le taux d'intérêt, la raison de répartition contre les taxes et subventions, le refus d'un plan de salut, les outils thermodynamiques que la critique tient pour utiles. Résumé récrit."
-  - "RESTREINT PAR LE RÉDACTEUR D'APRÈS LES RAPPORTS, À RELIRE PAR L'AUTEUR. Ouverture : les deux textes ne sont plus dits aller dans le même sens. Sections 2 et 3 : les deux ressorts du dispositif ne sont plus dits appartenir à la famille des taxes et subventions, ils lui sont rapprochés par ce chapitre. Section 5 : le défaut nommé est l'emploi vague du mot. Section 6 : l'objection à la conception du dispositif est dite par analogie, et une quatrième réserve est ajoutée. Section 8 : l'hypothèse finale est bornée à ce que le chapitre instruit. Aucune objection des rapports n'est rejetée."
-  - "À DÉCIDER PAR L'AUTEUR. Le titre du chapitre et ceux des sections 1, 5 et 7 ne sont pas touchés. Deux rapports jugent le titre plus large que la pièce : le programme de 1975 est dit minimal, et les autres textes de l'auteur ne sont pas lus. Le titre de la section 5 dit que le vocabulaire ne se transporte pas, alors que la critique demande prudence et épreuve empirique ; celui de la section 7 dit un seul apport favorable. La question de savoir si les deux ressorts du dispositif relèvent des taxes et subventions que l'auteur de 1975 écartait reste une hypothèse."
-  - "OBJECTIONS DES RAPPORTS NON RÉSOLUES, inscrites sans être dites levées. Dans le dossier : une économie solaire devra encore puiser dans la dotation terrestre, surtout pour les matières ; la qualification d'activités doit répondre au critère de répartition et à celui des générations futures que l'article oppose au marché ; l'article n'examine ni quotas échangeables ni financement accompagnant un plafond. Hors dossier, aucune pièce ouverte : les textes de 1977 et de 1979 sur la quatrième loi, l'article d'Ayres de 1999, la revue de Cleveland et Ruth, les réponses à la critique de 2009, l'architecture juridique des instruments du dispositif. Les textes de A41 et de l'inventaire qui l'applique n'ont pas été relus par cette correction. Renvois et états, relevés le 2026-12-22 : L26.C01, L16.C01, L16.C02, L16.C05, L17.C02 et L11.C13 en brouillon."
-  # PASSE DE SOURCES DU 2026-10-01 — lot 3 de l'anneau du Livre 1, sur le « On reprend » de
-  # l'auteur du 2026-10-01 (compte rendu du Moteur de 7 h 34). Règles V2 et W2 de l'auteur
-  # (2026-09-28), règle 12, règle éditoriale du 2026-09-08. STATUT ET TITRE INCHANGÉS. Huit
-  # sections, numéros conservés ; aucun chapitre ne vise un numéro de section de celui-ci.
-  # FERMETURES : aucune ne vise les pièces L26-01 et L26-12.
-  # CE QUE LE LIVRE 1 ÉCRIT DE CE CHAPITRE. L1.C17 § 4, vérifié : « les deux pièces de la
-  # réfutation » sont « portées par L26.C01 et L26.C07 ». La seconde est ici, ouverte.
-  # DEUX ENTRÉES RETIRÉES (S1, S2, `a_requalifier`) ; aucun numéro réattribué. DEUX ENTRÉES
-  # CRÉÉES ET OUVERTES : S3, Georgescu-Roegen 1975 ; S4, Hammond et Winnett 2009.
-  # CE QUE LA LECTURE A RETIRÉ, avec trace au corps : « rien ne le remplace » — l'auteur
-  # demande des régulations quantitatives et écarte les taxes et subventions (§ 2, titre de
-  # section changé) ; la critique de 2009 « seconde autorité indépendante » — elle s'appuie
-  # sur Ayres (§ 7) ; « les tiennent pour incompatibles » sans le conditionnel (§ 6).
-  # AJOUTÉ SUR PIÈCE : l'auteur préfère le déclin à l'état stationnaire (§ 4) ; la critique
-  # tient le recyclage parfait pour impraticable (§ 7).
-  # CORRECTIONS DE RÉDACTION, dont la trace est ici : chapeau, la citation de L26.C06, qui ne
-  # se lit plus dans ce chapitre, sort, et le corpus n'est plus dit sans texte de l'auteur
-  # (L1.C06 tient le livre de 1971) ; § 1, « Sept sur huit ne passent par aucune institution
-  # financière » sort ; § 6, « l'objection la plus directe que le Livre 26 ait reçue »
-  # devient une objection directe ; § 5, l'emploi du mot `entropie` par le corpus est mis au
-  # conditionnel, cette passe ne l'ayant pas relevé ; les capitales d'insistance sont
-  # ramenées au gras et les citations rendues dans la casse de la pièce.
-  # RENVOIS : L1.C06, L16.C02 entrent dans la liste ; les autres y restent, et cette passe ne
-  # les a pas examinés.
-  # COMPLÉMENT DU 2026-10-01, APRÈS d7c8605e — sans pièce nouvelle. Le § 5 gardait « Le patron
-  # des métaphores restituables [...] n'a pas été appliqué à ce mot-là », antérieur à
-  # l'arbitrage A41 de l'auteur (2026-09-08), que ce chapitre avait fait poser : le § 5 cite
-  # la règle dans les termes de l'auteur, et le § 8 dit la question tranchée. Trace au corps.
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 8 écrit « Il tient deux textes et non une controverse : aucune réponse des héritiers de la bioéconomie à la critique de 2009 n'est ouverte ». « Et il en existe » sort : aucune pièce ne le porte.
-  # Texte d'origine :
-  #   - "**LE CORPUS TIENT DEUX TEXTES ET NON UNE CONTROVERSE.** Aucune réponse des
-  #   héritiers de la bioéconomie à la critique interdisciplinaire n'est ouverte,
-  #   et il en existe. **Le chapitre établit ce que deux textes disent, pas l'état
-  #   d'un débat.** L'acquisition de rang 1 est une défense argumentée du
-  #   transport du vocabulaire thermodynamique en économie, écrite après 2009."
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — AU CORPS ET RÈGLE W2. Le chapeau écrit que L1.C06, vérifié, tient le livre de 1971 ouvert, et que ce chapitre ne le lit pas ; le § 8 écrit qu'il ne lit ni ce livre ni les textes où la quatrième loi est formulée, et le § 4 cite l'annonce, en 1975, d'« a new thermodynamic law » [S3]. Les années de formulation de la quatrième loi, que l'ancienne vérification donnait, ne sont portées par aucune pièce lue : elles sortent.
-  # Texte d'origine :
-  #   - "**L'OUVRAGE DE 1971 N'EST PAS OUVERT.** *The Entropy Law and the Economic
-  #   Process* est le livre ; ce chapitre a lu un article de trente-cinq pages qui
-  #   le résume et le prolonge. **La formulation explicite de la « quatrième loi »
-  #   est postérieure (1977, 1986) et n'est pas lue non plus.** Le corpus tient
-  #   donc l'auteur par un texte de synthèse, ce qui est mieux que rien et moins
-  #   qu'une lecture."
-  # DÉPLACÉE VERS « PORTÉE » le 2026-10-01 — RÈGLE W2. Le § 8 écrit qu'il établit qu'aucun point n'est monétaire, non qu'ils soient praticables. Le renvoi à L17.C03 sort : cette passe ne l'a pas vérifié.
-  # Texte d'origine :
-  #   - "**LE PROGRAMME EN HUIT POINTS N'A REÇU AUCUNE INSTRUCTION DE FAISABILITÉ
-  #   ICI.** Le chapitre établit qu'aucun de ses points n'est monétaire ; il
-  #   n'établit pas qu'ils soient praticables, ni qu'ils aient jamais été essayés.
-  #   **Trois d'entre eux — la baisse de population, l'interdiction des armements,
-  #   la fin de la mode — sont d'une difficulté politique qui n'est pas instruite
-  #   et que L17.C03 a rendue comparable, pas mesurable.**"
+verifications_en_attente: []
+  # 2026-12-23 : 5 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre lit, en partie, l'article de synthèse de 1975 de Nicholas Georgescu-Roegen, qui a introduit la loi de l'entropie en économie, et une critique interdisciplinaire de 2009 écrite par un thermodynamicien et un économiste. Le programme minimal que l'article propose compte huit points, interdictions, régulations, aide et changements de mœurs, dont aucun n'est monétaire ; l'auteur y tient que le marché ne peut pas protéger les générations futures même avec des prix justes, demande des régulations quantitatives de préférence aux taxes et subventions, et range parmi les mythes un état stationnaire qui ne durerait qu'un temps fini si les ressources accessibles sont finies. La critique tient les notions thermodynamiques pour des analogies à éprouver en économie, juge peut-être largement incompatibles l'analyse de l'exergie et la comptabilité des coûts qu'on voudrait fondre, juge douteuse la quatrième loi en s'appuyant sur un article d'Ayres de 1999 que le corpus n'a pas ouvert, et tient le recyclage parfait pour impraticable. Le chapitre en tire, en hypothèse, que le corpus ne peut pas se réclamer de cette filiation pour un levier monétaire, que l'état stationnaire n'est pas un refuge acquis dans cette tradition, et que le couplage d'une évaluation descriptive à une émission doit être défendu contre une objection voisine ; l'article de 1975 dit déjà que l'impossibilité d'un recyclage complet est pratique et non une conséquence directe de la loi de l'entropie."
 concepts: [entropie, sobriete, affectation_des_instruments, qualification_regenerative]
 renvois: [L1.C03, L1.C06, L1.C17, L8.C34, L11.C13, L16.C01, L16.C02, L16.C05, L17.C02, L17.C03, L26.C01, L26.C03, L26.C06]
@@ -126,7 +71,7 @@ renvois: [L1.C03, L1.C06, L1.C17, L8.C34, L11.C13, L16.C01, L16.C02, L16.C05, L1
 
 ::etat:: **Il ne s'arrête pas au refus du stationnaire.** Il écrit que la conclusion qui s'impose est que « the most desirable state is not a stationary, but a declining one », et que « the current growth must cease, nay, be reversed » [S3]. Il n'en fait pas un plan : quiconque croit pouvoir dessiner le salut écologique de l'espèce « does not understand the nature of evolution, or even of history », et un état de déclin qui ne tend pas vers l'anéantissement ne peut pas non plus, selon lui, durer toujours dans un environnement fini [S3]. Et il annonce qu'une loi pourrait un jour consacrer l'impossibilité d'un macrosystème perpétuellement durable : elle « may one day be explicitly recognized by a new thermodynamic law » [S3].
 
-::hypothese:: **L'échappatoire du corpus se rétrécit une seconde fois.** Après L17.C02, elle ne valait que dans un état stationnaire ; l'auteur de la tradition soutient que cet état ne dure qu'un temps fini si les ressources accessibles sont finies, et lui préfère le déclin, sans le dire durable non plus. Le corpus n'est pas tenu de le suivre — c'est une thèse contestée, et L26.C01, en brouillon, tient que la physique n'interdit pas le recyclage d'un stock constant —, mais il ne peut plus présenter l'état stationnaire comme un refuge acquis dans la tradition dont il se réclame.
+::hypothese:: **L'échappatoire du corpus se rétrécit une seconde fois.** Après L17.C02, elle ne valait que dans un état stationnaire ; l'auteur de la tradition soutient que cet état ne dure qu'un temps fini si les ressources accessibles sont finies, et lui préfère le déclin, sans le dire durable non plus. Le corpus n'est pas tenu de le suivre — c'est une thèse contestée, et L26.C01 tient que la physique n'interdit pas le recyclage d'un stock constant —, mais il ne peut plus présenter l'état stationnaire comme un refuge acquis dans la tradition dont il se réclame.
 
 ## 5. La critique interdisciplinaire : un vocabulaire à éprouver, non à transporter tel quel
 
@@ -178,4 +123,4 @@ renvois: [L1.C03, L1.C06, L1.C17, L8.C34, L11.C13, L16.C01, L16.C02, L16.C05, L1
 
 ::etat:: **Sa portée.** Il tient deux textes et non une controverse : aucune réponse des héritiers de la bioéconomie à la critique de 2009 n'est ouverte. Il ne lit de l'article de 1975 que les sections sur l'énergie et la matière accessibles, sur l'état stationnaire et sur le programme, et le passage sur le coût, et de la critique que le résumé et les sections sur l'analogie, sur Georgescu-Roegen, sur l'exergoéconomie et les conclusions. Il ne lit ni le livre de 1971 ni les textes où la quatrième loi est formulée. Et il n'instruit pas la faisabilité du programme en huit points : il établit qu'aucun point n'est monétaire, non qu'ils soient praticables.
 
-::hypothese:: **Pour ce que ce chapitre instruit, le danger ne vient pas d'une interdiction physique du recyclage d'un stock constant ; il vient de ce que le corpus fait dire à la physique, et de l'autorité qu'il croit tenir d'un auteur qui a écrit autre chose.** Les contraintes physiques de la régénération restent ouvertes (L26.C01 § 6, en brouillon).
+::hypothese:: **Pour ce que ce chapitre instruit, le danger ne vient pas d'une interdiction physique du recyclage d'un stock constant ; il vient de ce que le corpus fait dire à la physique, et de l'autorité qu'il croit tenir d'un auteur qui a écrit autre chose.** Les contraintes physiques de la régénération restent ouvertes (L26.C01 § 6).

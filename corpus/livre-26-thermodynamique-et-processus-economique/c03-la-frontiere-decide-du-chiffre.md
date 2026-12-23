@@ -5,10 +5,10 @@ livre: 26
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-23
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -23,73 +23,8 @@ sources_primaires:
     url: "https://res.mdpi.com/d_attachment/energies/energies-13-03036/article_deploy/energies-13-03036.pdf"
     etat_lecture: ouverte
     date_verification: 2026-12-20
-verifications_en_attente:
-  # PASSE DES SOURCES DU 2026-12-20, lot 2 du Livre 26, sur les mots de l'auteur du même jour « Oui, cette méthode » et « Oui, lot 2 ».
-  # Rédaction seule, instance 02 ; aucun état enregistré. S1 relue en entier hors références, S2 lue sur l'exemplaire téléchargé le même jour, annexes A et B exceptées.
-  - "DÉCISIONS DE L'AUTEUR DU 2026-12-23, portées le même jour sur son mot. Un : le rapport que les pièces nomment EROI s'appelle taux de retour énergétique dans le résumé et le corps, à la place de rendement énergétique net ; la définition dit que ce rapport est brut et que la seconde pièce convertit en brut un rapport net (page 32 du fichier, équation A4 ; page 23, environ 4 en brut, 3,9 après ajustement) ; le rendement du réseau, qui est un rendement de conversion, garde son nom. Le nom n'est pas encore au vocabulaire. Deux : le facteur voisin de quatre est retiré du résumé et de la section 4, aucun appariement à convention égale ne le portant. Trois : les titres des sections 1, 2 et 5 sont récrits sans jugement, et la phrase sur le falsifieur indécidable redescend en hypothèse, dite jugement du chapitre. Les lignes anciennes ci-dessous, les entrées de source et les renvois gardent l'ancien nom et ne sont pas réécrits."
-  - "CORRECTIONS DU 2026-12-23 D'APRÈS TROIS RAPPORTS D'AUDIT TIERS SUR LE LOT, relus sur les pièces par le rédacteur, sur le mot de l'auteur du même jour, pour information. Ce que deviennent deux lignes anciennes, sans être réécrites : celle qui dit que la revue de 2022 n'invoque pas l'étude de 2019 à son profit est fausse, la revue écrivant que ses résultats sont en parfait accord avec elle (page 10) tout en l'excluant de son échantillon (page 8) et en critiquant sa métrique (page 5) ; l'erreur était du rédacteur, le 2026-12-20, et l'entrée de source et la section 7 sont corrigées. Résumé : la plupart des combustibles et non tous, dix pour le plafond du charbon ; périmètre étendu par technologie et non système entier (pages 1 et 20 de la seconde pièce) ; les trois valeurs du photovoltaïque ; le piège énergétique rendu avec sa rapidité, son échelle et l'énergie discrétionnaire (page 20). Ouverture : les pièces mesurent des rendements en énergie, non en exergie. Section 1 : la citation du plafond de 8,7 retrouve sa condition, des moyennes mondiales (page 17) ; les deux références sur le stockage sont une analyse de scénario et un guide (page 17). Section 2 : le 3,9 reconstitué est dit. Section 3 : numérateur chez l'une, dénominateur chez l'autre (page 11) ; la sensibilité des indirects ne joue que dans un sens (page 32). Section 4 : l'analogie avec le droit passe en hypothèse. Section 5 : très probablement et très grossièrement, du mot de la pièce (pages 1 et 35) ; un rendement minimal ne peut pas être établi (page 6) ; le cas défavorable majore de moitié l'énergie des réseaux (page 32). Section 6 : la réserve sur le commerce international (page 16) ; la citation du piège retrouve son échelle. Cinq citations retrouvent la casse de la pièce. Non touchés et encore ouverts, à la décision de l'auteur : le nom de rendement énergétique net donné à un rapport que les pièces disent brut ; les titres des sections 1, 2 et 5 ; le facteur voisin de quatre ; les objections de portée du troisième rapport que le rédacteur n'a pas instruites."
-  - "DÉCISIONS DE L'AUTEUR DU 2026-12-22, cochées le soir même, portées le même jour. Un : le titre du chapitre devient celui que l'en-tête porte, la frontière, la conversion et les données séparent les deux harmonisations ; la section 3 s'intitule où elles divergent, trois écarts ; l'ouverture, la section 4 et la section 7 ne disent plus que la frontière décide seule ni que le désaccord n'est pas empirique ; le résumé est récrit, en quatre phrases. L'adresse publique ne change pas. Deux : la proposition de la section 5, calculer à la frontière la plus large disponible, est retirée ; le texte écrit ce que l'arbitrage A39, lu au registre des arbitrages, porte, et borne la condition d'échec sous la première source aux combustibles. Les quatre points de la ligne à décider du 2026-12-20, ci-dessous, sont soldés ; elle n'est pas réécrite, non plus que les vérifications anciennes qui disent le désaccord non empirique. Aucun auditeur tiers n'a vu ces passages récrits."
-  - "PASSE DU 2026-12-20, À DÉCIDER PAR L'AUTEUR, quatre points de doctrine que le rédacteur n'a pas tranchés. Un, le titre et la règle de la section 4 : les pièces montrent trois écarts et non un. La frontière, que le chapitre nomme. Le facteur de conversion de l'électricité : S1 divise la production par 0,3, S2 corrige ses investissements par 0,47 puis 0,688, et aucune des deux n'harmonise l'autre. Les données : S2 impute elle-même ses valeurs basses à son inventaire de matériaux et à des facteurs de performance réels. Le chapitre ne sait pas dire quelle part de l'écart revient à chacun ; « décide » ne tient donc que comme l'une de trois causes. Le titre du chapitre et celui de la section 3 ne sont pas touchés. Deux, l'énoncé qu'aucune des deux sources ne se trompe sur un fait : S2 écrit que la littérature surestime les systèmes réels, ce qui est un désaccord de fait ; le paragraphe est aligné, la question de savoir si le chapitre garde une thèse de pure convention reste à l'auteur. Trois, le motif de la proposition de la section 5 : elle retient la frontière la plus large parce que celle-ci compterait les réseaux, le stockage et le remplacement ; dans S2 l'étage étendu ajoute l'énergie de la chaîne d'approvisionnement, et ni le stockage ni l'adaptation des réseaux ne sont comptés à aucune frontière. L'hypothèse n'est pas touchée, un paragraphe d'état dit ce que la pièce compte. Quatre, le falsifieur de la section 5 : sous S1 l'électricité fossile est entre 10 et 12, du même ordre que l'électricité renouvelable ; que la condition d'échec ne tienne pas sous S1 vaut contre les combustibles, non contre l'électricité fossile."
-  - "PASSE DU 2026-12-20, ALIGNEMENTS APPLIQUÉS, pour information. Section 1 : la phrase sur l'électricité est rendue avec sa condition, l'équivalent d'énergie primaire, et un passage dit ce que cette convention fait au chiffre ; l'électricité fossile entre 10 et 12 est rapportée ; sur le stockage, la revue renvoie à deux études et ne tranche pas elle-même, et la citation retrouve son indice. Section 2 : les investissements indirects sont définis ; les valeurs au point d'usage sont ajoutées ; l'accord avec la littérature est rendu avec sa borne basse et l'exception du solaire à concentration ; la citation du résumé, dont deux parenthèses avaient été retirées sans coupe, est rendue exacte ; le classement est dit maintenu par construction ; la conclusion sur les fossiles est rendue avec ses réserves et n'est plus dite l'exacte inverse de la première. Section 3 : l'accord au périmètre standard n'est plus dit établi par les deux textes ; les appuis des 100 % sont ceux de la pièce, un rapport de deux pour l'éolien et de 1,6 à 3,1 pour le photovoltaïque, non de un et demi à trois ; les trois écarts sont nommés. Section 4 : les deux équipes ne disposent pas des mêmes données. Section 6 : douze pays ; le piège énergétique est attribué au travail antérieur que la pièce cite. Section 7 : l'étude de 2019 est le terme de comparaison de S2 et S1 l'écarte. Les capitales sont retirées de onze citations. Le résumé est aligné sur trois points."
-  - "ÉCARTS INTERNES AUX PIÈCES, relevés à la passe. Dans S2, le photovoltaïque au périmètre étendu vaut 1,8 au résumé, 1,6 au tableau 3 et 1,7 à la conclusion ; le chapitre garde 1,8, valeur du résumé qu'il cite, et le dit. La borne basse de la dispersion standard du photovoltaïque est 2,6 au texte et 2,8 à la figure. Dans S1 : 31 articles retenus à un endroit, 37 à un autre."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, sans être réécrites. La première : la note de contestation n'est toujours pas ouverte ; ce qui est lu, c'est que S1 ne cite ni S2 ni ses auteurs. La deuxième : l'étude de 2019 reste non ouverte ; S2 lui prête environ 3 en rendement net et environ 4 en rendement brut, 3,9 après ajustement, et ses propres valeurs sont brutes ; S1 ne l'invoque pas à son profit, elle la critique et l'écarte. La cinquième renvoie à L26.C08 et la sixième à L26.C11, la septième à L26.C12 : les trois sont en brouillon, sources ouvertes depuis le 2026-12-20 ; ce que la sixième dit du service final et ce que la septième dit du simple au double sont deux des points soumis à l'auteur au lot 1."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-20. La contrainte de lieu et son exception pour le climat sont à L24.C04 section 4, en brouillon, sources à requalifier. L11.C10 et L11.C24, que la section 6 nomme, sont en brouillon, sources à requalifier. L26.C01 est en brouillon, source ouverte."
-  - "**UNE CONTESTATION EXISTE ET LE CORPUS N'EN A PAS OUVERT LE TEXTE.** Le
-     groupe de recherche auteur de S2 a publié une note reprochant à S1 d'avoir
-     écarté son étude de la revue. **Le corpus n'en tient qu'un résumé produit
-     par un outil, CE QUI NE VAUT PAS OUVERTURE** (convention, tenue de la liste
-     des sources). **Aucune des deux affirmations en cause — que l'étude
-     remplissait les critères, et qu'aucune raison n'a été donnée — n'est tenue
-     par ce chapitre.** Ce qui est tenu, et qui suffit, est un fait publié par
-     S1 elle-même : **113 études trouvées, 31 retenues.**"
-  - "**BROCKWAY ET AL. (2019) N'EST PAS OUVERT DIRECTEMENT.** Cette étude est
-     l'estimation mondiale du rendement énergétique des fossiles que les deux
-     sources invoquent, chacune à son profit. **Le corpus ne la connaît qu'à
-     travers S2, qui la reformule dans sa propre nomenclature** et lui prête un
-     `EROIext` d'environ 3:1. **Un chiffre rapporté par un tiers n'est pas un
-     chiffre ouvert**, et celui-ci porte la comparaison centrale du chapitre."
-  - "**AUCUNE DES DEUX SOURCES N'EST ARBITRÉE, ET LE CHAPITRE NE PROPOSE PAS DE
-     LES DÉPARTAGER.** Il établit que leur désaccord n'est pas empirique. **Il
-     ne peut pas établir laquelle des deux frontières est la bonne, parce que
-     cela ne se démontre pas : cela se décide.** **Une décision de l'auteur est
-     requise et elle est formulée en § 5.**"
-  - "**AUCUN FLUX D'EXERGIE DISPONIBLE N'EST TENU.** La question 1 de la grille du
-     livre demandait un flux comparé à un besoin ; ce chapitre tient des
-     RAPPORTS, non des quantités. **Le corpus sait maintenant ce que rend une
-     unité investie, et toujours pas combien d'unités sont disponibles.**"
-  - "**A39, POSÉ PAR CE CHAPITRE, EST TRANCHÉ LE 2026-09-08 — DANS LA FORME
-     ET NON DANS LA VALEUR.** L'auteur décide qu'AUCUN COEFFICIENT UNIQUE ne sera
-     retenu : plusieurs frontières comparables, **analyse de sensibilité et
-     publication des conventions de calcul**. **F11 CESSE DONC D'ÊTRE
-     INDÉCIDABLE SANS DEVENIR DÉCIDABLE : il devient CONDITIONNEL**, éprouvable
-     dès que ces trois conditions seront réunies sur un cas — et elles ne le sont
-     sur aucun. **L26.C08 exécute la décision et ajoute le résultat que ce
-     chapitre n'avait pas vu** : la chaîne postérieure à l'extraction PLAFONNE le
-     rendement à elle seule, un rendement INFINI à l'extraction laissant le
-     pétrole à **8,7**, le gaz à **5,6** et les granulés de bois à **1,6**. **Le
-     désaccord de périmètre que ce chapitre avait identifié est donc mesurable
-     dans son ampleur** : un gaz de schiste passe de **83 à l'extraction à 5,2 au
-     point d'usage**. **Et la source fonde elle-même l'arbitrage** : « **it is
-     unreasonable to expect to arrive at a SINGLE VALUE** »."
-  - "**LA QUATRIÈME FRONTIÈRE EST CHIFFRÉE LE 2026-09-08 PAR L26.C11, ET ELLE
-     DONNE À CE CHAPITRE SON ÉCART LE PLUS LARGE.** Au service final, mesuré en
-     travail utile par comptabilité en exergie, **le rendement agrégé d'une
-     économie nationale est de l'ordre de 11 à 15 %.** **L'écart avec la frontière
-     du point d'usage est d'UN ORDRE DE GRANDEUR** — ce que ce chapitre soutenait
-     en général reçoit ici sa mesure la plus forte."
-  - "**CE CHAPITRE EST COMPLÉTÉ LE 2026-09-08 PAR L26.C12, ET LE COMPLÉMENT EST
-     GÊNANT POUR SA THÈSE : LA FRONTIÈRE NE SUFFIT PAS.** À frontière ÉGALE — le
-     rendement exergétique agrégé d'une économie nationale — les estimations
-     publiées vont **du simple au double** : 22 % contre 11 % pour les États-Unis
-     de 1970. **ET LES MOTIFS SONT DES CONVENTIONS, NON DES DÉSACCORDS EMPIRIQUES**
-     : apport alimentaire attribué au travail musculaire, rendements retenus pour
-     les véhicules, température de service de la chaleur industrielle, et surtout
-     **le facteur de conversion des renouvelables, pris entre 0,07 et 0,13 par les
-     analyses exergétiques et ÉGAL À 1,00 par l'Agence internationale de
-     l'énergie** — un facteur d'environ dix à lui seul. **CE CHAPITRE DOIT DONC
-     ÊTRE LU AVEC UN SECOND ÉTAGE : la frontière décide du chiffre, ET LES
-     CONVENTIONS DE CONVERSION EN DÉCIDENT ENCORE À L'INTÉRIEUR D'UNE FRONTIÈRE
-     DONNÉE.**"
+verifications_en_attente: []
+  # 2026-12-23 : 15 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre les deux harmonisations mondiales publiées du taux de retour énergétique et constate qu'elles donnent, sur les mêmes technologies, des rapports qui diffèrent fortement sans avoir été ramenés aux mêmes conventions, ce qui laisse indécidable sur ces pièces la branche énergétique du falsifieur de la contrainte physique. La première conclut que la plupart des combustibles thermiques, une fois comptée toute la chaîne qui va du gisement au point d'usage, tombent nettement sous dix, son tableau donnant dix pour le plafond du charbon, tandis que l'électricité hydraulique, éolienne et photovoltaïque se tient à dix ou au-dessus en équivalent d'énergie primaire, convention sous laquelle l'électricité fossile se tient entre dix et douze ; la seconde conclut qu'à son périmètre étendu, calculé par technologie et que ses auteurs disent plus proche de l'échelle du système, seule la grande hydroélectricité dépasse six, l'éolien terrestre valant deux virgule neuf, l'éolien en mer deux virgule trois, le photovoltaïque un virgule huit à son résumé, un virgule six à son tableau et un virgule sept à sa conclusion, et le solaire à concentration moins de un. Trois écarts les séparent, la frontière où l'on ferme le système, le facteur de conversion de l'électricité et les données retenues, dont le chapitre ne sait pas dire les parts : les deux premiers relèvent de conventions déclarées, le troisième est un désaccord de fait. Le chapitre en tire une règle de méthode, nommer la frontière et le facteur de conversion de tout taux de retour cité, retire sa proposition d'une frontière unique devant l'arbitrage de l'auteur, qui demande plusieurs frontières, une analyse de sensibilité et des conventions publiées, et verse deux résultats latéraux : le taux de retour varie du simple au quintuple selon le pays pour une même technologie, et une pénétration rapide des renouvelables peut, à l'échelle du système, réduire l'énergie discrétionnaire qui parvient à la société pendant qu'augmente la consommation d'énergie primaire, ce que la seconde source rapporte d'un travail antérieur de ses auteurs."
 concepts: [entropie, decouplage, sobriete, limites_planetaires, robustesse, bareme, taux_de_retour_energetique]
 renvois: [L11.C10, L11.C13, L11.C24, L18.C04, L18.C09, L24.C03, L24.C04, L26.C01, L26.C02, L26.C08, L26.C11, L26.C12]
