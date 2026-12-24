@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C10
-titre: "La dégradation est un coût, l'amélioration n'est pas un revenu"
+titre: "Le cadre de comptabilité des écosystèmes déduit la dégradation du revenu, et renvoie l'amélioration à son agenda de recherche"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -17,6 +17,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
+  # 2, 3, 4, 6 et 7 disent ce que la pièce porte ; le titre du chapitre dit « le cadre » et non « la norme
+  # », les comptes de revenu n'étant pas dans la partie adoptée comme norme. La thèse de l'ancien titre est
+  # au corps, sous hypothèse, avant la section 1. NON TOUCHÉ : « la dette de L26.C10 est payée » au corps,
+  # la confirmation de L1.C15, et le résumé. Les lignes ci-dessous datent d'avant ces décisions : ce
+  # qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste
+  # demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 1 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : le statut de norme
@@ -151,13 +158,15 @@ concepts: [essentiel_insolvable, valorisation_des_communs, indicateur_de_progres
 renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04, L24.C05, L26.C10, L18.C11, L19.C08, L18.C12, L18.C13, L18.C14]
 ---
 
-# La dégradation est un coût, l'amélioration n'est pas un revenu
+# Le cadre de comptabilité des écosystèmes déduit la dégradation du revenu, et renvoie l'amélioration à son agenda de recherche
 
 ::etat:: **L26.C10 a laissé une dette : le corpus ne savait pas par quelle rubrique une activité qualifiée entrerait dans les comptes**, et sans cette chaîne aucune affirmation sur un rapport de pression à activité n'était soutenable, ni dans un sens ni dans l'autre. **L17.C05 avait par ailleurs rouvert la question du stock et l'avait routée vers ce livre, qui ne l'avait jamais reçue.** **Ce chapitre paie l'une et reçoit l'autre.**
 
 ::etat:: **Ce qui est ouvert, exactement** [S1]. C'est l'édition de 2024 de la comptabilité des écosystèmes du Système de comptabilité environnementale et économique des Nations unies, relue sur l'exemplaire à la passe du 2026-12-19 ; les pages données sont celles du fichier, le folio imprimé étant la page moins trente-trois. La pièce dit elle-même ce que l'adoption de mars 2021 couvre (p. 36) : la Commission de statistique « adopted chapters 1 to 7 of SEEA EA, describing the accounting framework and the physical accounts as an international statistical standard; recognized that chapters 8 to 11 of SEEA EA describe internationally recognized statistical principles and recommendations for the valuation of ecosystem services and assets », et « noted that SEEA EA chapters 12 to 14 described the applications and extensions of ecosystem accounting ». Elle ajoute que la Commission « recognized the need to resolve the outstanding methodological concerns related to chapters 8 to 11 on valuation » (p. 5). Les trois emplacements que ce chapitre lit sont de ce côté-là : le compte d'actif en valeur monétaire est au chapitre 10, la séquence ajustée au chapitre 11, et la phrase sur ce qui n'est pas du revenu au chapitre 12. Sont lus en entier la préface, le début du chapitre 1, le chapitre 10 jusqu'au § 10.43, le chapitre 11, la fin du chapitre 12 et l'agenda de recherche ; les chapitres 3 à 7, qui portent les comptes physiques, ne sont pas lus. La même pièce est portée par L18.C02, en brouillon, source ouverte le 2026-12-18 sur le même exemplaire ; L1.C09, vérifié, porte le partage de l'adoption sur la version de 2021.
 
-## 1. La norme existe, et c'en est une
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Dans les comptes que ce cadre décrit, la dégradation est un coût et l'amélioration n'est pas un revenu : le corpus y lit une asymétrie de structure, qui pèse sur tout dispositif voulant lire son résultat dans ces comptes. La pièce écrit moins : sa séquence ajustée déduit la dégradation, n'ajoute pas l'amélioration, et renvoie les écritures de l'amélioration à son agenda de recherche (§ 3) ; aucun de ces comptes n'est dans la partie adoptée comme norme statistique (§ 1). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Le cadre, et ce qui en est norme statistique
 
 ::etat:: **Le cadre ouvert ici n'est pas une proposition de recherche, et il n'est norme que pour une partie** [S1]. La Commission de statistique des Nations unies en a adopté en mars 2021 les chapitres 1 à 7, le cadre comptable et les comptes physiques, comme norme statistique internationale ; elle a reconnu les chapitres 8 à 11, sur la valeur monétaire, comme principes et recommandations statistiques pour les pays qui entreprennent cette évaluation, et elle a pris note des chapitres 12 à 14. Il est publié conjointement par sept institutions.
 
@@ -165,7 +174,7 @@ renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04,
 
 ::etat:: **Son ambition est énoncée sans détour** dans sa préface : *« environmental degradation will be reflected in balance sheets and can be recognized as A COST IN THE MEASUREMENT OF ECONOMIC GROWTH »*.
 
-## 2. Trois emplacements, et une opération de restauration les traverse tous
+## 2. Trois emplacements comptables pour une restauration
 
 ::hypothese:: **Premier emplacement : le service acheté.** Payer une restauration, c'est acheter un service, et le corpus tient ce service pour une production qui entre dans les agrégats de production comme une autre — salaires, consommations intermédiaires, valeur ajoutée. La pièce ne l'écrit pas : ce classement relève du Système de comptabilité nationale (SCN), auquel elle renvoie et que ce chapitre n'ouvre pas sur ce point.
 
@@ -183,7 +192,7 @@ renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04,
 
 ::etat:: **Ce que la pièce écrit de cette absence** [S1]. Le tableau 11.3 (p. 310) porte les lignes « less Ecosystem degradation », « Degradation-adjusted net value added », « Degradation-adjusted net operating surplus », « Degradation-adjusted disposable income » et « Degradation-adjusted net saving » ; le mot d'amélioration n'y figure pas, relevé par script sur la page. Le paragraphe qui commente le tableau le dit : « Similar considerations apply to incorporating the effects of changes in ecosystem asset values other than ecosystem degradation, such as ecosystem enhancement and ecosystem conversion. However, the accounting entries required for these other changes in the value of ecosystem assets require further investigation and will be considered under the SEEA EA research and development agenda. » (§ 11.72, p. 309). Les chapitres 1 et 2 annonçaient pourtant les deux ajustements : des agrégats « adjusted for ecosystem degradation and enhancement » (§ 1.40, p. 46), et des « aggregate measures of income and wealth adjusted for the enhancement and degradation of ecosystem assets. These accounts are described in chapter 11. » (§ 2.45, p. 71). La même séquence étend par ailleurs le revenu : « it is necessary that, in addition to deducting measures of ecosystem degradation, the income measures themselves be extended to incorporate the generation and use of ecosystem services » (§ 11.71, p. 309).
 
-## 3. L'asymétrie, dans les termes de la norme elle-même
+## 3. Ce que la pièce écrit de la dégradation, de l'amélioration et du revenu
 
 ::etat:: **La pièce écrit que certaines variations de valeur d'actif ne sont pas du revenu, et la phrase a un sujet** [S1] : « These other changes in asset values are accounted for following national accounting treatments as either other changes in volume (resulting, for example, from catastrophic losses) or revaluations. Importantly, these entries are not considered part of income in a national accounting context. » (§ 12.48, p. 329).
 
@@ -201,7 +210,7 @@ renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04,
 
 ::hypothese:: **« Choix comptable assumé » va plus loin que la pièce, et l'asymétrie de temps tient par son mécanisme.** La pièce n'écrit pas qu'elle a choisi de ne pas compter l'amélioration : elle écrit que la question demande une étude supplémentaire, et elle la renvoie à son agenda de recherche. Le report dans le temps, lui, se lit dans ses définitions : l'amélioration est une hausse de la valeur actuelle nette des services attendus (§ 10.15), et ces services sont traités comme un revenu de la période où ils sont rendus (§ 11.71 et § 12.48). La pièce donne aussi le modèle de la déduction : « The equivalent outcome from an extended sequence of accounts is the attribution of ecosystem degradation as a cost against the income of institutional sectors. » (§ 11.64, p. 308), l'équivalent étant celui de la consommation de capital fixe. Que l'asymétrie soit alors celle que la comptabilité nationale applique déjà au capital produit, dont l'usure est un coût et dont l'accroissement n'est pas un revenu, est une inférence que la pièce ne fait pas. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. Ce que cela fait au rapport, et la dette de L26.C10 est payée
+## 4. Ce que ces inscriptions font à un rapport de pression sur activité
 
 ::etat:: **La chaîne manquante est désormais écrite.** Payer une restauration produit **deux inscriptions de sens contraire au regard d'un rapport de pression à activité**. **Au dénominateur** : le service acheté, qui accroît l'activité mesurée de la période. **Au numérateur** : rien — l'amélioration écologique n'entre dans aucun agrégat de revenu de la même période.
 
@@ -221,7 +230,7 @@ renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04,
 
 ::hypothese:: **Une troisième borne : l'amélioration n'est pas l'entretien.** La pièce définit l'amélioration comme ce qui va au-delà du simple maintien de l'état d'un actif (§ 10.15, rapporté à la section 2). Un entretien qui maintient l'état sans l'améliorer ne reçoit donc aucune ligne d'amélioration, et s'il évite un déclin, il se lit dans ces comptes comme une dégradation qui n'est pas déduite. Ce que ce chapitre lit sur l'amélioration ne se transporte pas tel quel à l'entretien dont parle L1.C15, vérifié ; et « traitement délibéré », au paragraphe qui précède, rencontre la même réserve qu'à la section 3 : la pièce déclare la question à l'étude. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 6. Les deux frontières que la norme se donne, et le corpus doit les reprendre
+## 6. Les deux frontières que le cadre se donne
 
 ::etat:: **Première frontière : la valeur d'échange.** La norme applique *« the concept of exchange values in line with standard economic accounting principles »*, et avertit que ces valeurs *« will not be equivalent to monetary values that incorporate the WIDER SOCIAL BENEFITS of ecosystems »*, dont la mesure *« EXCEEDS THE SCOPE of SEEA EA »*.
 
@@ -231,7 +240,7 @@ renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04,
 
 ::etat:: **La pièce le redit pour ses valeurs d'actif** [S1]. Les estimations du compte d'actif monétaire « cannot be interpreted as reflecting a complete or universal measure of the value of nature » (§ 10.1, p. 266) ; et sa présentation d'ouverture précise que les valeurs d'échange « do not include the monetary value of the wider social benefits of ecosystems, including their non-use values » (p. 36).
 
-## 7. L'état d'application, et il tempère tout ce qui précède
+## 7. L'état d'application
 
 ::etat:: **Au moment de l'adoption en mars 2021, plus de trente-quatre pays compilaient des comptes écosystémiques SUR UNE BASE EXPÉRIMENTALE** [S1]. La norme elle-même prévoit qu'il faudra *« refine and revise the content of SEEA EA in the future »*.
 

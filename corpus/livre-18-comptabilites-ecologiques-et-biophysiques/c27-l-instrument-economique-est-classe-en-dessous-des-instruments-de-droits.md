@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C27
-titre: "L'instrument économique est classé en dessous des instruments de droits, pour l'objet même du dispositif"
+titre: "Trente-sept instruments de politique évalués : ce que l'IPBES retient des instruments économiques et des instruments de droits"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2 à
+  # 4 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. NON TOUCHÉ : « aucun des quatre instruments mis en avant n'appartient à la famille du
+  # dispositif » (§ 1), « le résultat le plus défavorable au dispositif » et l'obligation d'examen (§ 2), le
+  # rapprochement avec la descente d'échelle (§ 3), les deux programmes (§ 4). Les lignes ci-dessous datent
+  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
+  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, sur le mot de l'auteur du même jour : « Oui, corrige », après l'audit
   # tiers du lot 5 par trois modèles. PORTÉ : ouverture (objet du chapitre à la lettre) ; § 1 (troisième
   # constat cité sans gras, réserve périmée retirée, libellés du tableau 6.2 relus sur l'image) ; § 2
@@ -105,11 +112,13 @@ concepts: [affectation_des_instruments, qualification_regenerative, communs, bar
 renvois: [L18.C25, L18.C26, L24.C06, L11.C30, L12.C01, L15.C04]
 ---
 
-# L'instrument économique est classé en dessous des instruments de droits, pour l'objet même du dispositif
+# Trente-sept instruments de politique évalués : ce que l'IPBES retient des instruments économiques et des instruments de droits
 
 ::etat:: **La pièce dit elle-même son objet** [S1] : « The overarching objective of Chapter 6 is to provide options which enable a system wide transformation towards just and sustainable futures by incorporating nature's diverse values in decisions made by diverse actors. » (p. 1). Elle évalue pour cela le potentiel d'instruments de politique publique. Ce paragraphe écrivait jusqu'au 2026-12-24 que ce chapitre « est celui que la pièce CRITERE-L25 réclamait sans le savoir » : c'est une lecture du corpus, que la pièce ne porte pas, et elle revient à l'auteur.
 
 ::etat:: **Ce qui est ouvert, exactement** [S1]. C'est le chapitre 6 de l'évaluation que la plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature, dans sa version de texte définitive avant mise en page (note 1). Depuis la passe du 2026-12-19 sont lus en entier son résumé exécutif et ses quinze constats, sa section 6.2 sur les instruments et les initiatives, et sa section 6.3.2.3 sur les paradigmes économiques ; le tableau des treize instruments économiques et la figure qui compare les quatre types sont lus sur l'image. La même pièce est portée par L18.C29 et L18.C30, en brouillon, source ouverte le 2026-09-30, qui en ont lu la section 6.2.2 avec ses tableaux, et par L1.C31, vérifié ; L18.C31, en brouillon, source ouverte depuis sa passe du même jour, en porte la section 6.5.
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'instrument économique est classé en dessous des instruments de droits, pour l'objet même du dispositif : le passage par la monnaie ne serait donc pas la voie naturelle, une évaluation intergouvernementale lui préférant une voie que le corpus n'avait pas examinée. La pièce écrit moins : elle compare des types d'instruments sur leur potentiel à traiter des valeurs diverses, elle ne classe aucun instrument monétaire, et elle n'écrit rien du passage par la monnaie (§ 2). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Trente-sept instruments, quatre types, et ce que l'évaluation retient
 
@@ -127,7 +136,7 @@ renvois: [L18.C25, L18.C26, L24.C06, L11.C30, L12.C01, L15.C04]
 
 ::hypothese:: **Des instruments d'allocation figuraient donc parmi les treize, et aucun n'est le dispositif.** Les paiements pour services écosystémiques, les subventions environnementales et les transferts fiscaux écologiques allouent de l'argent contre une action de conservation ou un indicateur écologique ; ils sont classés plus incrémentaux, ni en tête ni au bas du tableau. Aucun des treize n'est une émission de monnaie : le chapitre ne nomme aucune banque centrale, relevé par script, et, hors de sa bibliographie, ne parle de monnaies que pour des monnaies communautaires citées parmi les pratiques de la décroissance, dont il cite aussi les taux d'intérêt parmi les moyens (p. 56). « N'est pas un mécanisme d'allocation » tient pour les deux instruments mis en avant, et ne dit pas que les mécanismes d'allocation sont au bas du classement. L18.C29 § 7 écrit la même borne : le dispositif échappe au verdict direct, et se prive du même coup de tout précédent. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 2. Le type d'instrument du dispositif est classé en dessous, pour l'objet même qu'il vise
+## 2. La quatrième constatation : instruments socioculturels et de droits coutumiers, instruments économiques et juridiques
 
 ::etat:: **La quatrième constatation, avec sa cote** [S1] : « Socio-cultural, and customary-rights-based policy instruments, which show higher potential to operationalize diverse values than economic and legal instruments, are used to a limited extent in existing governance approaches (well established). » (p. 2). La cote ferme la phrase entière, qui porte sur l'emploi limité de ces instruments autant que sur leur potentiel.
 
@@ -149,7 +158,7 @@ renvois: [L18.C25, L18.C26, L24.C06, L11.C30, L12.C01, L15.C04]
 
 ::etat:: **Cette obligation a été reprise depuis.** L18.C30, en brouillon, source ouverte le 2026-09-30 sur la même pièce, a lu ce que l'évaluation écrit des instruments socioculturels et coutumiers, avec leurs tableaux ; son § 5 écrit que l'obligation ouverte ici est déchargée au niveau de l'évaluation, non au niveau des travaux évalués. « Il n'a jamais examiné » date donc de l'écriture de ce chapitre.
 
-## 3. L'affichage international et la pratique de terrain ne coïncident pas
+## 3. La cinquième constatation : ce que les initiatives déclarent, et ce que les projets de terrain traitent
 
 ::etat:: **La cinquième constatation chiffre l'écart** [S1]. Sa phrase de tête, seule à porter la cote, dit autre chose : les initiatives centrées sur la biodiversité « could act as bridging organizations or brokers of knowledge and values of nature (well established) » (p. 2). L'écart vient ensuite : « Still, diverse values are more prominent in international biodiversity-centered initiatives, than in place-based implementation cases. The assessment of 46 international biodiversity-centered initiatives highlighted that their majority (91%) explicitly foster the use of policies and policy support tools to incorporate the diverse values of nature in governance. However, the analysis of place-based projects linked to the same initiatives indicated that only 23% of the place-based projects addressed intrinsic, instrumental, and relational values, 39% addressed two value dimensions, while the rest (37%) addressed only one value dimension. » (p. 2). Le rapprochement des deux chiffres est donc fait par le résumé de la pièce ; le paragraphe suivant dit ce que chacun compte.
 
@@ -161,7 +170,7 @@ renvois: [L18.C25, L18.C26, L24.C06, L11.C30, L12.C01, L15.C04]
 
 ::hypothese:: **« Neuf sur dix contre un sur quatre » rapproche deux mesures différentes.** Neuf sur dix est la part des initiatives dont le site évoque plus d'une approche de la valeur ; un sur quatre est la part des cas qui traitent les trois types de valeur à la fois. À mesure égale, l'écart est plus étroit : six initiatives sur dix nomment la valeur intrinsèque sur leur site, ce qui borne par le haut la part de celles qui nomment les trois types, contre un cas sur quatre qui les traite ; et près de six cas sur dix incluent des approches de valeurs diverses, contre neuf sites sur dix qui en évoquent. Le rapprochement des deux chiffres est celui du résumé de la pièce ; l'écart existe, sa proportion est à reprendre. Et un cas par initiative, retenu parce qu'il met en valeur une gouvernance transformatrice, ne mesure pas la pratique de terrain de cette initiative. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. Une septième constatation nomme deux programmes que le corpus a déjà croisés
+## 4. La septième constatation : les initiatives internationales du champ économique
 
 ::etat:: **Les initiatives internationales du champ économique soutiennent la reprise de la valorisation par la politique publique** [S1, *well established*], **en fournissant des orientations sur l'usage robuste et pertinent des méthodes disponibles.** **Deux sont nommées** : le programme sur l'économie des écosystèmes et de la biodiversité, et le partenariat mondial de comptabilité de la richesse et de valorisation des services écosystémiques.
 

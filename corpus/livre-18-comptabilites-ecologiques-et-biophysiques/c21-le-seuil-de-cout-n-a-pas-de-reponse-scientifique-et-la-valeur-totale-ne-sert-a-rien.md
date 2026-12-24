@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C21
-titre: "Le seuil de coût n'a pas de réponse scientifique, et la valeur totale ne sert à rien"
+titre: "Le coût inacceptable n'a pas de réponse scientifique, et la valeur totale n'aide pas à juger une décision"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2,
+  # 3, 5 et 6 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant
+  # la section 1. Le compte « la quatrième fois » est retiré (§ 7). NON TOUCHÉ : le critère « même pas
+  # général » (§ 1), les deux dispositifs que le corridor supposerait (§ 2), l'objection de la valeur totale
+  # faite au barème (§ 3), « deux familles de défaillance » (§ 4), « on ne compare pas un rendement à un
+  # insubstituable » (§ 6), le droit borné par un seuil (§ 7). Les lignes ci-dessous datent d'avant ces
+  # décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est
+  # périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 4 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : « le plaidoyer ne
@@ -101,13 +109,15 @@ concepts: [valorisation_des_communs, essentiel_insolvable, limites_planetaires, 
 renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 ---
 
-# Le seuil de coût n'a pas de réponse scientifique, et la valeur totale ne sert à rien
+# Le coût inacceptable n'a pas de réponse scientifique, et la valeur totale n'aide pas à juger une décision
 
 ::etat:: **Ce chapitre reprend là où l'argument de non-falsifiabilité s'arrêtait** [S1]. **Puisque aucun des deux paradigmes ne peut être tranché, l'auteur demande ce qu'une société engagée dans la soutenabilité peut néanmoins décider.** **Sa réponse est qu'un argument PERSUASIF — non démonstratif — peut être construit pour préserver certaines formes déterminées de capital naturel.**
 
 ::etat:: **Les formes qu'il nomme** [S1, conclusion] : prévenir les pertes massives de biodiversité et la déforestation, protéger les écosystèmes et leurs habitats ; préserver les ressources de support de vie que sont le climat global et la couche d'ozone ; **limiter l'accumulation de polluants toxiques** ; et **rester à l'intérieur des autres limites planétaires.**
 
 ::etat:: **La pièce donne ce plaidoyer avec ses limites** [S1]. Les traits qui distinguent ces formes de capital naturel ne disent pas jusqu'où les préserver : « it does not give an answer to what extent and at what costs these forms of natural capital should be preserved » (p. 110). Préserver n'est pas tout préserver : ne pas garder la totalité des écosystèmes n'implique pas de perdre leurs fonctions de support de la vie, mais « no one knows how much more biodiversity can be ‘safely’ lost without endangering the future of humankind » (p. 112). Et la pièce trouve beaucoup moins de raisons de s'inquiéter pour les ressources, sans dire qu'il n'y en a aucune : « there seems to be much less reason for being concerned about natural capital as a provider of resource input for the production of consumption goods and services » (p. 122).
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Le seuil de coût n'a pas de réponse scientifique, et la valeur totale ne sert à rien : un barème qui s'appuierait sur une valeur totale de la nature n'aurait donc pas de fondement. La pièce écrit moins : ces estimations n'aident pas à juger si une décision d'épuisement est tolérable, parce qu'une telle décision porte sur des valeurs marginales (§ 3), et la recherche peut éclairer le choix du seuil sans le fixer (§ 1). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Le seuil de coût, et ce que l'auteur en dit exactement
 
@@ -119,11 +129,11 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::hypothese:: **CELA DONNE À CRITERE-L25 UNE CONTRAINTE DE PLUS, ET ELLE EST GÊNANTE.** La pièce de conception demande **qui sélectionne, selon quel critère, par quelle autorité**. **La réponse de ce texte ajoute que le critère n'est même pas GÉNÉRAL** : il dépend du contexte. **Un barème universel qui fixerait un seuil unique pour toutes les activités, tous les territoires et toutes les périodes contredirait donc cette conclusion**, quand bien même il déclarerait son seuil politique.
 
-## 2. L'alternative est binaire, et le corpus ne s'est pas rangé
+## 2. Deux réponses, pour l'essentiel, et celle que Neumayer retient
 
 ::etat:: **L'auteur pose, pour l'essentiel, deux réponses** [S1] : « There are basically two possible answers to this dilemma. » (p. 119). **PREMIÈRE OPTION : ignorer le coût d'opportunité.** C'est le standard minimal de sécurité dans sa forme originelle, établi indépendamment des coûts. **Il en cite deux formulations.** L'une pose un « inviolable right of future generations to be free of intergenerational environmental damages », d'où suivrait l'obligation d'identifier toutes les activités causant des dommages de long terme et de les interdire « regardless of the cost ». L'autre demande de préserver tout le stock : « it is best to at least provisionally assume that we are at or below the range of sustainable stock levels and allow no further decline in natural capital. This ‘constancy of total natural capital’ rule can thus be seen as a prudent minimum condition for assuring sustainability, to be abandoned only when solid evidence to the contrary can be offered. » (p. 120).
 
-::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : « L'auteur pose deux options et une seule autre n'existe pas » [S1]. La pièce écrit « basically », et non qu'il n'en existe aucune autre. Elle trouve de bonnes raisons aux deux : « There are good reasons for both options, but the concluding Section 4.5 argues in favour of the second option and against ignoring opportunity costs. » (p. 108). Et l'auteur de la norme d'origine n'ignorait pas le coût par principe : il le tenait pour faible — il « always argued that the costs of preservation, if properly undertaken, would be relatively small » (note 5, p. 124). Le titre de cette section dit l'alternative binaire ; il n'est pas touché.
+::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : « L'auteur pose deux options et une seule autre n'existe pas » [S1]. La pièce écrit « basically », et non qu'il n'en existe aucune autre. Elle trouve de bonnes raisons aux deux : « There are good reasons for both options, but the concluding Section 4.5 argues in favour of the second option and against ignoring opportunity costs. » (p. 108). Et l'auteur de la norme d'origine n'ignorait pas le coût par principe : il le tenait pour faible — il « always argued that the costs of preservation, if properly undertaken, would be relatively small » (note 5, p. 124). Le titre de cette section a dit l'alternative binaire jusqu'au 2026-12-24.
 
 ::etat:: **SECONDE OPTION : borner le coût** [S1]. C'est le standard minimal tel qu'il a été réinterprété avec le temps — préserver **sauf si les coûts sont « unacceptably high »**, ces coûts étant les coûts d'opportunité nets des bénéfices attendus de la préservation. **L'auteur souligne la conséquence** : ainsi entendu, le standard « should be built upon environmental valuation, not replace it. It is not an alternative to valuation efforts, but an extension and qualification of valuation. » (p. 120 et 121).
 
@@ -131,7 +141,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::hypothese:: **LE CORPUS N'A JAMAIS DIT DE QUEL CÔTÉ IL SE RANGE, ET SON CORRIDOR SUPPOSE UNE RÉPONSE.** **Un corridor qui se ferme quelle que soit la dépense qu'il impose relève de la première option. Un corridor qui s'élargit quand la fermeture coûte trop relève de la seconde.** **Ce sont deux dispositifs différents, pas deux réglages du même.** **À porter à CRITERE-L25 : c'est un arbitrage de l'auteur du corpus, et il commande le reste.**
 
-## 3. La valeur totale ne sert à rien, et cela atteint le barème
+## 3. Les estimations de la valeur totale des écosystèmes, et ce que Neumayer leur reproche
 
 ::etat:: **L'auteur rapporte les estimations de valeur totale des écosystèmes mondiaux** [S1]. Une évaluation de 1997 donne une fourchette de 16 à 54 mille milliards de dollars, « with a central estimate of US$33 trillion (or US$46 trillion in 2007 constant dollars) », à comparer à un produit mondial qu'elle situait à environ 18 mille milliards par an ; une reprise de 2014 monte à 125 mille milliards en dollars constants de 2007 (p. 118). **Il rapporte aussi une position selon laquelle cette valeur serait virtuellement infinie**, la valeur de la biodiversité étant « the value of everything there is ».
 
@@ -143,7 +153,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::hypothese:: **CE QUE CELA N'ÉTABLIT PAS.** **L'objection ne condamne pas le dispositif : elle lui interdit UNE justification.** Un barème peut être marginal de part en part — payer pour un acte, pas pour un stock. **Mais alors il ne peut pas se réclamer de la valeur de la nature pour fixer son échelle**, et le corpus doit vérifier qu'il ne le fait nulle part.
 
-::hypothese:: **Ce que la pièce vise est plus étroit que ce que le résumé en tire.** Son grief porte sur des estimations de la valeur totale des écosystèmes, employées pour juger une décision de prélèvement. Ce que vaut un acte est une grandeur marginale, et la pièce demande que la norme s'appuie sur l'évaluation : « SMSs should be built upon environmental valuation, not replace it. » (p. 120-121). Elle écarte en revanche la conservation en valeur : « preserving natural capital in value terms is not a reasonable conclusion from the evidence » (p. 122). Dire qu'elle atteint toute émission proportionnée à la valeur d'une régénération va donc plus loin qu'elle ; le titre du chapitre aussi, qui n'est pas touché. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **Ce que la pièce vise est plus étroit que ce que le résumé en tire.** Son grief porte sur des estimations de la valeur totale des écosystèmes, employées pour juger une décision de prélèvement. Ce que vaut un acte est une grandeur marginale, et la pièce demande que la norme s'appuie sur l'évaluation : « SMSs should be built upon environmental valuation, not replace it. » (p. 120-121). Elle écarte en revanche la conservation en valeur : « preserving natural capital in value terms is not a reasonable conclusion from the evidence » (p. 122). Dire qu'elle atteint toute émission proportionnée à la valeur d'une régénération va donc plus loin qu'elle ; le titre du chapitre aussi, jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ## 4. La structure du passager clandestin, et ce n'est pas une fraude
 
@@ -157,7 +167,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::hypothese:: **ET C'EST PEUT-ÊTRE UN ARGUMENT POUR LE DISPOSITIF, QUI NE DOIT PAS ÊTRE SURJOUÉ.** Un instrument qui RÉMUNÈRE la préservation modifie le calcul du passager clandestin, puisque le protecteur capte alors une contrepartie. **Mais le corpus n'a pas montré que la contrepartie couvre l'écart, et l'ampleur de cet écart n'est pas chiffrée.** **La réponse n'est pas acquise : elle est disponible.**
 
-## 5. Deux ordres de grandeur pour le corridor, et ils sont mondiaux
+## 5. Deux estimations mondiales de coût : la biodiversité et le climat
 
 ::etat:: **Pour la biodiversité** [S1, d'après un rapport de 2020] : « To reverse the decline in biodiversity by 2030, our analysis suggests that, globally, we need to spend between US$ 722–967 billion each year over the next ten years. That puts the biodiversity financing gap at an average US$ 711 billion or between US$ 598–824 billion per year. » (p. 119). Le premier chiffre est un besoin de dépense annuel, le second l'écart entre ce besoin et ce qui est dépensé.
 
@@ -165,21 +175,21 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::etat:: **L'auteur en tire une comparaison** [S1] : « These estimates suggest that the direct cost of biodiversity protection, while very large, is much smaller than that of drastically reducing greenhouse gas emissions. » (p. 119). Et il précise que les coûts principaux de la protection de la biodiversité sont indirects — le blocage du développement économique sur une partie du territoire d'un pays.
 
-::etat:: **Trois précisions sur ces chiffres** [S1]. L'écart de financement de la biodiversité est une moyenne dans une fourchette : « an average US$ 711 billion or between US$ 598–824 billion per year » (p. 119). L'auteur les donne avec réserve : « Although such figures should always be treated with care, they give some tentative indication of the very large magnitude of costs for biodiversity protection. » (p. 119). Et ils ne répondent pas mieux que la valeur totale à la question d'une décision : ils sont introduits par « While not directly tackling decisions about marginal values either » (p. 118). Ce que la pièce chiffre est la protection de la biodiversité et la transition climatique ; « pour le corridor », dans le titre de cette section, est de ce chapitre.
+::etat:: **Trois précisions sur ces chiffres** [S1]. L'écart de financement de la biodiversité est une moyenne dans une fourchette : « an average US$ 711 billion or between US$ 598–824 billion per year » (p. 119). L'auteur les donne avec réserve : « Although such figures should always be treated with care, they give some tentative indication of the very large magnitude of costs for biodiversity protection. » (p. 119). Et ils ne répondent pas mieux que la valeur totale à la question d'une décision : ils sont introduits par « While not directly tackling decisions about marginal values either » (p. 118). Ce que la pièce chiffre est la protection de la biodiversité et la transition climatique ; « pour le corridor », que le titre de cette section a porté jusqu'au 2026-12-24, était de ce chapitre.
 
 ::hypothese:: **L18.C19 AVAIT DONNÉ UN PREMIER CHIFFRAGE, DATÉ ET LOCAL. CELUI-CI EST MONDIAL ET RÉCENT, ET IL EST DÉCOMPOSÉ EN DEUX POSTES.** **Le corpus dispose désormais d'un ordre de grandeur pour deux des formes critiques**, et d'une hiérarchie entre elles. **Il ne dispose toujours d'aucun chiffrage pour le dispositif lui-même.**
 
-## 6. L'auteur refuse la critique par le rendement comparé
+## 6. La critique par le rendement comparé, et l'argument sous condition que Neumayer lui oppose
 
 ::etat:: **Il expose la critique et la nomme** [S1] : un centre d'études a produit rapport après rapport pour soutenir que des ressources rares seraient mieux employées à la tuberculose, au paludisme, à la malnutrition, à l'éducation ou à la sécurité foncière qu'à la préservation du capital naturel.
 
 ::etat:: **Il ne dit pas cette critique juste, et lui oppose un argument sous condition** [S1] : « I do not argue that this criticism is correct. Not least, if the argument of SS proponents is correct that certain forms of natural capital are critical and non-substitutable, then the argument that investments in other areas generate a supposedly higher rate of return is not directly relevant. » (p. 121). SS abrège *strong sustainability*, la soutenabilité forte.
 
-::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : que l'auteur « refuse d'y souscrire, avec un motif qui est celui de la soutenabilité forte » [S1]. Ce n'est pas un refus : l'argument est sous condition — si les tenants de la soutenabilité forte ont raison. Et la conclusion donne raison à deux autres critiques : « Beckerman and Pasek (1997, p. 72) are correct in suggesting that, in certain circumstances, it might be better ethically justified to spend scarce resources on health or education rather than on the preservation of natural capital » (p. 123). Le titre de cette section dit « refuse » ; il n'est pas touché.
+::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : que l'auteur « refuse d'y souscrire, avec un motif qui est celui de la soutenabilité forte » [S1]. Ce n'est pas un refus : l'argument est sous condition — si les tenants de la soutenabilité forte ont raison. Et la conclusion donne raison à deux autres critiques : « Beckerman and Pasek (1997, p. 72) are correct in suggesting that, in certain circumstances, it might be better ethically justified to spend scarce resources on health or education rather than on the preservation of natural capital » (p. 123). Le titre de cette section a dit « refuse » jusqu'au 2026-12-24.
 
 ::hypothese:: **ON NE COMPARE PAS UN RENDEMENT À UN INSUBSTITUABLE, ET C'EST LA DÉFENSE LA PLUS DIRECTE QUE LE CORPUS AIT REÇUE DE CE LIVRE.** **La notion d'essentiel insolvable désigne précisément ce qui ne peut pas être couvert de façon fiable par une recette marchande** ; **ce passage établit que la comparaison de rendement ne s'applique pas non plus.** **Le corpus peut s'en prévaloir — à la condition expresse d'avoir établi que la grandeur qu'il protège est bien insubstituable, ce que L18.C20 lui interdit de tenir pour un fait.**
 
-::hypothese:: **« La défense la plus directe » va plus loin que la pièce.** L'auteur ne dit pas qu'on ne compare jamais un rendement à une préservation : il le dit sous une condition qu'il ne tient pas pour acquise, et il admet la comparaison dans certains cas. Le titre de cette section dit « refuse » ; il n'est pas touché. Et L18.C20 est en brouillon, source ouverte ; jusqu'au 2026-12-23, ce paragraphe la disait à requalifier. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **« La défense la plus directe » va plus loin que la pièce.** L'auteur ne dit pas qu'on ne compare jamais un rendement à une préservation : il le dit sous une condition qu'il ne tient pas pour acquise, et il admet la comparaison dans certains cas. Et L18.C20 est en brouillon, source ouverte ; jusqu'au 2026-12-23, ce paragraphe la disait à requalifier. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ::etat:: **Mais l'auteur retient trois difficultés que les tenants de la soutenabilité forte doivent affronter, et il les énumère** [S1] : l'incertitude sur **quelles** formes sont réellement critiques ; l'incertitude sur **combien** de prélèvement peut avoir lieu avant qu'une forme le devienne ; et **le coût d'opportunité** de la préserver.
 
@@ -191,7 +201,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::etat:: **La formule citée n'est pas de l'auteur, et il ne l'adopte pas** [S1]. Elle est d'un auteur qu'il cite, Spash, en 2002. Sa propre position est obtenue « without any recourse to a rights-based theory » (p. 108) ; ce qu'il constate est une compatibilité, et il la dit partielle : « largely compatible » (p. 123).
 
-::hypothese:: **C'EST LA QUATRIÈME FOIS QUE LA MÊME ISSUE SE PRÉSENTE, ET C'EST LA PREMIÈRE FOIS QU'ELLE VIENT AVEC UNE FORMULATION.** L18.C20 a établi que la position du corpus est irréfutable **parce qu'elle est normative**, et qu'un énoncé normatif doit être ASSUMÉ comme tel. **Ce chapitre-ci montre qu'une position de droit assortie d'un seuil de conséquence ne s'oppose pas à l'analyse économique : elle la borne.** **La formule est disponible pour le dispositif — un droit, et un seuil au-delà duquel des bénéfices écrasants le lèvent.** **Elle n'est toujours pas arbitrée.**
+::hypothese:: **LA MÊME ISSUE SE PRÉSENTE, ET ELLE VIENT ICI AVEC UNE FORMULATION.** L18.C20 a établi que la position du corpus est irréfutable **parce qu'elle est normative**, et qu'un énoncé normatif doit être ASSUMÉ comme tel. **Ce chapitre-ci montre qu'une position de droit assortie d'un seuil de conséquence ne s'oppose pas à l'analyse économique : elle la borne.** **La formule est disponible pour le dispositif — un droit, et un seuil au-delà duquel des bénéfices écrasants le lèvent.** **Elle n'est toujours pas arbitrée.**
 
 ## 8. Ce que ce chapitre n'établit pas
 

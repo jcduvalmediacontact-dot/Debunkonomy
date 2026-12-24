@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -17,6 +17,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Les titres des sections 3 et 4 disent ce que
+  # la pièce porte ; le titre du chapitre n'est pas changé. « Trois voies indépendantes », « le second
+  # changement en un jour » et « trois fois démentie » sont retirés (§ 4 et § 5) ; « la position adverse »
+  # cède la place à Solow (§ 5). NON TOUCHÉ : « une grandeur que personne n'a mesurée », l'instrument comme
+  # signal de prix, « un ordre de grandeur temporel » (§ 3), « exactement ce que L26.C11 et L26.C12 ont
+  # établi » (§ 4), « une question empirique à un paramètre » (§ 5). Les lignes ci-dessous datent d'avant
+  # ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est
+  # périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 3 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : les deux superlatifs
@@ -141,7 +149,7 @@ renvois: [L11.C13, L18.C11, L18.C14, L18.C16, L26.C04, L26.C09, L26.C11, L26.C12
 
 ::etat:: **Ce que la confrontation écrivait jusqu'au 2026-12-23, et qui est retiré** : « À COURT TERME, LA PRÉSOMPTION EST CONTREDITE, ET SANS AMBIGUÏTÉ », et, au paragraphe suivant, qu'elle l'est « à celui où la mesure est la plus serrée ». L'intervalle sous l'unité est celui des séries temporelles, le type de données le plus éloigné d'un raisonnement sur un temps indéfini. En coupe transversale, que la pièce appelle long terme, la valeur centrale est au-dessus de l'unité, sur deux études. La pièce relève de son échantillon que « a substantial proportion of estimates is larger than one, implying elastic technical substitution » (p. 7) [S1].
 
-## 3. Un second résultat, qui ne concerne pas Solow et vise le dispositif
+## 3. Un second résultat : les élasticités de prix croisés
 
 ::etat:: **Les élasticités de prix croisés** [S1] : **court terme 0,17** (−0,04 — 0,37) ; **moyen terme 0,05** (−0,09 — 0,20) ; **long terme 0,52** (0,27 — 0,77). Les auteurs le disent en clair : « the short and medium run cross price elasticities are not statistically different from zero » (p. 17).
 
@@ -157,7 +165,7 @@ renvois: [L11.C13, L18.C11, L18.C14, L18.C16, L26.C04, L26.C09, L26.C11, L26.C12
 
 ::hypothese:: **La pièce ne donne aucune durée.** « Long terme » y désigne un type de données ; un ordre de grandeur temporel ne s'en tire pas. L11.C30, que ce paragraphe invoque, est en brouillon, source à requalifier, et n'est pas dans les renvois de ce chapitre. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. Un troisième résultat, et c'est celui qui converge le plus
+## 4. Un troisième résultat : l'écart entre deux groupes d'études
 
 ::etat:: **La pièce ouvre sur une opposition entre deux groupes d'études** [S1]. D'un côté : « The economic and econometric evidence supporting capital-energy substitutability is in line with engineering analyses of energy-conservation potential. » De l'autre : « In contrast, many studies suggest that capital and energy are complements in production, implying that energy-saving potential is purely an engineering, not an economic potential (see also Section 3). » (p. 1). La seconde phrase n'est pas la conclusion des auteurs.
 
@@ -169,15 +177,15 @@ renvois: [L11.C13, L18.C11, L18.C14, L18.C16, L26.C04, L26.C09, L26.C11, L26.C12
 
 ::etat:: **Ce que L26.C09 rapporte.** L26.C09 § 4 rapporte que toutes les études recensées par le rapport de 2026 — dix-sept, des trois familles de méthodes — observent une relation positive entre efficacité et activité, et L26.C09 § 5 refuse d'en faire une loi sur toutes les méthodes ; ce paragraphe écrivait « toutes les méthodes ». L26.C09 est en brouillon, sources à requalifier.
 
-::hypothese:: **Et cela recoupe un troisième corps de résultats.** **Trois voies indépendantes : économétrie de la production, comptabilité exergétique, littérature du rebond.**
+::hypothese:: **Et cela recoupe un troisième corps de résultats.** **Trois littératures que le corpus rapproche : économétrie de la production, comptabilité exergétique, littérature du rebond ; leur indépendance n'est pas établie ici.**
 
 ## 5. Ce que cela fait à F13, et le falsifieur reste ouvert
 
 ::hypothese:: **F13 ne peut pas être tranché, et il ne doit pas l'être sur cette source.** Les trois écarts déclarés en section 1 l'interdisent : ce n'est ni la même grandeur, ni le même instrument de mesure, ni le même horizon.
 
-::hypothese:: **Mais le falsifieur a changé d'état, et c'est le second changement en un jour.** **Le matin, F13 n'avait aucune pièce de théorie adverse. Le soir, il a la théorie ET une mesure adjacente.** **Il est passé d'une accusation de dissimulation — trois fois démentie — à une question empirique à un paramètre, et ce paramètre a maintenant un ordre de grandeur.**
+::hypothese:: **Mais le falsifieur a changé d'état.** **Le matin, F13 n'avait aucune pièce de théorie adverse. Le soir, il a la théorie ET une mesure adjacente.** **Il est passé d'une accusation de dissimulation — que les pièces de L18.C11, L18.C14 et L18.C16 démentent — à une question empirique à un paramètre, et ce paramètre a maintenant un ordre de grandeur.**
 
-::etat:: **Ce que le corpus peut écrire sans excès** [S1] : sur des estimations qui viennent pour la plupart de l'industrie manufacturière de pays développés, aux données antérieures à 1991, l'élasticité technique idéal-typique entre capital et énergie est sous l'unité en séries temporelles, et non départagée de l'unité en panel et en coupe transversale. La présomption sur laquelle repose la position adverse n'est donc pas confirmée par cette synthèse d'une grandeur voisine.
+::etat:: **Ce que le corpus peut écrire sans excès** [S1] : sur des estimations qui viennent pour la plupart de l'industrie manufacturière de pays développés, aux données antérieures à 1991, l'élasticité technique idéal-typique entre capital et énergie est sous l'unité en séries temporelles, et non départagée de l'unité en panel et en coupe transversale. La présomption de Solow n'est donc pas confirmée par cette synthèse d'une grandeur voisine.
 
 ::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : « la meilleure synthèse disponible de la grandeur la plus voisine » et « contredite à l'horizon court ». Le corpus n'a ouvert qu'une synthèse et ne peut pas la dire la meilleure. Les auteurs écrivent de leur méthode : « Although in most cases the results of a meta-analysis do not give decisive insights into the correctness of certain theories, assumptions and model specifications » (p. 16) [S1].
 

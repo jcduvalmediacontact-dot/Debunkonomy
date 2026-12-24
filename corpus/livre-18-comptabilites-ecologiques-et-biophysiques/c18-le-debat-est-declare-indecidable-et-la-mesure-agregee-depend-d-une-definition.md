@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,17 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Les titres des sections 1 à 5 disent ce que
+  # la pièce porte ; le titre du chapitre n'est pas changé. Hors des paragraphes d'hypothèse, « camp » et «
+  # thèse adverse » cèdent la place aux paradigmes et à la soutenabilité faible. Le compte « la quatrième
+  # fois » est retiré (§ 1). L'objection contre la mesure unique est bornée au § 3 : elle vise un indicateur
+  # global où une forte performance rachète une faible, le passage étant relu sur le chapitre 6 de la pièce
+  # (p. 159, 160 et 169) et sur sa conclusion (p. 177) ; le corpus pose sous hypothèse la condition de
+  # conception, un barème qui qualifie acte par acte, sans compensation entre fonctions. NON TOUCHÉ :
+  # l'asymétrie des conséquences (§ 1 et § 7), la pondération politique et « la troisième des trois voies »
+  # (§ 5), les deux voies (§ 7). Les lignes ci-dessous datent d'avant ces décisions : ce qu'elles disent des
+  # titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste demeure laissé à
+  # l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 3 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : « camp adverse »,
@@ -117,19 +128,19 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::etat:: **La soutenabilité forte tient que le capital naturel n'est pas substituable, et la pièce nomme trois fonctions** [S1] : « in the production of consumption goods and services (‘source’ side of the economy), in its capacity to absorb pollution (‘sink’ side of the economy), and as a direct provider of utility in the form of environmental amenities » (p. 2). Son verdict suit ces trois fonctions, non deux : « there is more support for WS with regard to the ‘source’ side of the economy, while there is more support for SS with regard to the ‘sink’ side of the economy and with regard to natural capital as a direct provider of utility in the form of environmental amenities » (p. 4).
 
-::etat:: **L'auteur ne parle pour aucun des deux camps, et il le dit** [S1]. L'objet du livre est « to explore the limits of the two opposing paradigms of sustainability » (p. 2), et sa conclusion met en garde contre le fait de suivre aveuglément l'un ou l'autre (p. 173). C'est la cinquième édition, que sa préface dit la plus remaniée de toutes (p. v).
+::etat:: **L'auteur ne parle pour aucun des deux paradigmes, et il le dit** [S1]. L'objet du livre est « to explore the limits of the two opposing paradigms of sustainability » (p. 2), et sa conclusion met en garde contre le fait de suivre aveuglément l'un ou l'autre (p. 173). C'est la cinquième édition, que sa préface dit la plus remaniée de toutes (p. v).
 
-::etat:: **Ce que ce chapitre écrivait jusqu'au 2026-12-23, et qui est retiré** : que l'auteur du traité est du « camp adverse », un « adversaire » ou « un auteur du camp opposé », et que « ce partage source / puits commande tout le livre ». Il expose la soutenabilité faible sans la défendre — son chapitre 5 la juge même viciée dans son principe, ce que L18.C22 § 5 porte, source ouverte —, et il donne raison à la soutenabilité forte pour les fonctions de support de la vie [S1]. Les titres des sections 1 et 4 gardent ces mots, et celui de la section 2 garde le partage à deux termes ; ils ne sont pas touchés, non plus que la thèse du corpus qui emploie « adversaire » à la section 1.
+::etat:: **Ce que ce chapitre écrivait jusqu'au 2026-12-23, et qui est retiré** : que l'auteur du traité est du « camp adverse », un « adversaire » ou « un auteur du camp opposé », et que « ce partage source / puits commande tout le livre ». Il expose la soutenabilité faible sans la défendre — son chapitre 5 la juge même viciée dans son principe, ce que L18.C22 § 5 porte, source ouverte —, et il donne raison à la soutenabilité forte pour les fonctions de support de la vie [S1]. Les titres des sections 1 et 4 ont gardé ces mots, et celui de la section 2 le partage à deux termes, jusqu'au 2026-12-24 ; ils disent depuis ce que la pièce porte. La thèse du corpus qui emploie « adversaire » à la section 1 est sous hypothèse.
 
-## 1. Le camp adverse déclare le débat indécidable, et cela vaut contre le corpus
+## 1. Neumayer tient les deux paradigmes pour non falsifiables
 
 ::etat:: **Le chapitre 3 conclut que ni l'un ni l'autre paradigme n'est falsifiable** [S1, résumé au chapitre 1 et repris au chapitre 7]. **Le motif est daté et précis** : l'appui donné à l'un ou à l'autre dépend de croyances de base sur les possibilités de substitution et de progrès technique, **et ces croyances ne sont pas falsifiables.**
 
-::etat:: **L'auteur nomme le point exact où la thèse adverse change de nature** : *« there are powerful theoretical arguments as well as strong empirical evidence up to now in favour of natural capital being substitutable as an input into production, as WS would have it. But WS holds that natural capital will be substitutable **at all points of time in the future** as well. **In making claims about the uncertain future, substitutability really becomes an assumption and stops being a falsifiable conjecture.** »*
+::etat:: **L'auteur nomme le point exact où la thèse de la soutenabilité faible change de nature** : *« there are powerful theoretical arguments as well as strong empirical evidence up to now in favour of natural capital being substitutable as an input into production, as WS would have it. But WS holds that natural capital will be substitutable **at all points of time in the future** as well. **In making claims about the uncertain future, substitutability really becomes an assumption and stops being a falsifiable conjecture.** »*
 
 ::etat:: **Et il va plus loin que la thèse d'indécidabilité qui existait avant lui.** Un auteur antérieur tenait le débat pour insoluble faute d'accord sur l'objet et sur la méthode ; **celui-ci soutient qu'il resterait insoluble même si cet accord existait** [S1].
 
-::hypothese:: **C'EST LA QUATRIÈME FOIS QUE LE CORPUS TROUVE L'ADVERSAIRE DÉCLARANT SON HYPOTHÈSE, ET CETTE OCCURRENCE N'EST PAS DE MÊME NATURE QUE LES TROIS AUTRES.** L18.C11, L18.C14 et L18.C16 établissaient qu'un adversaire **énonce** l'hypothèse qu'on l'accuse de dissimuler. **Celui-ci énonce davantage : que la question est INDÉCIDABLE.** **L'accusation de dissimulation ne perd pas seulement une quatrième fois : elle perd son objet.**
+::hypothese:: **APRÈS L18.C11, L18.C14 ET L18.C16, LE CORPUS TROUVE ICI UNE DÉCLARATION D'UNE AUTRE NATURE.** Ces trois chapitres lisent deux pièces de la Banque mondiale et une de Solow, où l'hypothèse que le corpus accusait l'adversaire de dissimuler est **énoncée**. **Cette pièce-ci énonce davantage : que la question est INDÉCIDABLE.** **L'accusation de dissimulation ne perd pas seulement une fois de plus : elle perd son objet.**
 
 ::etat:: **La pièce ne réserve la non-falsifiabilité à aucun des deux paradigmes** [S1] : « There is, on the one hand, reason to be concerned about the substitutability of natural capital. But, on the other hand, any call for the preservation of natural capital can rest on persuasive arguments at best. This conclusion should remind us of our humility as human beings and should caution us against blindly following either paradigm of sustainability. » (p. 173).
 
@@ -139,9 +150,9 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::hypothese:: **CE QUE CELA COÛTE AU CORPUS, ET LE COÛT EST RÉEL.** Le corpus ne peut plus présenter la soutenabilité forte comme la position que les faits établissent et la soutenabilité faible comme une croyance. **Il peut soutenir que la seconde est une hypothèse déclarée ; il doit reconnaître que la première l'est aussi.** **Ce qui distingue les deux n'est donc pas leur statut épistémique mais l'asymétrie des conséquences en cas d'erreur** — et cet argument-là, le corpus ne l'a pas encore construit. L'auteur, lui, le construit dans son chapitre 4, que son introduction résume : les traits propres du capital naturel, joints au risque, à l'incertitude et à l'ignorance, font « a persuasive case for the preservation of certain forms of natural capital that provide basic life-support functions » (p. 4) — sans ignorer les coûts d'opportunité. L18.C21, en brouillon, porte ce chapitre 4 ; sa source y est ouverte depuis le 2026-12-19.
 
-## 2. Le verdict est coupé en deux, et le partage est celui de la source et du puits
+## 2. Le verdict de la pièce diffère selon la fonction du capital naturel
 
-::etat:: **L'auteur ne conclut pas pour un camp. Il conclut pour chaque côté de l'économie séparément** [S1] : *« the substitutability assumption of WS is supported more strongly from the analysis with respect to natural capital **as a resource input**, whereas the non-substitutability assumption of SS is supported more strongly with respect to natural capital **as a provider of pollution absorptive capacity and direct utility**. »*
+::etat:: **L'auteur ne conclut pas pour un paradigme. Il conclut pour chaque côté de l'économie séparément** [S1] : *« the substitutability assumption of WS is supported more strongly from the analysis with respect to natural capital **as a resource input**, whereas the non-substitutability assumption of SS is supported more strongly with respect to natural capital **as a provider of pollution absorptive capacity and direct utility**. »*
 
 ::etat:: **Du côté PUITS, il donne raison à la soutenabilité forte, et il nomme les objets** : le climat global, la couche d'ozone et la biodiversité sont **non substituables dans leur totalité**, et l'accumulation de polluants persistants et hautement toxiques doit être empêchée [S1].
 
@@ -155,7 +166,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::hypothese:: **ET LE CORPUS N'A JAMAIS TRANCHÉ CE PARTAGE.** Il a construit une qualification régénérative sans dire de quel côté elle mord. **Ce n'est pas une lacune de rédaction : c'est une pièce de conception manquante que ce chapitre découvre**, et elle décide de qui, dans la littérature, se trouve d'accord avec le dispositif. **À porter à A42 et à CRITERE-L25.**
 
-## 3. F13 reçoit une confirmation indépendante, et c'est une mauvaise nouvelle
+## 3. La soutenabilité forte par formes critiques demande des mesures séparées
 
 ::etat:: **L'auteur conclut que la soutenabilité forte n'admet pas de mesure globale unique, et le motif est structurel** [S1] : *« SS understood as preserving specified critical forms of natural capital **requires separate measures for each critical form**. These separate measures **defy aggregation** into one overall measure or indicator. »*
 
@@ -165,11 +176,11 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::hypothese:: **F13 TENAIT SUR UN SEUL CADRE, ET LE CORPUS AVAIT INSCRIT CETTE RÉSERVE LUI-MÊME.** Le protocole de falsification porte que « le corpus tient UN CADRE, PAS UN CONSENSUS », faute d'avoir ouvert une critique publiée des neuf limites planétaires [L24.C01, L24.C02]. **Cette réserve est levée pour partie, et pas par où le corpus l'attendait.** **La confirmation ne vient pas d'une seconde équipe de sciences du système terrestre : elle vient de l'économie, par un autre chemin, et elle atteint la même conclusion.** Elle vient d'un auteur, non d'une discipline.
 
-::hypothese:: **ET C'EST UNE MAUVAISE NOUVELLE POUR LE DISPOSITIF, QU'IL FAUT NOMMER COMME TELLE.** **Une émission monétaire allouée contre une qualification a besoin d'un scalaire** : il faut bien qu'un montant sorte. **Si la grandeur à qualifier se refuse à l'agrégation, le montant émis ne mesure pas la régénération — il mesure une convention de pondération.** **F13 sort renforcé de cette lecture, et c'est le falsifieur qui peut faire tomber le barème.**
+::hypothese:: **CE QUE CELA FAIT AU DISPOSITIF DÉPEND DE CE QUE LE BARÈME LAISSE COMPENSER.** La pièce parle de mesurer la soutenabilité forte par un nombre unique, et le défaut qu'elle nomme dans l'indice qu'elle juge le plus proche est la compensation : une forte performance sur un indicateur y rachète en partie une faible performance sur un autre (L18.C19 § 1 et § 3, en brouillon, source ouverte). **L'objection atteint donc un barème qui laisserait un acte qualifié effacer un dépassement ailleurs ; elle n'atteint pas, par elle-même, une règle qui vérifie chaque seuil séparément, puis verse un montant.** La pièce ne traite pas d'une telle règle : elle ne l'écarte ni ne l'approuve. **Le corpus pose donc, comme condition de conception, que le barème qualifie acte par acte, sur le seuil propre à chaque fonction, sans compensation entre fonctions** ; cette condition n'est écrite dans aucun livre de conception, et elle est à y tenir. Elle ne supprime pas tout : des montants versés dans une même unité pour des fonctions différentes établissent entre elles un rapport, et ce rapport est une convention. Jusqu'au 2026-12-24, ce paragraphe écrivait que c'était « une mauvaise nouvelle pour le dispositif », qu'une émission « a besoin d'un scalaire », que le montant émis « mesure une convention de pondération » et que F13 « sort renforcé » : c'est retiré, la pièce visant la mesure d'ensemble de la soutenabilité, non le montant versé pour un acte.
 
-::etat:: **LA PORTÉE EXACTE DE CETTE CONFIRMATION EST BORNÉE, ET LA BORNE EST DANS LE TEXTE.** L'auteur ne démontre pas une impossibilité formelle : **il conclut d'un examen des indicateurs existants** — empreinte écologique, flux de matières, indice de soutenabilité environnementale forte, indicateurs hybrides. **CE POINT EST TRANCHÉ DEPUIS LE 2026-09-08 PAR L18.C19, QUI A OUVERT LE CHAPITRE 6 : l'impossibilité est ANALYTIQUE — elle découle de la définition de la soutenabilité forte comme préservation de chaque forme critique — ET ELLE EST DONC PLUS FORTE QU'UN RÉSULTAT D'ENQUÊTE.** **Mais elle est CONDITIONNELLE À CETTE DÉFINITION, et le traité en donne deux.** **Le corpus n'a pas déclaré laquelle il retient : c'est ce choix, et non l'état des mesures, qui décide de ce que F13 peut porter.**
+::etat:: **LA PORTÉE EXACTE DE CETTE CONFIRMATION EST BORNÉE, ET LA BORNE EST DANS LE TEXTE.** L'auteur ne démontre pas une impossibilité formelle : **il conclut d'un examen des indicateurs existants** — empreinte écologique, flux de matières, indice de soutenabilité environnementale forte, indicateurs hybrides. **L18.C19, EN BROUILLON, SOURCE OUVERTE, PORTE LA FORMULE DU CHAPITRE 6 : toute mesure unique de la soutenabilité forte contredit sa seconde définition, celle de la préservation de formes critiques désignées, et aucune mesure agrégée unique n'est possible sous cette définition.** **Cela tient à la DÉFINITION, et le traité en donne deux.** « Analytique » et « plus forte qu'un résultat d'enquête », que ce paragraphe écrivait jusqu'au 2026-12-24, sont des mots du corpus : la pièce parle de mesurer la soutenabilité forte, non de tout montant qu'un instrument verse. **Le corpus n'a pas déclaré laquelle il retient : c'est ce choix, et non l'état des mesures, qui décide de ce que F13 peut porter.**
 
-## 4. La sélectivité que le dispositif revendique est réclamée par le camp adverse
+## 4. Des flux de matières à différencier selon la menace qu'ils font peser
 
 ::etat:: **Sur les flux de matières, l'auteur écrit deux choses que le corpus doit tenir ensemble** [S1]. **La première** : l'appel à une réduction générale des flux de matières est *« economically inefficient and is not guaranteed to be ecologically effective »*, et sommer des flux au poids donne un indicateur *« both difficult to interpret and essentially meaningless »*.
 
@@ -181,7 +192,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::hypothese:: **CE QUE LE CORPUS PEUT EN TIRER, ET C'EST ÉTROIT.** **Il ne peut pas en tirer que le dispositif est fondé** : différencier les flux selon leur menace suppose de savoir qualifier la menace, ce qui est précisément la difficulté du barème. **Il peut en tirer que la CRITIQUE DE L'AGRÉGAT INDIFFÉRENCIÉ est commune aux deux camps**, et que le dispositif ne se singularise pas en la portant. **Le désaccord porte sur ce qu'on fait ensuite, non sur ce constat.**
 
-## 5. Le critère n'est pas scientifique, et l'auteur le dit sans détour
+## 5. Ce qu'une société tient pour un coût inacceptable ne relève pas de la science, d'après la pièce
 
 ::etat:: **L'auteur refuse d'ignorer les coûts d'opportunité de la préservation, et il pose une condition** [S1] : les formes critiques du capital naturel doivent être préservées **sous réserve que les coûts ne soient pas « unacceptably high »**, ces coûts étant définis en net, coûts d'opportunité moins bénéfices attendus.
 

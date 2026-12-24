@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C23
-titre: "L'atmosphère n'est pas dans les comptes, et le signe du capital naturel s'est inversé entre deux éditions"
+titre: "L'atmosphère est hors du périmètre des actifs, et les éditions des comptes de richesse ne se comparent pas"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -24,6 +24,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2
+  # et 3 disent ce que la pièce porte ; le titre du chapitre dit « périmètre des actifs », comme celui de la
+  # section 1. La thèse de l'ancien titre est au corps, sous hypothèse, avant la section 1. NON TOUCHÉ : «
+  # la dimension la plus franchie » et « par construction, hors bilan » (§ 1), « elle le voit décroître » (§
+  # 2), la dérive « chez l'adversaire », sous hypothèse (§ 3), le choix « arbitré par personne » (§ 5). Les
+  # lignes ci-dessous datent d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et
+  # des comptes de confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas
+  # enregistré.
   # LECTURE DU CHAPITRE 4 DU RAPPORT, 2026-12-24, sur l'ordre de l'auteur du même jour. Le
   # chapitre 4 (p. 83 à 94) est lu en entier ; le bloc du 2026-12-23, ci-dessous, le disait
   # non lu : il est périmé sur ce point et n'est pas réécrit. PORTÉ : trois paragraphes
@@ -133,9 +141,11 @@ concepts: [contrepartie_comptable, fausse_richesse, indicateur_de_progres, essen
 renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 ---
 
-# L'atmosphère n'est pas dans les comptes, et le signe du capital naturel s'est inversé entre deux éditions
+# L'atmosphère est hors du périmètre des actifs, et les éditions des comptes de richesse ne se comparent pas
 
 ::etat:: **Le corpus détenait ce rapport depuis le 2026-09-08 au soir sans l'avoir ouvert** [S1]. **L18.C22 l'a inscrit en rang 1 quelques heures avant** : il fallait la clé de lecture du traité de la soutenabilité avant d'entrer dans les comptes. **Ce chapitre l'ouvre, et ce qu'il y trouve ne confirme pas ce que la clé annonçait.**
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'atmosphère n'est pas dans les comptes, et le signe du capital naturel s'est inversé entre deux éditions : une comptabilité dont les conventions changent peut retourner son propre verdict, et un barème calibré sur elle dériverait avec elle. La pièce écrit moins : le service de régulation du climat n'est pas au bilan de cette édition (§ 1), et elle dit elle-même que ses éditions ne se comparent pas, méthodes et couverture ayant changé (§ 3). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. L'atmosphère est hors du périmètre des actifs
 
@@ -153,7 +163,7 @@ renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 
 ::etat:: **Le rapport invoque lui-même les limites planétaires, à propos de la substituabilité et non du périmètre** [S1]. Son chapitre 4 écrit : « The update of the planetary boundaries framework finds that six of the nine boundaries are transgressed, suggesting that Earth is now well outside of the safe operating space for humanity. » (p. 85, d'après Richardson et autres, 2023). Il nomme l'eau et l'air comme exemples de ressources critiques, sans dire de l'atmosphère qu'elle devrait entrer au bilan. Jusqu'au 2026-12-24, le paragraphe précédent disait ce cadre absent des pages lues du rapport ; le chapitre 4 n'était pas lu.
 
-## 2. Le capital naturel renouvelable recule de plus d'un cinquième
+## 2. Le capital naturel renouvelable par habitant recule de plus d'un cinquième
 
 ::etat:: **Le rapport donne les quatre catégories et leurs trajectoires par habitant, de 1995 à 2020** [S1]. **Capital humain : +9 %.** **Capital produit : +47 %.** **Capital naturel non renouvelable : en léger recul**, catégorie que le rapport qualifie de la plus volatile. **Capital naturel renouvelable — *« which should be able to regenerate itself if managed sustainably »* — EN RECUL DE PLUS DE 20 %.**
 
@@ -169,7 +179,7 @@ renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 
 ::hypothese:: **« Elle le voit décroître » se lit donc par habitant.** Le texte lu ne donne pas de recul du capital naturel renouvelable en total mondial ; il rapporte une hausse dans certaines régions, que la population dépasse. Et la mesure ne voit pas la dégradation d'une surface qui reste en place. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 3. Le signe s'est inversé entre deux éditions du même programme
+## 3. Deux éditions, deux méthodes, et ce que chacune donne pour le capital naturel
 
 ::etat:: **Ce que le corpus tient des deux éditions** [S1, S2]. **Édition de 2021, période 1995-2018** : capital naturel par habitant **+26 %** pour le monde. **Édition de 2024, période 1995-2020** : capital naturel renouvelable **−20 % et plus**, non renouvelable en léger recul.
 
@@ -197,7 +207,7 @@ renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 
 ::etat:: **Le rapport met en garde contre la comparaison des éditions, dans une note de ses conclusions** [S1] : « For all editions of CWON so far including this update, it is not possible to compare databases given that both methods and asset coverage have changed across editions. » (p. 200, note 221). La première lecture, bornée au résumé exécutif et à deux passages, ne l'avait pas trouvée et le disait ; la passe du 2026-12-19 l'a lue. L'avertissement n'est ni dans le résumé exécutif ni dans les chapitres 2 et 3, lus en entier : un lecteur qui s'en tient au résumé ne le rencontre pas.
 
-::hypothese:: **Le rapprochement que fait cette section est donc celui que le rapport déclare impossible.** Dire que le signe s'est inversé compare deux bases que leur éditeur dit non comparables, et un agrégat à deux de ses composantes. Ce qui tient est plus étroit : deux éditions publient des chiffres de signe opposé, et la seconde écrit qu'on ne peut pas les rapprocher. Que le renversement s'explique pour l'essentiel par le changement d'indice reste sans décomposition : la même édition retire les prévisions de rentes des terres agricoles, change la valorisation des aires protégées, ajoute des actifs et modifie la liste des pays (p. 48 à 52). Le titre du chapitre et celui de cette section ne sont pas touchés. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **Le rapprochement que fait cette section est donc celui que le rapport déclare impossible.** Dire que le signe s'est inversé compare deux bases que leur éditeur dit non comparables, et un agrégat à deux de ses composantes. Ce qui tient est plus étroit : deux éditions publient des chiffres de signe opposé, et la seconde écrit qu'on ne peut pas les rapprocher. Que le renversement s'explique pour l'essentiel par le changement d'indice reste sans décomposition : la même édition retire les prévisions de rentes des terres agricoles, change la valorisation des aires protégées, ajoute des actifs et modifie la liste des pays (p. 48 à 52). Le titre du chapitre et celui de cette section ont dit le signe inversé jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ::hypothese:: **RÈGLE QUE CE POINT AJOUTE À CELLE DE L19.C09.** Ce chapitre-là avait établi qu'une révision de norme comptable peut déplacer un résultat. **Celui-ci établit qu'une révision peut en INVERSER LE SIGNE, et que l'institution la présente comme un alignement sur les meilleures pratiques — ce qu'elle est vraisemblablement.** **Une amélioration de méthode n'est pas une nouvelle du monde, et un corpus qui cite un chiffre de comptabilité doit donner l'édition, la période ET la convention.**
 

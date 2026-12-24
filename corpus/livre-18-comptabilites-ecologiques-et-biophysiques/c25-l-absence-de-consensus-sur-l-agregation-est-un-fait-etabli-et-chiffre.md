@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C25
-titre: "L'absence de consensus sur l'agrégation est un fait établi, et il est chiffré"
+titre: "L'évaluation de l'IPBES dit l'absence de consensus sur l'agrégation des valeurs, et chiffre la pratique des études"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1 à
+  # 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Le compte « trois confirmations indépendantes » est retiré (§ 1), et les pièces sont nommées.
+  # NON TOUCHÉ : « sa confirmation la plus autorisée » et « la seule que cet état de la littérature autorise
+  # » (§ 1), la commodité « que tout barème utilise » (§ 3), le fait donné à CRITERE-L25 (§ 4), « bornent
+  # sévèrement » et l'objection de superfluité (§ 5). Les lignes ci-dessous datent d'avant ces décisions :
+  # ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste
+  # demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, sur le mot de l'auteur du même jour : « Oui, corrige », après l'audit
   # tiers du lot 5 par trois modèles. PORTÉ : ouverture ; § 1 (citation du constat 12 sans gras) ; § 2 (familles
   # de méthodes, 77 %, proportions du résumé, du corps et de la figure 3.36, rapprochement avec F13 récrit) ;
@@ -102,13 +110,15 @@ concepts: [valorisation_des_communs, bareme, indicateur_de_progres, qualificatio
 renvois: [L18.C13, L18.C18, L18.C19, L18.C21, L24.C01, L24.C06, L11.C30]
 ---
 
-# L'absence de consensus sur l'agrégation est un fait établi, et il est chiffré
+# L'évaluation de l'IPBES dit l'absence de consensus sur l'agrégation des valeurs, et chiffre la pratique des études
 
 ::etat:: **Le corpus ouvre ici l'évaluation intergouvernementale consacrée aux valeurs de la nature et à leur valorisation** [S1]. Ses constats portent chacun une cote de confiance, que le corpus reproduit sans l'interpréter : le chapitre lu ne donne pas l'échelle de ces cotes. Ce paragraphe écrivait jusqu'au 2026-12-24 que c'était « la source la plus autorisée » que le corpus puisse obtenir sur la question que son barème pose : la pièce ne dit rien de son rang parmi les sources, et l'énoncé est retiré.
 
 ::etat:: **Ce qui est ouvert, exactement** [S1]. C'est le chapitre 3 de l'évaluation que la plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature, dans sa version de texte définitive avant mise en page (note 1). Depuis la passe du 2026-12-19 sont lus en entier son résumé exécutif, sa section sur l'atlas des valorisations, ses sections 3.3.1 et 3.3.2 sur la pertinence et la robustesse, sa section sur le transfert de valeurs et sa conclusion. La même pièce est portée par L18.C13, en brouillon, source ouverte depuis sa passe du même jour, dont le § 3 borne la même lecture de l'agrégation.
 
-## 1. L'absence de consensus sur l'agrégation est énoncée comme un fait bien établi
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'absence de consensus sur l'agrégation est un fait établi, et il est chiffré : le corpus y lit un appui, venu d'une évaluation intergouvernementale, à son objection sur la réduction de grandeurs hétérogènes à un montant. La pièce écrit moins : sa cote « well established » porte sur l'agrégation des valeurs entre personnes, non sur cette réduction (§ 1), et ses chiffres décrivent les études recensées, non l'état d'un consensus (§ 2). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Le constat sur l'agrégation des valeurs des individus, et sa cote
 
 ::etat:: **La douzième constatation du chapitre, avec sa cote** [S1] : « Aggregation of values held by individuals to inform collective decisions is central to valuations (well established). Yet, aggregation has important implications for fairness and robustness of valuation. No consensus exists on the best practice for aggregation procedures (well established). » (p. 9).
 
@@ -116,13 +126,13 @@ renvois: [L18.C13, L18.C18, L18.C19, L18.C21, L24.C01, L24.C06, L11.C30]
 
 ::etat:: **De quelle agrégation le constat parle, et ce qu'il demande** [S1]. Il porte sur les valeurs « held by individuals », réunies « to inform collective decisions », et sa phrase suivante pose le problème : « Decisions on nature most often have impacts on multiple stakeholders. Therefore, decision-making involves weighing up the impacts to arrive at an overall evaluation i.e., a societal value. » (p. 9). La section 3.3.2 à laquelle il renvoie, lue en entier, traite, dans sa partie sur le passage à l'échelle collective, des comparaisons entre personnes, de la fonction de bien-être social, des pondérations de répartition, du théorème d'impossibilité d'Arrow, de l'actualisation et de la délibération (p. 95 à 98). Le constat se termine par une demande : « Therefore, practical options to consider intragenerational distributions are needed for more robust aggregation of valuation results. » (p. 9). Et le corps écrit : « Nevertheless, there are clearly defined approaches to dealing with distributional issues in cost-benefit analysis using distributional weights. » (p. 97), après avoir relevé de ces poids que « Despite this, such weights are rarely deployed in practice, for several reasons. » (p. 96).
 
-::hypothese:: **F13 REÇOIT ICI SA CONFIRMATION LA PLUS AUTORISÉE, ET ELLE EST D'UNE AUTRE NATURE QUE LES PRÉCÉDENTES.** L24.C01 tenait un cadre de sciences du système terrestre ; L18.C18 et L18.C19 tenaient le traité d'un économiste ; **celle-ci est une évaluation intergouvernementale qui déclare, avec sa cote de confiance la plus forte, qu'aucun consensus n'existe sur la manière d'agréger.** **Le corpus dispose donc de trois confirmations indépendantes, venues de trois disciplines et de trois régimes de production différents.**
+::hypothese:: **F13 REÇOIT ICI SA CONFIRMATION LA PLUS AUTORISÉE, ET ELLE EST D'UNE AUTRE NATURE QUE LES PRÉCÉDENTES.** L24.C01 tenait un cadre de sciences du système terrestre ; L18.C18 et L18.C19 tenaient le traité d'un économiste ; **celle-ci est une évaluation intergouvernementale qui déclare, avec sa cote de confiance la plus forte, qu'aucun consensus n'existe sur la manière d'agréger.** **Le corpus rapproche donc trois pièces : le cadre que lit L24.C01, le traité que lisent L18.C18 et L18.C19, et cette évaluation ; ce qu'elles appuient n'est pas le même objet, et le paragraphe qui clôt cette section le dit.**
 
 ::hypothese:: **ET ELLE DÉPLACE LA CHARGE DE LA PREUVE.** **Un dispositif qui agrège n'a plus à se défendre d'une objection isolée : il doit expliquer pourquoi il fait ce qu'une évaluation intergouvernementale déclare sans procédure consensuelle.** **La troisième voie de F13 — une agrégation assumée comme politique, révisable et attaquable — n'est plus une issue parmi d'autres : elle est la seule que cet état de la littérature autorise.**
 
-::hypothese:: **La cote « well established » porte sur l'agrégation entre personnes, non sur la réduction de grandeurs que F13 vise.** F13 est, dans le corpus, le falsifieur de l'incommensurabilité : il porte sur le fait de ramener des grandeurs hétérogènes à un montant. Le constat 12 porte sur une autre opération, passer des valeurs de personnes à une valeur collective. Ce que la pièce dit des valeurs de types différents est au constat 13, lu au § 2 et au § 3 : ses deux phrases de tête sont qualifiées « established but incomplete » et « unresolved » (p. 9), et les phrases sur l'incommensurabilité, dans son développement, ne portent pas de cote propre. « Trois confirmations indépendantes » est donc à recompter : celle-ci confirme autre chose sous la cote « well established », et ce qu'elle dit de l'objet de F13 porte d'autres cotes, que le chapitre ne définit pas plus que la première. « Sa cote de confiance la plus forte » n'est pas porté non plus : le chapitre lu ne donne pas l'échelle de ses cotes. Des deux autres, L24.C01 est vérifié, source ouverte ; L18.C18 et L18.C19, en brouillon, source ouverte, portent un même traité. Et « la seule que cet état de la littérature autorise » va plus loin que la pièce, qui demande une agrégation plus robuste et n'écarte aucune voie. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **La cote « well established » porte sur l'agrégation entre personnes, non sur la réduction de grandeurs que F13 vise.** F13 est, dans le corpus, le falsifieur de l'incommensurabilité : il porte sur le fait de ramener des grandeurs hétérogènes à un montant. Le constat 12 porte sur une autre opération, passer des valeurs de personnes à une valeur collective. Ce que la pièce dit des valeurs de types différents est au constat 13, lu au § 2 et au § 3 : ses deux phrases de tête sont qualifiées « established but incomplete » et « unresolved » (p. 9), et les phrases sur l'incommensurabilité, dans son développement, ne portent pas de cote propre. « Trois confirmations indépendantes », que cette section écrivait jusqu'au 2026-12-24, est retiré : celle-ci confirme autre chose sous la cote « well established », et ce qu'elle dit de l'objet de F13 porte d'autres cotes, que le chapitre ne définit pas plus que la première. « Sa cote de confiance la plus forte » n'est pas porté non plus : le chapitre lu ne donne pas l'échelle de ses cotes. Des deux autres, L24.C01 est vérifié, source ouverte ; L18.C18 et L18.C19, en brouillon, source ouverte, portent un même traité. Et « la seule que cet état de la littérature autorise » va plus loin que la pièce, qui demande une agrégation plus robuste et n'écarte aucune voie. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 2. Le constat est chiffré, et les chiffres disent la pratique réelle
+## 2. Ce que la pratique recensée fait, en chiffres
 
 ::etat:: **Plus de cinquante méthodes de valorisation clairement distinctes sont identifiables sur les quatre dernières décennies** [S1] : « More than 50 clearly distinct valuation methods are identifiable from the last four decades of valuation research and practice » (p. 2). Le chapitre les range en quatre familles, fondées sur la nature, sur les déclarations, sur les comportements, et méthodes d'intégration, et il dit de quoi ce classement ne dépend pas : « Regardless of their disciplinary origins, methods can be organised into four method families that are not based on discipline-informed assumptions about human-nature relationships. » (p. 3). Ce paragraphe écrivait jusqu'au 2026-12-24 « quatre familles indépendantes des disciplines » : la pièce dit un classement qui ne repose pas sur les présupposés d'une discipline, non des familles sans lien entre elles.
 
@@ -136,7 +146,7 @@ renvois: [L18.C13, L18.C18, L18.C19, L18.C21, L24.C01, L24.C06, L11.C30]
 
 ::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-24, et qui est retiré.** Que ces trois chiffres « décrivent exactement les trois voies que F13 avait posées » et en donnent les poids ; qu'émettre par dimension, sans conversion, était le « moins de 1 % » ; qu'émettre sur une agrégation était « la moitié des 44 % qui réunissent » ; et que la pratique dominante de la valorisation de la nature était « de ne pas agréger ». La part de moins de un pour cent ne compte que les valeurs tenues séparées pour une délibération, à côté de 11,5 % de faisceaux séparés ; la figure ne partage pas en deux moitiés ce qui reste, puisqu'elle porte 7,2 % d'études non classées ; et ne pas réunir des types de valeur n'est pas ne pas agréger entre personnes, opération que la pièce compte à part (p. 98, lue au § 1).
 
-## 3. L'incommensurabilité est présentée comme inévitable, non comme un accident
+## 3. Des résultats souvent incommensurables quand plusieurs méthodes sont appliquées
 
 ::etat:: **Le chapitre l'énonce dans le cadre de la valorisation plurielle** [S1] : « When multiple methods are applied, often incommensurable results are obtained, adding complexity to the decision-making process. » (p. 10). Il en donne le motif, une décision pouvant avoir à s'appuyer sur des coûts et bénéfices économiques, une importance socioculturelle, une valeur écologique et des principes tenus par la population : « These values are not fully separable or fully comparable: any value indicator will reflect partial aspects of different values. » (p. 10) « This is inevitable in plural valuation » (p. 11). Ce que la pièce dit inévitable est la partialité de tout indicateur ; des résultats, elle écrit qu'ils sont souvent incommensurables.
 
@@ -150,7 +160,7 @@ renvois: [L18.C13, L18.C18, L18.C19, L18.C21, L24.C01, L24.C06, L11.C30]
 
 ::hypothese:: **« Inévitable » et « risqué » sont à borner.** La pièce écrit « often », non toujours, et ce qu'elle dit inévitable est la partialité de tout indicateur, non l'incommensurabilité des résultats. Sur le transfert, elle écrit « poses risk », au résumé seul, et son corps décrit une pratique installée, avec ses règles de l'art et ses limites : « déclare ce transport risqué » est exact à la lettre, et ne dit pas que la pièce l'écarte. Ce qu'elle apporte au barème est plus précis qu'un avertissement : la justesse d'une valeur transportée dépend de l'étude d'origine et de la manière de l'ajuster au nouveau contexte, et une étude sur place se justifie d'ordinaire pour les grandes décisions, d'après une recherche que la pièce dit limitée. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. La justice est marginale dans la pratique recensée
+## 4. La justice parmi les buts déclarés des valorisations : quatre pour cent
 
 ::etat:: **Les buts déclarés des valorisations recensées** [S1] : « In addition to intertwined goals of improving human well-being (31% of valuations) and ecological sustainability (65%), justice was considered in 4% of valuations in the systematic review » (p. 2). La justice y est prise au sens de la répartition des bénéfices et des charges, et comme but de la valorisation : la phrase qui le dit est citée deux paragraphes plus bas.
 
@@ -162,7 +172,7 @@ renvois: [L18.C13, L18.C18, L18.C19, L18.C21, L24.C01, L24.C06, L11.C30]
 
 ::hypothese:: **« Dans quatre cas sur cent » est à borner.** Les quatre pour cent sont les valorisations dont la justice de répartition est le but déclaré, dans un échantillon d'études académiques ; plus de quatre sur dix représentent des parties prenantes diverses. « Elle n'y a presque pas été cherchée » vaut pour le traitement du pouvoir, et pour la littérature que la pièce a dépouillée : elle déclare elle-même ne pas avoir saisi ce qui est produit hors de la littérature académique. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 5. Sept pour cent seulement des valorisations servent à concevoir
+## 5. Les finalités déclarées des valorisations, et leur échelle
 
 ::etat:: **Les finalités déclarées des valorisations sont chiffrées** [S1]. Le résumé écrit : « Valuation is intended to inform decision-making in different ways, from purely providing information (61% of cases in the systematic review), to assisting in selecting between alternative actions (32%) and providing insights for design, management or policy interventions (7% of cases) » (p. 2). Ce sont des intentions, classées selon une grille reprise d'une étude de 2013 : « we applied Laurans et al.'s (2013) classification system of decision-making purposes based on the intended use of the valuation » (p. 29). La figure 3.14, légendée « Stated purposes of valuations » et lue sur image à la passe du 2026-12-24, ne donne pas les mêmes parts : quatre rubriques « Informative » de 21, 33, 5 et 2 %, quatre rubriques « Decisive » de 16, 2, 5 et 5 %, deux rubriques « Technical », fixation de prix et compensation de dommages, de 2 et 1 %, et 4 % « Unclear », soit 61, 28, 3 et 4 %, pour un total de 96. L'écart entre le résumé et la figure est dans la pièce ; les sections lues ne l'expliquent pas, et il n'est pas corrigé ici.
 

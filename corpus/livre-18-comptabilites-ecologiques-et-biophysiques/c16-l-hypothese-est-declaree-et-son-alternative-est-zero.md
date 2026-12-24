@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C16
-titre: "L'hypothèse est déclarée, et son alternative est zéro"
+titre: "Solow fait dépendre sa conclusion d'une élasticité de substitution, et la nomme une conjecture"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -22,6 +22,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2,
+  # 3, 5 et 7 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant
+  # la section 1. Hors des paragraphes d'hypothèse, « corpus adverse » et « thèse adverse » sont retirés. Le
+  # compte « une troisième fois » est retiré (§ 3). NON TOUCHÉ : « une question empirique à un paramètre »
+  # (§ 2), « F13 doit être reformulé » (§ 3), « LA DÉFINITION du développement durable » (§ 4), le défaut de
+  # lecture prêté à L18.C11 et la règle prêtée à L20.C24 (§ 6). Les lignes ci-dessous datent d'avant ces
+  # décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est
+  # périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 2 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : « citable » retiré de
@@ -110,13 +118,15 @@ concepts: [essentiel_insolvable, indicateur_de_progres, valorisation_des_communs
 renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01, L25.C07, L26.C01, L18.C17]
 ---
 
-# L'hypothèse est déclarée, et son alternative est zéro
+# Solow fait dépendre sa conclusion d'une élasticité de substitution, et la nomme une conjecture
 
-::etat:: **Le corpus adverse de F13 est en partie inaccessible** : Hartwick 1977 et Pearce & Atkinson 1993 sont derrière des murs déclarés et non franchis, et l'article publié de Solow aussi. **Ce chapitre verse des SUBSTITUTIONS LIBRES, et dit avant tout ce qu'elles ne remplacent pas.**
+::etat:: **Les textes de la soutenabilité faible que F13 demande sont en partie inaccessibles** : Hartwick 1977 et Pearce & Atkinson 1993 sont derrière des murs déclarés et non franchis, et l'article publié de Solow aussi. **Ce chapitre verse des SUBSTITUTIONS LIBRES, et dit avant tout ce qu'elles ne remplacent pas.**
 
-::etat:: **Ce que le corpus gagne : la thèse adverse se lit dans un texte de son auteur, en version de travail, à collationner avec l'article paru avant tout usage citable (§ 8).** **Ce qu'il ne gagne pas : le raisonnement de Hartwick, ni celui de Pearce et Atkinson.** **Il gagne en revanche celui de Solow, première pièce de théorie versée à F13.**
+::etat:: **Ce que le corpus gagne : la thèse que F13 conteste se lit dans un texte de Solow, en version de travail, à collationner avec l'article paru avant tout usage citable (§ 8).** **Ce qu'il ne gagne pas : le raisonnement de Hartwick, ni celui de Pearce et Atkinson.** **Il gagne en revanche celui de Solow, première pièce de théorie versée à F13.**
 
 ::etat:: **Ce que la pièce est, dit par elle-même** [S1] : « My purpose in this article is to explore the consequences of a straightforward application of the max-min principle to the intergenerational problem of optimal capital accumulation. » (f. 3). Le max-min est le critère de Rawls, qui juge un état social à la situation du plus mal loti. Solow l'applique entre générations, en ajoutant une complication à la fois ; les ressources épuisables n'entrent qu'à la section 6 (f. 12).
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'hypothèse est déclarée, et son alternative est zéro : sous l'unité, il ne resterait rien à soutenir. La pièce écrit moins : dans le modèle qu'elle pose, une élasticité inférieure à l'unité borne le produit moyen des ressources, et seule une quantité finie de produit peut alors être obtenue (§ 2) ; elle pose aussi d'autres conditions que l'élasticité. Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Solow pose la condition, et il la nomme une conjecture
 
@@ -130,7 +140,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **Ce que le paragraphe d'hypothèse de cette section écrivait jusqu'au 2026-12-23.** Il écrivait « une conjecture éclairée, non une mesure ». Solow nomme sa présomption une conjecture, et il l'adosse à des calculs d'autrui qui, selon lui, iraient plus loin qu'elle ; il dit ses propres hypothèses modérément pessimistes. Le corpus n'a pas lu ces calculs. Lecture du rédacteur, à relire.
 
-## 2. Et il dit ce qu'il y a de l'autre côté de la condition
+## 2. Ce que Solow écrit du cas où l'élasticité est inférieure à l'unité
 
 ::etat:: **Note de bas de page 13** [S1] : *« Only the Cobb-Douglas will do among CES functions. **If the elasticity of substitution between resources and other factors exceeds one, then resources are not indispensable to production. If it is less than one, then the average product of resources is bounded.** So only the Cobb-Douglas remains. »* (f. 12). CES abrège les fonctions à élasticité de substitution constante, dont la fonction de Cobb-Douglas est le cas où cette élasticité vaut un.
 
@@ -140,7 +150,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::etat:: **Ce que la pièce écrit autour de la note 13** [S1]. Le passage s'ouvre sur le motif du choix : « For the problem to be interesting and substantial, R must enter in a certain way. » (f. 12). La fonction de Cobb-Douglas est retenue parce qu'elle fait le cas intéressant. La conclusion, elle, est écrite pour une élasticité « no less than unity » (f. 24), et la note 16 dit du cas supérieur à un que le problème y disparaît comme problème fondamental (f. 17).
 
-::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré.** Il écrivait que le résultat « tient sur un fil », qu'en dessous de l'unité « la consommation soutenable est NULLE », sans les conditions du modèle, et que « la position adverse n'est valide qu'à l'unité exactement — et son auteur le dit ». Ce que l'auteur trace est une borne : il écrit « no less than unity » et « at least one ». Le titre du chapitre et celui de la section disent l'alternative sans cette borne, et attendent l'auteur. Lecture du rédacteur, à relire.
+::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré.** Il écrivait que le résultat « tient sur un fil », qu'en dessous de l'unité « la consommation soutenable est NULLE », sans les conditions du modèle, et que « la position adverse n'est valide qu'à l'unité exactement — et son auteur le dit ». Ce que l'auteur trace est une borne : il écrit « no less than unity » et « at least one ». Le titre du chapitre et celui de la section ont dit l'alternative sans cette borne jusqu'au 2026-12-24. Lecture du rédacteur, à relire.
 
 ::etat:: **Le corpus ne tire de là aucune conclusion sur la valeur réelle de cette élasticité** : ce chapitre n'en porte aucune mesure.
 
@@ -150,11 +160,11 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **« Une question empirique à un paramètre » est trop court.** L'élasticité de substitution est la condition que la conclusion nomme ; le rapport des parts, la population et le progrès technique en sont d'autres, que la pièce écrit. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 3. Ce que cela fait à F13, et c'est la troisième fois
+## 3. Ce que cela fait à F13
 
 ::hypothese:: **F13 reproche à la soutenabilité faible de POSTULER la substituabilité sans le dire.** **Le corpus a maintenant ouvert trois pièces du camp adverse, et chacune déclare une limite que ce chapitre attendait cachée.** L18.C11 : l'ouvrage de 2011 de la Banque mondiale écrit que sa mesure *« assumes a very high degree of substitutability among different forms of capital »* [S2]. L18.C14 : un rapport technique de la même série écrit que l'estimation de la valeur de l'eau sera probablement de faible qualité, ce qui est une limite de faisabilité et non l'hypothèse de substituabilité. **Et Solow, ici, nomme la condition, la qualifie de conjecture et écrit ce qui se passe quand elle n'est pas remplie.**
 
-::hypothese:: **L'accusation de dissimulation échoue donc une troisième fois, et cette fois plus nettement : l'adversaire en dit PLUS que le corpus ne lui reprochait de taire.** **F13 doit être reformulé.** **Il ne peut pas porter sur ce qui est caché ; il ne peut porter que sur ce que vaut la conjecture** — c'est-à-dire sur une grandeur mesurable dont ce chapitre ne porte aucune mesure, et dont L18.C17, en brouillon, source ouverte, porte une voisine.
+::hypothese:: **L'accusation de dissimulation échoue donc ici plus nettement que dans L18.C11 et L18.C14 : l'adversaire en dit PLUS que le corpus ne lui reprochait de taire.** **F13 doit être reformulé.** **Il ne peut pas porter sur ce qui est caché ; il ne peut porter que sur ce que vaut la conjecture** — c'est-à-dire sur une grandeur mesurable dont ce chapitre ne porte aucune mesure, et dont L18.C17, en brouillon, source ouverte, porte une voisine.
 
 ::etat:: **La phrase de la Banque mondiale est dans la seconde pièce de ce chapitre** [S2], à l'annexe de son chapitre 1 (p. 23), où la suivante la borne : « Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. » L18.C11 et L18.C14, en brouillon, ont leurs sources ouvertes depuis leur passe du 2026-12-19.
 
@@ -178,7 +188,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Elle écrivait que le rapport chiffre pour cinq pays « ce qu'ils ont perdu à ne pas suivre la règle », que l'observation de la règle est « FAIBLE » et qu'elle est « peu suivie dans les faits ». Le rapport écrit « many », nomme des pays qui suivent la règle ou la dépassent, et réserve « all » à ceux dont les rentes atteignent 15 % du produit. Lecture du rédacteur, à relire.
 
-## 5. L'indicateur de Pearce et Atkinson, tel qu'elle le calcule
+## 5. L'épargne nette ajustée, telle que la Banque mondiale la calcule
 
 ::etat:: **Ce que l'ouvrage de 2011 appelle épargne nette ajustée** [S2] : *« Adjusted net saving is equal to **gross savings minus consumption of fixed capital, plus education expenditure, minus energy depletion, mineral depletion, net forest depletion, carbon dioxide damages, and particulate matter (PM) damages**. »* (p. 185, chapeau de l'appendice D), calculée par économie.
 
@@ -196,7 +206,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::etat:: **Ce que ce constat écrivait jusqu'au 2026-12-23.** Il écrivait au présent que L18.C11 n'a lu ni la règle, ni la section qui la teste, ni la définition. L20.C24 est en brouillon, sources à requalifier. Et ce chapitre a fait de même : du rapport, il lit le chapitre 1 et un chapeau d'appendice (§ 8).
 
-## 7. Et Solow dit de son propre critère qu'il perpétue la pauvreté
+## 7. Ce que Solow écrit du critère max-min, qu'il emprunte à Rawls
 
 ::etat:: **Toujours section 14** [S1] : *« The first is that the max-min criterion seems to be a reasonable criterion for intertemporal planning decisions except for two important difficulties: (a) **it requires an initial capital stock big enough to support a decent standard of living, else it perpetuates poverty**, but it can not tell us why the initial capital stock should ever have been accumulated; and (b) it seems to give **foolishly conservative injunctions** when there is stationary population and unlimited technical progress. »* (f. 23). Le max-min est le critère de Rawls, que Solow examine.
 
@@ -204,7 +214,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::etat:: **Le critère n'est pas le sien** [S1]. C'est le max-min de Rawls, que Solow applique pour en explorer les conséquences (f. 3) et dont il écrit : « My impression is that, in the situations considered so far, the Rawlsian criterion does not function very well as a principle of intergenerational equity. » (f. 10). La même page porte l'énoncé que ce paragraphe reformule : « If the initial capital stock is very small, no more will be accumulated and the standard of living will be low forever. »
 
-::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré.** Il écrivait qu'« un critère qui maintient la consommation constante fige le niveau où il trouve les gens », et que Solow « l'écrit sans détour », comme d'une position qu'il défendrait. Le reproche de pauvreté perpétuée vise un critère que Solow examine et critique ; la pièce ne nomme pas la règle de Hartwick, qui lui est postérieure. Le titre de la section garde « son propre critère » et attend l'auteur. Lecture du rédacteur, à relire.
+::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré.** Il écrivait qu'« un critère qui maintient la consommation constante fige le niveau où il trouve les gens », et que Solow « l'écrit sans détour », comme d'une position qu'il défendrait. Le reproche de pauvreté perpétuée vise un critère que Solow examine et critique ; la pièce ne nomme pas la règle de Hartwick, qui lui est postérieure. Le titre de la section a gardé « son propre critère » jusqu'au 2026-12-24. Lecture du rédacteur, à relire.
 
 ::hypothese:: **À sa rédaction, ce chapitre comptait ici une huitième voie vers le même perdant, après sept qu'il prêtait à L25.C07.** L25.C07, vérifié, assemble aujourd'hui six constats, qu'il dit non indépendants entre eux, et n'écrit pas ce compte de sept. Rapprocher le critère que Solow examine des besoins essentiels est une lecture de ce chapitre ; la pièce ne désigne aucun pays ni aucun ménage.
 

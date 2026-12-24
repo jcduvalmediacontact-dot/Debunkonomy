@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C28
-titre: "Le prix relatif fait autant que le taux, et la substitution la plus faible domine l'agrégat"
+titre: "Sterner et Persson : les prix relatifs peuvent peser sur l'abattement autant qu'un changement de taux d'actualisation"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1 à
+  # 3 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Les comptes « pour la troisième fois », « deux littératures indépendantes » et « trois ordres
+  # de grandeur indépendants » sont retirés (§ 2, § 3 et § 4), et la parenté des pièces est dite. NON TOUCHÉ
+  # : « cela confirme et chiffre » (§ 1), « l'adversaire déclare sa condition », sous hypothèse (§ 2), « une
+  # règle d'agrégation » et l'issue partielle pour F13 (§ 3), l'argument de cohérence (§ 4). Les lignes ci-
+  # dessous datent d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes
+  # de confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, sur le mot de l'auteur du même jour : « Oui, corrige », après l'audit
   # tiers du lot 5 par trois modèles. PORTÉ : ouverture (ce que le chapitre lit ; citation du résumé sans
   # gras) ; § 1 (trajectoires à la lettre, « eventually », conclusion de méthode citée) ; § 2 (sensibilité à
@@ -88,7 +96,7 @@ concepts: [valorisation_des_communs, essentiel_insolvable, bareme, qualification
 renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 ---
 
-# Le prix relatif fait autant que le taux, et la substitution la plus faible domine l'agrégat
+# Sterner et Persson : les prix relatifs peuvent peser sur l'abattement autant qu'un changement de taux d'actualisation
 
 ::etat:: **Ce chapitre lit un document de travail de 2007 sur les prix relatifs dans le débat de l'actualisation** [S1]. Thomas Sterner et U. Martin Persson y soutiennent que les conclusions de la revue de Stern sur le climat peuvent se défendre sans taux d'actualisation bas, et ils l'illustrent par une simulation dont ils posent les paramètres. La pièce, vingt-quatre pages de fichier, est lue en entier. L18.C24, en brouillon, source ouverte, n'en tenait d'abord que la direction.
 
@@ -98,7 +106,9 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::etat:: **La même phrase du résumé commence par la défense du taux bas** [S1] : « While we find no strong objections to the discounting assumptions adopted in the Stern Review », et la conclusion dit des choix de Stern : « we believe they are well within the realms of the defensible » (p. 16). Les auteurs plaident les deux voies ; ils n'abandonnent pas celle du taux.
 
-## 1. Le prix relatif fait autant que le taux, et les trajectoires sont données
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Le prix relatif fait autant que le taux, et la substitution la plus faible domine l'agrégat : le corpus y lit une règle d'agrégation, où l'élément le moins substituable commande. La pièce écrit moins : un effet du même ordre de grandeur qu'un changement de taux, dans un modèle modifié et sous de grandes incertitudes (§ 1), et deux phrases au conditionnel sur l'agrégation, sans démonstration (§ 3). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Trois trajectoires d'abattement, et ce que le prix relatif y change
 
 ::etat:: **Trois trajectoires optimales sont calculées dans une version modifiée du modèle DICE** [S1], modèle coûts-bénéfices du climat de William Nordhaus ; la figure qui les porte s'intitule « Optimal CO2 Emission Paths in the Modified DICE Model » (p. 13). Avec le taux d'actualisation élevé seul : « CO2 concentrations reach over 600 ppm by the end of the century, and the temperature eventually increases by more than » 3,5 degrés (p. 12) ; la date vaut pour la concentration, la température étant atteinte à terme. Avec le taux bas : « the CO2 concentration in the atmosphere is stabilized at just less than 450 ppm at the end of this century » (p. 12), et l'élévation reste presque sous 2 degrés.
 
@@ -112,7 +122,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::hypothese:: **« Le taux n'est pas nécessaire » vaut sous les hypothèses posées, et « contourner » n'est pas ce que font les auteurs.** Le résultat tient pour une élasticité de 0,5, une part de 10 % et des dommages doublés, tous trois posés ; il disparaît quand l'élasticité vaut un (§ 2). Et la pièce consacre ses premières sections à défendre le taux bas, pour des raisons qu'elle dit éthiques. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 2. Tout repose sur un paramètre que les auteurs déclarent ne pas savoir estimer
+## 2. La sensibilité des résultats, et les grandeurs que les auteurs disent difficiles à estimer
 
 ::etat:: **La sensibilité est publiée, dans les deux sens** [S1]. En portant à 20 % la part des biens et services environnementaux dans la consommation d'aujourd'hui : « emissions peak 10 years earlier than in our base case, at a lower level, and that emissions reach zero in year 2075. The resulting CO2 concentration in year 2100 is 400 ppm. » (p. 13). En fixant l'élasticité de substitution à un : « relative prices in this case have virtually no effect at all, with emissions being similar to the Nordhaus case » (p. 13). Et la règle générale : « If substitution away from the environmental good is easy (elasticity of one or more), then the effects of changing relative prices are weakened substantially. » (p. 13).
 
@@ -120,11 +130,11 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::etat:: **L'élasticité dont il s'agit est une élasticité dans l'utilité** [S1]. L'appendice remplace le bien de consommation unique du modèle par un noyau à élasticité de substitution constante entre deux biens consommés, « where the latter represents nonmarket, or environmental, amenities » (p. 18). Elle dit dans quelle mesure une consommation en remplace une autre pour celui qui consomme, non dans quelle mesure une production remplace une ressource par du capital. Sa valeur de base, 0,5, est posée et non estimée (p. 11).
 
-::hypothese:: **LE CORPUS RETROUVE ICI, POUR LA TROISIÈME FOIS, LA MÊME GRANDEUR AU MÊME ENDROIT.** L18.C16 a établi que l'adversaire déclare sa condition et que l'alternative est zéro en dessous de l'unité. L18.C17 a rencontré une mesure voisine, à 0,64 à court terme. **Ce chapitre-ci montre que le seuil de l'unité commande AUSSI le mécanisme des prix relatifs.** **La même grandeur décide de trois résultats différents, et personne ne sait la mesurer là où il faudrait.**
+::hypothese:: **LE CORPUS RETROUVE ICI LE SEUIL DE L'UNITÉ.** L18.C16 a établi que l'adversaire déclare sa condition et que l'alternative est zéro en dessous de l'unité. L18.C17 a rencontré une mesure voisine, à 0,64 à court terme. **Ce chapitre-ci montre que le seuil de l'unité commande AUSSI le mécanisme des prix relatifs.** **Le même seuil joue dans trois résultats différents, et personne ne sait mesurer l'élasticité là où il faudrait.**
 
-::hypothese:: **Ce ne sont pas trois fois la même grandeur.** L18.C16, en brouillon, sources ouvertes depuis sa passe du 2026-12-19, porte une élasticité de production entre les ressources et l'ensemble du travail et du capital. L18.C17, en brouillon, source ouverte, porte une élasticité entre capital et énergie tirée de fonctions de coût de l'industrie. Ce chapitre porte une élasticité dans l'utilité, entre biens matériels et biens environnementaux. Le seuil de l'unité joue dans les trois, et c'est ce qui se tient ; « la même grandeur » va plus loin, et « la troisième fois » est un compte recopié à la main. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **Ce ne sont pas trois fois la même grandeur.** L18.C16, en brouillon, sources ouvertes depuis sa passe du 2026-12-19, porte une élasticité de production entre les ressources et l'ensemble du travail et du capital. L18.C17, en brouillon, source ouverte, porte une élasticité entre capital et énergie tirée de fonctions de coût de l'industrie. Ce chapitre porte une élasticité dans l'utilité, entre biens matériels et biens environnementaux. Le seuil de l'unité joue dans les trois, et c'est ce qui se tient ; « la même grandeur » et « la troisième fois », que le paragraphe précédent écrivait jusqu'au 2026-12-24, sont retirés. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 3. Une règle d'agrégation, et c'est la première que le corpus trouve
+## 3. Ce que les auteurs écrivent de l'agrégation des élasticités
 
 ::etat:: **Les auteurs posent la question de l'agrégation des élasticités, et y répondent en deux phrases** [S1] : « Furthermore, if there is a range of goods and services with different elasticities of substitution, then the relevant aggregate number is likely not going to be the average of those elasticities. The goods or services with low elasticities will dominate the calculation since these will be the ones with increasing shares in utility. » (p. 14). La première est au probable, « likely ».
 
@@ -134,7 +144,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::hypothese:: **C'EST UNE RÈGLE D'AGRÉGATION, ET LE CORPUS N'EN AVAIT AUCUNE.** **Elle dit : quand on agrège des dimensions de substituabilité inégale, LA MOINS SUBSTITUABLE DOMINE, et le motif est mécanique — c'est elle dont la part dans l'utilité croît.**
 
-::hypothese:: **ET ELLE CONVERGE AVEC CE QUE L18.C19 AVAIT TROUVÉ DANS UNE TOUT AUTRE LITTÉRATURE.** L'indice de soutenabilité environnementale forte agrège par une **moyenne géométrique**, choisie précisément pour que les indicateurs faibles pèsent davantage et pour éviter la substituabilité complète. **Deux littératures indépendantes — l'économie du climat et la mesure de la soutenabilité forte — arrivent au même principe : l'élément le moins substituable commande l'agrégat.**
+::hypothese:: **ET ELLE CONVERGE AVEC CE QUE L18.C19 AVAIT TROUVÉ DANS UNE TOUT AUTRE LITTÉRATURE.** L'indice de soutenabilité environnementale forte agrège par une **moyenne géométrique**, choisie précisément pour que les indicateurs faibles pèsent davantage et pour éviter la substituabilité complète. **Deux littératures — l'économie du climat, dans cette pièce, et la mesure de la soutenabilité forte, dans le traité que lit L18.C19 — posent un principe voisin : l'élément le moins substituable pèse le plus dans l'agrégat.** Elles ne sont pas sans lien : le même traité cite un travail de Sterner et Persson (L18.C24 § 1, en brouillon, source ouverte).
 
 ::hypothese:: **CE QUE CELA DONNE À F13 EST UNE ISSUE PARTIELLE, ET IL FAUT DIRE EN QUOI ELLE EST PARTIELLE.** **Elle fournit un PRINCIPE de pondération non arbitraire : pondérer par la rareté de substitution, non également.** **Elle ne fournit pas les VALEURS**, puisque les élasticités par dimension ne sont pas mesurées — et L18.C19 a montré que l'indice existant, ayant adopté ce principe, a dû le neutraliser par un plancher pour que l'indice ne s'effondre pas. **Le principe est disponible ; son application bute exactement là où F13 attend.**
 
@@ -152,7 +162,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::etat:: **Ce que les deux paragraphes précédents écrivaient jusqu'au 2026-12-24, et qui est retiré.** Que les auteurs « déclarent » ou estiment un dommage d'un peu plus de 2 %, sans dire qu'il est posé par doublement, et que la dépense des États-Unis est une dépense « observée », sans dire qu'elle est citée de seconde main. La passe du 2026-12-19 le précisait à part ; les deux états le portent désormais eux-mêmes.
 
-::hypothese:: **C'EST UN ARGUMENT DE COHÉRENCE, ET LE CORPUS PEUT L'EMPLOYER SANS SE PRONONCER SUR LES CHIFFRES.** **Si une société dépense déjà une certaine part de son produit pour la protection de l'environnement, un modèle qui conclut qu'elle devrait dépenser bien moins pour un problème plus grand se contredit avec la préférence révélée qu'il invoque par ailleurs.** **À rapprocher du chiffrage de L18.C19 et de celui de L18.C21** : le corpus dispose désormais de trois ordres de grandeur indépendants sur ce que coûterait la soutenabilité, et ils ne sont pas du même ordre.
+::hypothese:: **C'EST UN ARGUMENT DE COHÉRENCE, ET LE CORPUS PEUT L'EMPLOYER SANS SE PRONONCER SUR LES CHIFFRES.** **Si une société dépense déjà une certaine part de son produit pour la protection de l'environnement, un modèle qui conclut qu'elle devrait dépenser bien moins pour un problème plus grand se contredit avec la préférence révélée qu'il invoque par ailleurs.** **À rapprocher du chiffrage de L18.C19 et de celui de L18.C21** : le corpus dispose de trois ordres de grandeur sur ce que coûterait la soutenabilité, dont deux viennent du même traité, et ils ne sont pas du même ordre.
 
 ::hypothese:: **« Dépense observée » et « ce que coûterait la soutenabilité » sont à borner.** La dépense est citée de seconde main, d'un article daté de l'année même du chiffre. Et les deux grandeurs rapprochées sont un dommage posé dans un modèle et une dépense de protection : ni l'une ni l'autre n'est un coût de la soutenabilité. L18.C19 et L18.C21 sont en brouillon, sources ouvertes. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 

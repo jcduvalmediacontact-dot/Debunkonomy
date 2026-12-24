@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C30
-titre: "Ce qui fait mieux porte sur l'autorité, et les combiner par le haut peut nuire"
+titre: "Instruments socioculturels et droits coutumiers : ce que l'IPBES en retient, et son avertissement sur l'intégration par le haut"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,16 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 3
+  # et 4 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Une seule lecture de l'avertissement est gardée, la même qu'à L18.C31 § 3 : il vise ce qui
+  # est imposé d'en haut à une gouvernance locale, il atteint le dispositif dans la mesure où la
+  # qualification locale n'a pas la main, et la subsidiarité est une réponse que le corpus n'a pas encore
+  # écrite ; « par sa forme même » est retiré (§ 3). NON TOUCHÉ : l'argument de complémentarité et « un
+  # argument pour le dispositif » (§ 1), « aucun n'est un mécanisme d'allocation, et c'est le point » (§ 2),
+  # l'équilibre pour F10 (§ 4). Les lignes ci-dessous datent d'avant ces décisions : ce qu'elles disent des
+  # titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste demeure laissé à
+  # l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, sur le mot de l'auteur du même jour : « Oui, corrige », après l'audit
   # tiers du lot 6 par trois modèles. PORTÉ : ouverture (sigle) ; § 1 (cogestion, montée en échelle et
   # certification citées à la lettre) ; § 2 (liste des mesures de conservation par zone) ; § 3 (dosage
@@ -104,11 +114,13 @@ concepts: [polycentricite, communs, affectation_des_instruments, qualification_r
 renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 ---
 
-# Ce qui fait mieux porte sur l'autorité, et les combiner par le haut peut nuire
+# Instruments socioculturels et droits coutumiers : ce que l'IPBES en retient, et son avertissement sur l'intégration par le haut
 
 ::etat:: Ce chapitre lit, dans le chapitre 6 de l'évaluation méthodologique que la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature (2022), les sous-sections qui évaluent les instruments sociaux et culturels et les instruments de droits coutumiers, et celle qui compare les quatre familles d'instruments, avec leurs tableaux et leur figure. **Il établit ce que ces deux familles contiennent, ce que l'évaluation y retient, et l'avertissement qu'elle donne sur leur combinaison avec d'autres instruments.** L18.C27 et L18.C29, en brouillon, s'étaient imposé cette lecture : tant que le corpus n'aurait pas examiné ces deux familles, il ne pourrait pas soutenir que son instrument est nécessaire. **Ce chapitre décharge cette obligation au niveau de l'évaluation, non au niveau des travaux qu'elle évalue.**
 
 ::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31 § 4, vérifié, écrit, sur la même pièce ouverte chez lui, que « les mécanismes d'autorité, de consentement et de contrôle ne constituent pas, par eux-mêmes, des instruments de financement », et que « L18.C30 en donne la lecture détaillée ». Le § 2 la donne.
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Ce qui fait mieux porte sur l'autorité, et les combiner par le haut peut nuire : les instruments que l'évaluation note le mieux reconnaissent une autorité locale plutôt qu'ils n'allouent, et un instrument descendant qui se combinerait avec eux pourrait leur nuire. La pièce écrit moins : elle dit de toutes les familles des forces et des faiblesses (§ 4), et son avertissement tient en une phrase au modal, sans chiffre (§ 3). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. La famille socioculturelle, et ce qui y est retenu
 
@@ -134,11 +146,11 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 
 ::hypothese:: **Mais cela redéfinit le point CRITERE-L25 du registre des arbitrages plutôt que de le résoudre.** Ce point demande qui sélectionne, selon quel critère, par quelle autorité. Ces quatre instruments sont des réponses à cette question, développées ailleurs et depuis longtemps : l'autorité de qualification du corpus a des candidats nommés, et l'évaluation tient leur famille pour la plus capable de traiter des valeurs diverses.
 
-## 3. L'avertissement de conception, et il vise le dispositif
+## 3. L'avertissement sur l'intégration par le haut
 
 ::etat:: **L'évaluation écrit la difficulté d'intégration** : ces instruments « are not always well-integrated across sectors leading to policy incoherence and hindering institutional transformation » [S2]. **Et elle nomme le risque de la combinaison** : la reconnaissance légale est déterminante, mais les combiner avec d'autres types d'instruments « might have adverse effects especially if integration happens in a top-down fashion » [S2].
 
-::hypothese:: **Un dispositif monétaire défini globalement et appliqué à des actes qualifiés localement est une intégration par le haut, par sa forme même.** La source dit que cette forme d'intégration peut nuire à la famille d'instruments avec laquelle le dispositif devrait se combiner.
+::hypothese:: **L'avertissement vise ce qui est imposé d'en haut à une gouvernance locale, et il atteint le dispositif dans la mesure où la qualification locale n'y a pas la main.** Un dispositif monétaire défini globalement et appliqué à des actes qualifiés localement s'y expose : si le barème et la qualification descendent tout faits sur ceux qui tiennent ces instruments, c'est une intégration par le haut, et la source dit qu'elle peut nuire. Si la qualification se décide au plus près de l'acte, l'avertissement ne l'atteint pas de la même façon. La subsidiarité est la réponse que le corpus se donne ; il ne l'a pas encore écrite, et la pièce ne la propose pas : le guide de la même évaluation la nomme une fois, sans la lier à cet avertissement (L18.C31 § 3, en brouillon, source ouverte). Ce paragraphe écrivait jusqu'au 2026-12-24 qu'un tel dispositif est une intégration par le haut « par sa forme même » : c'est retiré, et L18.C31 § 3 porte la même lecture que celui-ci.
 
 ::etat:: **Le corpus écrivait que « trois sources indépendantes disent la même chose » : il le retire.** Les trois passages qu'il rapprochait — la recentralisation que L18.C29 § 3 rapporte, la participation de façade que L18.C26 § 5 rapporte, et l'avertissement lu ici — viennent de la même évaluation, de son chapitre 4 et de son chapitre 6 ; ils sont concordants, non indépendants. L18.C29 et L18.C26 sont des brouillons, et ces pièces y sont ouvertes.
 
@@ -146,7 +158,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 
 ::etat:: **Cet avertissement n'est pas chiffré, et la pièce recommande ailleurs la combinaison.** Ni l'ampleur ni la fréquence des effets défavorables ne sont données dans ce qui est lu. Le résumé exécutif du même chapitre écrit que ces instruments « can be applied in combination with more frequently used legal and economic tools, as part of a policy mix » (folio 2) [S2] : la pièce tient ensemble la recommandation d'un dosage et la mise en garde sur une intégration venue d'en haut. Et sur les incitations économiques, la section qui ouvre l'évaluation des instruments rapporte des chapitres précédents : « Economic incentive-based policy approaches can intentionally and unintentionally affect people’s environmental and pro-social values in that they can reduce intrinsic motivation for nature conservation, either directly or by increased emphasis on instrumental values (see 4.3.3). » (folio 18) [S2].
 
-## 4. La comparaison entre familles, et son verdict d'ensemble
+## 4. La comparaison entre familles d'instruments
 
 ::etat:: **Les proportions rapportées** : « over half of the economic and legal instruments, two-third of socio-cultural instruments, and all customary and rights-based instruments assessed had some potential to support system-wide changes », et la qualification suit dans la même phrase : « although more incremental than transformative » [S2].
 

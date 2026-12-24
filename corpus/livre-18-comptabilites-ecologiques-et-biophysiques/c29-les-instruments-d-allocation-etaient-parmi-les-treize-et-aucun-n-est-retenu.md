@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C29
-titre: "Les instruments d'allocation étaient bien parmi les treize, et aucun n'est retenu"
+titre: "Les instruments économiques et financiers dans l'évaluation de l'IPBES : ce qu'elle en retient, et ses réserves"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2 à
+  # 4 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. NON TOUCHÉ : « la défense du dispositif reste étroite » (§ 1), la parenthèse qui « vise le
+  # dispositif » (§ 2), la défaillance d'un type nouveau (§ 3), le facteur dix (§ 4), le titre et le corps
+  # de la section 5 sur F13, « trois sur vingt-six, et aucun n'alloue » (§ 6). Les lignes ci-dessous datent
+  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
+  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, sur le mot de l'auteur du même jour : « Oui, corrige », après l'audit
   # tiers du lot 6 par trois modèles. PORTÉ : ouverture ; § 1 (instruments visés par le verdict, écart de la
   # pièce sur la suppression des subventions dommageables) ; § 2 (phrase sur les transferts fiscaux avec ses
@@ -100,11 +107,13 @@ concepts: [affectation_des_instruments, valorisation_des_communs, bareme, polyce
 renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30, L24.C06]
 ---
 
-# Les instruments d'allocation étaient bien parmi les treize, et aucun n'est retenu
+# Les instruments économiques et financiers dans l'évaluation de l'IPBES : ce qu'elle en retient, et ses réserves
 
 ::etat:: Ce chapitre lit, dans le chapitre 6 de l'évaluation méthodologique que la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature (2022), la section qui évalue trente-sept instruments de politique publique selon leur potentiel de changement transformateur, avec ses tableaux de notation. **Il établit où la pièce range les instruments d'allocation voisins du dispositif, ce qu'elle en écrit, et ce qu'elle retient.** Il retire une lecture que le corpus avait faite du verdict sur la logique marchande, faute d'avoir vu le tableau qui le porte.
 
 ::etat:: **La réserve qu'il ferme.** L18.C27, en brouillon, source ouverte, avait laissé ouverte la question de savoir si un instrument de la famille du dispositif figurait parmi les treize instruments économiques et financiers évalués. **Ils y figurent.** L1.C31, vérifié, cite ce chapitre pour le coût institutionnel propre du dispositif, « encore non évalué » : le § 2 dit ce que la pièce en porte.
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Les instruments d'allocation étaient bien parmi les treize, et aucun n'est retenu : l'évaluation aurait donc examiné la famille du dispositif sans la retenir. La pièce écrit moins : elle note un potentiel, qu'elle dit difficile à juger, elle ne décrit aucun de ses instruments comme une émission de monnaie, et le dispositif n'est pas dans sa liste (§ 1 et § 7). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Le verdict sur la logique marchande, et le groupe qu'il vise
 
@@ -116,7 +125,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::hypothese:: **La défense du dispositif reste étroite, et elle doit être dite.** Aucun des instruments listés n'est décrit par la pièce comme une émission de monnaie ; le dispositif prétend créer de la monnaie contre un acte qualifié, par l'émission des banques centrales participantes depuis la décision de conception du 21 septembre 2026. Ce n'est pas la même opération, ce qui le sort d'un verdict direct ; cela le prive aussi de tout précédent dans cette liste.
 
-## 2. Un argument direct contre la construction d'un système d'allocation nouveau
+## 2. Transferts fiscaux écologiques et paiements pour services écosystémiques : ce que la pièce en écrit
 
 ::etat:: **Les transferts fiscaux écologiques redistribuent des recettes fiscales du niveau national vers les niveaux inférieurs, au moyen d'indicateurs écologiques, et l'évaluation avance une raison de leur diffusion** : « Ecological financial transfers are increasingly applied around the world (e.g., in Brazil, India or Portugal) (Busch et al., 2021), partly because their implementation might induce lower transaction costs compared to payments for ecosystem services as the existing fiscal system can be used for the transfers (i.e., no new allocation system is generated in most cases) » (folio 21) [S2]. La raison est donnée pour partielle, « partly because », le coût moindre pour possible, « might », et la comparaison est faite avec les paiements pour services écosystémiques. Ce paragraphe citait la phrase jusqu'au 2026-12-24 sans son « partly because ».
 
@@ -126,7 +135,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::hypothese:: **Ces trois défauts, le corpus les a rencontrés par d'autres chemins.** Le coût de transaction rejoint le coût de la preuve que L18.C26 § 4, en brouillon, relève sur la certification, sur une pièce ouverte là-bas. Le dispositif ne peut pas prétendre y échapper par sa seule nouveauté.
 
-## 3. Un instrument d'allocation a recentralisé la gouvernance qu'il devait ouvrir
+## 3. Le mécanisme REDD+, et ce que la pièce rapporte de la gouvernance des forêts
 
 ::etat:: **Le mécanisme REDD+ compense des pays en développement pour des réductions d'émissions de gaz à effet de serre, et la pièce lui prête deux autres buts** : il « at the same time aims to contribute to poverty alleviation and biodiversity conservation » (folio 22) [S2]. L'évaluation rapporte que des questions clés restent non résolues, dont la manière de garantir des résultats écologiques et sociaux positifs, puis une observation tirée de quatre travaux qu'elle cite : « REDD+ has also been observed to contribute to a recentralisation of forest governance by bringing forests under renewed forms of government control » (folio 22) [S2]. Elle écrit que le mécanisme y contribue, non qu'il en est la cause seule, et elle ne dit pas qu'il devait ouvrir cette gouvernance.
 
@@ -134,7 +143,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::hypothese:: **Le mécanisme plausible est simple, et il vaut avertissement.** Un flux monétaire adossé à une qualification crée un enjeu à contrôler qui qualifie et qui perçoit ; là où l'enjeu apparaît, le niveau qui peut le capturer le capture. Le corpus doit établir ce qui, dans son dispositif, empêcherait la même chose, et il n'a rien écrit là-dessus.
 
-## 4. Deux chiffres, et un jugement sur la comptabilité du capital naturel
+## 4. Subventions dommageables, et comptabilité du capital naturel
 
 ::etat:: **Sur les subventions.** Malgré les engagements pris pour éliminer d'ici 2020 les incitations dommageables à la biodiversité, les subventions écologiquement inefficaces et dommageables persistent dans l'agriculture, la pêche et l'énergie, « and are estimated to outweigh pro-biodiversity subsidies by a factor of 10 (IPBES, 2019a; OECD, 2017) » (folio 22) [S2]. Le chiffre est une estimation rapportée de deux sources que le corpus n'a pas ouvertes ici, et son dénominateur est l'ensemble des subventions favorables à la biodiversité.
 

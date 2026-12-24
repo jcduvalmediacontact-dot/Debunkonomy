@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C24
-titre: "L'adversaire dit d'énoncer l'objectif au lieu de le cacher dans le taux d'actualisation"
+titre: "D'après Neumayer, Nordhaus recommande d'énoncer l'objectif plutôt que de jouer sur le taux d'actualisation"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
+  # 3 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1, et Nordhaus n'y est nommé que pour ce que la pièce rapporte de lui. Le compte « la cinquième
+  # fois » est retiré (§ 3). NON TOUCHÉ : « le corpus doit cesser de discuter le taux » (§ 1), la «
+  # troisième voie » d'un barème à valeur relative croissante (§ 2), « l'autorisation par le camp opposé »,
+  # sous hypothèse (§ 3), l'usage des conventions contre l'objection (§ 5). Les lignes ci-dessous datent
+  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
+  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, après les trois audits tiers du lot 4 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du 2026-12-23.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : les débats sur le
@@ -94,21 +102,23 @@ concepts: [essentiel_insolvable, valorisation_des_communs, regle_contre_discreti
 renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 ---
 
-# L'adversaire dit d'énoncer l'objectif au lieu de le cacher dans le taux d'actualisation
+# D'après Neumayer, Nordhaus recommande d'énoncer l'objectif plutôt que de jouer sur le taux d'actualisation
 
 ::etat:: **L'auteur tient les débats sur le taux d'actualisation et sur la catastrophe pour importants, et juge que le point le plus faible est ailleurs** [S1] : « The discussions about the ‘correct’ discount rate to use and the possibility of truly catastrophic climate change damages are important ones, but they fail to deal with what I regard as the weakest point of Nordhaus’s approach, namely, the assumption of substitutability of natural capital. » (p. 41).
 
-## 1. Le même modèle, le même taux, un résultat inverse
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'adversaire dit d'énoncer l'objectif au lieu de le cacher dans le taux d'actualisation : le corpus y lit une autorisation, venue de l'économiste le plus cité du côté qu'il conteste, de poser son objectif comme tel. La pièce écrit moins : elle rapporte, de seconde main, une recommandation de Nordhaus à ceux qui veulent limiter le changement climatique au nom de limites à la substituabilité (§ 3). Nordhaus n'est nommé ici que pour ce que la pièce rapporte de lui, non comme une autorité, et « adversaire » est le mot du corpus. Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Un modèle modifié, le même taux, des réductions d'émissions bien plus fortes
 
 ::etat:: **La pièce rapporte un travail qui garde le taux constant** [S1] : « Sterner and Persson (2008) use Nordhaus’s model with modifications, showing that under the assumption that the supply of environmental services is negatively affected by climate change and that environmental services enter a utility function with a constant relative risk aversion, then much more aggressive emission reductions will follow from Nordhaus’s model, despite using the same discount rate as Nordhaus does. » (p. 42). Le modèle est modifié, et le résultat tient sous deux hypothèses.
 
-::etat:: **La pièce range ce résultat dans une position intermédiaire, non dans celle de la soutenabilité forte** [S1]. Le paragraphe qui le rapporte conclut : « The Krutilla–Fisher approach and related arguments go some way in departing from the substitutability paradigm. » (p. 42), puis : « the approach still assumes some form of substitutability » (p. 43). La soutenabilité forte, que la pièce abrège SS (*strong sustainability*), vient ensuite, à l'autre bout : ses tenants « go all the way and represent the opposite extreme to Nordhaus’s computations » (p. 43). Le résultat lui-même est dit « much more aggressive emission reductions » (p. 42) ; le titre de cette section dit un résultat inverse, et il n'est pas touché.
+::etat:: **La pièce range ce résultat dans une position intermédiaire, non dans celle de la soutenabilité forte** [S1]. Le paragraphe qui le rapporte conclut : « The Krutilla–Fisher approach and related arguments go some way in departing from the substitutability paradigm. » (p. 42), puis : « the approach still assumes some form of substitutability » (p. 43). La soutenabilité forte, que la pièce abrège SS (*strong sustainability*), vient ensuite, à l'autre bout : ses tenants « go all the way and represent the opposite extreme to Nordhaus’s computations » (p. 43). Le résultat lui-même est dit « much more aggressive emission reductions » (p. 42) ; le titre de cette section a dit un résultat inverse jusqu'au 2026-12-24.
 
 ::hypothese:: **C'EST LA DÉMONSTRATION QUE LE CORPUS CHERCHAIT SANS LE SAVOIR.** **On peut obtenir des réductions d'émissions bien plus fortes à l'intérieur d'un modèle de Nordhaus modifié, sans toucher au taux d'actualisation, en changeant ce que la fonction d'utilité contient.** **La question n'est donc pas « à quel taux escompter l'avenir » mais « qu'est-ce qui entre dans l'utilité et comment cela se remplace ».** **Le corpus doit cesser de discuter le taux : ce n'est pas là que le désaccord se joue.**
 
 ::etat:: **La pièce dit où le désaccord devrait se jouer, et elle nomme deux voies, qui se combinent** [S1]. Ceux qui veulent une action décisive « need to go beyond arguing for a low discount rate and make the case for limited or even zero substitutability of certain forms of natural capital impacted by climate change » ; ou bien ils doivent plaider l'assurance contre des pertes catastrophiques, « independently of the issue of substitutability of natural capital » ; et : « Of course, the two lines of argumentation can, in principle, be combined with each other. » (p. 45). Ce qu'elle écarte est le taux seul : « resting one’s case on a low discount rate alone is utterly unconvincing » (p. 46). Et elle tient le taux pour décisif dans le calcul, où il a « an overwhelming impact on the economics of climate change » (p. 37).
 
-::etat:: **Ce que cette section écrivait jusqu'au 2026-12-24, et qui est retiré** : qu'un travail « le démontre », et qu'on peut obtenir « le résultat de la soutenabilité forte à l'intérieur du modèle adverse » [S1]. La pièce rapporte un résultat intermédiaire, sur un modèle modifié. « Cesser de discuter le taux » reste une thèse du corpus, que la pièce ne porte pas : elle n'écarte que l'argument du taux seul, et elle demande à qui veut agir de plaider la non-substituabilité pour certaines formes de capital naturel — une charge qui pèse sur lui, non un acquis. Le titre de cette section dit encore « le même modèle » et « un résultat inverse » ; il n'est pas touché.
+::etat:: **Ce que cette section écrivait jusqu'au 2026-12-24, et qui est retiré** : qu'un travail « le démontre », et qu'on peut obtenir « le résultat de la soutenabilité forte à l'intérieur du modèle adverse » [S1]. La pièce rapporte un résultat intermédiaire, sur un modèle modifié. « Cesser de discuter le taux » reste une thèse du corpus, que la pièce ne porte pas : elle n'écarte que l'argument du taux seul, et elle demande à qui veut agir de plaider la non-substituabilité pour certaines formes de capital naturel — une charge qui pèse sur lui, non un acquis. Le titre de cette section a dit « le même modèle » et « un résultat inverse » jusqu'au 2026-12-24.
 
 ## 2. Une voie intermédiaire existe, et elle n'exige pas de poser la non-substituabilité
 
@@ -122,7 +132,7 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 
 ::hypothese:: **ET ELLE A UNE CONSÉQUENCE DIRECTE SUR LE BARÈME.** **Un barème dont la valeur relative croît avec la richesse est une famille de barèmes possible, distincte de celle qui pose un seuil absolu.** **Le corpus n'a jamais examiné cette famille**, et elle relie la valorisation des communs à une grandeur observable — l'élasticité-revenu de la demande d'aménités — plutôt qu'à une convention. **À porter à CRITERE-L25 comme une troisième voie.**
 
-## 3. Nordhaus lui-même dit d'énoncer l'objectif
+## 3. Ce que Neumayer rapporte de la recommandation de Nordhaus
 
 ::etat:: **L'auteur rapporte que Nordhaus est, sur ce point, plus clair que certains de ses critiques** [S1]. **Sa recommandation à ceux qui veulent limiter le changement climatique en raison de limites perçues à la substituabilité est qu'ils ne devraient pas manipuler le taux d'actualisation pour obtenir le résultat voulu, mais défendre le résultat explicitement et directement.** La citation rapportée [S1, d'après Nordhaus, 1999] :
 
@@ -130,11 +140,11 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 
 ::etat:: **Ce que la même pièce rapporte de la position propre de Nordhaus** [S1]. La citation est de 1999, et la recommandation s'adresse à ceux qui veulent limiter le changement climatique « because of perceived limits to the substitutability of natural capital » (p. 44) : des limites dites perçues. Le calcul de Nordhaus lui-même, vingt ans plus tard, donne un optimum coûts-bénéfices de plus de trois degrés en 2100, « much higher than the international policy targets » (p. 32, mots de Nordhaus, 2019, que l'auteur cite). Et la pièce écrit qu'il « has dismissed this case for stringent emission abatement as largely speculative » (p. 41), à propos des dommages extrêmes.
 
-::hypothese:: **C'EST LA CINQUIÈME FOIS QUE LE CORPUS RENCONTRE LA MÊME ISSUE, ET C'EST LA PREMIÈRE FOIS QU'ELLE VIENT DE L'ADVERSAIRE LE PLUS CITÉ.** L18.C20 a établi que la position du corpus est irréfutable parce qu'elle est normative, et qu'un énoncé normatif doit être assumé comme tel. L18.C21 en a donné la formulation — un droit assorti d'un seuil de conséquence. **Ce chapitre-ci en donne l'autorisation par le camp opposé, et sous la forme d'une prescription de méthode : ÉNONCER L'OBJECTIF, ÉCARTER LE TEST, ET RENDRE LE COÛT DE CET ÉCART TRANSPARENT.**
+::hypothese:: **LE CORPUS RENCONTRE ICI LA MÊME ISSUE, ET ELLE VIENT CETTE FOIS DE L'ADVERSAIRE LE PLUS CITÉ.** L18.C20 a établi que la position du corpus est irréfutable parce qu'elle est normative, et qu'un énoncé normatif doit être assumé comme tel. L18.C21 en a donné la formulation — un droit assorti d'un seuil de conséquence. **Ce chapitre-ci en donne l'autorisation par le camp opposé, et sous la forme d'une prescription de méthode : ÉNONCER L'OBJECTIF, ÉCARTER LE TEST, ET RENDRE LE COÛT DE CET ÉCART TRANSPARENT.**
 
 ::hypothese:: **CELA DONNE AU DISPOSITIF SA FORME LA PLUS DÉFENDABLE, ET ELLE EST EXIGEANTE.** **Un dispositif qui déclare son objectif, qui assume d'écarter le calcul coûts-bénéfices, et qui PUBLIE CE QUE CET ÉCART COÛTE, satisfait la prescription de celui qu'il conteste.** **Un dispositif qui présenterait son barème comme la traduction d'un optimum calculé la violerait — et se placerait exactement dans le rôle du technicien qui cache le choix.** **La règle contre la discrétion cesse ici d'être une préférence du corpus : elle est la condition posée par l'adversaire pour que le débat soit loyal.**
 
-::hypothese:: **Parler d'une autorisation donnée par le camp opposé, et d'une condition posée par l'adversaire, va plus loin que la pièce.** Elle rapporte un conseil de méthode, adressé à des contradicteurs dont Nordhaus ne reprend pas la prémisse ; elle ne dit pas qu'il tient pour légitime d'écarter le test, et son propre optimum reste celui du calcul. La citation reste de seconde main. L18.C20 et L18.C21, cités ci-dessus, sont en brouillon, sources ouvertes depuis le 2026-12-19 ; la passe de L18.C20 borne ce que ce paragraphe lui fait établir (L18.C20 § 2). Le titre du chapitre n'est pas touché. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **Parler d'une autorisation donnée par le camp opposé, et d'une condition posée par l'adversaire, va plus loin que la pièce.** Elle rapporte un conseil de méthode, adressé à des contradicteurs dont Nordhaus ne reprend pas la prémisse ; elle ne dit pas qu'il tient pour légitime d'écarter le test, et son propre optimum reste celui du calcul. La citation reste de seconde main. L18.C20 et L18.C21, cités ci-dessus, sont en brouillon, sources ouvertes depuis le 2026-12-19 ; la passe de L18.C20 borne ce que ce paragraphe lui fait établir (L18.C20 § 2). Le titre du chapitre a dit « l'adversaire » jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ## 4. Ce sur quoi la position du corpus repose, dit sans détour
 
@@ -150,7 +160,7 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 
 ::etat:: **Sur le climat, l'auteur est lui-même du côté de la critique par la non-substituabilité, et il la borne** [S1]. Il se cite parmi ceux qui l'ont avancée (p. 41) et écrit : « I shall argue that the likely non-substitutability of natural capital loss inflicted by climate change provides the most persuasive criticism of Nordhaus’s approach. » (p. 35). Mais il la formule pour « certain forms of natural capital impacted by climate change » (p. 45), et il décrit la soutenabilité forte comme l'extrême opposé, pour qui le changement climatique doit être contenu « as much as possible regardless of the costs of doing so » (p. 44).
 
-## 5. Il n'y a pas de chiffres durs, et pas de taux correct
+## 5. Sur le climat, ni chiffres durs ni taux d'actualisation juste, d'après la pièce
 
 ::etat:: **L'auteur ouvre sa dernière section par deux énoncés** [S1]. **Le premier** : *« Whether and how to act against climate change cannot be decided on the basis of 'hard numbers' because **there are no 'hard numbers'** when it comes to climate change »* — d'abord parce que beaucoup d'effets ne peuvent pas être monétisés convenablement, ensuite parce que ce qui peut l'être dépend de façon décisive du taux retenu.
 

@@ -1,6 +1,6 @@
 ---
 chapitre: L18.C26
-titre: "Le motif de l'échec est le défaut de contrainte et le mandat sectoriel"
+titre: "Pourquoi les cibles de biodiversité ont peu progressé : ce que l'évaluation dit des mandats sectoriels et de la conformité"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2 à
+  # 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Le renvoi au titre de L18.C15 est accordé au titre que ce chapitre porte depuis le même jour
+  # (§ 2). NON TOUCHÉ : ce que le corpus garde de sa phrase sur la contrainte (§ 1), l'appui au type C (§
+  # 2), « son argument le plus direct » (§ 3), la contrainte de conception pour le barème (§ 4),
+  # l'indication donnée à CRITERE-L25 (§ 5). Les lignes ci-dessous datent d'avant ces décisions : ce
+  # qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste
+  # demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-24, sur le mot de l'auteur du même jour : « Oui, corrige », après l'audit
   # tiers du lot 5 par trois modèles. PORTÉ : § 1 (budgets rendus aux cibles du mandat, mécanismes de
   # conformité sans définition prêtée à la pièce, retrait accordé) ; § 2 (repères et capacité limitée,
@@ -102,11 +110,13 @@ concepts: [additionnalite, bareme, qualification_regenerative, communs, affectat
 renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 ---
 
-# Le motif de l'échec est le défaut de contrainte et le mandat sectoriel
+# Pourquoi les cibles de biodiversité ont peu progressé : ce que l'évaluation dit des mandats sectoriels et de la conformité
 
-::etat:: Ce chapitre lit le chapitre 4 de l'évaluation méthodologique de la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) consacrée aux valeurs de la nature, publiée en 2022, qui porte l'expression des valeurs dans la décision : son résumé exécutif entier, ses sections sur les instruments de politique publique, et sa revue systématique de la reprise des évaluations par les décideurs. **Il établit ce que l'évaluation dit de l'échec des cibles internationales sur les incitations dommageables, des effets d'une incitation économique sur les motivations, du poids des valeurs de marché dans l'arbitrage, du coût de la certification et de la participation.** Le titre du chapitre dit plus que la pièce : elle ne réduit pas l'échec au défaut de contrainte et au mandat sectoriel, et le § 1 dit pourquoi.
+::etat:: Ce chapitre lit le chapitre 4 de l'évaluation méthodologique de la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) consacrée aux valeurs de la nature, publiée en 2022, qui porte l'expression des valeurs dans la décision : son résumé exécutif entier, ses sections sur les instruments de politique publique, et sa revue systématique de la reprise des évaluations par les décideurs. **Il établit ce que l'évaluation dit de l'échec des cibles internationales sur les incitations dommageables, des effets d'une incitation économique sur les motivations, du poids des valeurs de marché dans l'arbitrage, du coût de la certification et de la participation.** La pièce ne réduit pas l'échec au défaut de contrainte et au mandat sectoriel, et le § 1 dit pourquoi.
 
 ::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31, vérifié, rapporte sur la même pièce, ouverte chez lui, le différentiel de progrès selon le mandat ministériel, et l'absence de mécanismes de conformité comme raison possible d'un progrès limité ; il ajoute : « L18.C26 en délimite la portée : ces constats n'établissent ni une causalité unique ni que toutes les difficultés seraient remédiables ». Le § 1 et le § 6 disent ce que ce chapitre porte de cette délimitation. L18.C25 § 6, en brouillon, source ouverte, rapporte que le chapitre 3 de la même évaluation renvoie à celui-ci pour la reprise des évaluations dans la décision.
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Le motif de l'échec est le défaut de contrainte et le mandat sectoriel : la cible sur les incitations dommageables aurait échoué faute de contrainte et parce qu'elle sort du mandat d'un seul ministère, et un instrument qui porterait sa contrainte dans son mécanisme y répondrait. La pièce écrit moins : un progrès inégal selon les cibles, et des mécanismes de conformité qui font encore défaut, donnés au modal pour une raison possible, sans causalité établie (§ 1 et § 6). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Ce que F10 réclamait depuis sa formulation
 
@@ -126,17 +136,17 @@ renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 
 ::etat:: **Et une correction de forme s'impose au corpus.** Les trois branches que F10 distinguait ne sont pas mutuellement exclusives, et le corpus les avait posées comme si elles l'étaient. La lecture faite ici porte les trois : le mandat et le budget, les mécanismes de conformité, et les rapports de pouvoir entre secteurs, que l'évaluation nomme sans les chiffrer. Le budget, la pièce le rattache aux cibles du ressort d'un ministère de l'environnement, non aux cibles intersectorielles : le § 1 le dit plus haut. La formulation de F10 est à l'auteur.
 
-## 2. Les effets d'éviction sont confirmés, et leur sens reste imprévisible
+## 2. La sixième constatation : l'incitation peut renforcer ou évincer la motivation
 
 ::etat:: **La sixième constatation, avec sa cote** [S2, *established but incomplete*] : « Economic incentives such as payment for ecosystem services programs can unintentionally affect people's existing motivations for nature conservation and environmental stewardship, in positive or negative ways, known as “crowding in” or “crowding out” », et la limite est déclarée avec ce qui la tempère : « Current literature provides some guidance, but still has limited predictive ability on the crowding effects » (folio 2) [S2]. Au corps, sur cinquante-trois études empiriques, elle conclut qu'« there is by now strong empirical evidence that all three potential outcomes are possible » (folio 25) : éviction, renforcement, ou aucun effet [S2].
 
-::hypothese:: **Ce que cette constatation fait à L18.C15.** L18.C15, en brouillon, source ouverte, lit la même pièce, et son titre dit que personne ne sait dans quel sens l'incitation déplace la motivation. La pièce écrit moins : la littérature donne des repères, et sa capacité prédictive reste limitée. Ce paragraphe écrivait jusqu'au 2026-12-24 que la pièce « porte » l'énoncé de L18.C15 et « ne l'adoucit pas » : elle porte les deux sens possibles et la capacité limitée, non l'ignorance complète.
+::hypothese:: **Ce que cette constatation fait à L18.C15.** L18.C15, en brouillon, source ouverte, lit la même pièce, et son titre disait jusqu'au 2026-12-24 que personne ne sait dans quel sens l'incitation déplace la motivation ; il dit depuis que la littérature le prédit mal. La pièce écrit moins que l'ancien titre : la littérature donne des repères, et sa capacité prédictive reste limitée. Ce paragraphe écrivait jusqu'au 2026-12-24 que la pièce « porte » l'énoncé de L18.C15 et « ne l'adoucit pas » : elle porte les deux sens possibles et la capacité limitée, non l'ignorance complète.
 
 ::hypothese:: **Cela appuie ce que L11.C30 § 3 tient du type C de la règle de recalibrage.** L11.C30, en brouillon et dont la source n'est pas encore ouverte, tient en hypothèse que ce type, la réponse à l'instrument, n'admet aucune surveillance préalable. La pièce dit la capacité prédictive de la littérature limitée, non nulle : le corpus en tire qu'il lui faut une règle de mesure après coup, pièce différente d'une règle de calibrage. La déduction est du corpus.
 
 ::etat:: **La constatation porte cependant une clause favorable, et le corpus doit la porter aussi.** Son titre énonce qu'en concevant des politiques d'incitation économique, « incorporating stakeholder values can reinforce rather than undermine motivations for environmental stewardship » (folio 2) [S2]. Au corps, l'évaluation dit de quoi l'éviction résulte : « Motivation crowding results from the combination of policy design, policy process, and context. » (folio 27) [S2], et que les ajustements qui la préviennent dépendent eux aussi du contexte. Elle donne des options pour réduire le risque : adapter l'incitation à ce qui est tenu pour juste dans le lieu, associer ceux qu'elle vise à sa conception et à son application, parler le langage de leurs valeurs [S2]. Ce paragraphe concluait jusqu'au 2026-12-24 que l'éviction est la « conséquence possible d'une conception qui ignore ces valeurs » : la pièce la rapporte à la conception, au processus et au contexte ensemble.
 
-## 3. Quand l'arbitrage est inévitable, c'est la valeur de marché qui l'emporte
+## 3. La première constatation : les valeurs de marché l'emportent couramment dans les arbitrages
 
 ::etat:: **La première constatation, dans sa partie la plus dure** [S2, cote *well established*] : les effets négatifs sur la nature et les personnes sont traités comme des externalités dans la décision, et « Despite public commitment to environmental and social causes, market values commonly prevail where economic trade-offs among competing goals cannot be avoided » [S2].
 
@@ -146,7 +156,7 @@ renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 
 ::hypothese:: **Cela donne au dispositif son argument le plus direct, et aussi sa limite.** L'argument : si la valeur de marché l'emporte couramment quand l'arbitrage est inévitable, et si la reprise des évaluations par les décideurs est rarement documentée, alors placer la grandeur écologique dans le mécanisme monétaire, plutôt qu'en face de lui, répond au constat. La limite : la même évaluation offre une seconde voie, la reconnaissance des valeurs relationnelles, qui ne passe par aucun instrument monétaire, et le corpus n'a jamais examiné cette voie ni dit pourquoi il ne la retient pas.
 
-## 4. Le coût de la qualification tombe sur les plus petits
+## 4. La cinquième constatation : chaînes de valeur, certification et petits exploitants
 
 ::etat:: **La cinquième constatation porte sur les chaînes de valeur et la certification** [S2, *established, but incomplete*] : « Farmer-level incentives for environmentally sustainable and socially responsible production systems are often insufficient, given the high costs for certification and transparency mechanisms, especially for small-scale farmers » [S2].
 
@@ -154,7 +164,7 @@ renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 
 ::hypothese:: **C'est une contrainte de conception pour le barème.** La pièce écrit que les incitations offertes aux exploitants sont souvent insuffisantes au regard du coût de la certification et des mécanismes de transparence, surtout pour les petits ; elle n'écrit pas que ce coût sélectionne. Le corpus en tire, pour son compte, qu'un dispositif dont la qualification coûte cher à obtenir sélectionne par le coût de la preuve avant de sélectionner par la pratique, et que le perdant désigné est celui dont la pratique n'entre pas dans la grille. Le corpus n'a jamais chiffré ce coût, ni dit qui le porte.
 
-## 5. La justice procédurale améliore les résultats, et elle est rarement évaluée
+## 5. La septième constatation : les processus participatifs, et leurs réserves
 
 ::etat:: **La septième constatation** [S2, *established but incomplete*] : « Participatory processes in decision-making are more likely to lead to more sustainable and just outcomes concerning the use, conversion or conservation of nature » (folio 2). Pour les aires protégées, elle pose deux conditions ensemble, « deep community involvement and institutional capacity for collaborative governance that allows for prioritization of local values », dont elle écrit qu'elles favorisent des résultats sociaux et environnementaux positifs, « including reduced poverty, increased forest cover, enhanced fish stocks, and greater biodiversity » (folio 3) [S2].
 
@@ -164,7 +174,7 @@ renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 
 ## 6. Ce que ce chapitre n'établit pas
 
-::etat:: **Il n'établit aucune causalité sur l'échec de la cible.** Il rapporte un différentiel de progrès entre les cibles du mandat d'un ministère de l'environnement et les cibles intersectorielles, et des mécanismes de conformité dont la pièce écrit qu'ils font encore défaut. F10 reste ouvert. Le titre du chapitre en dit plus que la pièce ; il n'est pas changé, et il revient à l'auteur.
+::etat:: **Il n'établit aucune causalité sur l'échec de la cible.** Il rapporte un différentiel de progrès entre les cibles du mandat d'un ministère de l'environnement et les cibles intersectorielles, et des mécanismes de conformité dont la pièce écrit qu'ils font encore défaut. F10 reste ouvert. Le titre du chapitre en disait plus que la pièce jusqu'au 2026-12-24 ; il est ramené depuis à ce qu'elle porte.
 
 ::etat:: **Il ne dit pas que toutes les difficultés seraient remédiables.** La pièce écrit, des obstacles à la reprise des évaluations dans la décision, que les surmonter est possible : « A number of best-practice valuation uptake cases demonstrate that overcoming these barriers to valuation uptake is possible, but rare » [S2].
 

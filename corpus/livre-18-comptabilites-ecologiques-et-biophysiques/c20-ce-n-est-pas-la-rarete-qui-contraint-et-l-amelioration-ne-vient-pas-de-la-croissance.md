@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C20
-titre: "Ce n'est pas la rareté qui contraint, et l'amélioration ne vient pas de la croissance"
+titre: "Aucune des deux hypothèses ne se tranche en général : ce que Neumayer dit des ressources et de la croissance"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1 à
+  # 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Hors des paragraphes d'hypothèse, « camp » cède la place aux deux paradigmes. Le compte « la
+  # troisième fois » est retiré (§ 2). NON TOUCHÉ : « aucune acquisition, aucune donnée, aucun audit ne
+  # lèvera F13 » (§ 1), l'issue normative (§ 2), la contrainte qui « a changé de côté » (§ 3), « le résultat
+  # le plus favorable au dispositif » (§ 4), le rapprochement avec A42 (§ 5). Les lignes ci-dessous datent
+  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
+  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 3 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : les quatre
@@ -100,13 +108,15 @@ concepts: [decouplage, limites_planetaires, qualification_regenerative, sobriete
 renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30]
 ---
 
-# Ce n'est pas la rareté qui contraint, et l'amélioration ne vient pas de la croissance
+# Aucune des deux hypothèses ne se tranche en général : ce que Neumayer dit des ressources et de la croissance
 
 ::etat:: **Ce chapitre ouvre la démonstration que L18.C18 tenait par sa seule conclusion** [S1]. **L'auteur y pose sa question dès la première phrase** : si les deux paradigmes font des hypothèses aussi opposées sur la substituabilité du capital naturel, comment savoir lequel a raison ? **Sa réponse est qu'aucun des deux ne peut être tranché.**
 
 ::etat:: **La même introduction annonce un partage, et le borne aussitôt** [S1]. WS y désigne la soutenabilité faible (*weak sustainability*) et SS la soutenabilité forte (*strong sustainability*). La section sur les ressources « argues that the substitutability assumption of WS is more plausible than the non-substitutability assumption of SS when it comes to the ‘source’ side of the economy » (p. 50) ; celle sur la dégradation soutient l'inverse pour les aménités et pour la capacité d'absorption ; et l'auteur ajoute : « More plausible does not mean ‘correct’, though » (p. 51).
 
-## 1. La forme exacte de l'argument, et ce n'est pas un manque de données
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Ce n'est pas la rareté des ressources qui contraint, et l'amélioration de l'environnement ne vient pas de la croissance : la contrainte serait du côté des puits, et rien ne guérirait de soi. La pièce écrit moins : son verdict sur les ressources vaut jusqu'ici, et elle le dit plausible, non acquis (§ 3) ; sur la croissance, elle écarte deux fatalités sans conclure à un effet général (§ 4). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Pourquoi l'optimisme des ressources n'est pas réfutable, d'après la pièce
 
 ::etat:: **L'optimisme des ressources tient en quatre propositions** [S1] : la substitution d'une ressource par d'autres ; « the role of prices in overcoming resource constraints » ; la substitution du capital produit aux ressources naturelles ; le rôle du progrès technique pour surmonter ces contraintes (p. 50). La pièce les donne pour quatre effets, qui ne s'excluent pas, de la hausse du prix d'une ressource qui se raréfie (encadré 3.1, p. 54). Jusqu'au 2026-12-23, ce paragraphe rendait la deuxième par « les prix suffisent à surmonter la contrainte » ; la pièce parle d'un rôle.
 
@@ -124,27 +134,27 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::hypothese:: **« Aucune acquisition ne lèvera » va donc plus loin que la pièce**, qui ne le dit que de la question générale ; pour une forme donnée de capital naturel, elle parle de thèses empiriquement contingentes. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 2. Les deux non-falsifiabilités ne sont pas de même nature
+## 2. Ce sur quoi chaque paradigme repose, d'après la pièce
 
-::etat:: **Celle du camp de la substitution tient à une conjecture invérifiable sur l'avenir** [S1] : la substitution est *« logically conceivable »*, mais nul ne sait si elle sera possible en pratique.
+::etat:: **Celle de la soutenabilité faible tient à une conjecture invérifiable sur l'avenir** [S1] : la substitution est *« logically conceivable »*, mais nul ne sait si elle sera possible en pratique.
 
-::etat:: **Celle du camp opposé tient à autre chose, et l'auteur le dit sans détour** [S1] : les tenants de la soutenabilité forte voient la non-substituabilité du capital naturel comme fournisseur d'agrément **plus normativement que positivement** — ce que les êtres humains DEVRAIENT vouloir plutôt que ce que leurs préférences révèlent. Ils la posent comme *« an inviolable right of future generations to be free from long-term environmental degradation »*. **Et il conclut : *« As a normative position, it is non-refutable, however. »***
+::etat:: **Celle de la soutenabilité forte tient à autre chose, et l'auteur le dit sans détour** [S1] : les tenants de la soutenabilité forte voient la non-substituabilité du capital naturel comme fournisseur d'agrément **plus normativement que positivement** — ce que les êtres humains DEVRAIENT vouloir plutôt que ce que leurs préférences révèlent. Ils la posent comme *« an inviolable right of future generations to be free from long-term environmental degradation »*. **Et il conclut : *« As a normative position, it is non-refutable, however. »***
 
 ::hypothese:: **L18.C18 A ÉCRIT QUE LA MÊME DÉCLARATION FRAPPAIT LE CORPUS. C'EST EXACT, ET LE MOTIF N'EST PAS LE MÊME.** **L'adversaire est irréfutable parce qu'il parie sur un avenir inconnaissable. Le corpus est irréfutable parce qu'il énonce un DROIT.** **Ce ne sont pas deux faiblesses symétriques : ce sont deux régimes d'énoncé différents.**
 
 ::etat:: **La pièce ne pose pas ce partage aussi nettement** [S1]. Elle dit les deux paradigmes assis sur des croyances invérifiables quant à l'avenir : « both paradigms rest on certain assumptions as well as hypotheses and claims about the (distant) future that are non-falsifiable » (p. 99). La remarque sur la position normative porte sur un seul point, le capital naturel comme fournisseur direct d'utilité, et la section qui l'examine la donne en deux branches : la proposition « seems hard to defend if it is taken as a positive position », et elle est « non-refutable if it is taken as a normative position » (p. 84).
 
-::hypothese:: **ET CELA OUVRE UNE ISSUE QUE L18.C18 N'AVAIT PAS VUE.** Un énoncé normatif n'a pas à être falsifiable pour être légitime — **il a à être ASSUMÉ comme normatif.** **Le corpus perd le droit de présenter la non-substituabilité comme un fait établi ; il ne perd pas le droit de la poser comme une règle qu'il défend.** **C'est la même issue que F13 laissait ouverte pour la pondération du barème, et c'est la troisième fois qu'elle se présente.** **Elle n'a toujours pas été prise par l'auteur.**
+::hypothese:: **ET CELA OUVRE UNE ISSUE QUE L18.C18 N'AVAIT PAS VUE.** Un énoncé normatif n'a pas à être falsifiable pour être légitime — **il a à être ASSUMÉ comme normatif.** **Le corpus perd le droit de présenter la non-substituabilité comme un fait établi ; il ne perd pas le droit de la poser comme une règle qu'il défend.** **C'est la même issue que F13 laissait ouverte pour la pondération du barème.** **Elle n'a toujours pas été prise par l'auteur.**
 
 ::etat:: **Une réserve borne ce point, et elle est dans le texte.** L'auteur écrit que les preuves censées montrer qu'une minorité substantielle d'individus a des préférences quasi lexicographiques envers le capital naturel sont *« rather shaky »*, **et que la majorité semble avoir des préférences compatibles avec l'hypothèse de substitution** [S1]. **Le corpus ne peut donc pas invoquer les préférences observées à l'appui de sa position.**
 
-::etat:: **La section sur la compensation des générations futures, lue à la passe du 2026-12-19, borne aussi le camp d'en face** [S1]. Que la consommation compense sans limite la dégradation « is difficult to maintain » (p. 83), et l'hypothèse de substitution dans l'utilité est dite hautement contestable (p. 85). Les préférences observées ne tranchent pas davantage pour lui : « The point is that preferences are determined partly by the changing outside world. » (p. 85). Mais la pièce écarte aussi la protection absolue : interdire tout dommage à l'avenir « carries with it a tremendous opportunity cost » (p. 84).
+::etat:: **La section sur la compensation des générations futures, lue à la passe du 2026-12-19, borne aussi la soutenabilité faible** [S1]. Que la consommation compense sans limite la dégradation « is difficult to maintain » (p. 83), et l'hypothèse de substitution dans l'utilité est dite hautement contestable (p. 85). Les préférences observées ne tranchent pas davantage pour lui : « The point is that preferences are determined partly by the changing outside world. » (p. 85). Mais la pièce écarte aussi la protection absolue : interdire tout dommage à l'avenir « carries with it a tremendous opportunity cost » (p. 84).
 
-## 3. La branche source est tranchée, et elle est tranchée contre le corpus
+## 3. Les ressources comme entrées de production : le verdict de la pièce, et ses réserves
 
 ::etat:: **Le verdict de l'auteur sur les entrées de production** [S1] : « All the available evidence so far therefore seems to strongly support the substitutability assumption of WS with respect to natural capital as an input to the production of goods and services. » (p. 80).
 
-::etat:: **Ce verdict vaut jusqu'ici, et la pièce le dit plausible, non acquis** [S1]. Les mots *so far* et *seems* sont dans la phrase. La conclusion le reprend en termes de plausibilité : « WS has greater plausibility when it comes to the ‘source’ side of the economy and SS has greater plausibility for the ‘sink’ side of the economy. » (p. 104). Et elle écrit : « We actually know much less about the substitutability of natural capital in the production of consumption goods and services than the two paradigms of sustainability would have us believe. » (p. 101). Le titre de cette section dit la branche tranchée ; il n'est pas touché. Jusqu'au 2026-12-23, le paragraphe précédent disait ce verdict « sans ambiguïté ».
+::etat:: **Ce verdict vaut jusqu'ici, et la pièce le dit plausible, non acquis** [S1]. Les mots *so far* et *seems* sont dans la phrase. La conclusion le reprend en termes de plausibilité : « WS has greater plausibility when it comes to the ‘source’ side of the economy and SS has greater plausibility for the ‘sink’ side of the economy. » (p. 104). Et elle écrit : « We actually know much less about the substitutability of natural capital in the production of consumption goods and services than the two paradigms of sustainability would have us believe. » (p. 101). Le titre de cette section a dit la branche tranchée jusqu'au 2026-12-24. Jusqu'au 2026-12-23, le paragraphe précédent disait ce verdict « sans ambiguïté ».
 
 ::etat:: **Les ordres de grandeur qu'il rapporte** [S1, d'après l'institut géologique des États-Unis, 2024]. Pour dix-sept matières non énergétiques, le tableau 3.1 donne le rapport des réserves à la production et celui des « ressources » à la production, en années, la ressource étant le stock restant « potentially economically extractable » (p. 80 et 81). Fer : 5 800 et 15 333. Phosphate : 336 et plus de mille. Terres rares : 314 pour les réserves, la ressource étant dite « large ». Lithium : 156 et 583. Potasse : 92 et plus de mille. Là où les réserves sont courtes — chrome 14 ans, étain 15, zinc 18, plomb 21 —, la ressource est longue : plus de mille ans pour le chrome et le zinc, 444 pour le plomb, « large » pour l'étain. Un seul rapport chiffré se compte en millénaires, celui du fer ; quatre sont donnés à plus de mille ans, sans autre précision ; « large » veut dire, selon la note du tableau, une quantité inconnue mais typiquement suffisante pour des siècles. Jusqu'au 2026-12-23, ce paragraphe donnait 314 et 156 sans dire que ce sont des rapports de réserves, et le résumé parlait de plusieurs millénaires pour certaines matières.
 
@@ -156,7 +166,7 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::hypothese:: **LA CONTRAINTE A CHANGÉ DE CÔTÉ, ET LE LIVRE EN DATE LE DÉPLACEMENT.** L'auteur rapporte que l'intérêt s'est déporté dans les années 1980, avec l'ozone, le climat et la biodiversité, **de la disponibilité des ressources vers l'environnement comme milieu d'assimilation des déchets — de la source vers le puits** [S1]. **Ce n'est pas la rareté qui contraint : c'est la capacité d'absorption.**
 
-::etat:: **Ce que la pièce date est un déplacement de l'intérêt, non de la contrainte** [S1] : « Interest by that time shifted away from natural resource availability towards the environment as a medium for assimilating wastes » (p. 53). Elle met en garde contre l'argument tiré des erreurs passées des pessimistes : « The fact that the alarmists have regularly and mistakenly cried ‘wolf!’ does not imply that the woods are safe. » (p. 53). Le titre du chapitre dit que la rareté ne contraint pas ; il n'est pas touché.
+::etat:: **Ce que la pièce date est un déplacement de l'intérêt, non de la contrainte** [S1] : « Interest by that time shifted away from natural resource availability towards the environment as a medium for assimilating wastes » (p. 53). Elle met en garde contre l'argument tiré des erreurs passées des pessimistes : « The fact that the alarmists have regularly and mistakenly cried ‘wolf!’ does not imply that the woods are safe. » (p. 53). Le titre du chapitre a dit que la rareté ne contraint pas jusqu'au 2026-12-24.
 
 ::hypothese:: **CE QUE CELA COÛTE AU DISPOSITIF DÉPEND DE LA RÉPONSE À UNE QUESTION QUE LE CORPUS N'A PAS TRANCHÉE.** **La pièce PARTAGE-SOURCE-PUITS n'est pas résolue par ce chapitre : elle est RÉDUITE.** **La branche source est répondue, et répondue contre la position que le dispositif suppose.** **Si la qualification régénérative mord du côté source — prélèvements, matières, ressources non renouvelables — le dispositif va contre des preuves que l'examinateur juge, jusqu'ici, fortement favorables à l'hypothèse de substitution.** **Si elle mord du côté puits, le même examinateur le soutient.** **Cette question est désormais la plus urgente du corpus.**
 
@@ -164,11 +174,11 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::hypothese:: **Une qualification qui porte sur la régénération de stocks renouvelables tomberait donc, dans le vocabulaire de la pièce, du côté de la dégradation et non du côté source.** Si c'est le cas, le verdict du côté source ne l'atteint pas. La question reste à l'auteur. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. Mais la croissance ne guérit rien, et cela est établi contre l'adversaire
+## 4. Croissance et environnement : la pièce écarte les deux fatalités
 
 ::etat:: **Sur le lien entre croissance et environnement, l'auteur conclut dans l'autre sens** [S1] : *« environmental improvements are driven **first and foremost by policy choices**. They are **not the inevitable side or collateral benefit of economic growth**. »*
 
-::etat:: **L'examen des preuves, lu en entier à la passe du 2026-12-19, donne à cette conclusion sa mesure** [S1]. Elle repose sur une chaîne : les baisses de pollution passent par l'effet de technique, et « most evidence suggests that the technique effect is largely or even predominantly driven by more stringent environmental policies » (p. 95). La pièce nomme l'exception : une étude n'attribue à la réglementation que « less than 40 per cent of particulate matter emission reductions in Canada » (p. 95). Et la conclusion générale est un aveu d'ignorance, non un verdict contre la croissance : « We simply do not know whether environmental optimism or pessimism is warranted. » (p. 102). Ce qu'elle écarte est qu'on s'en remette à la croissance : « Economic growth on its own does not seem to be a viable prescription for the solution of environmental problems. In the end, whether one thinks economic growth will be beneficial or harmful to the environment in the long run remains a matter of belief. » (p. 102 et 103). Le titre de cette section dit que la croissance ne guérit rien ; il n'est pas touché.
+::etat:: **L'examen des preuves, lu en entier à la passe du 2026-12-19, donne à cette conclusion sa mesure** [S1]. Elle repose sur une chaîne : les baisses de pollution passent par l'effet de technique, et « most evidence suggests that the technique effect is largely or even predominantly driven by more stringent environmental policies » (p. 95). La pièce nomme l'exception : une étude n'attribue à la réglementation que « less than 40 per cent of particulate matter emission reductions in Canada » (p. 95). Et la conclusion générale est un aveu d'ignorance, non un verdict contre la croissance : « We simply do not know whether environmental optimism or pessimism is warranted. » (p. 102). Ce qu'elle écarte est qu'on s'en remette à la croissance : « Economic growth on its own does not seem to be a viable prescription for the solution of environmental problems. In the end, whether one thinks economic growth will be beneficial or harmful to the environment in the long run remains a matter of belief. » (p. 102 et 103). Le titre de cette section a dit que la croissance ne guérit rien jusqu'au 2026-12-24.
 
 ::etat:: **Il refuse les deux fatalités.** **Rien d'inévitable dans la dégradation aux premiers stades du développement** : la thèse selon laquelle l'attention à l'environnement serait un bien de luxe que les pays pauvres ne peuvent s'offrir *« does not logically follow from the existing evidence »*. **Rien d'inévitable non plus dans l'amélioration aux hauts revenus** — suivre une trajectoire en cloche peut être très loin de l'optimum, à cause des coûts de dommage, du coût de rétablir la qualité *après* la dégradation, de l'existence de seuils et d'irréversibilités, et parce que certaines dégradations nuisent elles-mêmes à la productivité [S1].
 
@@ -184,7 +194,7 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::etat:: **La pièce documente le même piège du côté des ressources** [S1] : « even if resource intensity falls over time, absolute resource consumption may still rise » (p. 75). L'intensité énergétique mondiale a baissé d'environ 35 % de 1965 à 2023 pendant que la consommation d'énergie primaire n'a cessé de croître (p. 75). L26.C13, cité ci-dessus, est en brouillon ; sa source reste à requalifier au 2026-12-19.
 
-## 5. L'auteur écarte la décroissance, et sa raison rejoint A42
+## 5. Le parti que Neumayer prend sur la croissance et la décroissance
 
 ::etat:: **Il prend parti, et il le déclare** [S1] : face à l'incertitude, il dit s'accorder pleinement avec ceux qui adoptent **une vue agnostique sur la croissance** et se concentrent directement sur les problèmes environnementaux **plutôt que sur la décroissance**, dont il nomme les tenants. **Son motif est double** : le combat pour faire passer des politiques environnementales strictes est déjà assez dur ; et *« environmental pollution is 'the enemy', not economic growth »*. **Il ajoute que ce n'est pas nécessaire** : moins de croissance peut être la CONSÉQUENCE de politiques strictes, mais viser la croissance pour obtenir un résultat environnemental serait une erreur.
 
@@ -196,7 +206,7 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::etat:: **Les quatre examens sont lus depuis la passe du 2026-12-19, et chacun finit sur un doute** [S1]. Sur le remplacement d'une ressource par une autre : « Whether the resource optimists’ belief in renewable energy backstop technology will come true is therefore unclear. » (p. 57). Sur les prix : ce qu'ils permettent de tester est la croyance des opérateurs, « and not real scarcity » (p. 65), et le recyclage ne lève pas la contrainte : « it cannot overcome it in the end » (p. 66). Sur le capital produit : « one cannot have much confidence that non-renewable energy resources and man-made capital are highly substitutable » (p. 69), et, ce capital étant lui-même fait de ressources, « man-made capital cannot infinitely substitute for vanishing resources » (p. 70). Sur le progrès technique : « This is resource optimism in its purest form, but it is also pure speculation. » (p. 77).
 
-::etat:: **Les mêmes examens écartent aussi des arguments du camp de la soutenabilité forte** [S1]. L'argument d'entropie de Georgescu-Roegen « is not correct in a system that receives a steady, constant, finite influx of energy » (p. 55), avec une réserve en note : « It does apply approximately, however, when most of this influx is – as at present – not used » (note 18, p. 106). Deux arguments de Daly pour la complémentarité du capital produit et des ressources sont dits erronés : le premier par « as Daly (1995a, p. 51) erroneously suggests » (p. 70), le second par « This second argument is also incorrect, however. » (p. 72). Sur l'élasticité de substitution, la pièce range une méta-analyse de Koetse et de ses coauteurs datée de 2008 avec une étude aux élasticités généralement élevées, et lui oppose aussitôt une revue de 2019 : « By contrast, Cohen et al. (2019) review all the existing literature and come to the sobering conclusion that ‘substitutability between energy … and other forms of capital can only be plausibly low to moderate’ » (p. 69). L18.C17 porte une méta-analyse des mêmes auteurs datée de 2006, en brouillon, source ouverte.
+::etat:: **Les mêmes examens écartent aussi des arguments de tenants de la soutenabilité forte** [S1]. L'argument d'entropie de Georgescu-Roegen « is not correct in a system that receives a steady, constant, finite influx of energy » (p. 55), avec une réserve en note : « It does apply approximately, however, when most of this influx is – as at present – not used » (note 18, p. 106). Deux arguments de Daly pour la complémentarité du capital produit et des ressources sont dits erronés : le premier par « as Daly (1995a, p. 51) erroneously suggests » (p. 70), le second par « This second argument is also incorrect, however. » (p. 72). Sur l'élasticité de substitution, la pièce range une méta-analyse de Koetse et de ses coauteurs datée de 2008 avec une étude aux élasticités généralement élevées, et lui oppose aussitôt une revue de 2019 : « By contrast, Cohen et al. (2019) review all the existing literature and come to the sobering conclusion that ‘substitutability between energy … and other forms of capital can only be plausibly low to moderate’ » (p. 69). L18.C17 porte une méta-analyse des mêmes auteurs datée de 2006, en brouillon, source ouverte.
 
 ::etat:: **Les équations et les courbes ne sont pas lues.** La couche de texte de l'exemplaire ne rend ni les équations ni les figures ; seul le texte qui les commente est lu.
 

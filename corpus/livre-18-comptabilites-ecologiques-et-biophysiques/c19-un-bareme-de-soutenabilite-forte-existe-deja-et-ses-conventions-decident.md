@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C19
-titre: "Un barème de soutenabilité forte existe déjà, et ses conventions décident du verdict"
+titre: "Mesurer la soutenabilité forte : l'indice que Neumayer juge le plus prometteur, et ses conventions"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,17 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1 à
+  # 6 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. « Camp » est retiré du paragraphe d'état du § 5. Le compte « posé deux fois par deux chemins
+  # » est retiré (§ 7). L'objection contre la mesure unique est bornée au § 1 : elle vise un indicateur
+  # global où une forte performance rachète une faible, le passage étant relu sur la pièce (p. 159, 160 et
+  # 169) ; le corpus pose sous hypothèse la condition de conception, un barème qui qualifie acte par acte,
+  # sans compensation entre fonctions. NON TOUCHÉ : « un barème existe » et le réexamen de F10 (§ 2), le
+  # zéro lu comme fonction détruite et le plancher qui « rétablit la compensation » (§ 3), l'extension au
+  # contrefactuel (§ 4), la convexité comme contrainte de conception (§ 6). Les lignes ci-dessous datent
+  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
+  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 3 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : le motif de la
@@ -104,25 +115,27 @@ concepts: [bareme, qualification_regenerative, additionnalite, indicateur_de_pro
 renvois: [L18.C13, L18.C18, L24.C01, L26.C13, L13.C01, L11.C30, L12.C01]
 ---
 
-# Un barème de soutenabilité forte existe déjà, et ses conventions décident du verdict
+# Mesurer la soutenabilité forte : l'indice que Neumayer juge le plus prometteur, et ses conventions
 
 ::etat:: **Ce chapitre ouvre en entier ce que L18.C18 n'avait tenu que par un résumé** [S1]. **Il examine les mesures proposées de la soutenabilité forte** — c'est-à-dire du paradigme qui tient le capital naturel pour non substituable — **et il les examine pour en éprouver les limites.**
 
 ::etat:: **L'examen n'est pas exhaustif, et l'auteur le dit** [S1] : « Not all existing indicators of SS can be addressed. However, I will analyse what I regard as the most important ones. » (p. 146). Il traite trois indicateurs physiques — l'empreinte écologique, les flux de matières, l'indice de soutenabilité environnementale forte — et, brièvement, trois indicateurs hybrides.
 
-## 1. L'impossibilité d'agréger est analytique, non empirique
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Un barème de soutenabilité forte existe déjà, et ses conventions décident du verdict : le plancher, la pondération et les bornes pèsent sur le nombre autant que les mesures. La pièce écrit moins : elle juge un indice le plus prometteur, avec ses problèmes, et cet indice situe un pays par rapport à des normes sans qualifier ni un acte ni une pratique (§ 2 et § 3). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Une mesure unique contredit la seconde définition de la soutenabilité forte
 
 ::etat:: **La formule exacte du chapitre lu est plus précise que celle de sa conclusion, et la différence commande tout** [S1] : *« A fundamental problem that all attempts at measuring SS with one single measure encounter is that, implicitly or explicitly, they contradict **the second, and arguably much more plausible, interpretation of SS** [...] namely, SS understood as calling for the preservation of specific forms of natural capital that are deemed critical. For measuring SS **according to this interpretation of SS**, one needs separate measures or indicators for each specific critical form of natural capital, and **no overall aggregate single measure is possible**. »*
 
-::etat:: **L'impossibilité découle donc de la DÉFINITION, non d'un constat sur les mesures.** Si la soutenabilité forte consiste à préserver chaque forme critique, **un scalaire unique qui autorise la compensation la contredit par construction.** **Ce n'est pas une difficulté de mesure : c'est une contradiction de termes.**
+::etat:: **La pièce fait donc tenir l'impossibilité à la DÉFINITION retenue, non à l'état des mesures** [S1]. Sous la seconde définition, il faut une mesure par forme critique, et aucune mesure agrégée unique n'est possible. Le défaut qu'elle nomme ensuite dans l'indice agrégé est la compensation. Avec une moyenne arithmétique, « low performance on one normalised indicator can easily be compensated for by high performance on another normalised indicator » (p. 159) ; et malgré la moyenne géométrique, « the method necessarily assumes that strong performance on one indicator can to some extent compensate for weak performance on another one, which is problematic at least according to one interpretation of SS » (p. 160). « Une contradiction de termes », que ce paragraphe écrivait jusqu'au 2026-12-24, est un mot du corpus.
 
 ::etat:: **La première définition porte sur une valeur, et la pièce le rappelle à propos de l'empreinte écologique** [S1] : « EF does not constrain substitutability within natural capital. This does not conflict with the first definition of SS, which refers to the value of total natural capital (except that EF is not a value measure, but a land measure). » (p. 152). Le nombre unique que cette définition admet est donc une valeur du capital naturel total. Et la préférence pour la seconde définition est donnée avec sa réserve : « arguably much more plausible ».
 
-::hypothese:: **LA RÉSERVE QUE L18.C18 AVAIT INSCRITE EST LEVÉE, ET UNE AUTRE LA REMPLACE.** Ce chapitre-là interdisait d'écrire que l'agrégation est démontrée impossible, faute d'avoir lu la démonstration. **La démonstration est lue : l'impossibilité est analytique, et elle est donc PLUS forte qu'un résultat d'enquête.** **Mais elle est CONDITIONNELLE À UNE DÉFINITION**, et le traité en donne deux : préserver la VALEUR agrégée du capital naturel, ou préserver les STOCKS PHYSIQUES de formes critiques déterminées.
+::hypothese:: **LA RÉSERVE QUE L18.C18 AVAIT INSCRITE EST LEVÉE, ET UNE AUTRE LA REMPLACE.** Ce chapitre-là interdisait d'écrire que l'agrégation est démontrée impossible, faute d'avoir lu la démonstration. **Le chapitre est lu : la pièce fait tenir l'impossibilité à la définition retenue, non à l'état des mesures.** **Elle est donc CONDITIONNELLE À UNE DÉFINITION**, et le traité en donne deux : préserver la VALEUR agrégée du capital naturel, ou préserver les STOCKS PHYSIQUES de formes critiques déterminées.
 
-::hypothese:: **ET LE CORPUS N'A JAMAIS DÉCLARÉ LAQUELLE DES DEUX IL RETIENT.** **Ce choix décide de la possibilité même du barème** : sous la première interprétation, un scalaire est cohérent ; sous la seconde, il ne l'est pas. **Le corpus ne peut pas revendiquer la seconde — plus exigeante, et celle que ce traité juge plus plausible — tout en émettant contre un nombre unique.** **À porter à F13 et à l'auteur : c'est un arbitrage, pas une rédaction.**
+::hypothese:: **ET LE CORPUS N'A JAMAIS DÉCLARÉ LAQUELLE DES DEUX IL RETIENT.** **Ce choix décide de ce qu'une mesure unique peut dire** : sous la première interprétation, un nombre unique est cohérent ; sous la seconde, il ne l'est pas. **L'objection vise un indicateur global, où une forte performance rachète une faible ; elle n'atteint le barème que s'il laisse un acte qualifié effacer un dépassement ailleurs.** La pièce ne traite pas d'une règle qui vérifierait chaque seuil séparément, puis verserait un montant : elle ne l'écarte ni ne l'approuve. **Le corpus pose donc, comme condition de conception, que le barème qualifie acte par acte, sur le seuil propre à chaque fonction, sans compensation entre fonctions** ; cette condition n'est écrite dans aucun livre de conception, et elle est à y tenir. Elle ne supprime pas tout : des montants versés dans une même unité pour des fonctions différentes établissent entre elles un rapport, et ce rapport est une convention. Jusqu'au 2026-12-24, ce paragraphe écrivait que ce choix « décide de la possibilité même du barème » et que le corpus ne peut pas revendiquer la seconde interprétation « tout en émettant contre un nombre unique » : c'est retiré, et la lecture bornée, avec sa condition, le remplace.
 
-## 2. Un barème existe, il est appliqué, et il est jugé le meilleur disponible
+## 2. L'indice de soutenabilité environnementale forte, et ce que Neumayer en juge
 
 ::etat:: **L'indice de soutenabilité environnementale forte est construit sur quatre catégories de fonctions du capital naturel** [S1, d'après Usubiaga-Liaño et Ekins]. **Fonctions de SOURCE** : forêts, pêche, eau douce, eaux souterraines, érosion des sols. **Fonctions de PUITS** : dioxyde de carbone, substances appauvrissant l'ozone, exposition des cultures et forêts à l'ozone, eutrophisation et acidification, état chimique des eaux. **Fonctions de SUPPORT DE VIE** : état de conservation des habitats terrestres, état écologique des eaux de surface et côtières. **Fonctions de SANTÉ ET DE BIEN-ÊTRE** : pollution de l'air intérieur et extérieur, eau potable, espaces verts récréatifs, état des sites du patrimoine mondial.
 
@@ -138,7 +151,7 @@ renvois: [L18.C13, L18.C18, L24.C01, L26.C13, L13.C01, L11.C30, L12.C01]
 
 ::hypothese:: **Ce que l'indice mesure n'est pas ce que le dispositif qualifie, et la pièce ne dit pas le problème traité.** L'indice situe un pays, sur son territoire, par rapport à des normes ; il ne qualifie ni un acte ni une pratique. Et l'éloge vient avec sa réserve : « there are, nevertheless, many problems and issues with this measure as well » (p. 160). Lecture du rédacteur à la passe du 2026-12-19, à relire ; elle ne tranche pas F10.
 
-## 3. Et il remplace la propriété qui le fonde par une convention qui la défait
+## 3. La moyenne géométrique, son plancher, et la compensation qui demeure
 
 ::etat:: **Avec une moyenne géométrique, un zéro effondre l'indice. Les auteurs ne le laissent pas faire** [S1] : *« Cognisant of this, the authors opt to replace any value below 5 with the value of 5. »*
 
@@ -154,9 +167,9 @@ renvois: [L18.C13, L18.C18, L24.C01, L26.C13, L13.C01, L11.C30, L12.C01]
 
 ::hypothese:: **CE QUE LE CORPUS DOIT EN RETENIR POUR SON PROPRE BARÈME, ET C'EST UNE CONTRAINTE ET NON UN ENCOURAGEMENT.** **Le barème que la pièce juge le plus prometteur porte trois conventions qui pèsent sur son résultat** : le plancher, la pondération égale, et le choix des bornes. **Aucune ne sort d'une mesure seule. Toutes sont défendables.** **Un dispositif qui émet contre un tel nombre émet contre ces conventions**, et il doit les déclarer comme telles — ce qui est la troisième voie de F13.
 
-::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : « le meilleur barème existant », trois conventions « qui décident de son résultat », « Aucune n'est scientifique », « Aucune n'est consensuelle », et que cette voie est « la seule que ce traité laisse ouverte » [S1]. La pièce dit l'indice « the most promising of all SS measures » et ajoute aussitôt : « there are, nevertheless, many problems and issues with this measure as well » (p. 160). Elle écrit que les normes sont fixées d'après la littérature scientifique, avec une part d'appréciation (p. 158), et que les bornes de normalisation doivent suivre ces normes : « Maximum and minimum goal posts need to be defined in accordance with SS standards » (p. 159). Elle ne mesure pas ce que le plancher, la pondération ou les bornes changent au classement : la sensibilité des résultats est renvoyée à l'article de 2024. Elle ne dit l'absence de consensus que de la pondération. Et elle laisse ouverte une autre voie, qui est de s'en tenir aux indicateurs séparés (p. 161 et 169). Le titre du chapitre et celui de la section 2 disent encore « décident du verdict » et « le meilleur disponible » ; ils ne sont pas touchés.
+::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : « le meilleur barème existant », trois conventions « qui décident de son résultat », « Aucune n'est scientifique », « Aucune n'est consensuelle », et que cette voie est « la seule que ce traité laisse ouverte » [S1]. La pièce dit l'indice « the most promising of all SS measures » et ajoute aussitôt : « there are, nevertheless, many problems and issues with this measure as well » (p. 160). Elle écrit que les normes sont fixées d'après la littérature scientifique, avec une part d'appréciation (p. 158), et que les bornes de normalisation doivent suivre ces normes : « Maximum and minimum goal posts need to be defined in accordance with SS standards » (p. 159). Elle ne mesure pas ce que le plancher, la pondération ou les bornes changent au classement : la sensibilité des résultats est renvoyée à l'article de 2024. Elle ne dit l'absence de consensus que de la pondération. Et elle laisse ouverte une autre voie, qui est de s'en tenir aux indicateurs séparés (p. 161 et 169). Le titre du chapitre et celui de la section 2 ont dit « décident du verdict » et « le meilleur disponible » jusqu'au 2026-12-24.
 
-## 4. L'empreinte écologique est écartée, et le motif vaut avertissement
+## 4. L'empreinte écologique, et pourquoi Neumayer l'écarte
 
 ::etat:: **Le déficit écologique mondial dépend du choix d'une technologie d'absorption hypothétique** [S1]. L'empreinte carbone — environ soixante pour cent de l'empreinte totale — est calculée comme la surface forestière qu'il faudrait pour séquestrer le carbone non absorbé par les océans. **Or ce calcul est hypothétique de part en part.**
 
@@ -170,19 +183,19 @@ renvois: [L18.C13, L18.C18, L24.C01, L26.C13, L13.C01, L11.C30, L12.C01]
 
 ::hypothese:: **L'extension au contrefactuel est de ce chapitre, non de la pièce.** La pièce critique une conversion hypothétique — des émissions réelles traduites en une surface qui n'existe pas. Elle ne parle ni de scénario de référence ni d'additionnalité : ces mots n'y figurent pas. Comparer une pratique à ce qui se serait passé sans elle est une autre opération, et la pièce ne dit pas qu'elle tombe sous le même grief. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 5. Les flux de matières, et la méthode qu'on a laissée tomber
+## 5. Les flux de matières, et une méthode de différenciation que peu de travaux ont suivie
 
 ::etat:: **La critique des flux de matières est plus dure que ce que L18.C18 en rapportait** [S1] : *« one could argue that the very statement that the MF of the US was 32.4 tons per capita in 2024 is **entirely void of any meaning** »*. **Et le sens est réversible** : *« It is perfectly conceivable that a higher per capita MF, depending on its composition, is less environmentally damaging than a lower per capita MF. »*
 
-::etat:: **L'auteur nomme l'erreur logique du camp qu'il examine ici, et ce n'est pas le camp adverse du corpus** [S1] : les tenants des flux de matières tirent des difficultés de la valorisation monétaire la conclusion erronée qu'on ne peut pas du tout distinguer selon le dommage. **Il conteste explicitement l'énoncé selon lequel « dans la plupart des cas il est impossible de distinguer entre un flux bon et un flux mauvais ».**
+::etat:: **L'auteur nomme l'erreur logique des tenants des flux de matières, qui ne sont pas ceux de la soutenabilité faible** [S1] : les tenants des flux de matières tirent des difficultés de la valorisation monétaire la conclusion erronée qu'on ne peut pas du tout distinguer selon le dommage. **Il conteste explicitement l'énoncé selon lequel « dans la plupart des cas il est impossible de distinguer entre un flux bon et un flux mauvais ».**
 
 ::etat:: **Et une méthode pour faire cette distinction a été construite, et la pièce écrit que peu de chose a suivi** [S1]. La **consommation matérielle pondérée par l'impact environnemental** combinait les données de flux avec des données d'impact tirées de l'analyse du cycle de vie. L'auteur la qualifie de « very promising early development » et ajoute : « not much seems to have happened in this regard since then » (p. 157). Il conclut que l'effort s'est porté sur des agrégats « almost useless when it comes to either measuring or advancing SS ».
 
-::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : que la méthode a été « CONSTRUITE, PUIS ABANDONNÉE ». La pièce ne la dit pas abandonnée, et elle ne donne aucune raison à ce qu'elle constate [S1]. Elle écrit encore : « Too little has been achieved in this respect since MF as a concept was created and developed in the 1990s. » (p. 168). Et le jugement « almost useless » porte sur l'analyse des flux très agrégés ou totaux, non sur le concept : dès qu'on distingue les matières selon leur nocivité, réduire celles qui menacent des fonctions critiques rapproche de la soutenabilité forte (p. 157). Le titre de cette section n'est pas touché.
+::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré** : que la méthode a été « CONSTRUITE, PUIS ABANDONNÉE ». La pièce ne la dit pas abandonnée, et elle ne donne aucune raison à ce qu'elle constate [S1]. Elle écrit encore : « Too little has been achieved in this respect since MF as a concept was created and developed in the 1990s. » (p. 168). Et le jugement « almost useless » porte sur l'analyse des flux très agrégés ou totaux, non sur le concept : dès qu'on distingue les matières selon leur nocivité, réduire celles qui menacent des fonctions critiques rapproche de la soutenabilité forte (p. 157). Le titre de cette section a dit la méthode « laissée tomber » jusqu'au 2026-12-24.
 
 ::hypothese:: **CELA CONFIRME ET DÉPLACE L'APPUI QUE L18.C18 AVAIT VERSÉ À A42.** **La sélectivité n'est pas seulement souhaitée par l'auteur du traité : elle a été outillée et publiée, et peu de chose a suivi.** **Le corpus doit ouvrir cette méthode avant de prétendre construire la sienne** — soit parce qu'elle lui sert, soit parce que ce qui l'a laissée sans suite est ce qui fera échouer le barème. **Acquisition inscrite.** Jusqu'au 2026-12-23, ce paragraphe disait la sélectivité « réclamée par le camp adverse », la méthode « délaissée », et parlait des « raisons de son abandon », que la pièce ne donne pas.
 
-## 6. Un chiffrage du coût existe, et la courbe est convexe
+## 6. Le revenu national soutenable calculé pour les Pays-Bas
 
 ::etat:: **Le revenu national soutenable calculé pour les Pays-Bas donne des ordres de grandeur, pour l'année 1990 et par un calcul statique** [S1, d'après Gerlagh et al.]. Le calcul cherche « what the income for a given year would have been if the economy had had to obey the environmental standards » (p. 164) : c'est un contrefactuel, non une trajectoire. **Le revenu national net conventionnel est estimé à environ 450 milliards de florins ; le revenu où cent pour cent des normes de soutenabilité sont respectées, à environ 250 milliards** (p. 166).
 
@@ -204,6 +217,6 @@ renvois: [L18.C13, L18.C18, L24.C01, L26.C13, L13.C01, L11.C30, L12.C01]
 
 ::etat:: **Il ne conclut rien sur la validité du chiffrage.** Le modèle repose sur au moins huit hypothèses que la source elle-même déclare contestables — coûts d'abattement uniformes faute de données sectorielles, offre de travail inélastique, balance commerciale égale à l'épargne nationale, et le reste. **Un des tenants de ces méthodes est cité disant que les indicateurs hybrides sont *« highly sensitive to model calibration, specification of environmental standards, technological change and other assumptions used »*.**
 
-::hypothese:: **ET IL LAISSE UNE QUESTION QUI N'EST PAS DE RÉDACTION.** **Le barème que la pièce juge le plus prometteur agrège ; son examinateur écrit que tout nombre unique contredit la seconde définition de la soutenabilité forte, et ses auteurs se savent exposés au reproche de substituabilité s'ils prenaient une moyenne arithmétique.** **Ils agrègent quand même, avec des conventions déclarées.** **Le corpus doit dire s'il tient cela pour une faute à ne pas répéter, ou pour la seule manière de faire quelque chose.** **C'est le même arbitrage que F13 attend, et il vient d'être posé deux fois par deux chemins.** Jusqu'au 2026-12-23, ce paragraphe écrivait « le meilleur barème existant » et que « son auteur comme son examinateur savent que l'agrégation contredit ce qu'ils mesurent », ce que la pièce ne dit pas des auteurs de l'indice.
+::hypothese:: **ET IL LAISSE UNE QUESTION QUI N'EST PAS DE RÉDACTION.** **Le barème que la pièce juge le plus prometteur agrège ; son examinateur écrit que tout nombre unique contredit la seconde définition de la soutenabilité forte, et ses auteurs se savent exposés au reproche de substituabilité s'ils prenaient une moyenne arithmétique.** **Ils agrègent quand même, avec des conventions déclarées.** **Le corpus doit dire s'il tient cela pour une faute à ne pas répéter, ou pour la seule manière de faire quelque chose.** **C'est le même arbitrage que F13 attend, et L18.C18 § 3 le pose aussi, d'après la conclusion du même traité.** Jusqu'au 2026-12-23, ce paragraphe écrivait « le meilleur barème existant » et que « son auteur comme son examinateur savent que l'agrégation contredit ce qu'ils mesurent », ce que la pièce ne dit pas des auteurs de l'indice.
 
 ::hypothese:: **L'alternative a un troisième terme, et la pièce le nomme : garder les écarts séparés, sans les agréger.** Les écarts à chaque norme se calculent un à un ; c'est l'agrégat qui est un choix : « However, the authors are more ambitious and want to calculate one overall aggregate index as well. » (p. 159), et l'auteur du traité propose de s'en tenir aux composantes : « perhaps policymakers could simply focus on each of the constituent indicators » (p. 161). L18.C18 § 3, dont la source est ouverte, rapporte la conclusion du livre sur ce point. Et la pièce dit les auteurs de l'indice conscients du reproche fait à la moyenne arithmétique ; elle ne dit pas qu'ils tiennent leur propre agrégat pour contradictoire. Lecture du rédacteur à la passe du 2026-12-19, à relire.

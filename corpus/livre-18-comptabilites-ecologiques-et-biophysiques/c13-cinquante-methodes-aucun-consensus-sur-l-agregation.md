@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C13
-titre: "Cinquante méthodes, aucun consensus sur l'agrégation"
+titre: "Plus de cinquante méthodes de valorisation, et aucun consensus sur la façon d'agréger les valeurs des individus"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 3,
+  # 4 et 6 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Les comptes « la cinquième fois en un jour » (§ 4) et « trois sources de trois camps
+  # différents » (§ 6) sont retirés, et les pièces sont nommées. NON TOUCHÉ : « un barème EST une procédure
+  # d'agrégation », « il écarterait un champ documenté », « elle est une entrée du catalogue », « exactement
+  # la procédure que L18.C05 et L25 mettent en cause ». Les lignes ci-dessous datent d'avant ces décisions :
+  # ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste
+  # demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 2 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : l'ouverture ne prête
@@ -113,13 +121,15 @@ concepts: [valorisation_des_communs, bareme, indicateur_de_progres, essentiel_in
 renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01, L18.C14, L18.C15]
 ---
 
-# Cinquante méthodes, aucun consensus sur l'agrégation
+# Plus de cinquante méthodes de valorisation, et aucun consensus sur la façon d'agréger les valeurs des individus
 
 ::etat:: **L'évaluation des valeurs de la nature de la plateforme intergouvernementale est ouverte ici par son chapitre 3** [S1]. La pièce de L18.C12, en brouillon, source ouverte, en cite le résumé aux décideurs.
 
 ::hypothese:: **Elle donne le catalogue, et quatre choses de plus, dont trois que ce chapitre lit comme adverses au dispositif.** Cette lecture est du corpus, non de la pièce.
 
 ::etat:: **Ce qui est ouvert, exactement** [S1]. C'est le chapitre 3 de l'évaluation, dans sa version de texte définitive avant mise en page (note 1). L'IPBES est la plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques. Le chapitre écrit de lui-même : « It does not cover the effectiveness and actual uptake of valuation outputs into decision-making processes (which is the subject of Chapter 4). » (p. 2). Jusqu'au 2026-12-23, ce chapitre écrivait que L18.C12 avait inscrit cette évaluation comme acquisition de rang 1, et lui prêtait entre guillemets la formule « le contre-catalogue autorisé d'un barème à métrique unique » : ni l'inscription ni la formule ne se lisent dans L18.C12 aujourd'hui, et les deux sont retirées.
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Aucun consensus n'existe sur l'agrégation, et un barème est une procédure d'agrégation : le dispositif ferait donc ce que la plateforme dit sans procédure consensuelle, à une échelle où la pratique recensée est rare. La plateforme parle de l'agrégation des valeurs que tiennent des individus, réunies pour éclairer une décision collective, non de la réduction de grandeurs écologiques à un montant (§ 3). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Le catalogue, et ce qu'il contient
 
@@ -137,7 +147,7 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::hypothese:: **Cela ne contredit pas L18.C10, et il faut le dire ainsi.** L'asymétrie que ce chapitre a établie — la dégradation est un coût, l'amélioration n'est pas un revenu — **reste ce que la norme écrit.** **Mais elle est désormais située** : c'est la propriété **d'une méthode d'intégration parmi d'autres**, non une propriété de la valorisation en général. **Le corpus avait traité une norme comme le cadre ; elle est une entrée du catalogue.**
 
-## 3. L'agrégation, et c'est le résultat le plus lourd
+## 3. L'agrégation des valeurs des individus
 
 ::etat:: *« **Aggregation of values held by individuals to inform collective decisions is central to valuations** (well established). Yet, aggregation has important implications for fairness and robustness of valuation. **No consensus exists on the best practice for aggregation procedures** (well established). »* [S1] C'est la tête du constat 12 (p. 9).
 
@@ -151,7 +161,7 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::hypothese:: **Et la procédure la plus répandue, d'après la plateforme, est la somme des valeurs individuelles** — c'est-à-dire **exactement la procédure que L18.C05 et L25 mettent en cause** lorsqu'il s'agit de communs et de besoins essentiels. La pièce écrit « most widely adopted » : elle ne dit ni que cette procédure est majoritaire, ni qu'elle est choisie faute de consensus, ce que ce paragraphe écrivait jusqu'au 2026-12-23.
 
-## 4. L'échelle, et le dispositif est du mauvais côté
+## 4. L'échelle des valorisations recensées
 
 ::etat:: *« Most valuations took place at **below-national scales (72%)**, while **national (11%)** or **above-national scales (6%)** are less abundant. »* [S1]
 
@@ -163,7 +173,7 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::etat:: **Et la plateforme relève une contrainte de capacité, dans son constat sur les méthodes fondées sur la nature** [S1] : *« **global imbalances** in the availability of high-quality biophysical information have repeatedly been identified as a key constraint for its widespread incorporation into decision-making, **particularly in less wealthy nations** »*, ce qu'elle rapporte en partie à *« their relatively **high cost and skills requirements** »* (constat 4, p. 6).
 
-::hypothese:: **Un barème mondial suppose une information biophysique de qualité comparable partout. La plateforme dit que cette information est inégalement disponible, et qu'elle manque notamment dans les nations moins riches.** Elle ne classe pas les pays selon la couverture de leurs besoins essentiels : dire que l'information manque le plus là où ces besoins sont le moins couverts est un rapprochement de ce chapitre, qui le prêtait à la plateforme jusqu'au 2026-12-23. **C'est la cinquième fois en un jour que la commande de L25 est renforcée par une voie indépendante, et c'est la première fois qu'elle l'est par une contrainte de MOYENS.**
+::hypothese:: **Un barème mondial suppose une information biophysique de qualité comparable partout. La plateforme dit que cette information est inégalement disponible, et qu'elle manque notamment dans les nations moins riches.** Elle ne classe pas les pays selon la couverture de leurs besoins essentiels : dire que l'information manque le plus là où ces besoins sont le moins couverts est un rapprochement de ce chapitre, qui le prêtait à la plateforme jusqu'au 2026-12-23. **La commande de L25 est ici renforcée par une contrainte de MOYENS.**
 
 ## 5. La justice, et le chiffre est de quatre pour cent
 
@@ -175,7 +185,7 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::hypothese:: **Ce que le paragraphe d'hypothèse de cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Il écrivait que la question de la justice n'est « presque jamais posée » et que la justice distributive est « traitée dans un cas sur vingt-cinq ». Les quatre pour cent comptent un but déclaré, non toute attention à la justice : la représentation de parties prenantes diverses est relevée dans près d'une valorisation sur deux, et la prise en compte de l'asymétrie de pouvoir est documentée dans une étude sur cent, ce qui mesure ce que les études rapportent, non ce qu'elles font. Lecture du rédacteur, à relire.
 
-## 6. Et la majorité de la pratique refuse la métrique unique
+## 6. Cinquante-six pour cent des valorisations ne réunissent pas les valeurs
 
 ::etat:: *« When multiple methods are applied, **often incommensurable results are obtained**, adding complexity to the decision-making process. [...] These values are **not fully separable or fully comparable: any value indicator will reflect partial aspects of different values**. »* (p. 10) Et le constat de pratique : *« In practice, the **majority (56%) of valuations do not attempt to bring different values together**, but instead use **distinct biophysical, monetary and socio-cultural indicators**. »* (p. 11) [S1].
 
@@ -183,13 +193,13 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::etat:: **Ce que les cinquante-six pour cent mesurent, et ce que la pièce écrit autour** [S1]. Le corps dit : « In practice, 56% of valuations do not bring different values together. 17.4% of plural valuations consider diverse values as comparable and sum them in a single summed unit. » (p. 84 et 85). Le résumé écrit que « most valuations (77%) only apply one main method » (p. 10), ce que le corps précise : « 77% of the valuation studies use one main method or a combination of approaches within the same method family », après avoir écrit que « Some single valuation methods can identify diverse values to some degree » (p. 85). La pièce ne croise pas ces deux parts. Juste après la phrase citée sur les cinquante-six pour cent, le résumé écrit : « A primary objective of valuation is to allow different but compatible values to be comparable » (p. 11). Sur les valorisations qui tiennent les valeurs séparées, le résumé écrit « Less than 1% », en précisant qu'il s'agit de celles qui les traitent en parallèle dans un processus délibératif (p. 11), et le corps douze pour cent, en comptant celles qui les présentent en faisceaux (p. 85). Et la pièce décrit la métrique commune comme une voie ordinaire de l'analyse coûts-bénéfices : « Once converted into monetary units, aggregation and comparisons are then possible in this common metric. » (p. 96), avant d'en dire le défaut de répartition.
 
-::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Elle écrivait que la majorité des praticiens « choisit de NE PAS ramener les valeurs à une grandeur commune » et qu'un barème doit se défendre « contre une pratique majoritaire documentée ». La pièce écrit « do not attempt », et tient la comparabilité de valeurs compatibles pour un objectif premier de la valorisation. La passe du 2026-12-19 expliquait les cinquante-six pour cent par la part des valorisations à méthode unique : la pièce ne croise pas ces deux parts, et elle écrit qu'une méthode employée seule peut identifier des valeurs diverses ; cette explication est retirée aussi. Le titre de la section garde « refuse » et attend l'auteur. Lecture du rédacteur, à relire.
+::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Elle écrivait que la majorité des praticiens « choisit de NE PAS ramener les valeurs à une grandeur commune » et qu'un barème doit se défendre « contre une pratique majoritaire documentée ». La pièce écrit « do not attempt », et tient la comparabilité de valeurs compatibles pour un objectif premier de la valorisation. La passe du 2026-12-19 expliquait les cinquante-six pour cent par la part des valorisations à méthode unique : la pièce ne croise pas ces deux parts, et elle écrit qu'une méthode employée seule peut identifier des valeurs diverses ; cette explication est retirée aussi. Le titre de la section a gardé « refuse » jusqu'au 2026-12-24. Lecture du rédacteur, à relire.
 
 ::etat:: **Deux phrases du constat 4, qui porte sur les méthodes fondées sur la nature, s'ajoutent** [S1]. *« **Most methods formulate their estimates based on proxies** rather than direct measurements of nature. »* Et : *« Choosing a method is a **value-laden process** that has implications for **which ecosystem services or species are prioritised**. Yet this process is rarely reported, and the issue is rarely discussed for nature-based methods »* (p. 6).
 
-::hypothese:: **Cela rejoint, par une source intergouvernementale et pour les méthodes fondées sur la nature, le biais de visibilité que L18.C12 rapporte d'une critique et que L18.C11 tient d'un adversaire.** **Trois sources de trois camps différents disent le même fait**, et celle-ci ajoute que **le choix de la méthode est rarement rapporté.**
+::hypothese:: **Cela rejoint, par une source intergouvernementale et pour les méthodes fondées sur la nature, le biais de visibilité que L18.C12 rapporte d'une critique et que L18.C11 lit dans un ouvrage de la Banque mondiale.** **Trois pièces portent un constat voisin : un chapitre de synthèse qui rapporte l'objection, un ouvrage de la Banque mondiale, et cette évaluation**, et celle-ci ajoute que **le choix de la méthode est rarement rapporté.**
 
-::etat:: **Ce que ce passage écrivait jusqu'au 2026-12-23** [S1]. Il citait la seconde phrase fermée après « rarely reported », sans sa fin, et donnait les deux phrases pour des constats sur la valorisation en général ; la citation est rétablie ci-dessus. L18.C12, en brouillon, source ouverte, écrit que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle. Des trois sources que le paragraphe précédent compte, la première rapporte donc sa phrase, et celle-ci ne parle que d'une famille de méthodes sur quatre. Le constat 14 de la même pièce demande, pour toute valorisation, que toutes les valeurs en jeu soient prises en compte, « rather than only eliciting those values that can easily be made visible with the readily available tools and skills » (p. 11) : c'est une exigence, non le constat d'un biais.
+::etat:: **Ce que ce passage écrivait jusqu'au 2026-12-23** [S1]. Il citait la seconde phrase fermée après « rarely reported », sans sa fin, et donnait les deux phrases pour des constats sur la valorisation en général ; la citation est rétablie ci-dessus. L18.C12, en brouillon, source ouverte, écrit que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle. Des trois pièces que le paragraphe précédent nomme, la première rapporte donc sa phrase, et celle-ci ne parle que d'une famille de méthodes sur quatre. Le constat 14 de la même pièce demande, pour toute valorisation, que toutes les valeurs en jeu soient prises en compte, « rather than only eliciting those values that can easily be made visible with the readily available tools and skills » (p. 11) : c'est une exigence, non le constat d'un biais.
 
 ## 7. Ce que ce chapitre n'établit pas
 
@@ -201,4 +211,4 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::hypothese:: **Le corpus soutient que les contraintes d'agrégation et d'échelle valent a fortiori pour un instrument qui alloue — mais c'est une inférence du corpus, pas un résultat de la source**, et un partisan du dispositif pourrait soutenir qu'allouer selon une règle publiée est plus contrôlable qu'informer selon cinquante méthodes.
 
-::etat:: **Ce qui est lu depuis la passe du 2026-12-19, et ce qui ne l'est pas** [S1]. Du chapitre 3 sont lus en entier le résumé exécutif et ses quinze constats, la section sur l'atlas des valorisations, la fin de la section sur les buts, le début de celle sur la pluralité, et la section sur l'agrégation. Le reste de ses 170 pages ne l'est pas. Jusqu'au 2026-12-23, la tête de cette section écrivait « un chapitre sur six » et disait le chapitre 4 non ouvert : c'est retiré, le chapitre 4 étant porté par L18.C15, en brouillon, source ouverte depuis sa passe du 2026-12-19. Le fichier du Codex nommé résumé aux décideurs en anglais est une page d'erreur, non un document : ce résumé reste à acquérir. « La cinquième fois en un jour », au § 4, est un compte du 2026-09-08, non recompté à cette passe.
+::etat:: **Ce qui est lu depuis la passe du 2026-12-19, et ce qui ne l'est pas** [S1]. Du chapitre 3 sont lus en entier le résumé exécutif et ses quinze constats, la section sur l'atlas des valorisations, la fin de la section sur les buts, le début de celle sur la pluralité, et la section sur l'agrégation. Le reste de ses 170 pages ne l'est pas. Jusqu'au 2026-12-23, la tête de cette section écrivait « un chapitre sur six » et disait le chapitre 4 non ouvert : c'est retiré, le chapitre 4 étant porté par L18.C15, en brouillon, source ouverte depuis sa passe du 2026-12-19. Le fichier du Codex nommé résumé aux décideurs en anglais est une page d'erreur, non un document : ce résumé reste à acquérir. « La cinquième fois en un jour », que le § 4 portait, et « trois sources de trois camps différents », que le § 6 portait, sont retirés le 2026-12-24.

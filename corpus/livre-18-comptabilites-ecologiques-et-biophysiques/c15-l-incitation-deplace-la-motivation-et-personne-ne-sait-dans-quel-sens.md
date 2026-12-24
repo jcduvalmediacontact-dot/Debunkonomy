@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C15
-titre: "L'incitation déplace la motivation, et personne ne sait dans quel sens"
+titre: "L'incitation peut renforcer ou évincer la motivation, et la littérature le prédit mal"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et celui de la section 3
+  # disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la section
+  # 1. Le compte « la troisième source » est retiré (§ 3), et la parenté des trois pièces est dite. NON
+  # TOUCHÉ : « l'indétermination est plus embarrassante qu'un effet négatif connu », « s'applique
+  # uniformément », « le même perdant », les trois causes possibles et ce que F10 devient (§ 4), « le
+  # dispositif ne dit pas qui l'écrit ni qui peut le contester » (§ 5). Les lignes ci-dessous datent d'avant
+  # ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est
+  # périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 2 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : la citation du
@@ -109,11 +117,13 @@ concepts: [valorisation_des_communs, bareme, qualification_regenerative, essenti
 renvois: [L7.C22, L11.C13, L18.C09, L18.C10, L18.C12, L18.C13, L18.C14, L25.C01, L11.C30]
 ---
 
-# L'incitation déplace la motivation, et personne ne sait dans quel sens
+# L'incitation peut renforcer ou évincer la motivation, et la littérature le prédit mal
 
 ::etat:: **L18.C13 avait inscrit une acquisition de rang 2** : le chapitre consacré à ce que deviennent les valorisations **dans la décision**, que le catalogue des méthodes déclarait ne pas couvrir. **Il est ouvert** [S1]. **Il commence par corriger le corpus.**
 
 ::etat:: **Ce qui est ouvert, exactement** [S1]. C'est le chapitre 4 de l'évaluation des valeurs de la plateforme intergouvernementale sur la biodiversité et les services écosystémiques, dans sa version de texte définitive avant mise en page (note 1). En sont lus en entier le résumé exécutif et ses treize constats, l'introduction, la section 4.3 et les sections 4.5.3 et 4.5.4 ; le reste de ses 141 pages ne l'est pas. Les niveaux de confiance que ce chapitre rapporte sont, dans la pièce, attachés à la phrase de tête de chaque constat ; les phrases citées aux § 2, § 4 et § 5 sont des phrases qui la suivent, et la pièce ne définit pas ces niveaux (relevé par script sur le texte entier).
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'incitation déplace la motivation, et personne ne sait dans quel sens : pour un barème conçu d'avance et appliqué partout de même, cette indétermination pèserait plus qu'un effet négatif connu. La pièce écrit moins : une capacité de prédiction limitée, et un effet qui dépend du contexte (§ 1). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. La correction, et elle porte sur un énoncé de L18.C12
 
@@ -129,7 +139,7 @@ renvois: [L7.C22, L11.C13, L18.C09, L18.C10, L18.C12, L18.C13, L18.C14, L25.C01,
 
 ::etat:: **La pièce ne dit pas que les conditions sont inconnues** [S1]. Elle écrit que la littérature « provides some guidance » (p. 2), et le corps en tire quatre options pour réduire le risque d'éviction : adapter l'incitation à ce qui est tenu pour juste sur place, associer ceux qu'elle vise à sa conception et à son application, mettre en avant dans la communication les valeurs déjà présentes, et payer à la performance individuelle là où les liens sociaux sont faibles (p. 27). Elle conclut : « Motivation crowding results from the combination of policy design, policy process, and context. » (p. 27), après avoir écrit : « In summary, adjustments in the design and process of economic incentive policies can help to avoid undesirable value externalities or even promote positive ones. » (p. 27).
 
-::hypothese:: **« Personne ne sait dans quel sens », au titre, va plus loin que la pièce.** Elle écrit « limited predictive ability », et tient que l'effet dépend du contexte. Ce qui gêne un barème conçu d'avance et appliqué partout de même est cette dépendance au contexte, que la pièce affirme, plutôt qu'une ignorance complète, qu'elle n'affirme pas. Jusqu'au 2026-12-23, cette section écrivait aussi que la littérature « ne sait pas prédire » et que la source dit les conditions « pas connues » : c'est retiré. Le titre attend l'auteur. Lecture du rédacteur, à relire.
+::hypothese:: **« Personne ne sait dans quel sens », que le titre portait jusqu'au 2026-12-24, va plus loin que la pièce.** Elle écrit « limited predictive ability », et tient que l'effet dépend du contexte. Ce qui gêne un barème conçu d'avance et appliqué partout de même est cette dépendance au contexte, que la pièce affirme, plutôt qu'une ignorance complète, qu'elle n'affirme pas. Jusqu'au 2026-12-23, cette section écrivait aussi que la littérature « ne sait pas prédire » et que la source dit les conditions « pas connues » : c'est retiré. Lecture du rédacteur, à relire.
 
 ::etat:: **La phrase de tête du constat, à laquelle la pièce attache son niveau de confiance, est celle-ci** [S1] : *« In designing economic incentive policies for nature and nature's contributions to people, incorporating stakeholder values **can reinforce rather than undermine** motivations for environmental stewardship »* (p. 2). Elle porte sur la prise en compte des valeurs des parties prenantes, non sur leur seule participation.
 
@@ -147,15 +157,15 @@ renvois: [L7.C22, L11.C13, L18.C09, L18.C10, L18.C12, L18.C13, L18.C14, L25.C01,
 
 ::etat:: **La même section porte une phrase qui touche la thèse du corpus** [S1]. Parmi « several competing hypotheses » sur la poursuite d'une extraction qui coûte plus qu'elle ne rapporte, l'encadré sur le charbon colombien écrit : « Third, the government may understand the problems but be forced to pay debt service and therefore approve uneconomic mineral extraction which reveals international power imbalance » (p. 19). C'est une hypothèse parmi trois, rapportée d'une étude que le corpus n'a pas ouverte ; rien n'en est tiré ici.
 
-## 3. L'échelle internationale exclut, et c'est la troisième occurrence
+## 3. Une certification conçue à l'échelle internationale et non adaptée au contexte local peut exclure
 
 ::etat:: *« Similarly, market-based initiatives, such as sustainability certification, **designed at international scales and not adapted to the local context can exclude local management practices and increase inequalities among stakeholders**. »* [S1] C'est la dernière phrase du constat 6 (p. 2).
 
-::hypothese:: **C'est la forme du dispositif décrite par sa littérature : une norme de qualification conçue à l'échelle internationale.** La pièce écrit qu'une telle norme peut exclure quand elle n'est pas adaptée au contexte local. **Et c'est la troisième source où ce chapitre lit un effet de répartition** — L18.C12 sur les paiements pour services écosystémiques, L18.C13 sur la capacité de mesure, celle-ci sur la certification. **Les trois désignent le même perdant : celui dont la pratique n'entre pas dans la grille.**
+::hypothese:: **C'est la forme du dispositif décrite par sa littérature : une norme de qualification conçue à l'échelle internationale.** La pièce écrit qu'une telle norme peut exclure quand elle n'est pas adaptée au contexte local. **Ce chapitre lit un effet de répartition dans trois pièces, dont deux viennent de la même évaluation et dont la troisième partage un auteur avec elle** — L18.C12 sur les paiements pour services écosystémiques, L18.C13 sur la capacité de mesure, celle-ci sur la certification. **Le corpus y lit le même perdant : celui dont la pratique n'entre pas dans la grille.**
 
 ::etat:: **La phrase est conditionnelle, et la pièce nomme le remède** [S1]. Elle écrit « can exclude », pour des dispositifs « not adapted to the local context » ; c'est la dernière phrase du constat 6, qualifié « established but incomplete » à sa phrase de tête. Le constat 5 écrit : « Effective implementation of sustainability certification programs implies aligning international standards to local values and conditions » (p. 2). L'expression « designed at international scales » ne figure qu'au résumé (relevé par script) ; la section 4.5.4, à laquelle il renvoie, rapporte que l'adoption de la certification par les ménages les mieux dotés « suggests a link to rising inequality » (p. 58).
 
-::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23.** Il écrivait « la troisième source indépendante à établir l'effet de répartition ». Roldan Muradian est coauteur de la pièce de L18.C12 et l'un des auteurs principaux de ce chapitre de l'évaluation, lequel s'appuie (p. 24) sur la revue de Rode, Gómez-Baggethun et Krause (2015), celle que la pièce de L18.C12 cite à l'origine de son objection : ces deux sources ne sont pas indépendantes, et le mot est retiré. L18.C13, en brouillon, source ouverte, porte un autre chapitre de la même évaluation, et ce qu'il rapporte de la capacité de mesure ne porte que sur les méthodes fondées sur la nature. La pièce n'écrit pas que l'échelle internationale exclut : elle écrit qu'un dispositif non adapté peut exclure. Le compte de trois, « le même perdant » et le titre de la section attendent l'auteur. Lecture du rédacteur, à relire.
+::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23.** Il écrivait « la troisième source indépendante à établir l'effet de répartition ». Roldan Muradian est coauteur de la pièce de L18.C12 et l'un des auteurs principaux de ce chapitre de l'évaluation, lequel s'appuie (p. 24) sur la revue de Rode, Gómez-Baggethun et Krause (2015), celle que la pièce de L18.C12 cite à l'origine de son objection : ces deux sources ne sont pas indépendantes, et le mot est retiré. L18.C13, en brouillon, source ouverte, porte un autre chapitre de la même évaluation, et ce qu'il rapporte de la capacité de mesure ne porte que sur les méthodes fondées sur la nature. La pièce n'écrit pas que l'échelle internationale exclut : elle écrit qu'un dispositif non adapté peut exclure. Le compte « la troisième source » et l'ancien titre de la section sont retirés le 2026-12-24 ; « le même perdant » reste une lecture du corpus. Lecture du rédacteur, à relire.
 
 ::etat:: **Et le coût de la preuve pèse sur les petits producteurs** : *« Farmer-level incentives for environmentally sustainable and socially responsible production systems are often insufficient, given the **high costs for certification and transparency mechanisms, especially for small-scale farmers** »* (constat 5, p. 2) [S1].
 

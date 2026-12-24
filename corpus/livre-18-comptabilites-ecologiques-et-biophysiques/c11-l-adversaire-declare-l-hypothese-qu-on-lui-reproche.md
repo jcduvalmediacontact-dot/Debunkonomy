@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C11
-titre: "L'adversaire déclare l'hypothèse qu'on lui reproche"
+titre: "La Banque mondiale déclare l'hypothèse de substituabilité que son agrégat suppose"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -17,6 +17,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2,
+  # 4 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Hors des paragraphes d'hypothèse, « adversaire » et « camp adverse » cèdent la place à la
+  # Banque mondiale et à la soutenabilité faible, résumé compris. Le compte « quatre fois » est retiré (§
+  # 7). NON TOUCHÉ : le titre de la section 6 et ce que F13 devient, « mot pour mot », « légitimement », et
+  # le reste du résumé. Les lignes ci-dessous datent d'avant ces décisions : ce qu'elles disent des titres,
+  # de « l'adversaire » et des comptes de confirmations est périmé, le reste demeure laissé à l'auteur.
+  # L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 1 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : le nombre de pays et
@@ -108,14 +116,16 @@ verifications_en_attente:
      PROCÉDURE.** **RÈGLE : quand un document est ouvert POUR UN MOTIF, ce qu'il
      contient d'autre n'est pas lu, et le corpus ne le sait pas** — même forme que
      la négligence que L20.C24 a dû s'appliquer le même jour."
-resume: "Ce chapitre ouvre le premier adversaire réel qu'un falsifieur du corpus ait jamais eu, à savoir la comptabilité de la richesse publiée par une institution mondiale, qui agrège le capital naturel aux autres formes de capital et produit un indicateur d'épargne ajustée. Il établit que cette comptabilité ne dissimule pas l'hypothèse que le falsifieur de l'incommensurabilité lui reproche, mais qu'elle la déclare dans une section qui porte ce titre, en écrivant que la combinaison de toutes les formes de richesse en une mesure unique suppose un très haut degré de substituabilité et que cette mesure ne rend compte ni des limites très réelles à la substituabilité, ni des seuils qui menacent le capital naturel, ni des irréversibilités possibles. Il établit ensuite que la même source distingue le capital naturel des autres formes, en relevant que son potentiel de substitution est souvent limité et que ses pertes peuvent être irréversibles, tandis qu'un capital produit détruit peut ordinairement être remplacé. Il relève que les biens publics et la biodiversité y sont mal représentés, que les aires protégées y sont valorisées à une borne inférieure faute de mieux, et que la valeur de la biodiversité y est déclarée inconnue. Il en tire que le désaccord entre les deux camps ne porte pas sur la possibilité d'agréger mais sur ce qu'un agrégat autorise à conclure, ce qui déplace le falsifieur au lieu de le confirmer ou de le réfuter. Il note enfin que la source recommande de tenir cet agrégat comme un indicateur parmi d'autres et non comme le seul, position structurellement identique à la règle de publication simultanée que le corpus a arrêtée la veille par un tout autre chemin. La passe des sources du 2026-12-19, qui a lu le premier chapitre de l'ouvrage en entier, borne ces lectures : la richesse totale n'y est pas la somme de trois mesures, le capital intangible étant un reste ; la déclaration de substituabilité se trouve dans l'annexe du chapitre, dont le corps conclut de l'agrégat par une règle simple, sans cette réserve ; le même chapitre tient la transformation du capital naturel pour la voie du développement durable ; l'annexe nomme plus d'omissions que ce chapitre n'en relève ; enfin la recommandation citée dit un indicateur utile, non la règle des trois publications."
+resume: "Ce chapitre ouvre la première pièce de la soutenabilité faible que le corpus ait lue pour son falsifieur de l'incommensurabilité, à savoir la comptabilité de la richesse publiée par la Banque mondiale, qui agrège le capital naturel aux autres formes de capital et produit un indicateur d'épargne ajustée. Il établit que cette comptabilité ne dissimule pas l'hypothèse que le falsifieur de l'incommensurabilité lui reproche, mais qu'elle la déclare dans une section qui porte ce titre, en écrivant que la combinaison de toutes les formes de richesse en une mesure unique suppose un très haut degré de substituabilité et que cette mesure ne rend compte ni des limites très réelles à la substituabilité, ni des seuils qui menacent le capital naturel, ni des irréversibilités possibles. Il établit ensuite que la même source distingue le capital naturel des autres formes, en relevant que son potentiel de substitution est souvent limité et que ses pertes peuvent être irréversibles, tandis qu'un capital produit détruit peut ordinairement être remplacé. Il relève que les biens publics et la biodiversité y sont mal représentés, que les aires protégées y sont valorisées à une borne inférieure faute de mieux, et que la valeur de la biodiversité y est déclarée inconnue. Il en tire que le désaccord entre soutenabilité faible et soutenabilité forte ne porte pas sur la possibilité d'agréger mais sur ce qu'un agrégat autorise à conclure, ce qui déplace le falsifieur au lieu de le confirmer ou de le réfuter. Il note enfin que la source recommande de tenir cet agrégat comme un indicateur parmi d'autres et non comme le seul, position structurellement identique à la règle de publication simultanée que le corpus a arrêtée la veille par un tout autre chemin. La passe des sources du 2026-12-19, qui a lu le premier chapitre de l'ouvrage en entier, borne ces lectures : la richesse totale n'y est pas la somme de trois mesures, le capital intangible étant un reste ; la déclaration de substituabilité se trouve dans l'annexe du chapitre, dont le corps conclut de l'agrégat par une règle simple, sans cette réserve ; le même chapitre tient la transformation du capital naturel pour la voie du développement durable ; l'annexe nomme plus d'omissions que ce chapitre n'en relève ; enfin la recommandation citée dit un indicateur utile, non la règle des trois publications."
 concepts: [valorisation_des_communs, indicateur_de_progres, fausse_richesse]
 renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12, L18.C14, L18.C16]
 ---
 
-# L'adversaire déclare l'hypothèse qu'on lui reproche
+# La Banque mondiale déclare l'hypothèse de substituabilité que son agrégat suppose
 
-::etat:: **Le corpus tient F13 depuis sa pose sans avoir jamais lu un texte du camp adverse.** L17.C05 avait établi le 2026-09-07 que **F13 n'est pas une découverte du corpus mais une adhésion à une école**, et l'auteur avait nommé le 2026-09-08 le corpus contradictoire à constituer. **Ce chapitre en ouvre la première pièce**, et c'est celle que l'auteur avait désignée comme la plus dangereuse.
+::etat:: **Le corpus tient F13 depuis sa pose sans avoir jamais lu un texte de la soutenabilité faible.** L17.C05 avait établi le 2026-09-07 que **F13 n'est pas une découverte du corpus mais une adhésion à une école**, et l'auteur avait nommé le 2026-09-08 le corpus contradictoire à constituer. **Ce chapitre en ouvre la première pièce**, et c'est celle que l'auteur avait désignée comme la plus dangereuse.
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'adversaire déclare l'hypothèse qu'on lui reproche : le corpus reprochait à la soutenabilité faible de supposer la substituabilité sans le dire, et l'institution qui publie l'agrégat l'écrit elle-même. « Adversaire » est le mot du corpus, non celui de la pièce, et la déclaration se trouve dans une annexe (§ 2). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Pourquoi cette source-là plutôt qu'une thèse
 
@@ -127,7 +137,7 @@ renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12
 
 ::hypothese:: **Un corpus qui soutient que ces grandeurs ne s'additionnent pas doit expliquer ce que fait l'institution qui les additionne.** **C'est ce qui rend cette source plus dangereuse qu'un texte théorique** : on ne réfute pas une pratique en montrant qu'elle repose sur une hypothèse contestable, si ceux qui la conduisent l'ont déjà écrit.
 
-## 2. L'hypothèse n'est pas dissimulée : elle a sa section et son titre
+## 2. L'hypothèse de substituabilité est écrite, dans une sous-section de l'annexe du chapitre 1
 
 ::etat:: **La source consacre à la question la dernière sous-section de l'annexe de son premier chapitre, intitulée « Substitutability among Different Types of Capital »**, et l'ouvre ainsi [S1] : *« Comprehensive wealth accounting combines all forms of wealth into a single measure that assumes A VERY HIGH DEGREE OF SUBSTITUTABILITY among different forms of capital. »*
 
@@ -153,7 +163,7 @@ renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12
 
 ::hypothese:: **« La proposition centrale de la soutenabilité forte » est une qualification du corpus.** La pièce concède une asymétrie et des limites ; elle tient en même temps la transformation du capital naturel pour la voie du développement durable. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. Ce que l'agrégat omet, et la source le chiffre en creux
+## 4. Ce que l'agrégat omet, d'après la pièce
 
 ::etat:: **Le service esthétique des paysages naturels, que la source dit « embodied in nonagricultural land values », n'est pas compté**, faute de données — et la source précise que s'il l'était, cela *« would likely INCREASE the share of natural capital in total wealth, especially in high-income countries »* [S1].
 
@@ -165,7 +175,7 @@ renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12
 
 ::hypothese:: **« Pour un poste » et « trois omissions », que ce chapitre écrivait, étaient en dessous de ce que la pièce écrit, et sont corrigés le 2026-12-23.** Elle donne le sens de l'écart pour les minéraux, les aires protégées et les services esthétiques, et dit d'un quatrième poste qu'il changerait la composition sans changer le total. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 5. Ce que cela fait à F13, et ce n'est ni une confirmation ni une réfutation
+## 5. Ce que cela fait à F13
 
 ::etat:: **F13 tient que des dimensions incommensurables ne peuvent pas être agrégées en un indicateur unique.** **La source ne le conteste pas frontalement** : elle agrège, déclare l'hypothèse que cela suppose, et énonce ce que l'agrégat ne rend pas.
 
@@ -189,16 +199,16 @@ renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12
 
 ::hypothese:: **« Légitimement » et « c'est l'émetteur de l'agrégat qui l'écrit » sont à borner.** L'émetteur écrit, en annexe, que la mesure ne restitue ni les seuils ni les irréversibilités ; il n'écrit pas qu'elle ne peut porter aucune conclusion à elle seule, et son corps en tire une règle simple (§ 2). Que la pratique soit légitime est un jugement du corpus. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-::etat:: **Une conséquence directe pour le barème** [L11.C13]. **Si le dispositif refuse tout agrégat monétaire, il refuse un instrument que ses adversaires bornent déjà eux-mêmes** — et il doit dire pourquoi la borne ne suffit pas. **S'il en admet un, il hérite des omissions déclarées ici**, plus nombreuses que trois, dont une dont la source dit ignorer la valeur.
+::etat:: **Une conséquence directe pour le barème** [L11.C13]. **Si le dispositif refuse tout agrégat monétaire, il refuse un instrument que la Banque mondiale borne déjà elle-même** — et il doit dire pourquoi la borne ne suffit pas. **S'il en admet un, il hérite des omissions déclarées ici**, plus nombreuses que trois, dont une dont la source dit ignorer la valeur.
 
 ## 7. Ce que ce chapitre n'établit pas
 
-::etat:: **Il ne tient pas la théorie du camp adverse.** La règle de Hartwick n'y est lue que **sous sa forme appliquée** — un contrefactuel calculé pour des pays riches en ressources — et non dans le texte qui la fonde. **Solow, Hartwick, Pearce et Atkinson, Neumayer restent à ouvrir.**
+::etat:: **Il ne tient pas la théorie de la soutenabilité faible.** La règle de Hartwick n'y est lue que **sous sa forme appliquée** — un contrefactuel calculé pour des pays riches en ressources — et non dans le texte qui la fonde. **Solow, Hartwick, Pearce et Atkinson, Neumayer restent à ouvrir.**
 
 ::etat:: **Ce bilan date de la rédaction.** Solow est ouvert par L18.C16, sur son document de travail de 1973, et le traité de Neumayer par L18.C18 : tous deux en brouillon, sources ouvertes au 2026-12-19. Hartwick (1977) et Pearce et Atkinson (1993) restent fermés ; l'ouvrage lu ici ne nomme pas ces deux derniers ensemble.
 
 ::etat:: **Il ne reprend aucun chiffre de richesse.** Le chapitre lit des énoncés de méthode et une admission d'hypothèse ; **il n'établit rien sur le niveau ou la composition de la richesse d'un pays.**
 
-::hypothese:: **Et il enregistre une chose sur la conduite du corpus.** **Le premier adversaire ouvert s'est révélé plus honnête que le corpus ne l'avait supposé** — il déclare ses hypothèses, borne ses conclusions et nomme ses omissions. **Le corpus avait construit F13 en supposant un présupposé caché ; il ne l'était pas.** **C'est ce qui arrive quand on tient une position depuis un seul camp, et le corpus l'a déclaré quatre fois avant de le vérifier ici.**
+::hypothese:: **Et il enregistre une chose sur la conduite du corpus.** **Le premier adversaire ouvert s'est révélé plus honnête que le corpus ne l'avait supposé** — il déclare ses hypothèses, borne ses conclusions et nomme ses omissions. **Le corpus avait construit F13 en supposant un présupposé caché ; il ne l'était pas.** **C'est ce qui arrive quand on tient une position depuis un seul camp, et le corpus l'avait déclaré avant de le vérifier ici.**
 
-::etat:: **Ce qui est lu depuis la passe du 2026-12-19, et ce qui ne l'est pas** [S1]. Le chapitre 1 est lu en entier, avec son encadré, son annexe, ses notes et sa bibliographie, ainsi que la page des droits et le chapeau de l'appendice D. Les chapitres 2 à 8, les appendices et les tableaux par pays ne le sont pas : ce chapitre ne porte rien de ce qu'ils contiennent. « Quatre fois » est un compte recopié à la main.
+::etat:: **Ce qui est lu depuis la passe du 2026-12-19, et ce qui ne l'est pas** [S1]. Le chapitre 1 est lu en entier, avec son encadré, son annexe, ses notes et sa bibliographie, ainsi que la page des droits et le chapeau de l'appendice D. Les chapitres 2 à 8, les appendices et les tableaux par pays ne le sont pas : ce chapitre ne porte rien de ce qu'ils contiennent. Le compte « quatre fois », que le paragraphe précédent portait, est retiré le 2026-12-24.

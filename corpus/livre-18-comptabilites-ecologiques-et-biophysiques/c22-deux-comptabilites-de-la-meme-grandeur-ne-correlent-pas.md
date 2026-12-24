@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C22
-titre: "Deux comptabilités de la même grandeur ne corrèlent pas, et l'indice bâti pour conclure a perdu"
+titre: "Deux comptabilités de la richesse totale divergent, et les premiers indices de bien-être soutenable tenaient à leurs hypothèses"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 3,
+  # 4 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. « Le bon camp » sort du titre de la section 4. Le compte « une cinquième fois » est retiré (§
+  # 5). NON TOUCHÉ : « ne l'est pas de façon reproductible » (§ 1), la propriété qu'un dispositif adossé à
+  # une valeur « hériterait » (§ 2), l'extension de l'allocation à l'acte régénératif (§ 3), « a perdu sa
+  # crédibilité, et son camp avec » (§ 4), « ne mène nulle part » (§ 5). Les lignes ci-dessous datent
+  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
+  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 4 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : « sans difficulté »
@@ -104,11 +112,13 @@ concepts: [indicateur_de_progres, fausse_richesse, bareme, contrepartie_comptabl
 renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01]
 ---
 
-# Deux comptabilités de la même grandeur ne corrèlent pas, et l'indice bâti pour conclure a perdu
+# Deux comptabilités de la richesse totale divergent, et les premiers indices de bien-être soutenable tenaient à leurs hypothèses
 
 ::etat:: **En théorie, écrit la pièce, la soutenabilité faible se mesure simplement ; en pratique, elle répond d'abord non** [S1]. « Can WS be measured? In theory, the answer is straightforward: of course, it can. Just measure how the value of the total capital stock per capita changes over time. » ; puis, des données publiées : « On one level, the answer is clearly no. » (p. 142). WS abrège *weak sustainability*, la soutenabilité faible. **Deux institutions font cette mesure** — la Banque mondiale, sous le nom de richesse des nations, et le Programme des Nations unies pour l'environnement, sous celui de richesse inclusive. Jusqu'au 2026-12-23, ce paragraphe écrivait qu'elle se mesure « en principe sans difficulté ».
 
 ::etat:: **La pièce borne cette mesure avant de donner un chiffre** [S1]. Elle est à sens unique : pour l'épargne véritable, dont la richesse par habitant a pris la suite, « negative rates indicate weak unsustainability, but positive rates do not necessarily indicate WS », et « The same logic extends to changes in total wealth per capita as a measure of WS. » (p. 126). Et elle laisse dehors ce que le corpus regarde : « there is no accounting for the damage caused by environmental pollution, unless it is indirectly accounted for in the valuation of agricultural land and protected areas, which is however highly unlikely » ; la Banque mondiale ne retranche pas le coût social du carbone (p. 128).
+
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Deux comptabilités de la même grandeur ne corrèlent pas, et l'indice bâti pour conclure a perdu : une mesure dont les conventions garantissent la conclusion perd sa crédibilité, et un barème qui déciderait de créations monétaires s'exposerait au même sort. La pièce écrit moins : une corrélation faible, rapportée d'une étude que le corpus n'a pas lue (§ 1), et l'écart des premières études de l'indice ramené à deux hypothèses, quand beaucoup d'études récentes le voient croître (§ 4). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Les deux mesures ne décrivent pas le même monde
 
@@ -140,7 +150,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::hypothese:: **ET LE PASSAGE D'UNE ÉDITION À L'AUTRE MONTRE QUE LE CHOIX ENTRE VALEUR ET QUANTITÉ EST EXACTEMENT CE QUI A ÉTÉ MODIFIÉ.** L'édition récente pondère des variations d'actifs PHYSIQUES par leur importance économique, là où la précédente déflatait des valeurs. **La distinction que ce chapitre pose comme une contrainte de conception est celle qu'une institution de comptes vient de trancher dans ses propres livres.**
 
-## 3. La règle d'allocation d'un dommage transfrontière n'a pas de réponse simple
+## 3. La pollution globale : pas de règle d'allocation simple, d'après la pièce
 
 ::etat:: **L'auteur pose le problème et refuse de le trancher** [S1]. Si l'on suppose que les États ne se compenseront pas entre eux, **il est plus raisonnable que chaque pays cherche à maintenir la valeur de son propre stock, que la détérioration soit causée chez lui ou ailleurs** — il reviendrait alors au pays qui SUBIT la pollution de porter la correction dans ses comptes. **L'auteur juge cette règle possiblement inéquitable, et rappelle qu'il n'est pas rare que des pays refusent le principe pollueur-payeur en matière transfrontière.**
 
@@ -154,7 +164,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::hypothese:: **Le passage de la pollution à l'acte régénératif est de ce chapitre, non de la pièce.** La pièce traite du partage, entre États et dans des comptes de richesse, de la charge de compenser un dommage. Elle ne dit rien de l'imputation d'une régénération à celui qui l'accomplit. Que les deux échecs qu'elle nomme s'y retrouvent est une analogie à établir. Et L24.C06 est vérifié, source ouverte ; jusqu'au 2026-12-23, ce paragraphe le disait en brouillon, source à requalifier. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 4. Un indice bâti par le bon camp a perdu, et c'est la leçon la plus utile
+## 4. L'indice de bien-être économique soutenable, et ce que ses premières études devaient à leurs hypothèses
 
 ::etat:: **L'indice de bien-être économique soutenable a été proposé comme mesure concurrente, et il a été construit par des tenants de la soutenabilité forte** [S1]. **L'auteur le relève explicitement** : *« it is rather striking that all the major early proponents of ISEW and GPI are also proponents of SS »*, et il juge *« highly ironic »* que l'un des inventeurs de l'indice ait par ailleurs défendu partout la non-substituabilité du capital naturel — **alors que l'indice lui-même SUPPOSE la substituabilité, ce que ses auteurs reconnaissent.**
 
@@ -170,7 +180,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::hypothese:: **C'EST LE PRÉCÉDENT LE PLUS UTILE QUE LE CORPUS AIT RENCONTRÉ, ET IL EST DE MISE EN GARDE.** **Un camp qui partageait la thèse du corpus a bâti un indice ; les hypothèses de cet indice garantissaient sa conclusion ; l'indice a perdu sa crédibilité, et son camp avec.** **Le dispositif construit un barème qui décidera de créations monétaires.** **Si les conventions de ce barème sont choisies de façon à produire le résultat attendu, il subira le même sort — et il le méritera.**
 
-::hypothese:: **« A perdu sa crédibilité, et son camp avec » va plus loin que la pièce.** Elle dit l'écart des premières études créé artificiellement et doute de la validité de la méthode ; elle ne dit rien du crédit d'un camp, et l'indice est encore calculé dans des études de 2024 qu'elle cite. Le titre du chapitre et celui de cette section disent l'indice « bâti pour conclure » et perdant ; ils ne sont pas touchés, et le § 6 rappelle que l'intention est un soupçon. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **« A perdu sa crédibilité, et son camp avec » va plus loin que la pièce.** Elle dit l'écart des premières études créé artificiellement et doute de la validité de la méthode ; elle ne dit rien du crédit d'un camp, et l'indice est encore calculé dans des études de 2024 qu'elle cite. Le titre du chapitre et celui de cette section ont dit l'indice « bâti pour conclure » et perdant jusqu'au 2026-12-24 ; le § 6 rappelle que l'intention est un soupçon. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ::etat:: **L'un des inventeurs de l'indice a lui-même écrit les phrases qui bornent l'exercice** [S1] : « Of course we had to make many arbitrary judgements, but in our opinion no more arbitrary than those made in standard GNP accounting – in fact less so. … We have no illusions that our index is really an accurate measure of sustainable economic welfare » (p. 144) — et : « the mere existence of any numerical index of welfare is a standing invitation to the fallacy of misplaced concreteness ».
 
@@ -178,7 +188,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::hypothese:: **LA PREMIÈRE PHRASE EST UNE DÉFENSE QUE LE CORPUS PEUT REPRENDRE ; LA SECONDE EST UN AVERTISSEMENT QU'IL DOIT PORTER.** **Un barème n'a pas à être non conventionnel pour être légitime — la comptabilité qu'il conteste ne l'est pas davantage.** **Mais un nombre, dès qu'il existe, est une invitation permanente à le prendre pour la chose.** **Et un nombre auquel on attache une création monétaire est cette invitation portée à son maximum.**
 
-## 5. Le verdict de l'auteur, et il ne porte pas sur la mesure
+## 5. Ce que Neumayer conteste dans le verdict des comptes de richesse
 
 ::etat:: **Il ne fait pas tomber le résultat de la Banque mondiale par la critique métrologique** [S1] : trop d'éléments de capital naturel ne sont pas inclus, trop d'hypothèses douteuses sont nécessaires — et pourtant : « On another level, however, I find it hard to contest the validity of the World Bank’s general finding », à savoir que le monde et les groupes de régions et de revenus sont sur une trajectoire faiblement soutenable, quelques pays seulement peinant à l'atteindre (p. 142). **Son motif est logique** : si toutes les formes de capital sont substituables entre elles, il est difficile de voir comment la plupart des pays n'investiraient pas assez en capital produit et humain pour compenser la perte de capital naturel. Il cite toutefois une étude de 2022 selon laquelle, à compter davantage de polluants de l'air, certains pays d'Europe de l'Est ont une épargne véritable négative de 1990 à 2016 (p. 142). Jusqu'au 2026-12-23, ce paragraphe écrivait qu'il « ne conteste pas la conclusion générale ».
 
@@ -186,7 +196,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::etat:: **La pièce répond en deux temps, et le premier est un non** [S1]. À la question de savoir si les données publiées donnent un indicateur fiable : « On one level, the answer is clearly no. » (p. 142). Ce qu'elle dit ensuite difficile à contester est la conclusion générale, au niveau du monde et des groupes de pays. Et son diagnostic tient en une phrase : « In general, the problem lies in the questionable substitutability assumption of WS, not so much in inadequate measurement of WS given this assumption. » (p. 142). L18.C20, auquel le paragraphe suivant renvoie, est en brouillon ; sa source est ouverte depuis sa passe du 2026-12-19.
 
-::hypothese:: **CELA CONFIRME CE QUE L18.C18 AVAIT VERSÉ, ET CELA INTERDIT AU CORPUS UNE STRATÉGIE.** **Le verdict de soutenabilité des comptes de richesse ne tombera pas par une meilleure mesure.** **Attaquer la métrologie de ces comptes ne mène nulle part** : leurs auteurs concéderont les lacunes et le résultat tiendra. **Le seul terrain où il tombe est celui de l'hypothèse de substituabilité — c'est-à-dire le terrain que L18.C20 a déclaré non falsifiable.** **Le corpus est ramené, une cinquième fois, au même point : il devra assumer une position, ou renoncer.**
+::hypothese:: **CELA CONFIRME CE QUE L18.C18 AVAIT VERSÉ, ET CELA INTERDIT AU CORPUS UNE STRATÉGIE.** **Le verdict de soutenabilité des comptes de richesse ne tombera pas par une meilleure mesure.** **Attaquer la métrologie de ces comptes ne mène nulle part** : leurs auteurs concéderont les lacunes et le résultat tiendra. **Le seul terrain où il tombe est celui de l'hypothèse de substituabilité — c'est-à-dire le terrain que L18.C20 a déclaré non falsifiable.** **Le corpus est ramené au même point : il devra assumer une position, ou renoncer.**
 
 ## 6. Ce que ce chapitre n'établit pas
 

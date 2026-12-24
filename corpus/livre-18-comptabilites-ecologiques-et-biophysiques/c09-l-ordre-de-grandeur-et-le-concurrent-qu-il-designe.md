@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C09
-titre: "L'ordre de grandeur, et le concurrent qu'il désigne"
+titre: "Les ordres de grandeur du financement de la nature, et la réforme des subventions dommageables"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,11 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre dit ce que le rapport
+  # porte ; la thèse du concurrent que l'ancien titre portait est au corps, sous hypothèse, avant la section
+  # 1. Les titres des sections ne sont pas changés. Les lignes ci-dessous datent d'avant ces décisions : ce
+  # qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste
+  # demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 1 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : le doublement est
@@ -126,11 +131,13 @@ concepts: [essentiel_insolvable, valorisation_des_communs, externalisation, addi
 renvois: [L1.C11, L1.C15, L1.C18, L1.C31, L5.C07, L10.C04, L10.C06, L11.C03, L11.C13, L18.C01, L18.C04, L18.C06, L18.C15, L18.C26, L26.C05]
 ---
 
-# L'ordre de grandeur, et le concurrent qu'il désigne
+# Les ordres de grandeur du financement de la nature, et la réforme des subventions dommageables
 
 ::etat:: Ce chapitre lit le rapport du Programme des Nations unies pour l'environnement (PNUE) sur l'état du financement de la nature, édition 2026, dans son résumé, son chapitre sur les flux dommageables à la nature, sa section sur les besoins d'investissement et son annexe de méthode. **Il établit trois grandeurs — les flux dommageables, les investissements dans les solutions fondées sur la nature, le besoin d'ici 2030 —, la manière dont le rapport construit la première, et l'objection que le rapport désigne lui-même : la réforme des subventions dommageables.** Il corrige deux énoncés que le corpus avait tirés de cette objection.
 
 ::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31, vérifié, écrit que le falsifieur de la superfluité, F10, « reste ouvert : L18.C09 et L24.C03 en ont déplacé la question vers la mobilisation de ressources réelles, mais aucun portefeuille concurrent n'a encore été construit ». Le § 5 dit ce que ce chapitre porte de ce déplacement, et ce qu'il n'en porte pas. L1.C31 et L1.C11, vérifiés, citent les grandeurs de tête du rapport sur la même pièce, ouverte chez eux.
+
+::hypothese:: **La thèse que le corpus tire de ce rapport.** Ses grandeurs désignent au dispositif un concurrent : la réforme des subventions dommageables, que les États peuvent décider sans institution nouvelle et sans unité monétaire. Le rapport ne nomme aucun concurrent et ne parle d'aucune émission ; il met en avant cette réforme et la réorientation des portefeuilles privés (§ 3). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
 ## 1. Les trois grandeurs, et la façon dont le rapport les construit
 

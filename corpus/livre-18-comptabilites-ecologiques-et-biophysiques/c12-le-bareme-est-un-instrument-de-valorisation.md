@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C12
-titre: "Le barème est un instrument de valorisation, et il en hérite les objections"
+titre: "Quatre objections à la valorisation monétaire de la nature, et ce qu'elles posent au barème"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
+  # 2 et 4 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Hors des paragraphes d'hypothèse, « adversaire » et « camp » sont retirés, résumé compris. Le
+  # compte « la quatrième fois en un jour » et « une voie indépendante » sont retirés (§ 2). NON TOUCHÉ : ce
+  # que L18.C10 « a établi » au § 3, « le même mécanisme », les trois conséquences du § 4, « A37 reste sans
+  # analogue », et le reste du résumé. Les lignes ci-dessous datent d'avant ces décisions : ce qu'elles
+  # disent des titres, de « l'adversaire » et des comptes de confirmations est périmé, le reste demeure
+  # laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 1 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : la pièce ne traite
@@ -124,20 +132,22 @@ verifications_en_attente:
      l'avance. **LES TROIS AUTRES OBJECTIONS DE CE CHAPITRE NE SONT PAS TOUCHÉES**,
      et deux d'entre elles reçoivent au contraire une confirmation
      intergouvernementale (voir L18.C13 et L18.C15)."
-resume: "Ce chapitre ouvre la critique de la valorisation monétaire que le chapitre dix de ce livre réclamait comme acquisition de premier rang, et il en tire un résultat qui ne vise pas la cible attendue. La source est un chapitre d'ouvrage dont trois des six auteurs se présentent comme économistes écologiques, c'est-à-dire du camp même auquel appartient le corpus, en sorte qu'elle n'apporte aucun contradicteur au falsifieur portant sur la soutenabilité faible. Elle apporte en revanche un contradicteur au dispositif lui-même, et par une voie que le corpus n'avait pas instrumentée, puisque le barème qualifiant des activités régénératives et allouant contre elles une unité émise est, quant à sa forme, un instrument de valorisation monétaire. Le chapitre retient quatre objections que la source adresse à de tels instruments. La première, que la source rapporte, est que la valorisation monétaire privilégierait ce qui est visible et connu sur ce qui est invisible et inconnu, ce qui peut conduire à sous-estimer. La deuxième est la crainte que le paiement n'évince à la longue les motivations morales qui soutenaient la conservation ; cette objection a été corrigée le même jour par un chapitre ultérieur, qui établit d'après l'évaluation intergouvernementale que le déplacement peut renforcer la motivation autant que l'évincer, et que la littérature ne sait pas prédire dans quel sens il jouera. La troisième est que la valorisation marchande peut transmettre l'idée que la chose est remplaçable par un substitut de valeur équivalente, ce qui ferait entrer par la forme l'hypothèse de substituabilité que le corpus reproche ailleurs à ses adversaires. La quatrième est que ces marchés ont, dans certains cas, accru les inégalités, et qu'ils peuvent bénéficier d'abord aux détenteurs de terres. Le chapitre montre que ces quatre objections ne se corrigent pas en améliorant le barème, puisqu'elles tiennent au fait d'en avoir un. Il relève enfin un fait empirique sur la famille d'instruments la plus proche du dispositif, à savoir que la grande majorité des paiements pour services écosystémiques sont conduits par des États, typiquement financés par l'impôt et fixés politiquement. La passe des sources du 2026-12-19, qui a lu la pièce en entier, borne ces lectures : la source est un chapitre de synthèse, qui rapporte ces objections au conditionnel et d'après des travaux que le corpus n'a pas ouverts, sous la réserve que la marchandisation pose problème au-delà de certaines limites ; elle restreint elle-même la troisième, l'inquiétude ne valant pas également pour tous les services ; un seul de ses énoncés de répartition est donné comme constaté, et pour certains cas ; elle ne dit pas qu'aucune de ces objections ne se corrige, puisqu'elle rapporte une échelle de degrés de marchandisation et tient celle-ci pour réversible ; enfin son énoncé sur les paiements conduits par des États est donné sans référence, nomme la négociation à côté du coût d'opportunité, et est suivi de la critique qui maintient l'objection de marché."
+resume: "Ce chapitre ouvre la critique de la valorisation monétaire que le chapitre dix de ce livre réclamait comme acquisition de premier rang, et il en tire un résultat qui ne vise pas la cible attendue. La source est un chapitre d'ouvrage dont trois des six auteurs se présentent comme économistes écologiques, c'est-à-dire du côté où le corpus se tient, en sorte qu'elle n'apporte aucun contradicteur au falsifieur portant sur la soutenabilité faible. Elle apporte en revanche un contradicteur au dispositif lui-même, et par une voie que le corpus n'avait pas instrumentée, puisque le barème qualifiant des activités régénératives et allouant contre elles une unité émise est, quant à sa forme, un instrument de valorisation monétaire. Le chapitre retient quatre objections que la source adresse à de tels instruments. La première, que la source rapporte, est que la valorisation monétaire privilégierait ce qui est visible et connu sur ce qui est invisible et inconnu, ce qui peut conduire à sous-estimer. La deuxième est la crainte que le paiement n'évince à la longue les motivations morales qui soutenaient la conservation ; cette objection a été corrigée le même jour par un chapitre ultérieur, qui établit d'après l'évaluation intergouvernementale que le déplacement peut renforcer la motivation autant que l'évincer, et que la littérature ne sait pas prédire dans quel sens il jouera. La troisième est que la valorisation marchande peut transmettre l'idée que la chose est remplaçable par un substitut de valeur équivalente, ce qui ferait entrer par la forme l'hypothèse de substituabilité que le corpus reproche ailleurs à la soutenabilité faible. La quatrième est que ces marchés ont, dans certains cas, accru les inégalités, et qu'ils peuvent bénéficier d'abord aux détenteurs de terres. Le chapitre montre que ces quatre objections ne se corrigent pas en améliorant le barème, puisqu'elles tiennent au fait d'en avoir un. Il relève enfin un fait empirique sur la famille d'instruments la plus proche du dispositif, à savoir que la grande majorité des paiements pour services écosystémiques sont conduits par des États, typiquement financés par l'impôt et fixés politiquement. La passe des sources du 2026-12-19, qui a lu la pièce en entier, borne ces lectures : la source est un chapitre de synthèse, qui rapporte ces objections au conditionnel et d'après des travaux que le corpus n'a pas ouverts, sous la réserve que la marchandisation pose problème au-delà de certaines limites ; elle restreint elle-même la troisième, l'inquiétude ne valant pas également pour tous les services ; un seul de ses énoncés de répartition est donné comme constaté, et pour certains cas ; elle ne dit pas qu'aucune de ces objections ne se corrige, puisqu'elle rapporte une échelle de degrés de marchandisation et tient celle-ci pour réversible ; enfin son énoncé sur les paiements conduits par des États est donné sans référence, nomme la négociation à côté du coût d'opportunité, et est suivi de la critique qui maintient l'objection de marché."
 concepts: [valorisation_des_communs, bareme, qualification_regenerative, essentiel_insolvable, communs]
 renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11, L18.C13, L18.C15]
 ---
 
-# Le barème est un instrument de valorisation, et il en hérite les objections
+# Quatre objections à la valorisation monétaire de la nature, et ce qu'elles posent au barème
 
 ::etat:: **L18.C10 avait inscrit une acquisition de rang 1** : *« Le corpus n'a ouvert aucune critique de cette norme, et il en existe. »* **Une critique de la valorisation monétaire est ouverte** [S1] ; **elle ne traite pas de cette norme, qu'elle ne nomme pas.** **Elle ne rend pas ce que le corpus attendait, et elle rend autre chose de plus lourd.**
 
-## 1. Ce que cette source n'est pas, et il faut le dire avant tout usage
+::hypothese:: **La thèse que le corpus tire de cette lecture.** Le barème est un instrument de valorisation, et il en hérite les objections ; aucune ne se corrigerait en améliorant le barème, puisqu'elles tiendraient au fait d'en avoir un. La pièce ne parle d'aucun barème, rapporte ces objections plus qu'elle ne les porte, et ne dit pas qu'elles sont sans remède (§ 1 et § 2). Le titre de ce chapitre et celui de sa section 2 portaient cette thèse jusqu'au 2026-12-24 ; ils disent depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
-::etat:: **ELLE N'EST PAS UN ADVERSAIRE DE F13.** F13 porte sur la **soutenabilité faible** — la thèse que le capital produit peut se substituer au capital naturel. **Trois de ses six auteurs se présentent comme économistes écologiques**, et le reproche qu'ils rapportent contre la valorisation monétaire est qu'elle en fait **trop**, pas trop peu. **C'est le camp du corpus.** **L'inscription de F13 comme falsifieur non clos reste entière, et son corpus adverse — Solow, Hartwick, Pearce et Atkinson, Neumayer — reste à constituer.**
+## 1. Ce que cette source est, et ce qu'elle n'est pas
 
-::etat:: **Deux précisions sur ce paragraphe.** La page de titre de la pièce présente trois de ses six auteurs comme économistes écologiques, et un quatrième comme professeur de gouvernance de l'environnement [S1] ; la soutenabilité faible n'est pas nommée dans le texte, qui n'en traite pas. Et la liste des adversaires à constituer date du 2026-09-08 : le traité de Neumayer est lu depuis par L18.C18 à L18.C24, en brouillon, sources ouvertes au 2026-12-19.
+::etat:: **ELLE NE CONTREDIT PAS F13.** F13 porte sur la **soutenabilité faible** — la thèse que le capital produit peut se substituer au capital naturel. **Trois de ses six auteurs se présentent comme économistes écologiques**, et le reproche qu'ils rapportent contre la valorisation monétaire est qu'elle en fait **trop**, pas trop peu. **C'est le côté où le corpus se tient.** **L'inscription de F13 comme falsifieur non clos reste entière, et les textes de la soutenabilité faible que l'auteur avait nommés — Solow, Hartwick, Pearce et Atkinson, Neumayer — restent à réunir.**
+
+::etat:: **Deux précisions sur ce paragraphe.** La page de titre de la pièce présente trois de ses six auteurs comme économistes écologiques, et un quatrième comme professeur de gouvernance de l'environnement [S1] ; la soutenabilité faible n'est pas nommée dans le texte, qui n'en traite pas. Et la liste des textes à réunir date du 2026-09-08 : le traité de Neumayer est lu depuis par L18.C18 à L18.C24, en brouillon, sources ouvertes au 2026-12-19.
 
 ::etat:: **Elle n'est pas non plus la version de référence** : c'est le manuscrit accepté déposé en archive, sous « all rights reserved », téléchargeable pour étude privée. **Régime `citation_seule`.**
 
@@ -147,7 +157,7 @@ renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11,
 
 ::hypothese:: **« Les objections que cette littérature adresse » se lit donc au travers d'un seul texte, de seconde main.** Une littérature n'est pas portée par une synthèse : chacune des quatre objections a une origine que la pièce nomme et que le corpus n'a pas lue. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-## 2. Quatre objections, et aucune ne se corrige en améliorant le barème
+## 2. Quatre objections que la pièce rapporte
 
 ::etat:: **PREMIÈRE — LE BIAIS DE VISIBILITÉ, QUE LA PIÈCE RAPPORTE.** *« In addition, it has been argued that monetary valuation privileges the visible and known (e.g., charismatic species) over what is invisible and unknown (e.g., ecological processes). This can lend itself to the **underestimation of values** »* [S1].
 
@@ -173,7 +183,7 @@ renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11,
 
 ::etat:: **QUATRIÈME — L'EFFET DE RÉPARTITION, CONSTATÉ DANS CERTAINS CAS.** La source rapporte que, « in some cases », la mise en œuvre de marchés de services écosystémiques *« has led to **increased inequalities** »* ; elle ajoute, au potentiel, que ces marchés peuvent privilégier *« those with **ability to pay** »*, entrer en conflit avec *« customary rights of access to land and resources »*, ou bénéficier *« primarily **landowners and rural elites** »* [S1].
 
-::hypothese:: **Cela s'adresse au Livre 25, et c'est la quatrième fois en un jour que sa commande est renforcée par une voie indépendante.** **Un dispositif qui alloue contre une qualification alloue à qui détient ce qui est qualifiable.** **Détenir de la terre ou un titre n'est pas réparti également**, et la source montre que la question n'est pas théorique.
+::hypothese:: **Cela s'adresse au Livre 25, dont la commande est ici renforcée.** **Un dispositif qui alloue contre une qualification alloue à qui détient ce qui est qualifiable.** **Détenir de la terre ou un titre n'est pas réparti également**, et la source montre que la question n'est pas théorique.
 
 ::etat:: **Un seul des quatre énoncés est donné comme constaté** [S1] : « There is evidence showing that in some cases the implementation of ecosystem services markets has led to increased inequalities (Corbera et al., 2007, ). » Les trois autres sont au potentiel : ces marchés « can promote unequal access », « may conflict with customary rights », ou bénéficier d'abord aux propriétaires fonciers et aux élites rurales (p. 6). La pièce range ces énoncés sous les changements de droits de propriété et d'accès aux ressources.
 
@@ -181,7 +191,7 @@ renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11,
 
 ::etat:: **La pièce ne dit pas qu'aucune de ces objections ne se corrige** [S1]. Elle rapporte une échelle de degrés de marchandisation, de Hahn et de ses coauteurs (2015), où les signaux de prix tels que taxes et subventions « internalize externalities and evoke behavioural change but do not create markets », à distinguer des instruments échangés sur un marché et des instruments financiers (p. 5). Elle rapporte que des auteurs tiennent qu'on peut exprimer les services en monnaie sans les marchandiser, et que d'autres répondent que les étapes s'enchaînent (p. 5). Elle écrit : « Commodification is not an irreversible process » (p. 8).
 
-::hypothese:: **Le titre de cette section est une inférence du corpus, et la pièce donne de quoi la discuter.** Elle ne situe pas un barème sur son échelle, et le corpus ne l'a pas fait non plus. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **« Aucune ne se corrige en améliorant le barème », que le titre de cette section portait jusqu'au 2026-12-24, est une inférence du corpus, et la pièce donne de quoi la discuter.** Elle ne situe pas un barème sur son échelle, et le corpus ne l'a pas fait non plus. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ## 3. Ce que le corpus doit reconnaître sur sa propre trajectoire
 
@@ -189,7 +199,7 @@ renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11,
 
 ::hypothese:: **Autrement dit, le corpus tenait la monétisation de la dégradation pour un défaut à corriger par la monétisation de la régénération. Les deux partagent le même mécanisme.** **Ce n'est pas une réfutation du dispositif : c'est un coût qu'il doit assumer et déclarer, et qu'il n'a pas déclaré.**
 
-## 4. Un fait empirique sur la famille d'instruments la plus proche
+## 4. Ce que la pièce affirme des paiements pour services écosystémiques, sans référence
 
 ::etat:: **La source affirme, sans référence, ce que sont les paiements pour services écosystémiques en pratique** : *« The fact is that the **vast majority** of Payments for Ecosystem Services (PES) schemes are **run by states under public regulation frameworks**. Funds are typically **collected through taxes** and the level of payments is **politically set**, mainly based on **opportunity costs** or negotiations with concerned stakeholders »* [S1]. Beaucoup fonctionnent comme des *« green rural subsidies »*, où les États paient détenteurs de terres et communautés « to either reward their stewardship or compensate opportunity costs of conservation » [S1].
 

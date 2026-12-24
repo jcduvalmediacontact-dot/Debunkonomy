@@ -1,12 +1,12 @@
 ---
 chapitre: L18.C14
-titre: "L'adversaire déclare que son chiffre sera de mauvaise qualité"
+titre: "L'eau dans les comptes de richesse : des estimations probablement de faible qualité, d'après le rapport lui-même"
 livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-23
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -23,6 +23,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
+  # 2 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
+  # section 1. Hors des paragraphes d'hypothèse, « adversaire » et « camp adverse » cèdent la place à la
+  # Banque mondiale et à la soutenabilité faible, résumé compris. Les comptes « quatrième source », «
+  # deuxième source », « deux sources indépendantes » et « deux fois » sont retirés (§ 5 et § 6). NON TOUCHÉ
+  # : le rapprochement avec l'essentiel insolvable et « le même fait » (§ 3), ce que F13 devient. Les lignes
+  # ci-dessous datent d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des
+  # comptes de confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
   # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 2 du Livre 18
   # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
   # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : la phrase des
@@ -113,16 +121,18 @@ verifications_en_attente:
      ZERO** ». **LA CANDEUR RELEVÉE PAR CE CHAPITRE EST DONC UNE TROISIÈME
      OCCURRENCE, ET LA PLUS FORTE** — et elle affaiblit d'autant l'accusation de
      dissimulation que F13 porte."
-resume: "Ce chapitre ouvre un rapport technique de 2024 de la série de la Banque mondiale sur la richesse des nations, consacré à la faisabilité d'ajouter l'eau à ses comptes, signé d'un auteur universitaire et publié sous la réserve que ses conclusions n'engagent pas nécessairement la Banque. Il en cite six énoncés : le coût de la dépletion et de la dégradation de l'eau n'est encore reconnu dans les estimations de richesse nationale d'aucun pays, la valeur de l'eau étant déjà incorporée à celle des terres ; ni le bilan de la comptabilité nationale ni les comptes de la série ne donnent une image complète du capital naturel ; des trois approches de valorisation examinées, une est dite impossible à présent et deux sont gardées ; l'approche jugée la plus faisable donnera probablement des estimations de faible qualité, le rapport en annonçant de meilleures à court terme ; le prix observé de l'eau, bien essentiel presque toujours subventionné, est une mesure problématique ; et le capital naturel a une valeur intrinsèque au-delà des considérations monétaires. Le rapport phare de 2024, lu pour trois pages, écrit qu'il n'est pas faisable de compter la valeur de l'eau et maintient que le suivi de la richesse permet d'apprécier la soutenabilité du progrès d'une nation. Le chapitre en tire, comme lecture du corpus, que le falsifieur de la soutenabilité faible reçoit une seconde pièce de la pratique du camp adverse, et que l'adversaire ouvert déclare ses limites plus nettement que le corpus ne le supposait."
+resume: "Ce chapitre ouvre un rapport technique de 2024 de la série de la Banque mondiale sur la richesse des nations, consacré à la faisabilité d'ajouter l'eau à ses comptes, signé d'un auteur universitaire et publié sous la réserve que ses conclusions n'engagent pas nécessairement la Banque. Il en cite six énoncés : le coût de la dépletion et de la dégradation de l'eau n'est encore reconnu dans les estimations de richesse nationale d'aucun pays, la valeur de l'eau étant déjà incorporée à celle des terres ; ni le bilan de la comptabilité nationale ni les comptes de la série ne donnent une image complète du capital naturel ; des trois approches de valorisation examinées, une est dite impossible à présent et deux sont gardées ; l'approche jugée la plus faisable donnera probablement des estimations de faible qualité, le rapport en annonçant de meilleures à court terme ; le prix observé de l'eau, bien essentiel presque toujours subventionné, est une mesure problématique ; et le capital naturel a une valeur intrinsèque au-delà des considérations monétaires. Le rapport phare de 2024, lu pour trois pages, écrit qu'il n'est pas faisable de compter la valeur de l'eau et maintient que le suivi de la richesse permet d'apprécier la soutenabilité du progrès d'une nation. Le chapitre en tire, comme lecture du corpus, que le falsifieur de la soutenabilité faible reçoit une seconde pièce de la pratique de la soutenabilité faible, et que la série de la Banque mondiale déclare ses limites plus nettement que le corpus ne le supposait."
 concepts: [essentiel_insolvable, valorisation_des_communs, indicateur_de_progres, fausse_richesse, communs]
 renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16]
 ---
 
-# L'adversaire déclare que son chiffre sera de mauvaise qualité
+# L'eau dans les comptes de richesse : des estimations probablement de faible qualité, d'après le rapport lui-même
 
-::etat:: **L'auteur avait nommé, le 2026-09-08, le corpus adverse à constituer pour F13** : Solow, Hartwick, Pearce et Atkinson, Neumayer, **« ainsi que les travaux de comptabilité de la richesse de la Banque mondiale »**. **Une pièce de ce dernier ensemble est ouverte** [S1]. **Elle ne fait pas ce que le corpus attendait d'un adversaire.**
+::etat:: **L'auteur avait nommé, le 2026-09-08, les textes de la soutenabilité faible à réunir pour F13** : Solow, Hartwick, Pearce et Atkinson, Neumayer, **« ainsi que les travaux de comptabilité de la richesse de la Banque mondiale »**. **Une pièce de ce dernier ensemble est ouverte** [S1]. **Elle ne fait pas ce que le corpus en attendait.**
 
-## 1. La thèse adverse, énoncée par l'adversaire
+::hypothese:: **La thèse que le corpus tire de cette lecture.** L'adversaire déclare que son chiffre sera de mauvaise qualité : la série de la Banque mondiale, que le corpus s'était donnée pour contradicteur, écrit elle-même les limites de sa mesure de l'eau. Le rapport écrit moins : l'approche qu'il juge la plus faisable donnera probablement des estimations de faible qualité (§ 2), et il ne publie aucune valeur de l'eau (§ 7). « Adversaire » est le mot du corpus, non celui de la pièce. Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
+
+## 1. Ce que le rapport écrit de la série dont il relève
 
 ::etat:: **La phrase que ce chapitre retient d'abord est dans les remerciements du rapport, et elle parle de la série du rapport phare** [S1] : *« The flagship series—and the accompanying global database—**firmly establishes comprehensive wealth as a measure of sustainability** and a key component of country analytics. »* (p. I).
 
@@ -130,9 +140,9 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ::etat:: **Qui écrit** [S1]. Le rapport a un auteur déclaré, Michael Vardon, de l'Australian National University (p. I), et sa page des droits écrit que ses conclusions « do not necessarily reflect the views of The World Bank, its Board of Executive Directors, or the governments they represent ».
 
-::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Elle écrivait qu'un agrégat monétaire « tient lieu » de mesure de la soutenabilité, que la thèse est « énoncée sans détour par l'institution qui la met en œuvre », et que le corpus n'a plus à la reconstituer puisqu'il la cite. La phrase est une présentation de la série, placée hors de l'argument du rapport, et le rapport est le travail d'un auteur extérieur publié sous réserve. Le titre de la section garde « énoncée par l'adversaire » et attend l'auteur. Lecture du rédacteur, à relire.
+::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Elle écrivait qu'un agrégat monétaire « tient lieu » de mesure de la soutenabilité, que la thèse est « énoncée sans détour par l'institution qui la met en œuvre », et que le corpus n'a plus à la reconstituer puisqu'il la cite. La phrase est une présentation de la série, placée hors de l'argument du rapport, et le rapport est le travail d'un auteur extérieur publié sous réserve. Le titre de la section a gardé « énoncée par l'adversaire » jusqu'au 2026-12-24. Lecture du rédacteur, à relire.
 
-## 2. Six énoncés, et l'adversaire les écrit lui-même
+## 2. Six énoncés du rapport sur les limites de la mesure
 
 ::etat:: **PREMIER — le coût de la dépletion de l'eau n'est encore reconnu dans les estimations de richesse d'aucun pays.** *« Despite some physical water stocks being **depleted** (for example, groundwater) or **degraded** (for example, by pollution), **the cost of this is not yet recognized in the estimates of national wealth in any country**. »* (p. II) [S1]
 
@@ -148,7 +158,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ::etat:: **Ce que la pièce écrit autour de ces six énoncés** [S1]. L'objet du rapport est d'évaluer s'il est faisable de valoriser l'eau « in at least 150 countries for possible inclusion in CWON » (p. II). La valeur de l'eau n'est pas absente des comptes de la série : « At present, the value of water is embedded in the value of agricultural and forested land, and the contribution of water to these assets is likely to be very large. » (p. V). Ce qui manque est l'eau comme actif distinct, et le coût de sa dépletion ; la pièce en tire un risque : « Whatever approach is taken to value water assets, there is likely to be double counting of value within the natural capital assets already included in CWON or planned to be included in CWON. » (p. 26). L'approche usage par usage n'est pas faisable « for 150 countries at this time » (p. 25), et le résumé propose de conduire ensemble les deux options qui restent (p. IV). Le sixième énoncé précède le deuxième dans le texte ; la phrase qui les suit est : « Failing to inform the owners, managers, and users of the true value of natural capital often results in overuse or degrading asset values (Pearce and Atkinson 1993). » (p. 7).
 
-::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Les six énoncés portaient la balise de norme, alors que la pièce est une étude de faisabilité, et des capitales qui ne sont pas d'elle. Le premier disait la dépletion de l'eau « comptée nulle part » ; le troisième, « deux méthodes sur trois déclarées non réalisables » ; le quatrième, que la troisième « produira de mauvaises estimations » ; le cinquième, le prix de marché « inutilisable » ; le sixième, la valeur intrinsèque « reconnue ». Reste une lecture, à relire : de comptes incomplets, la pièce conclut qu'il faut faire connaître une vraie valeur, non qu'il faut renoncer à valoriser. Le titre de la section garde « l'adversaire les écrit lui-même » et attend l'auteur.
+::hypothese:: **Ce que cette section écrivait jusqu'au 2026-12-23, et qui est retiré.** Les six énoncés portaient la balise de norme, alors que la pièce est une étude de faisabilité, et des capitales qui ne sont pas d'elle. Le premier disait la dépletion de l'eau « comptée nulle part » ; le troisième, « deux méthodes sur trois déclarées non réalisables » ; le quatrième, que la troisième « produira de mauvaises estimations » ; le cinquième, le prix de marché « inutilisable » ; le sixième, la valeur intrinsèque « reconnue ». Reste une lecture, à relire : de comptes incomplets, la pièce conclut qu'il faut faire connaître une vraie valeur, non qu'il faut renoncer à valoriser. Le titre de la section a gardé « l'adversaire les écrit lui-même » jusqu'au 2026-12-24.
 
 ## 3. Ce que le cinquième énoncé fait au vocabulaire du corpus
 
@@ -162,7 +172,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ## 4. Ce que cela apporte à F13, et ce que cela n'apporte pas
 
-::etat:: **F13 tient deux pièces de la pratique du camp adverse** — l'ouvrage de 2011 de la même série par L18.C11, ce rapport technique ici — **et deux pièces de sa théorie** : le document de travail de Solow (1973), ouvert par L18.C16, et le traité de Neumayer sur la soutenabilité faible et la soutenabilité forte, ouvert par L18.C18, tous deux en brouillon, sources ouvertes. **Restent fermés le raisonnement de Hartwick et celui de Pearce et Atkinson.** Pearce et Atkinson 1993 est déclaré fermé par les registres d'accès libre ; Dietz et Neumayer sur la comptabilité écosystémique est derrière un mur anti-robot, déclaré et non franchi le 2026-09-08.
+::etat:: **F13 tient deux pièces de la pratique de la soutenabilité faible** — l'ouvrage de 2011 de la même série par L18.C11, ce rapport technique ici — **et deux pièces de sa théorie** : le document de travail de Solow (1973), ouvert par L18.C16, et le traité de Neumayer sur la soutenabilité faible et la soutenabilité forte, ouvert par L18.C18, tous deux en brouillon, sources ouvertes. **Restent fermés le raisonnement de Hartwick et celui de Pearce et Atkinson.** Pearce et Atkinson 1993 est déclaré fermé par les registres d'accès libre ; Dietz et Neumayer sur la comptabilité écosystémique est derrière un mur anti-robot, déclaré et non franchi le 2026-09-08.
 
 ::etat:: **Ce que ce bilan écrivait jusqu'au 2026-12-23.** Il portait à la fois « une pièce de sa théorie » et « Solow, Hartwick, Pearce et Atkinson, Neumayer : aucun n'est ouvert », et rangeait la taxonomie de Neumayer parmi les textes fermés : ces phrases périmées sont retirées. S1 cite Pearce et Atkinson (1993) page 7, à l'appui de l'idée que l'ignorance de la vraie valeur conduit à la surexploitation, et le corpus n'a pas lu ce texte. Les termes de soutenabilité faible et de soutenabilité forte ne figurent pas dans S1 : relevé par script le 2026-12-23 sur le texte entier, avec contrôle positif. La passe du 2026-12-19 écrivait qu'ils y figuraient au titre d'un article ; c'est dans les trois pages lues de S2 qu'ils figurent, au seul titre de l'article de Dietz et Neumayer, parmi les références de l'encadré 1.2 (p. 43).
 
@@ -170,19 +180,19 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23.** Il écrivait qu'en dessous de l'unité la consommation soutenable est nulle, sans les conditions du modèle ; que F13 bute sur « une grandeur que personne ici n'a mesurée » ; et, au présent, que le corpus ignore comment le camp adverse se justifie. L18.C17, en brouillon, source ouverte, porte une méta-analyse de la substitution entre capital et énergie, qu'il déclare voisine de la grandeur de Solow et non identique.
 
-## 5. Deux confirmations, dont une qui vient d'un quatrième camp
+## 5. Deux rapprochements : la mesurabilité comme critère, et la répartition géographique des études
 
-::hypothese:: **LE BIAIS DE VISIBILITÉ, quatrième source.** Le rapport retient deux services écosystémiques liés à l'eau parce qu'ils sont *« the most relevant and **tractable to measure** »* (p. III) [S1]. **La facilité de mesure est l'un des deux critères écrits, après la pertinence, et elle est déclarée.** **L18.C11 l'avait vu chez un adversaire, L18.C12 chez une critique, L18.C13 chez une institution intergouvernementale ; il est ici chez celui qui construit le chiffre.**
+::hypothese:: **LE BIAIS DE VISIBILITÉ.** Le rapport retient deux services écosystémiques liés à l'eau parce qu'ils sont *« the most relevant and **tractable to measure** »* (p. III) [S1]. **La facilité de mesure est l'un des deux critères écrits, après la pertinence, et elle est déclarée.** **L18.C11 l'avait vu chez un adversaire, L18.C12 chez une critique, L18.C13 chez une institution intergouvernementale ; il est ici chez celui qui construit le chiffre.**
 
 ::etat:: **Le critère a deux termes, et la pièce donne un motif de fond** [S1]. Elle écrit « the most relevant and tractable to measure » (p. III), puis : « The two most important services for valuation are water supply and water purification. » (p. 20), la qualité de l'eau décidant de ses usages. L18.C12, à sa passe, a montré que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle ; L18.C13 est en brouillon, source ouverte depuis sa passe du 2026-12-19.
 
-::hypothese:: **Ce que le paragraphe sur le biais de visibilité écrivait jusqu'au 2026-12-23.** Il écrivait que « tractable to measure » est le critère de sélection. La mesurabilité est l'un des deux critères écrits, et le premier vient avec un motif. « Quatrième source » est un compte recopié à la main, non recompté : L18.C13 borne sa source à une famille de méthodes sur quatre, et L18.C12 rapporte la sienne sans la soutenir. Lecture du rédacteur, à relire.
+::hypothese:: **Ce que le paragraphe sur le biais de visibilité écrivait jusqu'au 2026-12-23.** Il écrivait que « tractable to measure » est le critère de sélection. La mesurabilité est l'un des deux critères écrits, et le premier vient avec un motif. « Quatrième source », que ce paragraphe portait, est retiré le 2026-12-24 : L18.C13 borne sa source à une famille de méthodes sur quatre, et L18.C12 rapporte la sienne sans la soutenir. Lecture du rédacteur, à relire.
 
-::hypothese:: **L'INÉGALITÉ GÉOGRAPHIQUE, deuxième source.** Le rapport note, pour la méta-analyse dont les prix seraient tirés, que *« **the geographic distribution of studies is uneven** »* (p. III) [S1] ; il ne dit pas selon quoi elle l'est. **L18.C13 relève, dans sa pièce, une inégalité de l'information biophysique des méthodes fondées sur la nature, « particularly in less wealthy nations ».** **Deux sources indépendantes, sur deux intrants différents du même calcul** : ce compte et ce rapprochement sont du corpus.
+::hypothese:: **L'INÉGALITÉ GÉOGRAPHIQUE.** Le rapport note, pour la méta-analyse dont les prix seraient tirés, que *« **the geographic distribution of studies is uneven** »* (p. III) [S1] ; il ne dit pas selon quoi elle l'est. **L18.C13 relève, dans sa pièce, une inégalité de l'information biophysique des méthodes fondées sur la nature, « particularly in less wealthy nations ».** **Deux pièces, sur deux intrants différents du même calcul** : ce rapprochement est du corpus.
 
 ## 6. Un fait sur la méthode du corpus, et il est inconfortable
 
-::hypothese:: **Deux fois maintenant, le corpus a ouvert un adversaire en s'attendant à trouver une hypothèse cachée, et a trouvé une hypothèse DÉCLARÉE.** L18.C11 : la substituabilité, écrite. Ici : la faible qualité probable de l'estimation, écrite. **Ce n'est pas à l'honneur de la procédure du corpus, qui supposait devoir démasquer ce que l'adversaire publie de lui-même.**
+::hypothese:: **Ici comme dans L18.C11, le corpus a ouvert une pièce de la Banque mondiale en s'attendant à trouver une hypothèse cachée, et a trouvé une hypothèse DÉCLARÉE.** L18.C11 : la substituabilité, écrite. Ici : la faible qualité probable de l'estimation, écrite. **Ce n'est pas à l'honneur de la procédure du corpus, qui supposait devoir démasquer ce que l'adversaire publie de lui-même.**
 
 ::etat:: **Mais le corpus doit borner ce constat, et le bornage est sérieux.** **Deux occurrences ne sont pas une tendance.** Et de cette institution, **le corpus n'a lu que des rapports, et le résumé exécutif de l'un d'eux.** **Il n'a pas examiné si ces réserves survivent dans les communiqués et dans les usages politiques des mêmes chiffres.** **Une institution peut déclarer dans son annexe méthodologique ce qu'elle tait dans son communiqué**, et c'est précisément là que le chiffre agit. **Tant que cette comparaison n'est pas faite, le constat de candeur porte sur un genre de document, non sur une institution.**
 
@@ -198,7 +208,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ::etat:: **Le corpus rapporte le jugement de l'auteur du rapport sur la littérature de valorisation qu'il passe en revue** [S1], sans avoir ouvert ni les études de valorisation, ni les modèles hydrologiques, ni la méta-analyse.
 
-::etat:: **Et rien ici ne dit ce que vaut le dispositif.** Ce chapitre instruit un falsifieur et un adversaire ; **il ne teste aucune proposition de NEMO IMS.**
+::etat:: **Et rien ici ne dit ce que vaut le dispositif.** Ce chapitre instruit un falsifieur et lit un rapport de la Banque mondiale ; **il ne teste aucune proposition de NEMO IMS.**
 
 ::hypothese:: **Son seul effet sur le dispositif est indirect, et ce chapitre le lit comme défavorable : si un rapport de la série qui se donne pour le compte le plus complet de la richesse des nations écrit que l'estimation de la valeur de l'eau sera probablement de faible qualité, un barème qui prétendrait qualifier des activités régénératives à l'échelle mondiale doit dire sur quelles données il le ferait.**
 
