@@ -18,6 +18,15 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). « Exactement » et « même » sortent, la lecture étant dite comme celle du corpus pour son
+  # dispositif (question 7, § 6). « L18.C20 a établi » devient « pose sous hypothèse », avec l'ancre et
+  # l'état de lecture (question 9, § 7). La question du droit et du seuil, que le § 7 laisse à l'auteur, est
+  # portée ouverte à la synthèse du livre (question 11). À la fin de la section 8, objection de fond
+  # inscrite ouverte, sans réponse, ni résolue ni déplacée, d'après l'audit contradictoire du chapitre
+  # (question 8) : la compensation entre formes de capital dans un barème en monnaie unique ;
+  # l'additionnalité, la permanence et le déplacement d'un acte payé ; le coût d'opportunité réel d'une
+  # émission sans dette. Ce que le bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2,
   # 3, 5 et 6 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant
   # la section 1. Le compte « la quatrième fois » est retiré (§ 7). NON TOUCHÉ : le critère « même pas
@@ -193,7 +202,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::etat:: **Mais l'auteur retient trois difficultés que les tenants de la soutenabilité forte doivent affronter, et il les énumère** [S1] : l'incertitude sur **quelles** formes sont réellement critiques ; l'incertitude sur **combien** de prélèvement peut avoir lieu avant qu'une forme le devienne ; et **le coût d'opportunité** de la préserver.
 
-::hypothese:: **LES DEUX PREMIÈRES SONT EXACTEMENT CE QUE LE BARÈME DOIT TRANCHER, ET LE CORPUS N'A NI L'UNE NI L'AUTRE.** **Il ne sait pas dire quelles formes qualifient, ni où passe le seuil.** **Ce n'est pas une lacune de rédaction : c'est le contenu même de la pièce CRITERE-L25.**
+::hypothese:: **LE CORPUS EN TIRE POUR SON DISPOSITIF QUE LES DEUX PREMIÈRES SONT CE QUE LE BARÈME DOIT TRANCHER, ET IL N'A NI L'UNE NI L'AUTRE.** **Il ne sait pas dire quelles formes qualifient, ni où passe le seuil.** **Ce n'est pas une lacune de rédaction : c'est le contenu de la pièce CRITERE-L25.**
 
 ## 7. Une issue est formulée pour la position normative
 
@@ -201,7 +210,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 
 ::etat:: **La formule citée n'est pas de l'auteur, et il ne l'adopte pas** [S1]. Elle est d'un auteur qu'il cite, Spash, en 2002. Sa propre position est obtenue « without any recourse to a rights-based theory » (p. 108) ; ce qu'il constate est une compatibilité, et il la dit partielle : « largely compatible » (p. 123).
 
-::hypothese:: **LA MÊME ISSUE SE PRÉSENTE, ET ELLE VIENT ICI AVEC UNE FORMULATION.** L18.C20 a établi que la position du corpus est irréfutable **parce qu'elle est normative**, et qu'un énoncé normatif doit être ASSUMÉ comme tel. **Ce chapitre-ci montre qu'une position de droit assortie d'un seuil de conséquence ne s'oppose pas à l'analyse économique : elle la borne.** **La formule est disponible pour le dispositif — un droit, et un seuil au-delà duquel des bénéfices écrasants le lèvent.** **Elle n'est toujours pas arbitrée.**
+::hypothese:: **LA MÊME ISSUE SE PRÉSENTE, ET ELLE VIENT ICI AVEC UNE FORMULATION.** L18.C20 § 2, en brouillon, source ouverte, pose sous hypothèse que la position du corpus est irréfutable **parce qu'elle est normative**, et qu'un énoncé normatif doit être ASSUMÉ comme tel. **Ce chapitre-ci rapporte une formule où une position de droit assortie d'un seuil de conséquence ne s'oppose pas à l'analyse économique : elle la borne.** **La formule est disponible pour le dispositif — un droit, et un seuil au-delà duquel des bénéfices écrasants le lèvent.** **Elle n'est toujours pas arbitrée.**
 
 ## 8. Ce que ce chapitre n'établit pas
 
@@ -216,3 +225,5 @@ renvois: [L18.C18, L18.C19, L18.C20, L24.C01, L24.C02, L15.C01, L11.C30]
 ::etat:: **Cette mise à jour n'est pas une confirmation indépendante** [S1]. La pièce la décrit comme « an initiative led by the Potsdam Institute for Climate Impact Research (PIK) and its Director Johan Rockström, lead author of the original report » (p. 117).
 
 ::hypothese:: **Une question que la lecture entière fait apparaître, et que la pièce ne pose pas.** Son plaidoyer porte sur la préservation de ce dont la destruction est irréversible, ou réversible seulement à un coût prohibitif. Elle ne traite pas de la remise en état comme d'une politique, mais elle connaît le rétablissement : elle écrit que la couche d'ozone « is well on its way to recovery », et définit certaines formes de capital naturel par le fait qu'elles « cannot be rebuilt or recovered once they have been destroyed » (p. 109) [S1]. Ce que son argument vaut pour un dispositif qui qualifie des régénérations, donc ce qui peut être reconstruit, reste à établir. Jusqu'au 2026-12-23, ce paragraphe écrivait de la remise en état : « le mot n'y figure pas ».
+
+::hypothese:: **Trois objections de fond restent ouvertes, sans réponse.** La première porte sur la compensation entre formes de capital. Un barème qui verse tous ses montants dans une seule monnaie peut autoriser sans le dire des compensations entre formes de capital naturel, même quand chaque variable d'éligibilité est physique : des montants de même unité s'additionnent. La deuxième porte sur l'additionnalité, la permanence et le déplacement. Un acte payé peut avoir eu lieu sans le paiement, son résultat peut ne pas durer, et le prélèvement qu'il évite à un endroit peut se reporter ailleurs ; le corpus n'a pas dit comment sa qualification traite l'additionnalité, la permanence et le déplacement, et l'émission ne rend pas un acte additionnel du seul fait qu'elle le paie. Ces trois points sont distincts de la structure du passager clandestin que le § 4 rapporte. La troisième porte sur le coût d'opportunité réel. Une émission sans dette ne supprime pas le coût d'opportunité réel de l'acte qu'elle paie : le travail, les compétences, les terres, l'eau et les matériels qu'il mobilise ne sont plus disponibles pour un autre usage, et le corpus n'a pas dit comment le dispositif compare ces usages. Ce chapitre ne les résout pas et ne les déplace pas ; elles sont inscrites aussi à la synthèse du livre, L18.C38 § 8.

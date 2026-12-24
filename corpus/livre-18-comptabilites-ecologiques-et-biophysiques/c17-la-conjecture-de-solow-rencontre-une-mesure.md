@@ -17,6 +17,12 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). La section 5 dit en une phrase, sous hypothèse, ce que le chapitre verse à F13 ; son titre est
+  # accordé, et « le falsifieur a changé d'état », « une question empirique à un paramètre » sont retirés
+  # (question 6). « A établi », « ont établi » et « exactement » sortent, avec l'ancre et l'état de lecture
+  # des chapitres cités ; l'état de L26.C09, vérifié, est corrigé (question 9, ouverture et § 4). Ce que le
+  # bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Les titres des sections 3 et 4 disent ce que
   # la pièce porte ; le titre du chapitre n'est pas changé. « Trois voies indépendantes », « le second
   # changement en un jour » et « trois fois démentie » sont retirés (§ 4 et § 5) ; « la position adverse »
@@ -117,7 +123,7 @@ renvois: [L11.C13, L18.C11, L18.C14, L18.C16, L26.C04, L26.C09, L26.C11, L26.C12
 
 # La conjecture de Solow rencontre une mesure
 
-::etat:: **L18.C16 a établi que F13 ne bute plus sur un manque de sources mais sur UNE GRANDEUR QUE PERSONNE N'A MESURÉE**, et a inscrit son acquisition en rang 1, primant sur tout ce livre. **Une méta-analyse est ouverte** [S1]. **Elle ne mesure pas exactement la grandeur de Solow, et le chapitre commence par dire en quoi.**
+::etat:: **L18.C16 § 1 et § 2, en brouillon, sources ouvertes, rapporte que Solow fait dépendre sa conclusion d'une élasticité de substitution dont ce chapitre-là ne porte aucune mesure**, et a inscrit son acquisition en rang 1, primant sur tout ce livre. **Une méta-analyse est ouverte** [S1]. **Elle ne mesure pas exactement la grandeur de Solow, et le chapitre commence par dire en quoi.**
 
 ## 1. Ce qui est mesuré, et ce qui ne l'est pas
 
@@ -173,17 +179,15 @@ renvois: [L11.C13, L18.C11, L18.C14, L18.C16, L26.C04, L26.C09, L26.C11, L26.C12
 
 ::hypothese:: **Le résultat des auteurs ne rejoint le second groupe d'études qu'en séries temporelles et en panel.** En coupe transversale, l'élasticité de prix croisés est de 0,52, intervalle entièrement au-dessus de zéro : le potentiel n'y est pas purement technique [S1]. La convergence avec L26.C11 et L26.C12, en brouillon, sources à requalifier, vaut au plus pour ces deux types de données. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-::hypothese:: **C'est, dans le vocabulaire de la fonction de production, exactement ce que L26.C11 et L26.C12 ont établi dans celui de la thermodynamique.** La dilution d'efficacité dit qu'un gain technique par appareil ne se retrouve pas dans l'agrégat national. **Ceci dit qu'un potentiel d'économie technique ne se réalise pas économiquement.** **Deux littératures qui ne se citent pas disent la même chose : le possible technique n'est pas l'effectif économique.**
+::hypothese:: **Le corpus rapproche ce résultat, dit dans le vocabulaire de la fonction de production, de ce que L26.C11 § 3 et L26.C12 § 1, vérifiés, rapportent dans celui de la thermodynamique.** La dilution d'efficacité dit qu'un gain technique par appareil ne se retrouve pas dans l'agrégat national. **Ceci dit qu'un potentiel d'économie technique ne se réalise pas économiquement.** **Deux littératures disent ici des choses voisines : le possible technique n'est pas l'effectif économique ; que l'une ne cite pas l'autre n'est pas vérifié ici.**
 
-::etat:: **Ce que L26.C09 rapporte.** L26.C09 § 4 rapporte que toutes les études recensées par le rapport de 2026 — dix-sept, des trois familles de méthodes — observent une relation positive entre efficacité et activité, et L26.C09 § 5 refuse d'en faire une loi sur toutes les méthodes ; ce paragraphe écrivait « toutes les méthodes ». L26.C09 est en brouillon, sources à requalifier.
+::etat:: **Ce que L26.C09 rapporte.** L26.C09 § 4 rapporte que toutes les études recensées par le rapport de 2026 — dix-sept, des trois familles de méthodes — observent une relation positive entre efficacité et activité, et L26.C09 § 5 refuse d'en faire une loi sur toutes les méthodes ; ce paragraphe écrivait « toutes les méthodes ». L26.C09 est vérifié, sources ouvertes ; ce paragraphe le disait en brouillon jusqu'au 2026-12-24.
 
 ::hypothese:: **Et cela recoupe un troisième corps de résultats.** **Trois littératures que le corpus rapproche : économétrie de la production, comptabilité exergétique, littérature du rebond ; leur indépendance n'est pas établie ici.**
 
-## 5. Ce que cela fait à F13, et le falsifieur reste ouvert
+## 5. Ce que ce chapitre verse à F13
 
-::hypothese:: **F13 ne peut pas être tranché, et il ne doit pas l'être sur cette source.** Les trois écarts déclarés en section 1 l'interdisent : ce n'est ni la même grandeur, ni le même instrument de mesure, ni le même horizon.
-
-::hypothese:: **Mais le falsifieur a changé d'état.** **Le matin, F13 n'avait aucune pièce de théorie adverse. Le soir, il a la théorie ET une mesure adjacente.** **Il est passé d'une accusation de dissimulation — que les pièces de L18.C11, L18.C14 et L18.C16 démentent — à une question empirique à un paramètre, et ce paramètre a maintenant un ordre de grandeur.**
+::hypothese:: **Ce que ce chapitre verse à F13.** Une méta-analyse donne un ordre de grandeur à une élasticité voisine de celle de Solow, entre capital et énergie, sans mesurer la sienne : ce n'est ni la même grandeur, ni le même instrument de mesure, ni le même horizon (§ 1). Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-24, cette section écrivait que F13 « ne peut pas être tranché », que « le falsifieur a changé d'état » et qu'il était passé « à une question empirique à un paramètre » : c'est retiré.
 
 ::etat:: **Ce que le corpus peut écrire sans excès** [S1] : sur des estimations qui viennent pour la plupart de l'industrie manufacturière de pays développés, aux données antérieures à 1991, l'élasticité technique idéal-typique entre capital et énergie est sous l'unité en séries temporelles, et non départagée de l'unité en panel et en coupe transversale. La présomption de Solow n'est donc pas confirmée par cette synthèse d'une grandeur voisine.
 

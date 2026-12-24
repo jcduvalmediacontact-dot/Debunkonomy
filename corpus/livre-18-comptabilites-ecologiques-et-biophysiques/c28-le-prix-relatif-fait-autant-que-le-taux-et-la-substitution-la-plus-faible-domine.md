@@ -18,6 +18,11 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). « A établi » et « a montré » deviennent « rapporte », avec les ancres et l'état de lecture de
+  # L18.C16 et de L18.C19 ; « exactement » sort (questions 7 et 9, § 2 et § 3). Ce que le chapitre donne à
+  # F13 reste dit au § 3, sous hypothèse, sans dire ce que F13 devient. Ce que le bloc suivant donne pour
+  # NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1 à
   # 3 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
   # section 1. Les comptes « pour la troisième fois », « deux littératures indépendantes » et « trois ordres
@@ -130,7 +135,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::etat:: **L'élasticité dont il s'agit est une élasticité dans l'utilité** [S1]. L'appendice remplace le bien de consommation unique du modèle par un noyau à élasticité de substitution constante entre deux biens consommés, « where the latter represents nonmarket, or environmental, amenities » (p. 18). Elle dit dans quelle mesure une consommation en remplace une autre pour celui qui consomme, non dans quelle mesure une production remplace une ressource par du capital. Sa valeur de base, 0,5, est posée et non estimée (p. 11).
 
-::hypothese:: **LE CORPUS RETROUVE ICI LE SEUIL DE L'UNITÉ.** L18.C16 a établi que l'adversaire déclare sa condition et que l'alternative est zéro en dessous de l'unité. L18.C17 a rencontré une mesure voisine, à 0,64 à court terme. **Ce chapitre-ci montre que le seuil de l'unité commande AUSSI le mécanisme des prix relatifs.** **Le même seuil joue dans trois résultats différents, et personne ne sait mesurer l'élasticité là où il faudrait.**
+::hypothese:: **LE CORPUS RETROUVE ICI LE SEUIL DE L'UNITÉ.** L18.C16 § 1 et § 2 rapporte que Solow déclare sa condition et que, dans son modèle, aucune consommation positive ne se maintient indéfiniment en dessous de l'unité. L18.C17 a rencontré une mesure voisine, à 0,64 à court terme. **Ce chapitre-ci montre que le seuil de l'unité commande AUSSI le mécanisme des prix relatifs.** **Le même seuil joue dans trois résultats différents, et personne ne sait mesurer l'élasticité là où il faudrait.**
 
 ::hypothese:: **Ce ne sont pas trois fois la même grandeur.** L18.C16, en brouillon, sources ouvertes depuis sa passe du 2026-12-19, porte une élasticité de production entre les ressources et l'ensemble du travail et du capital. L18.C17, en brouillon, source ouverte, porte une élasticité entre capital et énergie tirée de fonctions de coût de l'industrie. Ce chapitre porte une élasticité dans l'utilité, entre biens matériels et biens environnementaux. Le seuil de l'unité joue dans les trois, et c'est ce qui se tient ; « la même grandeur » et « la troisième fois », que le paragraphe précédent écrivait jusqu'au 2026-12-24, sont retirés. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
@@ -146,7 +151,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::hypothese:: **ET ELLE CONVERGE AVEC CE QUE L18.C19 AVAIT TROUVÉ DANS UNE TOUT AUTRE LITTÉRATURE.** L'indice de soutenabilité environnementale forte agrège par une **moyenne géométrique**, choisie précisément pour que les indicateurs faibles pèsent davantage et pour éviter la substituabilité complète. **Deux littératures — l'économie du climat, dans cette pièce, et la mesure de la soutenabilité forte, dans le traité que lit L18.C19 — posent un principe voisin : l'élément le moins substituable pèse le plus dans l'agrégat.** Elles ne sont pas sans lien : le même traité cite un travail de Sterner et Persson (L18.C24 § 1, en brouillon, source ouverte).
 
-::hypothese:: **CE QUE CELA DONNE À F13 EST UNE ISSUE PARTIELLE, ET IL FAUT DIRE EN QUOI ELLE EST PARTIELLE.** **Elle fournit un PRINCIPE de pondération non arbitraire : pondérer par la rareté de substitution, non également.** **Elle ne fournit pas les VALEURS**, puisque les élasticités par dimension ne sont pas mesurées — et L18.C19 a montré que l'indice existant, ayant adopté ce principe, a dû le neutraliser par un plancher pour que l'indice ne s'effondre pas. **Le principe est disponible ; son application bute exactement là où F13 attend.**
+::hypothese:: **CE QUE CELA DONNE À F13 EST UNE ISSUE PARTIELLE, ET IL FAUT DIRE EN QUOI ELLE EST PARTIELLE.** **Elle fournit un PRINCIPE de pondération non arbitraire : pondérer par la rareté de substitution, non également.** **Elle ne fournit pas les VALEURS**, puisque les élasticités par dimension ne sont pas mesurées — et L18.C19 § 3, en brouillon, source ouverte, rapporte que l'indice existant, qui agrège par une moyenne géométrique, lui a donné un plancher. **Le principe est disponible ; son application bute là où F13 attend.**
 
 ::hypothese:: **« Règle » et « principe non arbitraire » vont plus loin que deux phrases au conditionnel.** La pièce écrit que le nombre agrégé ne sera vraisemblablement pas la moyenne, pour des biens dont la part dans l'utilité croît ; elle ne dit pas comment pondérer. Le rapprochement avec L18.C19, en brouillon, source ouverte, est du corpus. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 

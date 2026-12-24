@@ -24,6 +24,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). « Par construction » sort, et la lecture sur l'atmosphère est dite comme celle du corpus pour son
+  # dispositif, sous condition (question 7, § 1). « Avait établi » et « établit » deviennent « rapporte »,
+  # avec l'ancre et l'état de lecture de L19.C09 (question 9, § 3). À la fin de la section 6, objection de
+  # fond inscrite ouverte, sans réponse, ni résolue ni déplacée, d'après l'audit contradictoire du chapitre
+  # (question 8) : la compensation entre formes de capital dans un barème en monnaie unique. Ce que le bloc
+  # suivant donne pour NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2
   # et 3 disent ce que la pièce porte ; le titre du chapitre dit « périmètre des actifs », comme celui de la
   # section 1. La thèse de l'ancien titre est au corps, sous hypothèse, avant la section 1. NON TOUCHÉ : «
@@ -153,7 +160,7 @@ renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 
 ::hypothese:: **LA DIMENSION LA PLUS FRANCHIE DU CADRE DES LIMITES PLANÉTAIRES NE CORRESPOND À AUCUN ACTIF DANS CETTE COMPTABILITÉ.** **Le climat est régulé par l'atmosphère ; l'atmosphère est exclue.** **Ce n'est pas une négligence : c'est la conséquence du critère d'inclusion, qui demande une propriété effective et un bénéfice économique.** **Ce qui n'appartient à personne n'entre pas au bilan.**
 
-::hypothese:: **CELA DONNE AU CORPUS UN RÉSULTAT PLUS NET QUE CELUI QU'IL CHERCHAIT.** Il soupçonnait la comptabilité de la richesse de mal valoriser les communs. **Elle ne les valorise pas mal : elle ne les compte pas.** **Un essentiel insolvable — indispensable au maintien des conditions de vie, et sans recette marchande — est, par construction, hors bilan.** **Et un dispositif qui voudrait émettre contre la préservation de l'atmosphère émettrait contre un objet qui n'a, dans les comptes existants, aucune contrepartie.**
+::hypothese:: **CELA DONNE AU CORPUS UN RÉSULTAT PLUS NET QUE CELUI QU'IL CHERCHAIT.** Il soupçonnait la comptabilité de la richesse de mal valoriser les communs. **Elle ne les valorise pas mal : elle ne les compte pas.** **Un essentiel insolvable — indispensable au maintien des conditions de vie, et sans recette marchande — est ici hors du bilan.** **Le corpus en tire pour son dispositif que, s'il voulait émettre contre la préservation de l'atmosphère, il émettrait contre un objet qui n'a, dans les comptes de cette édition, aucune contrepartie.**
 
 ::etat:: **Le critère cité est celui des comptes nationaux, et le rapport dit le dépasser** [S1]. La phrase sur l'atmosphère décrit la frontière d'actifs du Système de comptabilité nationale (SNA, *System of National Accounts*) et du Système de comptabilité économique et environnementale (SEEA, *System of Environmental-Economic Accounting*), « each of which restrict what can be measured within the asset boundary » (p. 11). Le programme de la Banque, lui, « builds on and goes beyond the asset boundary of the SNA and SEEA » (p. 12) : il inscrit des services d'écosystèmes sans marché, tels les services des forêts hors bois et la protection des côtes par les mangroves.
 
@@ -209,7 +216,7 @@ renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 
 ::hypothese:: **Le rapprochement que fait cette section est donc celui que le rapport déclare impossible.** Dire que le signe s'est inversé compare deux bases que leur éditeur dit non comparables, et un agrégat à deux de ses composantes. Ce qui tient est plus étroit : deux éditions publient des chiffres de signe opposé, et la seconde écrit qu'on ne peut pas les rapprocher. Que le renversement s'explique pour l'essentiel par le changement d'indice reste sans décomposition : la même édition retire les prévisions de rentes des terres agricoles, change la valorisation des aires protégées, ajoute des actifs et modifie la liste des pays (p. 48 à 52). Le titre du chapitre et celui de cette section ont dit le signe inversé jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
-::hypothese:: **RÈGLE QUE CE POINT AJOUTE À CELLE DE L19.C09.** Ce chapitre-là avait établi qu'une révision de norme comptable peut déplacer un résultat. **Celui-ci établit qu'une révision peut en INVERSER LE SIGNE, et que l'institution la présente comme un alignement sur les meilleures pratiques — ce qu'elle est vraisemblablement.** **Une amélioration de méthode n'est pas une nouvelle du monde, et un corpus qui cite un chiffre de comptabilité doit donner l'édition, la période ET la convention.**
+::hypothese:: **RÈGLE QUE CE POINT AJOUTE À CELLE DE L19.C09.** Ce chapitre-là (L19.C09 § 4, en brouillon, sources ouvertes) rapporte qu'une révision de norme comptable peut déplacer un résultat. **Celui-ci rapporte deux éditions de signe opposé, dont la seconde écrit qu'on ne peut pas les rapprocher, et que l'institution présente sa révision comme un alignement sur les meilleures pratiques — ce qu'elle est vraisemblablement.** **Une amélioration de méthode n'est pas une nouvelle du monde, et un corpus qui cite un chiffre de comptabilité doit donner l'édition, la période ET la convention.**
 
 ## 4. Ce que pèse le capital naturel, et ce que le rapport dit de sa propre mesure
 
@@ -252,3 +259,5 @@ renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]
 ::etat:: **Il ne compare pas les deux éditions de première main.** Les chiffres de l'édition de 2021 sont lus dans un ouvrage tiers [S2], **les périodes diffèrent, et les agrégats ne sont pas construits de la même façon.** **Ce que le corpus tient est que le SIGNE RAPPORTÉ a changé.**
 
 ::etat:: **Et il ne tient aucun niveau.** Le rapport déclare son capital naturel renouvelable sous-estimé. **Le corpus retient une direction, que le rapport dit vraisemblablement sous-estimée, non une mesure.**
+
+::hypothese:: **Une objection de fond reste ouverte, sans réponse : la compensation entre formes de capital dans un barème en monnaie unique.** Un barème qui verse tous ses montants dans une seule monnaie peut autoriser sans le dire des compensations entre formes de capital naturel, même quand chaque variable d'éligibilité est physique : des montants de même unité s'additionnent. Les comptes que ce chapitre lit réunissent en valeur des formes de capital hétérogènes ; un barème construit sur leurs catégories reprendrait leurs compromis implicites sans jamais payer un prix de marché, et il lui faudrait une règle de non-compensation distincte, que le corpus n'a pas écrite. Ce chapitre ne la résout pas et ne la déplace pas ; elle est inscrite aussi à la synthèse du livre, L18.C38 § 8.

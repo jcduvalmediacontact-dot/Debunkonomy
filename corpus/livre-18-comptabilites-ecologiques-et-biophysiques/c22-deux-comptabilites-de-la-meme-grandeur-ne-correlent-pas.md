@@ -18,6 +18,11 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). Les lectures étendues au dispositif sont dites comme telles et sous condition ; « hériterait » et
+  # « exactement » sortent, et l'extension de l'allocation à l'acte régénératif est dite du corpus (question
+  # 7, § 2 et § 3). « Cela confirme » et « a déclaré » sortent, avec l'ancre et l'état de lecture de L18.C20
+  # (question 9, § 5). Ce que le bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 3,
   # 4 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
   # section 1. « Le bon camp » sort du titre de la section 4. Le compte « une cinquième fois » est retiré (§
@@ -146,7 +151,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::etat:: **Ce paragraphe ne repose pas sur la pièce de ce chapitre.** L18.C23, qui porte l'édition de 2024, est en brouillon ; ses deux sources sont ouvertes depuis sa passe du 2026-12-19. Cette passe borne le rapprochement : le rapport de 2024 écrit lui-même qu'il n'est pas possible de comparer les bases de ses éditions, et son recul est un recul par habitant (L18.C23 § 3 et § 2).
 
-::hypothese:: **CE QUI SUBSISTE EST UNE PROPRIÉTÉ, ET ELLE VAUT INDÉPENDAMMENT DU CHIFFRE.** **Une comptabilité en VALEUR du capital naturel peut monter pendant que la grandeur physique descend** — par les prix, par la découverte de réserves, par la substitution comptable. **Un dispositif qui adosserait son émission à une valeur, et non à une quantité, hériterait de cette propriété.** **Le corpus doit vérifier que sa qualification régénérative porte sur des grandeurs physiques et non sur des valeurs, et le déclarer.**
+::hypothese:: **CE QUI SUBSISTE EST UNE PROPRIÉTÉ, ET ELLE VAUT INDÉPENDAMMENT DU CHIFFRE.** **Une comptabilité en VALEUR du capital naturel peut monter pendant que la grandeur physique descend** — par les prix, par la découverte de réserves, par la substitution comptable. **Le corpus en tire pour son dispositif que, s'il adossait son émission à une valeur et non à une quantité, il reprendrait cette propriété.** **Le corpus doit vérifier que sa qualification régénérative porte sur des grandeurs physiques et non sur des valeurs, et le déclarer.**
 
 ::hypothese:: **ET LE PASSAGE D'UNE ÉDITION À L'AUTRE MONTRE QUE LE CHOIX ENTRE VALEUR ET QUANTITÉ EST EXACTEMENT CE QUI A ÉTÉ MODIFIÉ.** L'édition récente pondère des variations d'actifs PHYSIQUES par leur importance économique, là où la précédente déflatait des valeurs. **La distinction que ce chapitre pose comme une contrainte de conception est celle qu'une institution de comptes vient de trancher dans ses propres livres.**
 
@@ -160,7 +165,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::etat:: **La fin de la phrase, que ce chapitre coupait, dit de quelle responsabilité il s'agit** [S1] : celle d'accumuler d'autres formes de capital pour compenser la détérioration — une responsabilité de compensation, dans la logique de la soutenabilité faible. « In this case » désigne la pollution globale à stock accumulé ; pour la pollution transfrontière, la pièce expose deux règles, celle du pollueur et celle du pays qui reçoit (p. 128-129). Et l'auteur n'est pas sans position : la responsabilité historique est défendue par lui-même dans un travail antérieur, « Neumayer (2000a) argues in defence of historical accountability for greenhouse gas emissions » (p. 129).
 
-::hypothese:: **C'EST LE PROBLÈME QUE LE DISPOSITIF DOIT RÉSOUDRE POUR ALLOUER, ET IL EST DÉCLARÉ SANS RÈGLE.** **Une émission adossée à une qualification suppose de savoir À QUI l'acte régénératif est imputé, et de qui le dommage évité est retranché.** **Sans règle d'allocation partagée, le corpus obtient exactement les deux échecs nommés : la même régénération comptée deux fois, ou comptée nulle part.** **À rapprocher de la fuite d'A40 et de la question de responsabilité que L24.C06 a fait apparaître.**
+::hypothese:: **LE CORPUS EN TIRE POUR SON DISPOSITIF QU'IL RENCONTRE, POUR ALLOUER, UN PROBLÈME QUE LA PIÈCE DÉCLARE SANS RÈGLE SIMPLE.** **Une émission adossée à une qualification suppose de savoir À QUI l'acte régénératif est imputé, et de qui le dommage évité est retranché.** **Sans règle d'allocation partagée, le dispositif s'exposerait aux deux échecs que la pièce nomme pour la pollution globale : la même régénération comptée deux fois, ou comptée nulle part.** La pièce parle d'imputer un dommage entre pays, non un acte régénératif : l'extension est du corpus. **À rapprocher de la fuite d'A40 et de la question de responsabilité que L24.C06 a fait apparaître.**
 
 ::hypothese:: **Le passage de la pollution à l'acte régénératif est de ce chapitre, non de la pièce.** La pièce traite du partage, entre États et dans des comptes de richesse, de la charge de compenser un dommage. Elle ne dit rien de l'imputation d'une régénération à celui qui l'accomplit. Que les deux échecs qu'elle nomme s'y retrouvent est une analogie à établir. Et L24.C06 est vérifié, source ouverte ; jusqu'au 2026-12-23, ce paragraphe le disait en brouillon, source à requalifier. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
@@ -196,7 +201,7 @@ renvois: [L18.C18, L18.C19, L18.C20, L18.C21, L24.C07, L11.C30, L19.C09, L12.C01
 
 ::etat:: **La pièce répond en deux temps, et le premier est un non** [S1]. À la question de savoir si les données publiées donnent un indicateur fiable : « On one level, the answer is clearly no. » (p. 142). Ce qu'elle dit ensuite difficile à contester est la conclusion générale, au niveau du monde et des groupes de pays. Et son diagnostic tient en une phrase : « In general, the problem lies in the questionable substitutability assumption of WS, not so much in inadequate measurement of WS given this assumption. » (p. 142). L18.C20, auquel le paragraphe suivant renvoie, est en brouillon ; sa source est ouverte depuis sa passe du 2026-12-19.
 
-::hypothese:: **CELA CONFIRME CE QUE L18.C18 AVAIT VERSÉ, ET CELA INTERDIT AU CORPUS UNE STRATÉGIE.** **Le verdict de soutenabilité des comptes de richesse ne tombera pas par une meilleure mesure.** **Attaquer la métrologie de ces comptes ne mène nulle part** : leurs auteurs concéderont les lacunes et le résultat tiendra. **Le seul terrain où il tombe est celui de l'hypothèse de substituabilité — c'est-à-dire le terrain que L18.C20 a déclaré non falsifiable.** **Le corpus est ramené au même point : il devra assumer une position, ou renoncer.**
+::hypothese:: **CELA REJOINT CE QUE L18.C18 AVAIT VERSÉ, ET LE CORPUS EN TIRE QU'UNE STRATÉGIE LUI EST FERMÉE.** **Le verdict de soutenabilité des comptes de richesse ne tombera pas par une meilleure mesure.** **Attaquer la métrologie de ces comptes ne mène nulle part** : leurs auteurs concéderont les lacunes et le résultat tiendra. **Le seul terrain où il tombe est celui de l'hypothèse de substituabilité — c'est-à-dire le terrain que L18.C20 § 1, en brouillon, source ouverte, rapporte comme non falsifiable.** **Le corpus est ramené au même point : il devra assumer une position, ou renoncer.**
 
 ## 6. Ce que ce chapitre n'établit pas
 

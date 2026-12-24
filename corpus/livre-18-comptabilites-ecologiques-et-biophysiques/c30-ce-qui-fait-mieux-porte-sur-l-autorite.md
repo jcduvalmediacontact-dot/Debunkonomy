@@ -18,6 +18,9 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). Au § 4, « il hérite d'un avertissement qui le vise » est ramené à la mesure que le § 3 dit
+  # (question 7). Ce que le bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 3
   # et 4 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
   # section 1. Une seule lecture de l'avertissement est gardée, la même qu'à L18.C31 § 3 : il vise ce qui
@@ -168,7 +171,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 
 ::hypothese:: **Le corpus ne peut donc pas opposer une famille à une autre comme si l'une réussissait et l'autre non.** Le classement porte sur l'aptitude à traiter les valeurs diverses, la qualification incrémentale sur le potentiel de changement d'ensemble : ce sont deux jugements différents, et le second est le même pour toutes.
 
-::hypothese:: **Ce qui change pour F10 est un équilibre, non une victoire.** L'obligation d'examen est déchargée : les deux familles mieux classées sur les valeurs portent sur l'autorité et la légitimité, non sur l'allocation, et l'instrument le mieux placé de la famille socioculturelle est déclaré difficile à monter en échelle. Le dispositif garde donc un objet propre, mais il hérite d'un avertissement qui le vise : l'intégration par le haut peut nuire à ce qu'elle intègre.
+::hypothese:: **Ce qui change pour F10 est un équilibre, non une victoire.** L'obligation d'examen est déchargée : les deux familles mieux classées sur les valeurs portent sur l'autorité et la légitimité, non sur l'allocation, et l'instrument le mieux placé de la famille socioculturelle est déclaré difficile à monter en échelle. Le dispositif garde donc un objet propre, mais un avertissement lui est posé, dans la mesure que le § 3 dit : l'intégration par le haut peut nuire à ce qu'elle intègre.
 
 ## 5. Ce que ce chapitre n'établit pas
 

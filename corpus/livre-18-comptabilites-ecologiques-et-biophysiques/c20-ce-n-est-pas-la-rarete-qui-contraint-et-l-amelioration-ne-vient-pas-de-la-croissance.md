@@ -18,6 +18,12 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). Le § 1 dit en une phrase, sous hypothèse, ce que le chapitre verse à F13 ; « aucun audit ne
+  # lèvera F13 » et « le corpus doit cesser d'inscrire des acquisitions » sont retirés (question 6). Au § 5,
+  # « il hérite de ce verdict » devient une lecture du corpus pour son dispositif, sous condition (question
+  # 7). La question de la fonction du capital naturel, que les § 2 et § 3 posent, est portée ouverte à la
+  # synthèse du livre (question 11). Ce que le bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1 à
   # 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
   # section 1. Hors des paragraphes d'hypothèse, « camp » cède la place aux deux paradigmes. Le compte « la
@@ -128,7 +134,7 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::etat:: **Deux précisions sur ce passage** [S1]. Les mots sur les techniques non encore inventées sont de Victor et de ses coauteurs (1995), que l'auteur cite (p. 101). Et la phrase sur la recherche en suit une autre : « there has been rather limited actual empirical research on the question of substitutability » (p. 100).
 
-::hypothese:: **CE N'EST DONC PAS UNE LACUNE DE CONNAISSANCE, ET LA DIFFÉRENCE COMMANDE CE QUE LE CORPUS PEUT ESPÉRER.** **Une lacune se comble : on finance une étude, on attend le résultat.** **Ici l'objet de la connaissance n'existe pas encore** — il s'agit de techniques non inventées. **Aucune acquisition, aucune donnée, aucun audit ne lèvera F13 par ce chemin.** **Le corpus doit cesser d'inscrire des acquisitions dans l'espoir de trancher ce point : il n'y en a pas.**
+::hypothese:: **CE N'EST DONC PAS UNE LACUNE DE CONNAISSANCE, ET LA DIFFÉRENCE COMMANDE CE QUE LE CORPUS PEUT ESPÉRER.** **Une lacune se comble : on finance une étude, on attend le résultat.** **Ici l'objet de la connaissance n'existe pas encore** — il s'agit de techniques non inventées. **Ce que ce chapitre verse à F13 : la pièce tient que l'optimisme des ressources porte sur des techniques non encore inventées, et qu'il ne se tranche donc pas en général par une donnée de plus.** Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-24, ce paragraphe écrivait qu'« aucune acquisition, aucune donnée, aucun audit ne lèvera F13 par ce chemin » et que le corpus « doit cesser d'inscrire des acquisitions » : c'est retiré, la pièce renvoyant au cas par cas, forme de capital naturel par forme.
 
 ::etat:: **La pièce dit non falsifiables les deux paradigmes dans leur généralité, et elle renvoie au cas par cas** [S1]. Elle leur reproche d'avancer leurs thèses « as generally applicable, apodictic, obvious a priori truths rather than as specifically applicable and empirically contingent claims » (p. 104). La question, écrit-elle, « crucially depends on which form of natural capital one is looking at and cannot be answered in general terms » (p. 104). Elle annonce pour son chapitre suivant que « a persuasive case can be made that the preservation of some specific forms of natural capital is a necessary requirement for sustainability » (p. 104) ; L18.C21 porte ce chapitre, en brouillon, source ouverte depuis le 2026-12-19. Et L18.C18 § 1 rapporte, source ouverte, que l'auteur dit cette non-falsifiabilité au sens strict et qu'elle n'empêche pas la recherche d'éclairer la décision.
 
@@ -200,7 +206,7 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::hypothese:: **C'EST LA POSITION D'A42, ÉNONCÉE PAR QUELQU'UN QUI N'EST PAS DU CORPUS.** L'arbitrage A42 retient la finalité de développement et rejette la prescription d'un taux agrégé comme CIBLE ; il traite la croissance comme un résultat possible, non un objectif [L12.C01]. **L'agnosticisme décrit ici est le même geste : viser le résultat environnemental directement, et laisser le produit être ce qu'il sera.**
 
-::hypothese:: **ET C'EST AUSSI UN AVERTISSEMENT, QU'IL FAUT PORTER.** Le même auteur juge la persuasion des décideurs sur la décroissance *« simply hopeless and a political non-starter »*. **Si le dispositif est LU comme une prescription de décroissance, il hérite de ce verdict politique**, quelle que soit la justesse de sa construction. **La distinction entre agir sur la grandeur écologique et prescrire un niveau de produit n'est donc pas seulement exacte : elle est la condition de recevabilité.**
+::hypothese:: **ET C'EST AUSSI UN AVERTISSEMENT, QU'IL FAUT PORTER.** Le même auteur juge la persuasion des décideurs sur la décroissance *« simply hopeless and a political non-starter »*. **Le corpus en tire pour son dispositif que, s'il est LU comme une prescription de décroissance, ce jugement politique lui sera opposé**, quelle que soit la justesse de sa construction. **La distinction entre agir sur la grandeur écologique et prescrire un niveau de produit n'est donc pas seulement exacte : elle est la condition de recevabilité.**
 
 ## 6. Ce que ce chapitre n'établit pas
 

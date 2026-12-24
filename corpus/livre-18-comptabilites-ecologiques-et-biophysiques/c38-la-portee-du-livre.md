@@ -6,17 +6,28 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: synthese
 statut: brouillon
-revision_de_fond: 2026-12-20
+revision_de_fond: 2026-12-24
 autorite: preparatoire
 citable: false
 regime: conception
 sources_primaires: []
 chapitres_sources: [L1.C20, L1.C22, L1.C29, L1.C31,
                     L18.C06, L18.C08, L18.C09, L18.C10, L18.C11, L18.C12, L18.C16, L18.C18,
-                    L18.C19, L18.C20, L18.C25, L18.C26, L18.C27, L18.C28, L18.C29, L18.C30,
+                    L18.C19, L18.C20, L18.C21, L18.C23, L18.C24, L18.C25, L18.C26, L18.C27, L18.C28, L18.C29, L18.C30,
                     L18.C31, L18.C36, L18.C37]
 verifiee_le: 2026-12-20
 verifications_en_attente:
+  # DÉCISIONS DE L'AUTEUR DU 2026-12-24 (questions 6, 8 et 11 de la note), portées le même jour. Le
+  # § 8 reçoit les trois objections de fond que l'audit contradictoire des chapitres fait revenir,
+  # inscrites ouvertes, sans réponse, ni résolues ni déplacées (question 8), et la question de la
+  # fonction du capital naturel, dite ouverte et renvoyée aux livres de conception (question 11) ;
+  # son paragraphe sur l'audit tiers est mis à jour. L18.C21, L18.C23 et L18.C24 entrent dans les
+  # chapitres sources pour ces renvois. Le § 4 reçoit en tête un paragraphe qui le dit antérieur à
+  # ces décisions et à reprendre : les chapitres ne disent plus ce que F13 devient (question 6), et
+  # quatre passages qu'il rapporte en sont retirés. NON TOUCHÉ : le titre du § 4 et ses autres
+  # paragraphes, les § 2, 3, 5, 6, 7 et 9, le résumé, la date de vérification. Les renvois de ce
+  # chapitre n'ont pas été recontrôlés sur les chapitres retouchés le 2026-12-24 : la synthèse est
+  # périmée et reste à reprendre.
   # CHAPITRE ÉCRIT LE 2026-12-20 (instance 02, sur le mot de l'auteur « Oui, écris C38 »),
   # troisième et dernière synthèse du plan de fin de livre retenu par l'auteur. Il n'ouvre
   # aucune pièce : il rassemble ce que les chapitres déclarés ont écrit de trois conditions
@@ -43,7 +54,7 @@ renvois: []
 
 ::etat:: **Ce chapitre clôt le livre et dit ce qu'il établit au regard des conditions d'échec que le corpus s'est données.** Le livre porte sur les comptabilités écologiques et biophysiques. Le corpus tient, hors de ses chapitres, un protocole de falsification : une liste de conditions sous lesquelles le dispositif qu'il décrit échoue. Ce dispositif est une émission monétaire sans créance en face, au bénéfice d'entités qualifiées, que L18.C37 § 1 rapporte dans son état arbitré. Trois de ces conditions ont été posées ou éprouvées dans ce livre, et le corpus les désigne par un matricule : F9, F10 et F13. Le chapitre les prend une à une et dit, pour chacune, ce qui est écarté, ce qui est déplacé et ce qui n'est pas traité. Il n'ouvre aucune pièce, et il ne modifie pas le protocole.
 
-::etat:: **Les chapitres rassemblés ne sont pas dans le même état.** L1.C20, L1.C22, L1.C29 et L1.C31 sont vérifiés, et leurs pièces sont ouvertes là-bas. Tous les chapitres du Livre 18 sont des brouillons, sans audit tiers. L18.C09, L18.C10, L18.C11, L18.C12, L18.C16, L18.C18, L18.C19, L18.C20, L18.C25, L18.C26, L18.C27, L18.C28, L18.C29, L18.C30 et L18.C31 ont toutes leurs pièces ouvertes. L18.C08 garde une entrée à requalifier, qui renvoie au corpus lui-même. L18.C06 n'a que des entrées à requalifier, et la passe des sources ne l'a pas repris. L18.C36 et L18.C37 sont des synthèses sans pièce, du même rédacteur, et non relues. Ce que ce chapitre range et conclut est porté en hypothèse.
+::etat:: **Les chapitres rassemblés ne sont pas dans le même état.** L1.C20, L1.C22, L1.C29 et L1.C31 sont vérifiés, et leurs pièces sont ouvertes là-bas. Tous les chapitres du Livre 18 sont des brouillons ; le § 8 dit lesquels ont reçu un audit tiers. L18.C09, L18.C10, L18.C11, L18.C12, L18.C16, L18.C18, L18.C19, L18.C20, L18.C21, L18.C23, L18.C24, L18.C25, L18.C26, L18.C27, L18.C28, L18.C29, L18.C30 et L18.C31 ont toutes leurs pièces ouvertes. L18.C08 garde une entrée à requalifier, qui renvoie au corpus lui-même. L18.C06 n'a que des entrées à requalifier, et la passe des sources ne l'a pas repris. L18.C36 et L18.C37 sont des synthèses sans pièce, du même rédacteur, et non relues. Ce que ce chapitre range et conclut est porté en hypothèse.
 
 ## 1. Trois conditions d'échec, et d'où elles viennent
 
@@ -82,6 +93,8 @@ renvois: []
 ::hypothese:: **F10 n'est ni écartée ni déplacée : elle n'est pas traitée, et ce livre ne pouvait pas la traiter seul.** Le livre apporte de quoi la poser mieux : l'objection vise moins la mesure, qui est outillée, que l'allocation, qui ne l'est presque pas. Il n'apporte pas la comparaison que L1.C31 § 3 demande, entre le dispositif et le meilleur portefeuille d'instruments effectivement construit. Et L18.C37 § 11 y ajoute une charge : deux exigences du dispositif, une mesure d'état extérieure aux déclarations et un coût qu'un tiers puisse vérifier, n'ont pas de méthode dans ce livre. Un dispositif qui devrait d'abord bâtir ces deux mesures supporte un coût que la comparaison aura à compter. C'est une lecture du rédacteur, à relire par l'auteur.
 
 ## 4. F13 : la prémisse est confirmée, et l'objection passe de la mesure à la décision
+
+::hypothese:: **Cette section est antérieure aux décisions de l'auteur du 2026-12-24, et elle est à reprendre.** Depuis cette date, les chapitres du livre disent chacun, en une phrase sous hypothèse, ce qu'ils versent à F13, et ne disent plus ce que F13 devient : sa reformulation revient à l'auteur, une fois le livre fermé. Plusieurs passages que cette section rapporte ont été retirés de leurs chapitres le même jour : « ni réfuté ni confirmé » et la formulation « trop forte » (L18.C11 § 6), « renforcé » (L18.C18 § 3), « aucune acquisition, aucune donnée, aucun audit » (L18.C20 § 1), le déplacement de la charge de la preuve (L18.C25 § 1). Ce que le titre de cette section et ses paragraphes en concluent, une prémisse « confirmée » et une objection « déplacée », n'est donc plus porté par ces chapitres ; rien d'autre n'y est retouché.
 
 ::etat:: **Le livre a d'abord corrigé la forme que le corpus donnait à F13.** L18.C11 § 2 retient que l'institution visée déclare elle-même l'hypothèse de substituabilité, et que F13 ne peut plus se formuler comme la mise au jour d'un présupposé caché. L18.C16 § 3 retient que l'accusation de dissimulation échoue une troisième fois. L18.C11 § 6 conclut que F13 n'est ni réfuté ni confirmé par cette pièce, et que sa formulation est trop forte.
 
@@ -131,7 +144,7 @@ renvois: []
 
 ::etat:: **Une partie du livre repose sur des normes que la passe des sources n'a pas relues.** L18.C36 § 1 le dit pour trois chapitres. L18.C06, que ce chapitre emploie pour F9, n'a lui aussi que des entrées à requalifier.
 
-::etat:: **Aucun chapitre du livre n'a reçu d'audit tiers, et aucune de ses trois synthèses n'a été relue.** Tous sont en brouillon.
+::etat:: **Les chapitres L18.C09 à L18.C32 ont reçu un audit contradictoire par des tiers les 2026-12-23 et 2026-12-24 ; les autres chapitres du livre n'en ont reçu aucun, et aucune de ses trois synthèses n'a été relue.** Tous sont en brouillon. Jusqu'au 2026-12-24, ce paragraphe écrivait qu'aucun chapitre du livre n'avait reçu d'audit tiers.
 
 ::etat:: **Le livre n'a lu ni ce qui gouverne les comptes d'une banque centrale, ni le traitement de l'émission en comptabilité nationale.** L18.C37 § 3 écrit que le livre n'a lu ni le référentiel d'une banque centrale ni le régime d'un accord contraignant. L18.C10 § 8 écrit que le traitement de l'émission demeure une dette entière, et que la moitié monétaire de la question reste ouverte.
 
@@ -140,6 +153,10 @@ renvois: []
 ::etat:: **Deux arbitrages que le livre demande ne sont pas rendus, et une exigence de conception reste entière.** L18.C19 § 1 demande laquelle des deux définitions de la soutenabilité forte le corpus retient. L18.C26 § 1 remet à l'auteur la formulation de F10. L18.C10 § 4 demande dans quels comptes le dispositif mesure son résultat, et écrit que le corpus n'en a désigné aucun.
 
 ::etat:: **Le régime des services n'a aucune méthode dans ce livre.** L18.C37 § 11 le relève.
+
+::hypothese:: **Trois objections de fond restent ouvertes, sans réponse.** La première porte sur la compensation entre formes de capital : un barème qui verse tous ses montants dans une seule monnaie peut autoriser sans le dire des compensations entre formes de capital naturel, même quand chaque variable d'éligibilité est physique (L18.C19 § 7, L18.C21 § 8, L18.C23 § 6). La deuxième porte sur l'additionnalité, la permanence et le déplacement : un acte payé peut avoir eu lieu sans le paiement, son résultat peut ne pas durer, et le prélèvement qu'il évite à un endroit peut se reporter ailleurs (L18.C09 § 5, L18.C12 § 5, L18.C21 § 8, L18.C26 § 6, L18.C29 § 7). La troisième porte sur le coût d'opportunité réel : une émission sans dette ne supprime pas ce que coûtent en travail, en compétences, en terres, en eau et en matériels les actes qu'elle paie (L18.C09 § 5, L18.C18 § 7, L18.C21 § 8, L18.C24 § 6, L18.C29 § 7). Ces chapitres sont en brouillon. Aucune de ces objections n'est résolue ni déplacée, et aucune ne se règle par une retouche de rédaction.
+
+::hypothese:: **Une question de doctrine reste ouverte : sur quelle fonction du capital naturel porte la qualification.** L18.C18 § 2, en brouillon, source ouverte, rapporte que le traité qu'il lit juge la substitution mieux soutenue pour le capital naturel pris comme ressource de production, et la non-substitution mieux soutenue pour la capacité d'absorption des pollutions et l'utilité directe. L18.C20 § 2, en brouillon, source ouverte, rapporte que la non-substituabilité y est tenue pour une position normative, et à ce titre non réfutable. L18.C21 § 7 et L18.C24 § 4, en brouillon, sources ouvertes, posent la même question sans la trancher. Le dispositif n'a pas dit sur quelle fonction porte sa qualification, ni si sa position est un constat ou un droit. Par décision de l'auteur du 2026-12-24, la question est dite ouverte ici ; elle s'instruit avec les livres de conception, non dans ce livre.
 
 ## 9. À quelle question le livre répond
 

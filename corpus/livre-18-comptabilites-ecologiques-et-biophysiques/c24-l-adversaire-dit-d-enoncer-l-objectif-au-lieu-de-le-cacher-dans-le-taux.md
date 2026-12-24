@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
+  # note). « A établi » et « a donné » deviennent « pose sous hypothèse » et « rapporte », avec leurs ancres
+  # (question 9, § 3). « La plus défendable » et « exactement » sortent, la lecture étant dite comme celle
+  # du corpus pour son dispositif (question 7, § 3). Ce sur quoi la position du corpus repose, que le § 4
+  # pose, est porté ouvert à la synthèse du livre (question 11). À la fin de la section 6, objection de fond
+  # inscrite ouverte, sans réponse, ni résolue ni déplacée, d'après l'audit contradictoire du chapitre
+  # (question 8) : le coût d'opportunité réel d'une émission sans dette. Ce que le bloc suivant donne pour
+  # NON TOUCHÉ sur ces points est périmé.
   # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
   # 3 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
   # section 1, et Nordhaus n'y est nommé que pour ce que la pièce rapporte de lui. Le compte « la cinquième
@@ -140,9 +148,9 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 
 ::etat:: **Ce que la même pièce rapporte de la position propre de Nordhaus** [S1]. La citation est de 1999, et la recommandation s'adresse à ceux qui veulent limiter le changement climatique « because of perceived limits to the substitutability of natural capital » (p. 44) : des limites dites perçues. Le calcul de Nordhaus lui-même, vingt ans plus tard, donne un optimum coûts-bénéfices de plus de trois degrés en 2100, « much higher than the international policy targets » (p. 32, mots de Nordhaus, 2019, que l'auteur cite). Et la pièce écrit qu'il « has dismissed this case for stringent emission abatement as largely speculative » (p. 41), à propos des dommages extrêmes.
 
-::hypothese:: **LE CORPUS RENCONTRE ICI LA MÊME ISSUE, ET ELLE VIENT CETTE FOIS DE L'ADVERSAIRE LE PLUS CITÉ.** L18.C20 a établi que la position du corpus est irréfutable parce qu'elle est normative, et qu'un énoncé normatif doit être assumé comme tel. L18.C21 en a donné la formulation — un droit assorti d'un seuil de conséquence. **Ce chapitre-ci en donne l'autorisation par le camp opposé, et sous la forme d'une prescription de méthode : ÉNONCER L'OBJECTIF, ÉCARTER LE TEST, ET RENDRE LE COÛT DE CET ÉCART TRANSPARENT.**
+::hypothese:: **LE CORPUS RENCONTRE ICI LA MÊME ISSUE, ET ELLE VIENT CETTE FOIS DE L'ADVERSAIRE LE PLUS CITÉ.** L18.C20 § 2 pose sous hypothèse que la position du corpus est irréfutable parce qu'elle est normative, et qu'un énoncé normatif doit être assumé comme tel. L18.C21 § 7 en rapporte une formulation — un droit assorti d'un seuil de conséquence. **Ce chapitre-ci en donne l'autorisation par le camp opposé, et sous la forme d'une prescription de méthode : ÉNONCER L'OBJECTIF, ÉCARTER LE TEST, ET RENDRE LE COÛT DE CET ÉCART TRANSPARENT.**
 
-::hypothese:: **CELA DONNE AU DISPOSITIF SA FORME LA PLUS DÉFENDABLE, ET ELLE EST EXIGEANTE.** **Un dispositif qui déclare son objectif, qui assume d'écarter le calcul coûts-bénéfices, et qui PUBLIE CE QUE CET ÉCART COÛTE, satisfait la prescription de celui qu'il conteste.** **Un dispositif qui présenterait son barème comme la traduction d'un optimum calculé la violerait — et se placerait exactement dans le rôle du technicien qui cache le choix.** **La règle contre la discrétion cesse ici d'être une préférence du corpus : elle est la condition posée par l'adversaire pour que le débat soit loyal.**
+::hypothese:: **LE CORPUS EN TIRE POUR SON DISPOSITIF UNE FORME DÉFENDABLE, ET ELLE EST EXIGEANTE.** **Un dispositif qui déclare son objectif, qui assume d'écarter le calcul coûts-bénéfices, et qui PUBLIE CE QUE CET ÉCART COÛTE, satisfait la prescription de celui qu'il conteste.** **Un dispositif qui présenterait son barème comme la traduction d'un optimum calculé la violerait — et se placerait dans le rôle du technicien qui cache le choix.** **La règle contre la discrétion cesse ici d'être une préférence du corpus : elle est la condition posée par l'adversaire pour que le débat soit loyal.**
 
 ::hypothese:: **Parler d'une autorisation donnée par le camp opposé, et d'une condition posée par l'adversaire, va plus loin que la pièce.** Elle rapporte un conseil de méthode, adressé à des contradicteurs dont Nordhaus ne reprend pas la prémisse ; elle ne dit pas qu'il tient pour légitime d'écarter le test, et son propre optimum reste celui du calcul. La citation reste de seconde main. L18.C20 et L18.C21, cités ci-dessus, sont en brouillon, sources ouvertes depuis le 2026-12-19 ; la passe de L18.C20 borne ce que ce paragraphe lui fait établir (L18.C20 § 2). Le titre du chapitre a dit « l'adversaire » jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
@@ -179,3 +187,5 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 ::etat:: **Les équations et la figure ne sont pas lues.** La couche de texte de l'exemplaire ne rend ni les équations 2.1 à 2.3 ni la courbe de la figure 2.1 ; seul le texte qui les commente est lu.
 
 ::etat:: **Et il ne tient du résultat de Sterner et Persson que sa direction.** Ni l'ampleur du déplacement ni les valeurs de paramètres ne sont rapportées. **Un résultat qui déplace à ce point une conclusion à taux constant mérite d'être ouvert à sa source avant d'être opposé à quiconque.** Jusqu'au 2026-12-24, cette phrase disait qu'il l'inverse.
+
+::hypothese:: **Une objection de fond reste ouverte, sans réponse : le coût d'opportunité réel d'une émission sans dette.** Une émission sans dette ne supprime pas le coût d'opportunité réel de l'acte qu'elle paie : le travail, les compétences, les terres, l'eau et les matériels qu'il mobilise ne sont plus disponibles pour un autre usage, et le corpus n'a pas dit comment le dispositif compare ces usages. La prescription que le § 3 rapporte, rendre transparent ce que coûte d'écarter le test, suppose ce compte ; le mode d'émission ne le fait pas à sa place. Ce chapitre ne la résout pas et ne la déplace pas ; elle est inscrite aussi à la synthèse du livre, L18.C38 § 8.
