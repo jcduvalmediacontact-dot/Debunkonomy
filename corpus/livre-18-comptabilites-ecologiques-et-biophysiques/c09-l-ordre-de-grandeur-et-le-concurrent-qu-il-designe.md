@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,11 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # CORRECTION DU 2026-12-25, sur le mot de l'auteur du même jour. Le § 5 disait non ouvertes les
+  # sources de L18.C15 et de L18.C26, et en brouillon, source non ouverte, L26.C05 : L18.C15 et L18.C26
+  # sont en brouillon, sources ouvertes, et L26.C05 est vérifié, source ouverte. Leur état est corrigé ;
+  # ce que le paragraphe leur fait dire ne change pas. Aucun autre passage n'est touché, aucune pièce
+  # n'est rouverte, et les lignes ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). Le résumé est ramené à quatre phrases (question 12). Rien d'autre n'est porté dans ce chapitre. À
   # la fin de la section 5, ce chapitre n'ayant pas de section « Ce que ce chapitre n'établit pas »,
@@ -196,8 +201,8 @@ renvois: [L1.C11, L1.C15, L1.C18, L1.C31, L5.C07, L10.C04, L10.C06, L11.C03, L11
 
 ::hypothese:: **Ce qui reste de l'objection.** F10 tient : une réforme des subventions est disponible en droit ; le rapport la dit difficile et incertaine dans ses effets, ce qui affaiblit l'arithmétique de l'objection sans la lever ; et le corpus n'a conduit aucune comparaison d'instruments.
 
-::etat:: **Ce que ce chapitre ne porte pas, et qu'il nomme.** Les bases de données dont le rapport tire ses agrégats — le suivi des subventions aux énergies fossiles de l'Institut international du développement durable et de l'Organisation de coopération et de développement économiques (OCDE), les estimations de soutien à l'agriculture de l'OCDE, EarthTrack, les données de transactions de LSEG et l'outil ENCORE — ne sont pas ouvertes. L'histoire des tentatives de réforme des subventions n'est pas au dossier : combien, sur quelle période, défaites par quels mécanismes ; le rapport n'en donne pas. Le motif de l'échec de la cible internationale de suppression des incitations dommageables, que L18.C15 § 4 rapporte et que L18.C26 instruit, deux brouillons dont les sources ne sont pas encore ouvertes, n'est pas établi ici. Les chapitres 1, 3 et 5 du rapport ne sont pas lus en entier.
+::etat:: **Ce que ce chapitre ne porte pas, et qu'il nomme.** Les bases de données dont le rapport tire ses agrégats — le suivi des subventions aux énergies fossiles de l'Institut international du développement durable et de l'Organisation de coopération et de développement économiques (OCDE), les estimations de soutien à l'agriculture de l'OCDE, EarthTrack, les données de transactions de LSEG et l'outil ENCORE — ne sont pas ouvertes. L'histoire des tentatives de réforme des subventions n'est pas au dossier : combien, sur quelle période, défaites par quels mécanismes ; le rapport n'en donne pas. Le motif de l'échec de la cible internationale de suppression des incitations dommageables, que L18.C15 § 4 rapporte et que L18.C26 instruit, deux brouillons, sources ouvertes, n'est pas établi ici. Les chapitres 1, 3 et 5 du rapport ne sont pas lus en entier.
 
-::hypothese:: **Ce qui reste ouvert.** Si l'écart mesure une insuffisance d'allocation ou une insuffisance d'instrument. L26.C05 § 1, en brouillon et dont la source n'est pas encore ouverte, rapporte que l'année où les renouvelables sont devenus la première source de croissance de l'approvisionnement énergétique mondial, toutes les sources ont augmenté : réorienter des flux financiers ne met aucune installation à l'arrêt, et le falsifieur F14, proposé sur ce fondement, n'est pas arbitré. L1.C18 § 5, vérifié, tient l'additionnalité en ressources réelles pour la condition que L1.C31 énonce pour le dispositif entier. C'est là que L1.C31 situe le déplacement de F10 ; ce chapitre le nomme et ne l'instruit pas.
+::hypothese:: **Ce qui reste ouvert.** Si l'écart mesure une insuffisance d'allocation ou une insuffisance d'instrument. L26.C05 § 1, vérifié, source ouverte, rapporte que l'année où les renouvelables sont devenus la première source de croissance de l'approvisionnement énergétique mondial, toutes les sources ont augmenté : réorienter des flux financiers ne met aucune installation à l'arrêt, et le falsifieur F14, proposé sur ce fondement, n'est pas arbitré. L1.C18 § 5, vérifié, tient l'additionnalité en ressources réelles pour la condition que L1.C31 énonce pour le dispositif entier. C'est là que L1.C31 situe le déplacement de F10 ; ce chapitre le nomme et ne l'instruit pas.
 
 ::hypothese:: **Deux objections de fond restent ouvertes, sans réponse.** La première porte sur le coût d'opportunité réel. Une émission sans dette ne supprime pas le coût d'opportunité réel de l'acte qu'elle paie : le travail, les compétences, les terres, l'eau et les matériels qu'il mobilise ne sont plus disponibles pour un autre usage, et le corpus n'a pas dit comment le dispositif compare ces usages. Une émission additionnelle peut se heurter aux mêmes ressources que les projets que financerait une réforme des flux existants. La seconde porte sur l'additionnalité, la permanence et le déplacement. Un acte payé peut avoir eu lieu sans le paiement, son résultat peut ne pas durer, et le prélèvement qu'il évite à un endroit peut se reporter ailleurs ; le corpus n'a pas dit comment sa qualification traite l'additionnalité, la permanence et le déplacement, et l'émission ne rend pas un acte additionnel du seul fait qu'elle le paie. Comparer des masses monétaires ne montre pas que la quantité et la qualité de la régénération diffèrent. Ce chapitre ne les résout pas et ne les déplace pas ; elles sont inscrites aussi à la synthèse du livre, L18.C38 § 8.

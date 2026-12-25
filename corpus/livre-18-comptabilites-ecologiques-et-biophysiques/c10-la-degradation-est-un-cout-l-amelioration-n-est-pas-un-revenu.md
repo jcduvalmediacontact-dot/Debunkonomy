@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -17,6 +17,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # CORRECTION DU 2026-12-25, sur le mot de l'auteur du même jour. Le § 5 écrivait « la norme
+  # statistique » et « la norme » pour la séquence de comptes qui soustrait la dégradation : cette
+  # séquence est dans les chapitres sur la valeur monétaire, que le § 1 rapporte comme des principes et
+  # recommandations, la norme ne couvrant que les chapitres 1 à 7. Le § 5 dit « le cadre » et renvoie au
+  # § 1. Le § 2, qui écrit « la norme y définit » pour la même séquence, n'est pas touché : à reprendre.
+  # Aucun autre passage n'est touché, aucune pièce n'est rouverte, et les lignes ci-dessous ne sont pas
+  # réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). Le résumé est ramené à quatre phrases (question 12). La conséquence pour le barème (§ 4) passe
   # sous hypothèse, introduite comme lecture du corpus pour son dispositif, avec sa condition (question 7).
@@ -231,9 +238,9 @@ renvois: [L1.C15, L11.C13, L13.C01, L17.C05, L18.C01, L18.C04, L18.C09, L22.C04,
 
 ::etat:: L1.C15 énonce que **la création monétaire est gagée sur une dissipation de stocks, tandis que l'entretien de ces mêmes stocks n'engendre aucun flux transactionnel équivalent.** **Cette proposition vient d'être reformulée sur des termes autonomes, le 2026-09-08, parce que sa formulation entropique ne satisfaisait aucune des cinq conditions de A41.**
 
-::hypothese:: **Elle reçoit ici une confirmation d'une tout autre nature, et meilleure que celle qu'elle a perdue.** **La norme statistique qui gouverne la comptabilité des écosystèmes charge la dégradation en coût et ne crédite pas l'amélioration en revenu.** **L'asymétrie que le chapitre déduisait d'un argument physique se lit directement dans la structure des comptes**, et elle s'y lit comme un traitement délibéré, non comme une conséquence de la physique.
+::hypothese:: **Elle reçoit ici une confirmation d'une tout autre nature, et meilleure que celle qu'elle a perdue.** **Le cadre statistique de la comptabilité des écosystèmes, dans des chapitres sur la valeur monétaire qui sont des recommandations et non la norme (§ 1), charge la dégradation en coût et ne crédite pas l'amélioration en revenu (§ 2).** **L'asymétrie que le chapitre déduisait d'un argument physique se lit directement dans la structure des comptes**, et elle s'y lit comme un traitement délibéré, non comme une conséquence de la physique.
 
-::etat:: **La portée doit être bornée, et de deux façons.** **La norme n'établit pas que l'entretien soit INSOLVABLE** : elle établit qu'il n'est pas compté comme revenu dans la période. **Un entretien peut parfaitement être payé** — c'est même l'objet du service acheté au premier emplacement. **Ce que la norme montre est plus étroit : le bénéfice ne remonte pas dans les agrégats qui servent à juger de l'activité économique.**
+::etat:: **La portée doit être bornée, et de deux façons.** **Le cadre n'établit pas que l'entretien soit INSOLVABLE** : il établit qu'il n'est pas compté comme revenu dans la période. **Un entretien peut parfaitement être payé** — c'est même l'objet du service acheté au premier emplacement. **Ce que le cadre montre est plus étroit : le bénéfice ne remonte pas dans les agrégats qui servent à juger de l'activité économique.**
 
 ::hypothese:: **Une troisième borne : l'amélioration n'est pas l'entretien.** La pièce définit l'amélioration comme ce qui va au-delà du simple maintien de l'état d'un actif (§ 10.15, rapporté à la section 2). Un entretien qui maintient l'état sans l'améliorer ne reçoit donc aucune ligne d'amélioration, et s'il évite un déclin, il se lit dans ces comptes comme une dégradation qui n'est pas déduite. Ce que ce chapitre lit sur l'amélioration ne se transporte pas tel quel à l'entretien dont parle L1.C15, vérifié ; et « traitement délibéré », au paragraphe qui précède, rencontre la même réserve qu'à la section 3 : la pièce déclare la question à l'étude. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 

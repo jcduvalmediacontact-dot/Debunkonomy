@@ -63,7 +63,9 @@ verifications_en_attente:
   # 5, L18.C20 § 2, L18.C28 § 3, L18.C29 § 5 et L18.C31 § 1 et § 5, qui ne disent plus ce que F13
   # devient : le § 1 ne prête plus à L18.C29 § 5 deux énoncés sur F13 et rapporte les trois voies
   # d'après L18.C25 § 2 ; le § 4 ne prête plus à L18.C20 § 2 que l'issue n'est pas prise par l'auteur.
-  # La ligne « À RELIRE PAR L'AUTEUR » ci-dessous, qui le dit encore, est périmée sur ce point.
+  # La ligne « À RELIRE PAR L'AUTEUR » ci-dessous, qui le dit encore, est périmée sur ce point. Le § 7
+  # écrit « le cadre » et non « la norme » pour ce que L18.C10 § 5 borne, ce chapitre ayant corrigé le
+  # mot le même jour.
   # REPRISE DU 2026-12-24, second tour, sur le mot de l'auteur « Oui, reprends ». RECONTRÔLÉ :
   # chaque renvoi de ce chapitre à un chapitre autre que L18.C36 et L18.C37, sur le chapitre cible
   # tel qu'il est ce jour (section, passage, régime du passage, statut, état de lecture). Les
@@ -203,7 +205,7 @@ renvois: []
 
 ## 7. Ce que le livre rapproche du dispositif, et les bornes de ces rapprochements
 
-::etat:: **La comptabilité des écosystèmes porte une asymétrie que le corpus rapproche de l'essentiel insolvable.** L18.C10 § 5 pose sous hypothèse que cette comptabilité charge la dégradation en coût et ne crédite pas l'amélioration en revenu. Il borne : la norme n'établit pas que l'entretien soit insolvable ; et l'amélioration n'est pas l'entretien, de sorte que ce qui est lu de l'une ne se transporte pas tel quel à l'autre. L18.C10 § 8 en fait, sous hypothèse, un rapprochement avec un chapitre vérifié du Livre 1, que le § 5 borne ; il écrit que ce rapprochement est à reprendre sur le texte de ce chapitre, dont la version en ligne ne porte pas deux expressions que le § 5 lui prête, et qu'aucun des emplacements comptables rapportés n'est dans la partie de la pièce adoptée comme norme. Jusqu'au 2026-12-24, ce paragraphe prêtait à L18.C10 § 8 une confirmation de structure : L18.C10 § 8 a retiré « une confirmation structurelle » le même jour.
+::etat:: **La comptabilité des écosystèmes porte une asymétrie que le corpus rapproche de l'essentiel insolvable.** L18.C10 § 5 pose sous hypothèse que cette comptabilité charge la dégradation en coût et ne crédite pas l'amélioration en revenu. Il borne : le cadre n'établit pas que l'entretien soit insolvable ; et l'amélioration n'est pas l'entretien, de sorte que ce qui est lu de l'une ne se transporte pas tel quel à l'autre. L18.C10 § 8 en fait, sous hypothèse, un rapprochement avec un chapitre vérifié du Livre 1, que le § 5 borne ; il écrit que ce rapprochement est à reprendre sur le texte de ce chapitre, dont la version en ligne ne porte pas deux expressions que le § 5 lui prête, et qu'aucun des emplacements comptables rapportés n'est dans la partie de la pièce adoptée comme norme. Jusqu'au 2026-12-24, ce paragraphe prêtait à L18.C10 § 8 une confirmation de structure : L18.C10 § 8 a retiré « une confirmation structurelle » le même jour.
 
 ::etat:: **Le dispositif garde un objet propre, d'après un chapitre qui borne cette lecture.** L18.C30 § 4 pose sous hypothèse que le dispositif garde un objet propre, les deux familles d'instruments mieux classées sur les valeurs portant sur l'autorité et la légitimité, non sur l'allocation, et qu'un avertissement lui est posé : l'intégration par le haut peut nuire à ce qu'elle intègre. L18.C30 § 5 borne : l'argument de complémentarité n'est pas un argument de la source. L18.C25 § 5 pose sous hypothèse que l'outillage existe pour mesurer et presque pas pour allouer, et borne cette formule, qui va plus loin que la pièce (§ 3).
 

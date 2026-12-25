@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-20
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -45,6 +45,12 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-20
 verifications_en_attente:
+  # CORRECTION DU 2026-12-25, sur le mot de l'auteur du même jour. Le § 7 prêtait à L18.C32 § 2 que la
+  # directive ne nomme aucun cadre de comptabilisation du capital naturel dans les pages lues : L18.C32
+  # § 2 a retiré cet énoncé le 2026-12-24, son considérant 44 en nommant deux. Le § 7 rapporte ce que
+  # L18.C32 § 2 écrit aujourd'hui. Le dossier d'audit tiers de ce chapitre, composé avant, porte
+  # l'ancien texte. Aucun autre passage n'est touché, aucune pièce n'est rouverte, et les lignes
+  # ci-dessous ne sont pas réécrites.
   - "TITRE PROPOSÉ PAR LE RÉDACTEUR, à valider par l'auteur."
   - "À RELIRE PAR L'AUTEUR : les quatre lectures de la section 9, inscrites en hypothèse, et les lectures du rédacteur aux sections 2, 4, 6 et 8. Elles bornent ce que le modèle offre au dispositif et ne sont pas arrêtées."
   - "L'ARTICLE DONNÉ POUR LA RÉFÉRENCE DU MODÈLE N'EST PAS OUVERT : A. Rambaud et J. Richard, The Triple Depreciation Line instead of the Triple Bottom Line, Critical Perspectives on Accounting, n° 33, 2015, p. 92-116. Ni l'ouvrage de J. Richard de 2012, ni la thèse d'A. Rambaud de 2015. À fournir par l'auteur s'il en existe une version libre."
@@ -164,7 +170,7 @@ renvois: [L1.C19, L1.C20, L18.C07, L18.C08, L18.C32, L18.C34]
 
 ::etat:: **Cette dette suppose un engagement et un créancier désigné** [S4]. Un passif y est un « commitment to pay in the future », qui demande une validation extérieure, contrat ou obligation. Le tiers envers qui il est dû est un fiduciaire de l'écosystème, dont la diapositive dit : « today, this is often public administrations ».
 
-::etat:: **La présentation rattache le modèle au droit européen par une phrase que la directive lue ne porte pas** [S4]. Elle écrit : « The Corporate Sustainability Reporting Directive (CSRD) builts the foundation of the C.A.R.E. model ». L18.C32 § 2, en brouillon et sur une entrée ouverte, a lu dans cette directive sur le rapport de durabilité qu'elle demande de tenir compte des cadres existants de comptabilisation du capital naturel, et qu'elle n'en nomme aucun dans les pages lues.
+::etat:: **La présentation rattache le modèle au droit européen par une phrase que la directive lue ne porte pas** [S4]. Elle écrit : « The Corporate Sustainability Reporting Directive (CSRD) builts the foundation of the C.A.R.E. model ». L18.C32 § 2, en brouillon et sur une entrée ouverte, rapporte que cette directive sur le rapport de durabilité demande de tenir compte des cadres existants de comptabilisation du capital naturel, et que son considérant 44 en nomme deux, le projet Transparent et le protocole sur le capital naturel. Jusqu'au 2026-12-25, ce paragraphe écrivait que la directive n'en nomme aucun dans les pages lues : L18.C32 § 2 a retiré cet énoncé le 2026-12-24.
 
 ::etat:: **Aucune des six pièces ne traite d'une banque centrale ni de création monétaire** [S1] [S2] [S3] [S4] [S5] [S6]. Une recherche sur les textes extraits, en français ou en anglais selon la pièce, n'y trouve ni l'une ni l'autre. Au bilan de l'exemple du livre, la monnaie est un poste d'actif, la « monnaie commune » que l'entreprise tient de ses ventes. L1.C19 § 6 et L1.C20 § 4 le disaient des sept pages qu'ils avaient lues ; cela vaut pour le texte entier du livre et pour les cinq autres pièces.
 

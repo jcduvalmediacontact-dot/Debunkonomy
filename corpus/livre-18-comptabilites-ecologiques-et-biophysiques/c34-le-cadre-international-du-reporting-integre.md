@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-20
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -23,6 +23,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-20
 verifications_en_attente:
+  # CORRECTION DU 2026-12-25, sur le mot de l'auteur du même jour. Le titre du § 5 disait « un seul
+  # critère », alors que son deuxième alinéa rapporte que le cadre nomme une seconde porte d'entrée, la
+  # valeur créée pour autrui lorsqu'elle tient à un objectif déclaré de l'organisation. Le titre est
+  # accordé au texte ; le reste du corps et le numéro de la section ne changent pas ; la date de fond
+  # passe au jour, le titre ne disant plus la même chose. Le dossier d'audit tiers de ce chapitre,
+  # composé avant, porte l'ancien titre. Aucun autre passage n'est touché, aucune pièce n'est rouverte,
+  # et les lignes ci-dessous ne sont pas réécrites.
   # CHAPITRE CRÉÉ LE 2026-12-20. L'auteur a répondu « Oui, télécharge » à la question qui
   # proposait de télécharger la pièce pour écrire L18.C34, puis, l'éditeur ne la servant
   # plus que par un formulaire, il a déposé lui-même deux fichiers. Troisième chapitre
@@ -100,7 +107,7 @@ renvois: [L18.C01, L18.C32, L18.C33]
 
 ::etat:: **La pièce ne contient ni compte, ni bilan, ni unité dans laquelle un capital se compterait** [S1]. Lue en entier, elle ne présente aucun tableau de stocks ou de flux. Une recherche sur le texte extrait n'y trouve ni bilan, ni partie double, ni grand livre, ni passif ; le mot anglais pour comptabilité n'y figure qu'à la préface, dans le nom d'un conseil de normalisation et dans celui de la profession comptable. Les états financiers y sont un document voisin, qui peut « serve as an anchor or point of reference » auquel le reste du rapport se rattache.
 
-## 5. Ce qui entre au rapport : un seul critère, la capacité de l'organisation à créer de la valeur
+## 5. Ce qui entre au rapport : la capacité de l'organisation à créer de la valeur, et une seconde entrée par ses objectifs déclarés
 
 ::etat:: **Est matériel ce qui peut affecter la capacité de l'organisation à créer de la valeur** [S1]. Le glossaire le dit en une phrase : « A matter is material if it could substantively affect the organization's ability to create value in the short, medium or long term ».
 
