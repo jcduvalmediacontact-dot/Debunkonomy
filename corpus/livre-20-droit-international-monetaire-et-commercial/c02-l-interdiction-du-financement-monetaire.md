@@ -24,6 +24,7 @@ sources_primaires:
     reference: "Le corpus lui-même — L1.C18 § 6 : la question des articles du traité européen est « à trancher AVANT tout exposé du mécanisme d'émission ». Elle ne l'a pas été, et le mécanisme a été exposé sur trente chapitres du Livre 1, vingt-six du Livre 11 et vingt-deux du Livre 7"
     etat_lecture: a_requalifier
 verifications_en_attente:
+  - "SECOND ACCORD DU 2026-12-25, après l'audit de L18.C01 et de L18.C05 par des tiers et les choix de l'auteur portés le même jour : les phrases de ce chapitre qui disaient ces deux chapitres sans audit tiers, ou qui leur prêtaient ce qu'ils ne disent plus, sont accordées à leur texte de ce jour. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "RENOMMAGE CANONIQUE DU 2026-09-20. L'unité se nomme MONNAIE RÉGÉNÉRATIVE À
      CONTREPARTIE COLLECTIVE, l'acte ÉMISSION À CONTREPARTIE COLLECTIVE (vocabulaire,
@@ -138,7 +139,7 @@ renvois: [L1.C05, L1.C18, L1.C20, L1.C22, L7.C11, L7.C13, L11.C10, L20.C01]
 
 ::etat:: **Annotation portée à la clôture de la première tranche du Livre 18.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **La question que ce chapitre renvoyait à A30 a changé de nature du côté comptable** [L18.C05] [L18.C06]. L18.C05 a été récrit le 2026-12-25 sur le référentiel comptable du gouvernement fédéral des États-Unis (brouillon, sources ouvertes, sans audit tiers) ; L18.C06 ne l'a pas été, et aucune de ses sources n'est ouverte. Ce n'est pas une avancée sur la prohibition du financement monétaire, **et cela ne modifie rien à ce que ce chapitre établit** — c'est versé pour que la passe 2 ne repose pas la question dans les mêmes termes.
+::etat:: **La question que ce chapitre renvoyait à A30 a changé de nature du côté comptable** [L18.C05] [L18.C06]. L18.C05 a été récrit le 2026-12-25 sur le référentiel comptable du gouvernement fédéral des États-Unis (brouillon, sources ouvertes, audité par des tiers le même jour, choix de fond de l'auteur portés) ; L18.C06 ne l'a pas été, et aucune de ses sources n'est ouverte. Ce n'est pas une avancée sur la prohibition du financement monétaire, **et cela ne modifie rien à ce que ce chapitre établit** — c'est versé pour que la passe 2 ne repose pas la question dans les mêmes termes.
 
 ::hypothese:: **A30 classait le contrôle parmi trois « questions de vérification ».** **IPSAS 47 § 19 en fait une exclusion de définition** : la capacité d'exclure ou de réguler l'accès **distingue l'actif d'une entité du bien public accessible à tous.** **Ce qui fait qu'une chose est un commun est ce qui l'empêche d'être l'actif de quiconque.**
 

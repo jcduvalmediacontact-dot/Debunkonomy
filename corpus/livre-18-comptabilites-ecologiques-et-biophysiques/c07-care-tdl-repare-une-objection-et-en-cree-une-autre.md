@@ -33,6 +33,7 @@ sources_primaires:
 verifications_en_attente:
   # PASSE DES SOURCES DU 2026-12-18, sur le mot de l'auteur du même jour : « Oui, passe C07 ». Rédaction seule, instance 02 ;
   # aucun état enregistré. S1 à S3 refaites sur les deux pièces, lues en entier ; S4 non touchée.
+  - "SECOND ACCORD DU 2026-12-25, après l'audit de L18.C01 et de L18.C05 par des tiers et les choix de l'auteur portés le même jour : les phrases de ce chapitre qui disaient ces deux chapitres sans audit tiers, ou qui leur prêtaient ce qu'ils ne disent plus, sont accordées à leur texte de ce jour. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR. La conclusion des « deux issues seulement », que ce chapitre rectifie, est désormais dite celle de la version antérieure de L18.C05 ; l'entrée S4, à requalifier, décrit encore cette version."
   - "PASSE DU 2026-12-18, À RELIRE PAR L'AUTEUR. Quatre endroits où les pièces contredisaient le corps ont été bornés par
      le rédacteur seul, et aucun ne vaut arbitrage. Un : la troisième issue (§ 2) est, pour le concepteur lui-même, un
@@ -92,7 +93,7 @@ renvois: [L1.C09, L1.C18, L1.C20, L6.C06, L11.C03, L11.C13, L11.C16, L18.C01, L1
 
 ## 2. Première correction : le corpus avait écrit « deux issues seulement », et il y en avait trois
 
-::etat:: **L18.C05 § 1 rapporte qu'un bien en accès général n'est pas un actif du gouvernement, qui ne peut ni en refuser ni en régler l'accès**, d'après l'énoncé de concepts comptables du gouvernement fédéral des États-Unis qu'il lit depuis sa réécriture du 2026-12-25 (brouillon, sources ouvertes, sans audit tiers). Sa version antérieure tirait la même exclusion d'une norme internationale du secteur public que le livre ne relit pas, et en concluait qu'il y avait **« deux issues seulement »** — produire l'actif, ou s'écarter du référentiel [S4] ; L18.C05 ne porte plus cette conclusion.
+::etat:: **L18.C05 § 1 rapporte qu'un bien en accès général n'est pas un actif du gouvernement, qui ne peut ni en refuser ni en régler l'accès**, d'après l'énoncé de concepts comptables du gouvernement fédéral des États-Unis qu'il lit depuis sa réécriture du 2026-12-25 (brouillon, sources ouvertes, audité par des tiers le même jour, choix de fond de l'auteur portés). Sa version antérieure tirait la même exclusion d'une norme internationale du secteur public que le livre ne relit pas, et en concluait qu'il y avait **« deux issues seulement »** — produire l'actif, ou s'écarter du référentiel [S4] ; L18.C05 ne porte plus cette conclusion.
 
 ::etat:: **La note portée au bilan de CARE dit expressément le contraire** [S2] : « “actif humain” et “actif nature” sont mis **pour simplifier** au lieu du vocable plus correct « **coûts d'usage correspondants** » — **pas de propriété de l'homme et de la nature**. »
 
