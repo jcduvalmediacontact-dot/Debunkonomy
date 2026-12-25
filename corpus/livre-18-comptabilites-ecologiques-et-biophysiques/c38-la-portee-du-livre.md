@@ -17,6 +17,9 @@ chapitres_sources: [L1.C18, L1.C20, L1.C22, L1.C29, L1.C31,
                     L18.C31, L18.C36, L18.C37]
 verifiee_le: 2026-12-25
 verifications_en_attente:
+  # ACCORD DU 2026-12-25, après la reprise de L18.C33, L18.C34 et L18.C35 faite le même jour d'après
+  # leur audit tiers : au § 8, ces trois chapitres ne sont plus dits sans audit en propre. Aucun autre
+  # passage n'est touché.
   # REPRISE DU 2026-12-25, troisième passage, sur audit tiers, sur le mot de l'auteur du même jour («
   # Oui, porte »). Les trois synthèses du livre ont reçu le 2026-12-25 un audit contradictoire par trois
   # tiers, sur les sections citées, sans les quatre chapitres sous normes réservées (L18.C01, L18.C03,
@@ -217,7 +220,7 @@ renvois: []
 
 ::etat:: **Une partie du livre repose sur des normes que la passe des sources n'a pas relues.** L18.C36 § 1 le dit pour trois chapitres. L18.C06, que ce chapitre emploie pour F9, n'a lui aussi que des entrées à requalifier.
 
-::etat:: **Les chapitres L18.C09 à L18.C32 ont reçu un audit contradictoire par des tiers les 2026-12-23 et 2026-12-24, et les trois synthèses du livre, L18.C36, L18.C37 et ce chapitre, le 2026-12-25.** L'audit des synthèses, par trois tiers, a porté sur les sections qu'elles citent, sans les quatre chapitres sous normes réservées, L18.C01, L18.C03, L18.C05 et L18.C06, dont aucun renvoi n'a pu être contrôlé. L'auteur n'a pas relu les trois synthèses. Les autres chapitres du livre, L18.C33 à L18.C35 compris, n'ont reçu aucun audit en propre. Un tel audit rapporte des objections : il ne vaut pas vérification. Tous ces chapitres sont en brouillon. Jusqu'au 2026-12-24, ce paragraphe écrivait qu'aucun chapitre du livre n'avait reçu d'audit tiers ; jusqu'au 2026-12-25, qu'aucune des trois synthèses n'avait été relue.
+::etat:: **Les chapitres L18.C09 à L18.C32 ont reçu un audit contradictoire par des tiers les 2026-12-23 et 2026-12-24 ; L18.C33 à L18.C35 et les trois synthèses du livre, L18.C36, L18.C37 et ce chapitre, le 2026-12-25.** L'audit des synthèses, par trois tiers, a porté sur les sections qu'elles citent, sans les quatre chapitres sous normes réservées, L18.C01, L18.C03, L18.C05 et L18.C06, dont aucun renvoi n'a pu être contrôlé. L'auteur n'a pas relu les trois synthèses. Les synthèses ont été auditées avant que L18.C33 à L18.C35 soient corrigés d'après leur propre audit. Les autres chapitres du livre, L18.C01 à L18.C08, n'ont reçu aucun audit en propre. Un tel audit rapporte des objections : il ne vaut pas vérification. Tous ces chapitres sont en brouillon. Jusqu'au 2026-12-24, ce paragraphe écrivait qu'aucun chapitre du livre n'avait reçu d'audit tiers ; jusqu'au 2026-12-25, qu'aucune des trois synthèses n'avait été relue, puis que L18.C33 à L18.C35 n'avaient reçu aucun audit en propre.
 
 ::etat:: **Le livre n'a lu ni ce qui gouverne les comptes d'une banque centrale, ni le traitement de l'émission en comptabilité nationale.** L18.C37 § 3 écrit que le livre n'a lu ni le référentiel d'une banque centrale ni le régime d'un accord contraignant. L18.C10 § 8 écrit que le traitement de l'émission demeure une dette entière, et que la moitié monétaire de la question reste ouverte ; il écrit aussi que L19.C08, en brouillon, sources ouvertes, tient la révision de 2025 du système de comptes nationaux, dans un autre livre. L1.C20 § 6, vérifié, déclare en outre, sous hypothèse, une réserve de périmètre : le corpus ne sait pas si l'émetteur et les bénéficiaires relèveraient d'une même entité consolidée.
 
