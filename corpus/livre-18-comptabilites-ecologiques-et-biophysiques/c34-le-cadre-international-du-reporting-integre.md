@@ -27,9 +27,8 @@ verifications_en_attente:
   # critère », alors que son deuxième alinéa rapporte que le cadre nomme une seconde porte d'entrée, la
   # valeur créée pour autrui lorsqu'elle tient à un objectif déclaré de l'organisation. Le titre est
   # accordé au texte ; le reste du corps et le numéro de la section ne changent pas ; la date de fond
-  # passe au jour, le titre ne disant plus la même chose. Le dossier d'audit tiers de ce chapitre,
-  # composé avant, porte l'ancien titre. Aucun autre passage n'est touché, aucune pièce n'est rouverte,
-  # et les lignes ci-dessous ne sont pas réécrites.
+  # passe au jour, le titre ne disant plus la même chose. Aucun autre passage n'est touché, aucune pièce
+  # n'est rouverte, et les lignes ci-dessous ne sont pas réécrites.
   # CHAPITRE CRÉÉ LE 2026-12-20. L'auteur a répondu « Oui, télécharge » à la question qui
   # proposait de télécharger la pièce pour écrire L18.C34, puis, l'éditeur ne la servant
   # plus que par un formulaire, il a déposé lui-même deux fichiers. Troisième chapitre

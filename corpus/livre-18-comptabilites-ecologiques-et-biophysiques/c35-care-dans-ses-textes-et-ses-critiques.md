@@ -48,9 +48,8 @@ verifications_en_attente:
   # CORRECTION DU 2026-12-25, sur le mot de l'auteur du même jour. Le § 7 prêtait à L18.C32 § 2 que la
   # directive ne nomme aucun cadre de comptabilisation du capital naturel dans les pages lues : L18.C32
   # § 2 a retiré cet énoncé le 2026-12-24, son considérant 44 en nommant deux. Le § 7 rapporte ce que
-  # L18.C32 § 2 écrit aujourd'hui. Le dossier d'audit tiers de ce chapitre, composé avant, porte
-  # l'ancien texte. Aucun autre passage n'est touché, aucune pièce n'est rouverte, et les lignes
-  # ci-dessous ne sont pas réécrites.
+  # L18.C32 § 2 écrit aujourd'hui. Aucun autre passage n'est touché, aucune pièce n'est rouverte, et les
+  # lignes ci-dessous ne sont pas réécrites.
   - "TITRE PROPOSÉ PAR LE RÉDACTEUR, à valider par l'auteur."
   - "À RELIRE PAR L'AUTEUR : les quatre lectures de la section 9, inscrites en hypothèse, et les lectures du rédacteur aux sections 2, 4, 6 et 8. Elles bornent ce que le modèle offre au dispositif et ne sont pas arrêtées."
   - "L'ARTICLE DONNÉ POUR LA RÉFÉRENCE DU MODÈLE N'EST PAS OUVERT : A. Rambaud et J. Richard, The Triple Depreciation Line instead of the Triple Bottom Line, Critical Perspectives on Accounting, n° 33, 2015, p. 92-116. Ni l'ouvrage de J. Richard de 2012, ni la thèse d'A. Rambaud de 2015. À fournir par l'auteur s'il en existe une version libre."
