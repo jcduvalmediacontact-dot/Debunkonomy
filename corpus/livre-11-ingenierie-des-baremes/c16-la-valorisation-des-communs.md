@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-30
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: conception
@@ -292,7 +292,7 @@ renvois: [L1.C15, L1.C18, L1.C21, L1.C22, L1.C24, L1.C26, L1.C27, L1.C29, L6.C06
 
 ## BALAYAGE DU LIVRE 18 — 2026-09-07
 
-::etat:: **Annotation portée à la clôture de la première tranche du Livre 18, ramenée à des renvois par la passe de sources.** L1.C29 § 4, vérifié, porte le critère sur lequel ce balayage s'appuyait : la norme de comptabilité publique sur les produits tient la capacité d'exclure ou de régler l'accès pour ce qui distingue l'actif d'une entité d'un bien public ouvert à tous. L18.C05 et L18.C06, en brouillon et dont aucune source n'est ouverte, en tirent une condition de plus pour l'émetteur.
+::etat:: **Annotation portée à la clôture de la première tranche du Livre 18, ramenée à des renvois par la passe de sources.** L1.C29 § 4, vérifié, porte le critère sur lequel ce balayage s'appuyait : la norme de comptabilité publique sur les produits tient la capacité d'exclure ou de régler l'accès pour ce qui distingue l'actif d'une entité d'un bien public ouvert à tous. L18.C06, en brouillon et dont aucune source n'est ouverte, en tire une condition de plus pour l'émetteur ; L18.C05 § 1, en brouillon, récrit le 2026-12-25 sur un énoncé de concepts comptables du gouvernement fédéral des États-Unis, à sources ouvertes, lit le même critère dans un autre référentiel, et pose en son § 4, sous hypothèse, qu'aucune pièce lue ne dit à quel titre un émetteur tiers contrôlerait l'accès.
 
 ::hypothese:: **La piste que le corpus en tirait.** Une valorisation à bénéficiaire nommé fournirait un titulaire, et un droit opposable qui suit le fonds fournirait l'exclusion (L6.C06) : ce seraient les deux éléments que la norme réclame. Ce qui manque est le lien avec l'émetteur : le bénéficiaire que L6.C06 rapporte est une collectivité locale, non une institution qui émet.
 

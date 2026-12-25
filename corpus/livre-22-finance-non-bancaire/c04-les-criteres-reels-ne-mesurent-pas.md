@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-17
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -41,6 +41,7 @@ verifications_en_attente:
   # actes délégués portant les seuils réels. Ils sont ouverts ici pour la seule
   # activité qui intéresse le dispositif.
   #
+  - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "**LES APPENDICES A ET B DE L'ANNEXE IV NE SONT PAS OUVERTS**, et ils
      portent les critères d'absence de préjudice important pour l'adaptation au
      changement climatique et pour les ressources hydriques et marines. **Le
@@ -141,7 +142,7 @@ renvois: [L6.C06, L11.C13, L11.C16, L11.C25, L13.C01, L14.C01, L18.C06, L22.C03]
 
 ::hypothese:: **Le corpus en tire une clarification de F9, et non sa levée.** **La QUALIFICATION d'une activité régénérative n'exige aucun droit réel : elle exige une garantie de durée.** **La COMPTABILISATION d'un actif, elle, exige un contrôle qui ressemble à la propriété — IPSAS 47 § 19 et son test d'exclusion.** **Les deux normes ne demandent pas la même chose, et le corpus les avait confondues sous une seule question.**
 
-::hypothese:: **F9 est donc restreint à son terrain, qui est comptable.** **Le dispositif peut qualifier sans posséder ; il ne peut pas COMPTABILISER sans contrôler.** **Et c'est exactement la tenaille de L18.C01 : l'activité est qualifiable, et le transfert reste une charge.**
+::hypothese:: **F9 est donc restreint à son terrain, qui est comptable.** **Le dispositif peut qualifier sans posséder ; il ne peut pas COMPTABILISER sans contrôler.** **Et c'est la tenaille de L18.C01 : l'activité est qualifiable, et le versement reste une charge**, ce que L18.C01 § 3, récrit le 2026-12-25 sur le référentiel comptable du gouvernement fédéral des États-Unis, ne tient plus que sous hypothèse (brouillon, sources ouvertes, sans audit tiers).
 
 ::etat:: **Le corpus relève que L6.C06 tenait la solution la plus forte — un droit qui a les traits de la réalité, opposable à tous, survivant à la vente forcée — et que le droit positif de la qualification se contente de la plus faible : un contrat.** **Cet écart doit être versé à L11.C16 et au Livre 6 : la voie contractuelle est ouverte, elle est moins protectrice, et elle est suffisante pour qualifier.**
 

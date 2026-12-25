@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -58,6 +58,7 @@ verifications_en_attente:
   # trois camps différents », comptes non recomptés. Les lignes ci-dessous ne sont pas réécrites.
   # PASSE DES SOURCES DU 2026-12-19, sur le mot de l'auteur du même jour : « Oui, commite et C13 ». Rédaction seule,
   # instance 02 ; aucun état enregistré. S1 refaite ; le résumé exécutif et quatre sections du corps sont lus.
+  - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "PASSE DU 2026-12-19, À RELIRE PAR L'AUTEUR. Six endroits où la pièce borne le corps ont été marqués par le
      rédacteur seul, et aucun ne vaut arbitrage. Un, le plus lourd : l'agrégation sans règle admise est celle des
      valeurs d'individus vers une valeur collective, non la réduction de dimensions hétérogènes à une grandeur ;
@@ -178,7 +179,7 @@ renvois: [L7.C22, L11.C13, L18.C02, L18.C09, L18.C10, L18.C11, L18.C12, L25.C01,
 
 ::hypothese:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23, et qui est retiré.** Il écrivait que la plateforme établit « au niveau de preuve le plus élevé de son échelle » qu'il n'existe aucun consensus « sur la manière de faire cela », et que l'opération centrale du dispositif n'a donc pas de règle de l'art établie. La pièce ne porte ni l'un ni l'autre : elle emploie « well established » sans définir ses niveaux, et son constat porte sur le passage des valeurs de personnes à une valeur collective. Ce constat touche le barème par un autre côté : qui compte, et avec quel poids. Lecture du rédacteur, à relire.
 
-::hypothese:: **Et la procédure la plus répandue, d'après la plateforme, est la somme des valeurs individuelles** — c'est-à-dire **exactement la procédure que L18.C05 et L25 mettent en cause** lorsqu'il s'agit de communs et de besoins essentiels. La pièce écrit « most widely adopted » : elle ne dit ni que cette procédure est majoritaire, ni qu'elle est choisie faute de consensus, ce que ce paragraphe écrivait jusqu'au 2026-12-23.
+::hypothese:: **Et la procédure la plus répandue, d'après la plateforme, est la somme des valeurs individuelles** — c'est-à-dire **la procédure que le Livre 25 met en cause** lorsqu'il s'agit de communs et de besoins essentiels ; L18.C05, récrit le 2026-12-25, ne porte plus ce point. La pièce écrit « most widely adopted » : elle ne dit ni que cette procédure est majoritaire, ni qu'elle est choisie faute de consensus, ce que ce paragraphe écrivait jusqu'au 2026-12-23.
 
 ## 4. L'échelle des valorisations recensées
 

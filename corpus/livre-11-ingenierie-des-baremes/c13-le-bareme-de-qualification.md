@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-22
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: conception
@@ -440,7 +440,7 @@ renvois: [L1.C18, L1.C20, L1.C22, L1.C27, L1.C29, L11.C03, L11.C05, L11.C06, L11
 
 ::etat:: **Annotation portée à la clôture de la première tranche du Livre 18, ramenée à des renvois par la passe de sources.** Ce que ce chapitre reçoit n'a pas été instruit ici et **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **Une norme atteint directement la technique de ce chapitre, et ce chapitre ne la lit pas.** L1.C29 § 4, vérifié, rapporte de la norme comptable du secteur public sur les produits qu'un rôle de régulation sur une activité ne fait pas nécessairement de l'objet régulé un actif du gouvernement, et il en conclut que qualifier des activités par un barème ne vaut pas contrôle. L18.C05, en brouillon, instruit le même point sur des pièces à requalifier.
+::etat:: **Une norme atteint directement la technique de ce chapitre, et ce chapitre ne la lit pas.** L1.C29 § 4, vérifié, rapporte de la norme comptable du secteur public sur les produits qu'un rôle de régulation sur une activité ne fait pas nécessairement de l'objet régulé un actif du gouvernement, et il en conclut que qualifier des activités par un barème ne vaut pas contrôle. L18.C05 § 2, en brouillon, récrit le 2026-12-25, pose le même point sous hypothèse, sur un énoncé de concepts comptables du gouvernement fédéral des États-Unis, à sources ouvertes, sans audit tiers.
 
 ::hypothese:: **Le corpus enregistre que qualifier et réguler une activité ne fait pas de son objet un actif du régulateur.** La voie « nous ne possédons pas, mais nous encadrons » est fermée par le texte, tel que L1.C29 le rapporte, et le corpus ne l'avait pas écartée.
 

@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -48,6 +48,7 @@ verifications_en_attente:
   # CONCEPTS MANQUANTS AU VOCABULAIRE, signalés et non ajoutés : double importance
   # relative (que le corpus écrit ailleurs double matérialité), assurance limitée, rapport
   # de gestion, chaîne de valeur, entreprise protégée.
+  - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "À VALIDER PAR L'AUTEUR : le titre de ce chapitre est une proposition du rédacteur."
   - "À RELIRE PAR L'AUTEUR : le chapitre écrit que, dans les pages lues, la directive de 2022 crée une obligation de publier et aucun poste au bilan ni au compte de résultat. C'est un constat d'absence borné aux pages lues, que l'entrée S1 nomme."
   - "À RELIRE PAR L'AUTEUR : la section 7 lit ce cadre comme une information tenue par l'entreprise elle-même, sur elle-même, et vérifiée au degré limité. Cette lecture est du rédacteur et reste en hypothèse."
@@ -73,13 +74,13 @@ renvois: [L1.C09, L1.C19, L6.C13, L18.C01]
 
 ::etat:: **Ce chapitre décrit le cadre légal, non les normes qui le remplissent.** Il dit ce que le rapport doit contenir, où il se loge, qui le publie, qui le vérifie et à quel degré, et ce que la révision de 2026 a retiré. Les normes d'information que la Commission européenne adopte par actes délégués ne sont pas lues ici ; le droit national qui transpose ces directives ne l'est pas non plus. Les trois pièces sont des actes modificatifs : ce chapitre lit ce que chacune change, non le texte consolidé qui en résulte.
 
-::etat:: **Quatre chapitres du corpus portent déjà ces pièces, chacun pour un autre usage.** L1.C09 § 6, vérifié, cite la directive de 2022 comme l'acte qui a rendu la publication obligatoire, sur une entrée ouverte. L1.C19 § 5, vérifié, en porte l'article 5 et son calendrier, sur une entrée ouverte. L6.C13 § 1, vérifié, porte les directives de 2025 et de 2026 pour leur partie sur le devoir de vigilance, sur deux entrées ouvertes. L18.C01 § 5, en brouillon, porte la directive de 2022 sur une entrée à requalifier.
+::etat:: **Trois chapitres du corpus portent déjà ces pièces, chacun pour un autre usage.** L1.C09 § 6, vérifié, cite la directive de 2022 comme l'acte qui a rendu la publication obligatoire, sur une entrée ouverte. L1.C19 § 5, vérifié, en porte l'article 5 et son calendrier, sur une entrée ouverte. L6.C13 § 1, vérifié, porte les directives de 2025 et de 2026 pour leur partie sur le devoir de vigilance, sur deux entrées ouvertes. L18.C01 § 5, en brouillon, la portait jusqu'au 2026-12-25 sur une entrée à requalifier ; récrit ce jour-là, il renvoie à ce chapitre et à L18.C33 sans relire la directive.
 
 ## 2. Ce que le rapport doit dire : deux sens, et non un seul
 
 ::etat:: **L'entreprise doit informer dans deux sens** [S1]. L'article 19 bis inséré dans la directive de 2013 lui demande les informations qui permettent de comprendre « les incidences de l'entreprise sur les questions de durabilité », et celles qui permettent de comprendre comment ces questions influent sur ses affaires, ses résultats et sa situation. Le considérant 29 nomme ce double regard « double importance relative » : « la notion d'importance relative est envisagée de deux points de vue: celui des risques pour l'entreprise et celui des incidences de l'entreprise ». Il veut que soient publiées les informations « qui, selon les deux points de vue ou un seul, présentent une importance relative », et il rapporte que « ces deux points de vue sont souvent mal compris ou mal appliqués ».
 
-::etat:: **Le mot du corpus n'est pas celui des pièces** [S1] [S3]. Le corpus écrit ailleurs double matérialité, dont L18.C01 § 5. Dans les pages lues des directives de 2022 et de 2026, la version française écrit importance relative, et n'écrit pas matérialité.
+::etat:: **Le mot du corpus n'est pas celui des pièces** [S1] [S3]. Le corpus écrit ailleurs double matérialité ; L18.C01 § 5 l'écrivait jusqu'à sa réécriture du 2026-12-25. Dans les pages lues des directives de 2022 et de 2026, la version française écrit importance relative, et n'écrit pas matérialité.
 
 ::etat:: **Les questions de durabilité sont définies par trois familles** [S1] : « les droits environnementaux, les droits sociaux et les droits de l'homme, et les facteurs de gouvernance ». Le volet social est dans la définition même.
 

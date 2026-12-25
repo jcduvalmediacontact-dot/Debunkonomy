@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-18
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -33,6 +33,7 @@ sources_primaires:
 verifications_en_attente:
   # PASSE DES SOURCES DU 2026-12-18, sur le mot de l'auteur du même jour : « Oui, passe C07 ». Rédaction seule, instance 02 ;
   # aucun état enregistré. S1 à S3 refaites sur les deux pièces, lues en entier ; S4 non touchée.
+  - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR. La conclusion des « deux issues seulement », que ce chapitre rectifie, est désormais dite celle de la version antérieure de L18.C05 ; l'entrée S4, à requalifier, décrit encore cette version."
   - "PASSE DU 2026-12-18, À RELIRE PAR L'AUTEUR. Quatre endroits où les pièces contredisaient le corps ont été bornés par
      le rédacteur seul, et aucun ne vaut arbitrage. Un : la troisième issue (§ 2) est, pour le concepteur lui-même, un
      changement de normes, donc une forme de la seconde issue de L18.C05 ; le § 2 et le résumé ne sont pas réécrits. Deux :
@@ -91,17 +92,17 @@ renvois: [L1.C09, L1.C18, L1.C20, L6.C06, L11.C03, L11.C13, L11.C16, L18.C01, L1
 
 ## 2. Première correction : le corpus avait écrit « deux issues seulement », et il y en avait trois
 
-::etat:: **L18.C05 a établi qu'IPSAS 47 § 19 exclut de l'actif « those public goods that all entities have access to and benefit from »**, et en a conclu qu'il y avait **« deux issues seulement »** — produire l'actif, ou s'écarter du référentiel [S4].
+::etat:: **L18.C05 § 1 rapporte qu'un bien en accès général n'est pas un actif du gouvernement, qui ne peut ni en refuser ni en régler l'accès**, d'après l'énoncé de concepts comptables du gouvernement fédéral des États-Unis qu'il lit depuis sa réécriture du 2026-12-25 (brouillon, sources ouvertes, sans audit tiers). Sa version antérieure tirait la même exclusion d'une norme internationale du secteur public que le livre ne relit pas, et en concluait qu'il y avait **« deux issues seulement »** — produire l'actif, ou s'écarter du référentiel [S4] ; L18.C05 ne porte plus cette conclusion.
 
 ::etat:: **La note portée au bilan de CARE dit expressément le contraire** [S2] : « “actif humain” et “actif nature” sont mis **pour simplifier** au lieu du vocable plus correct « **coûts d'usage correspondants** » — **pas de propriété de l'homme et de la nature**. »
 
 ::hypothese:: **Le corpus enregistre la troisième issue, et elle lui échappait.** **CARE ne revendique aucune propriété sur la nature et ne la porte pas à l'actif.** Ce qui figure à l'actif est **le coût de l'usage** ; ce qui figure au passif est **une dette envers elle.** **Le § 19 gouverne ce qui compte comme ACTIF : un modèle qui ne réclame pas la nature comme actif ne le rencontre pas.**
 
-::hypothese:: **La formule de L18.C05 était donc trop ferme, et le corpus la rectifie.** **L'obstacle de définition qu'il a trouvé est réel, et il ne vaut que contre les constructions qui portent le commun à l'actif.** **Il ne vaut pas contre une construction qui le porte au passif.**
+::hypothese:: **La formule de la version antérieure de L18.C05 était donc trop ferme, et le corpus la rectifie.** **L'obstacle de définition qu'il a trouvé est réel, et il ne vaut que contre les constructions qui portent le commun à l'actif.** **Il ne vaut pas contre une construction qui le porte au passif.**
 
 ::etat:: **La pièce dit elle-même où ce modèle se tient par rapport aux normes** [S1]. Elle ne parle que des normes internationales d'information financière (IFRS), jamais des normes du secteur public. Sa thèse 6 conclut : « C'est ce Code des IFRS qu'il faut donc d'abord changer ». Et elle écrit de sa comptabilité qu'elle « pourrait remplacer les IFRS qui sont des normes obsolètes et dangereuses », en ajoutant : « Pour l'instant application en parallèle suggérée. »
 
-::hypothese:: **La troisième issue n'est donc pas une voie ouverte à l'intérieur du référentiel.** Porter le commun au passif, c'est, pour le concepteur lui-même, changer de normes ou tenir des comptes en parallèle — ce que L18.C05 comptait déjà comme sa seconde issue, s'écarter du référentiel. **Elle en est une forme construite, non une issue de plus.** Lecture du rédacteur à la passe du 2026-12-18, à relire.
+::hypothese:: **La troisième issue n'est donc pas une voie ouverte à l'intérieur du référentiel.** Porter le commun au passif, c'est, pour le concepteur lui-même, changer de normes ou tenir des comptes en parallèle — ce que la version antérieure de L18.C05 comptait déjà comme sa seconde issue, s'écarter du référentiel. **Elle en est une forme construite, non une issue de plus.** Lecture du rédacteur à la passe du 2026-12-18, à relire.
 
 ## 3. Deuxième correction : le corpus avait désigné la grandeur, et le modèle l'avait prise
 
@@ -149,7 +150,7 @@ renvois: [L1.C09, L1.C18, L1.C20, L6.C06, L11.C03, L11.C13, L11.C16, L18.C01, L1
 
 ::etat:: **CARE/TDL inscrit les capitaux naturel et humain AU PASSIF, en dette de capital à conserver, et ne place à l'actif qu'un COÛT D'USAGE amorti** — avec la mention expresse qu'il n'y a **« pas de propriété de l'homme et de la nature »**. **L'évaluation est en COÛT DE MAINTIEN contre des seuils scientifiques, non en juste valeur, sans actualisation des dommages futurs.**
 
-::hypothese:: **Première correction : L18.C05 écrivait « deux issues seulement ». Il y en avait trois.** **L'obstacle de définition d'IPSAS 47 § 19 gouverne l'ACTIF ; il ne vaut pas contre une construction qui porte le commun au PASSIF.** **Le corpus rectifie sa formule.** La passe du 2026-12-18 borne cette correction : pour le concepteur, cette construction suppose de changer les normes, ce qui en fait une forme de la seconde issue plutôt qu'une troisième.
+::hypothese:: **Première correction : la version antérieure de L18.C05 écrivait « deux issues seulement ». Il y en avait trois.** **L'obstacle de définition, que L18.C05 § 1 lit depuis le 2026-12-25 dans un énoncé de concepts fédéral américain, gouverne l'ACTIF ; il ne vaut pas contre une construction qui porte le commun au PASSIF.** **Le corpus rectifie sa formule.** La passe du 2026-12-18 borne cette correction : pour le concepteur, cette construction suppose de changer les normes, ce qui en fait une forme de la seconde issue plutôt qu'une troisième.
 
 ::hypothese:: **Deuxième correction, bornée depuis : L18.C02 avait désigné le coût de restauration comme la grandeur qui échapperait au § 8.15, et il ne le dit plus depuis sa reprise du 2026-12-18.** CARE construit une grandeur voisine — un coût budgété contre un seuil, qui ne passe par aucune préférence révélée d'un usager, **mais que la pièce chiffre à des prix d'achat.**
 

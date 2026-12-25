@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-18
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -33,6 +33,7 @@ sources_primaires:
 verifications_en_attente:
   # PASSE DES SOURCES DU 2026-12-18, sur le mot de l'auteur du même jour : « Oui, passe C02 ». Rédaction seule, instance 02 ;
   # aucun état enregistré. S1 à S3 refaites sur l'exemplaire, édition de 2024 ; S4 non touchée.
+  - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR. Les sections de ce chapitre qui emploient le critère de mesure fiable de la version antérieure de L18.C01 ne sont pas reprises."
   - "PASSE DU 2026-12-18, À RELIRE PAR L'AUTEUR. Quatre endroits où la pièce contredisait le corps ont été bornés par le
      rédacteur seul, et aucun ne vaut arbitrage. Un : le coût de restauration n'échappe pas aux prix, la pièce le chiffre aux
      prix des intrants et le suspend à un état cible (§ 5 et § 7). Deux : la pièce ne dit pas que l'instrument est conçu pour
@@ -74,7 +75,7 @@ renvois: [L1.C09, L1.C15, L1.C18, L6.C06, L11.C03, L11.C07, L11.C13, L11.C16, L1
 
 ::etat:: **Le corpus a inscrit le 2026-09-07 qu'il « ne peut plus écrire qu'il n'existe pas de métrologie de la régénération ».** **C'est exact, et ce chapitre établit que ce n'est pas la bonne question.** Ce qui décide n'est pas qu'une métrologie existe, **mais ce qu'elle mesure et en quelle unité.**
 
-::etat:: **L'enjeu est fixé par L18.C01** : IPSAS 51 § 10(c) subordonne la reconnaissance à ce que la ressource **« can be measured reliably »**, et le § 11 précise ce que fiable veut dire — **variabilité de la fourchette non significative, ou probabilités des estimations raisonnablement appréciables** [S4].
+::etat:: **L'enjeu est fixé par L18.C01 § 2** : dans le référentiel comptable du gouvernement fédéral des États-Unis que L18.C01 lit, et d'après un énoncé de concepts qui n'est pas une norme, un élément ne s'inscrit aux états financiers que s'il est mesurable, c'est-à-dire si un montant en monnaie peut être déterminé avec une certitude raisonnable ou raisonnablement estimé ; ce qui répond à la définition sans être mesurable est candidat aux notes. L18.C01 est un brouillon, récrit le 2026-12-25, à sources ouvertes, sans audit tiers. Jusqu'au 2026-12-25, cet alinéa rapportait, d'après la version antérieure de L18.C01, le critère de mesure fiable d'une norme internationale du secteur public que le livre ne relit pas [S4].
 
 ## 1. L'instrument se partage en deux, et le corpus a besoin de la moitié faible
 

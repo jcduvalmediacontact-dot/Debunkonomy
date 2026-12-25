@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-10-02
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: conception
@@ -36,6 +36,7 @@ verifications_en_attente:
   # propagation de quatrième rang (renvois qui font tenir à leur cible ce qu'elle ne tient pas ou plus) : au § 1, L1.C29 § 4 était dit avoir établi que le service rendu n'est porté à aucun bilan parce qu'il a été consommé par le monde ; L1.C29 § 4 retire ce motif et place la difficulté dans le contrôle, le référentiel applicable n'étant pas établi. Le reste du chapitre, qui raisonne sur le Symposium, relève du relevé de l'ordre 21.
   # Relevé du Moteur du 2026-10-01 ; appliqué le 2026-10-02 par Fable en relais du Moteur (AD4).
   # Statut inchangé.
+  - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "RENOMMAGE CANONIQUE DU 2026-09-20 — CE CHAPITRE N'EST PAS RENOMMÉ. Son
      occurrence est l'ALTERNATIVE QUE LE CHAPITRE MET EN BALANCE — « le statut de
      l'émission, sans dette ou financée par prélèvement, dépend entièrement de cette
@@ -104,7 +105,7 @@ renvois: [L1.C18, L1.C20, L1.C21, L1.C29, L11.C01, L19.C02]
 
 ::etat:: **CORRECTION DE FOND DU 2026-09-07, SUR REVUE CONTRADICTOIRE.** Ce chapitre présentait ce résultat comme « la position ordinaire d'un émetteur au moment où il émet », en l'appuyant sur une analogie **qui est fausse** : « une banque centrale qui achète un titre voit son passif croître avant que le titre ne rapporte ». **Lorsqu'une banque centrale achète un titre, L'ACTIF ACQUIS ET LE PASSIF MONÉTAIRE AUGMENTENT SIMULTANÉMENT ; ses fonds propres ne baissent pas du montant émis.** Un rendement ultérieur décevant peut affecter le résultat, **mais l'achat ne crée à lui seul aucune perte.**
 
-::hypothese:: **Le corpus enregistre que la correction ne détruit pas l'écriture décrite, elle lui retire sa justification, et c'est plus grave.** **L'écriture du Symposium reste celle-ci** — passif créé, rien à l'actif, fonds propres négatifs du montant émis. **Mais elle n'est PAS la position ordinaire d'un émetteur : elle en est l'opposé.** **Un émetteur ordinaire acquiert en émettant ; celui-ci donne en émettant.** **Ce que le chapitre présentait comme une banalité comptable est la singularité même du dispositif**, et c'est ce que L18.C01 a retrouvé par une autre voie en établissant qu'IPSAS 48 traite un tel transfert **en charge**.
+::hypothese:: **Le corpus enregistre que la correction ne détruit pas l'écriture décrite, elle lui retire sa justification, et c'est plus grave.** **L'écriture du Symposium reste celle-ci** — passif créé, rien à l'actif, fonds propres négatifs du montant émis. **Mais elle n'est PAS la position ordinaire d'un émetteur : elle en est l'opposé.** **Un émetteur ordinaire acquiert en émettant ; celui-ci donne en émettant.** **Ce que le chapitre présentait comme une banalité comptable est la singularité même du dispositif**, et c'est ce que L18.C01 § 3, récrit le 2026-12-25 sur le référentiel comptable du gouvernement fédéral des États-Unis, retrouve par une autre voie, sous hypothèse : un versement sans retour ne ferait naître aucun actif chez celui qui paie et s'inscrirait **en charge** (brouillon, sources ouvertes, sans audit tiers).
 
 ::etat:: **À la banque centrale nationale.** Les allocations entrent à l'actif comme actif transitoire ; la monnaie nationale émise au bénéfice du prestataire sort au passif [S2]. L'écriture est équilibrée.
 
