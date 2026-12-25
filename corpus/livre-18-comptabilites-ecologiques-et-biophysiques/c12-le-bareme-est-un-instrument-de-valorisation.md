@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # REPRISE DU 2026-12-25, sur décision de l'auteur du même jour, après l'audit tiers des synthèses du
+  # livre. La règle arrêtée le 2026-12-24 pour tout le livre (aucun chapitre ne dit ce que F13 devient ;
+  # ce qu'il lui verse est dit sous hypothèse ; sa reformulation revient à l'auteur, une fois le livre
+  # fermé) est portée au § 2 : le paragraphe sur la valeur d'échange garde l'objection telle qu'elle est
+  # posée, sans capitales ni mot de degré, dit que F13 y est rapporté tel que le corpus le tient, et ne
+  # dit pas ce que F13 devient. Chaque passage retiré garde dans le corps une note datée qui dit ce
+  # qu'il écrivait. Aucune pièce n'est rouverte, aucun autre paragraphe n'est touché, et les lignes
+  # ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). Le résumé est ramené à quatre phrases (question 12). Les lectures qui étendent une objection au
   # dispositif disent à quelle condition elle l'atteint, et les mots de degré sortent : « pire », « nul ne
@@ -183,7 +191,7 @@ renvois: [L7.C22, L11.C13, L18.C05, L18.C09, L18.C10, L18.C11, L25.C01, L26.C11,
 
 ::etat:: **TROISIÈME — LA VALORISATION MARCHANDE PEUT TRANSMETTRE LA SUBSTITUABILITÉ.** *« Market valuation can **downgrade and demean** such values by conveying the notion that they can be **replaced by market substitutes with equivalent exchange value** »* [S1]. Et la pièce rapporte que les économistes écologiques tiennent de longue date que les manières d'attribuer une valeur à la nature *« cannot be reduced to a single metric »*.
 
-::hypothese:: **C'est le point le plus incommode pour le corpus, et il faut le poser sans l'amortir.** **F13 reproche à la soutenabilité faible de POSTULER la substituabilité. Cette source soutient qu'attribuer une valeur d'échange la TRANSMET, qu'on la postule ou non.** **Si elle a raison, un barème fait entrer par sa FORME l'hypothèse que le corpus reproche à ses adversaires de faire entrer par leur DOCTRINE.** **Le corpus ne tranche pas ; il enregistre que l'objection est posée au dispositif dans la mesure où son barème attribue une valeur d'échange, et qu'aucun chapitre n'y répond.**
+::hypothese:: **Ce point est incommode pour le corpus, et il est posé sans l'amortir.** **F13, tel que le corpus le tient, reproche à la soutenabilité faible de postuler la substituabilité. Cette source soutient qu'attribuer une valeur d'échange la transmet, qu'on la postule ou non.** **Si elle a raison, un barème fait entrer par sa forme l'hypothèse que le corpus reproche à ses adversaires de faire entrer par leur doctrine.** **Le corpus ne tranche pas ; il enregistre que l'objection est posée au dispositif dans la mesure où son barème attribue une valeur d'échange, et qu'aucun chapitre n'y répond.** Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé.
 
 ::etat:: **La phrase citée porte une condition, et la suivante la restreint** [S1]. Elle commence ainsi : « For example, it is noted that when the importance of something is perceived to reside primarily in its symbolic, cultural, or spiritual value or in its ecological or intrinsic value », et renvoie à un autre chapitre du même manuel. La pièce poursuit : « Some argue that such ethical concerns are not necessarily equally relevant for all ecosystem services (Gomez-Baggethun and Muradian, 2015). For example, the emotional bonds we may develop in relation to wildlife may not be comparable to those we develop with carbon stocks. » (p. 7). La référence de cette restriction, signée de deux des auteurs de la pièce, manque à la bibliographie du manuscrit.
 

@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # REPRISE DU 2026-12-25, sur décision de l'auteur du même jour, après l'audit tiers des synthèses du
+  # livre. La règle arrêtée le 2026-12-24 pour tout le livre (aucun chapitre ne dit ce que F13 devient ;
+  # ce qu'il lui verse est dit sous hypothèse ; sa reformulation revient à l'auteur, une fois le livre
+  # fermé) est portée au § 1 et au § 5 : « la plus franche » est retiré, le § 1 dit ce que le chapitre
+  # verse à F13, et le § 5 accorde son renvoi à L18.C29 § 5, qui ne nomme plus « le lieu de F13 ».
+  # Chaque passage retiré garde dans le corps une note datée qui dit ce qu'il écrivait. Aucune pièce
+  # n'est rouverte, aucun autre paragraphe n'est touché, et les lignes ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). « Exactement » et « certainement » sortent, et le rangement parmi les leviers profonds est dit
   # comme une lecture du corpus pour son dispositif (question 7, § 1 et § 3). Le renvoi à L18.C29 porte son
@@ -137,9 +144,9 @@ renvois: [L18.C25, L18.C26, L18.C29, L18.C30, L11.C30, L24.C06]
 
 ::etat:: **Ce que l'étape écrit autour de cette phrase** [S1]. Son objet est donné à sa première ligne : « The third step of the value-weaving process is focusing on how to identify and capture instrumental, intrinsic and relational values of nature in the given scope and for the chosen purpose » (p. 86), et sa consigne est de méthode : « During the design it is critical to choose the right combination of nature-, behaviour- and statement-based valuation methods » (p. 86). La phrase citée commence par : « When identifying the diversity of values across different value foci, it will sometimes be the case » (p. 86). Et l'étape reprend ensuite : « Appropriate policy support tools and methodologies to capture those values should be selected regarding the context, purpose and types of values to be addressed » (p. 87). Le mot d'incommensurabilité ne figure dans le chapitre 6 qu'à cette page : relevé par script.
 
-::hypothese:: **C'EST UNE AUTRE RÉPONSE QUE LE CORPUS RENCONTRE SUR F13, ET C'EST LA PLUS FRANCHE.** Les précédentes cherchaient une issue technique : agréger autrement, pondérer par la rareté de substitution, tenir les critères séparés, adopter une méthode multicritère. Le corpus les a lues dans trois pièces : le traité de Neumayer (L18.C19 § 3 et L18.C18 § 3), le document de Sterner et Persson (L18.C28 § 3), et le chapitre 6 de cette même évaluation (L18.C29 § 5) ; ces quatre chapitres sont en brouillon, sources ouvertes. **Celle-ci ne cherche pas d'issue technique du tout.** **Elle dit que l'incommensurabilité se RECONNAÎT, et que ce qu'on traite ensuite n'est pas la mesure mais LE RAPPORT DE POUVOIR entre ceux qui portent des valeurs inconciliables.**
+::hypothese:: **Ce que ce chapitre verse à F13 : une réponse d'une autre sorte que les précédentes.** Les précédentes cherchaient une issue technique : agréger autrement, pondérer par la rareté de substitution, tenir les critères séparés, adopter une méthode multicritère. Le corpus les a lues dans trois pièces : le traité de Neumayer (L18.C19 § 3 et L18.C18 § 3), le document de Sterner et Persson (L18.C28 § 3), et le chapitre 6 de cette même évaluation (L18.C29 § 5) ; ces quatre chapitres sont en brouillon, sources ouvertes. **Celle-ci ne cherche pas d'issue technique du tout.** **Elle dit que l'incommensurabilité se RECONNAÎT, et que ce qu'on traite ensuite n'est pas la mesure mais LE RAPPORT DE POUVOIR entre ceux qui portent des valeurs inconciliables.**
 
-::hypothese:: **CELA REJOINT CE QUE LE CORPUS N'A PAS TRANCHÉ.** **Si l'incommensurabilité ne se résout pas mais se reconnaît, alors la pondération d'un barème n'est pas un problème de métrologie : c'est une décision, et la question devient qui la prend et selon quelle légitimité.** **Le corpus y lit la troisième voie de F13, et l'objet de CRITERE-L25.** **Il en tire que les deux pièces n'en font qu'une, et il les tenait séparées.**
+::hypothese:: **CELA REJOINT CE QUE LE CORPUS N'A PAS TRANCHÉ.** **Si l'incommensurabilité ne se résout pas mais se reconnaît, alors la pondération d'un barème n'est pas un problème de métrologie : c'est une décision, et la question devient qui la prend et selon quelle légitimité.** **Le corpus y lit la troisième voie de F13, et l'objet de CRITERE-L25.** **Il en tire que les deux pièces n'en font qu'une, et il les tenait séparées.** Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-25, le paragraphe précédent disait cette réponse « la plus franche » : c'est retiré.
 
 ::hypothese:: **« Ne cherche pas d'issue technique du tout » va plus loin que la pièce.** L'étape demande de choisir des méthodes de valorisation pour saisir les valeurs, et l'étape suivante de peser les arbitrages ; la phrase sur l'incommensurabilité dit qu'elle se rencontre parfois, qu'il faut alors la reconnaître, et que cela demande de traiter les rapports de pouvoir. La pièce n'écrit ni que l'incommensurabilité ne se résout pas, ni que ce qu'on traite cesse d'être la mesure : elle ajoute une exigence, elle n'en retire pas une. Que la pondération d'un barème soit une décision, et que F13 et CRITERE-L25 ne fassent qu'une, est une lecture du corpus, qu'une phrase de ce guide n'établit pas ; le compte de cinq réponses est le sien aussi. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
@@ -197,7 +204,7 @@ renvois: [L18.C25, L18.C26, L18.C29, L18.C30, L11.C30, L24.C06]
 
 ## 5. Ce que ce chapitre n'établit pas
 
-::etat:: **Le guide est un guide de VALORISATION, non de conception d'instrument.** Ses huit étapes mènent de la clarification d'un objet à la sélection d'options et à la réflexion sur les résultats. **Elles ne disent nulle part comment CALCULER UN MONTANT.** **Le corpus tient une procédure de décision, et l'écart entre une décision et un montant reste entier** — c'est le pas que L18.C29 § 5, en brouillon, source ouverte, nomme comme le lieu de F13.
+::etat:: **Le guide est un guide de VALORISATION, non de conception d'instrument.** Ses huit étapes mènent de la clarification d'un objet à la sélection d'options et à la réflexion sur les résultats. **Elles ne disent nulle part comment CALCULER UN MONTANT.** **Le corpus tient une procédure de décision, et l'écart entre une décision et un montant reste entier** — c'est le pas que L18.C29 § 5, en brouillon, source ouverte, dit rester ouvert.
 
 ::etat:: **Ce que cette section écrivait jusqu'au 2026-12-19 du schéma et du tableau, et qui est retiré.** Que le schéma d'ensemble et le tableau des actions n'étaient pas lus, et que le corpus ne tenait ni l'articulation dessinée des étapes ni les actions qui les matérialisent. Ils sont lus sur l'image : le dernier paragraphe de cette section et le § 2 les rapportent.
 

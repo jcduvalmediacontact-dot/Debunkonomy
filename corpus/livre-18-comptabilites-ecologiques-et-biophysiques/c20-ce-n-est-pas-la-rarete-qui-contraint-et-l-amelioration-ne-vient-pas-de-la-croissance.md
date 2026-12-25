@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # REPRISE DU 2026-12-25, sur décision de l'auteur du même jour, après l'audit tiers des synthèses du
+  # livre. La règle arrêtée le 2026-12-24 pour tout le livre (aucun chapitre ne dit ce que F13 devient ;
+  # ce qu'il lui verse est dit sous hypothèse ; sa reformulation revient à l'auteur, une fois le livre
+  # fermé) est portée au § 2 : « la même issue que F13 laissait ouverte » et « elle n'a toujours pas été
+  # prise par l'auteur » sont retirés ; le paragraphe rapproche l'énoncé normatif de ce que L18.C18 § 5
+  # pose pour la pondération du barème, sans dire ce que F13 devient. Chaque passage retiré garde dans
+  # le corps une note datée qui dit ce qu'il écrivait. Aucune pièce n'est rouverte, aucun autre
+  # paragraphe n'est touché, et les lignes ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). Le § 1 dit en une phrase, sous hypothèse, ce que le chapitre verse à F13 ; « aucun audit ne
   # lèvera F13 » et « le corpus doit cesser d'inscrire des acquisitions » sont retirés (question 6). Au § 5,
@@ -150,7 +158,7 @@ renvois: [L18.C16, L18.C17, L18.C18, L18.C19, L24.C01, L26.C13, L12.C01, L11.C30
 
 ::etat:: **La pièce ne pose pas ce partage aussi nettement** [S1]. Elle dit les deux paradigmes assis sur des croyances invérifiables quant à l'avenir : « both paradigms rest on certain assumptions as well as hypotheses and claims about the (distant) future that are non-falsifiable » (p. 99). La remarque sur la position normative porte sur un seul point, le capital naturel comme fournisseur direct d'utilité, et la section qui l'examine la donne en deux branches : la proposition « seems hard to defend if it is taken as a positive position », et elle est « non-refutable if it is taken as a normative position » (p. 84).
 
-::hypothese:: **ET CELA OUVRE UNE ISSUE QUE L18.C18 N'AVAIT PAS VUE.** Un énoncé normatif n'a pas à être falsifiable pour être légitime — **il a à être ASSUMÉ comme normatif.** **Le corpus perd le droit de présenter la non-substituabilité comme un fait établi ; il ne perd pas le droit de la poser comme une règle qu'il défend.** **C'est la même issue que F13 laissait ouverte pour la pondération du barème.** **Elle n'a toujours pas été prise par l'auteur.**
+::hypothese:: **ET CELA OUVRE UNE ISSUE QUE L18.C18 N'AVAIT PAS VUE.** Un énoncé normatif n'a pas à être falsifiable pour être légitime — **il a à être ASSUMÉ comme normatif.** **Le corpus perd le droit de présenter la non-substituabilité comme un fait établi ; il ne perd pas le droit de la poser comme une règle qu'il défend.** **C'est, pour la non-substituabilité, ce que L18.C18 § 5, en brouillon, source ouverte, pose sous hypothèse pour la pondération du barème : la déclarer comme un choix.** Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-25, ce paragraphe écrivait que c'était « la même issue que F13 laissait ouverte » et qu'elle n'avait « toujours pas été prise par l'auteur » : c'est retiré.
 
 ::etat:: **Une réserve borne ce point, et elle est dans le texte.** L'auteur écrit que les preuves censées montrer qu'une minorité substantielle d'individus a des préférences quasi lexicographiques envers le capital naturel sont *« rather shaky »*, **et que la majorité semble avoir des préférences compatibles avec l'hypothèse de substitution** [S1]. **Le corpus ne peut donc pas invoquer les préférences observées à l'appui de sa position.**
 

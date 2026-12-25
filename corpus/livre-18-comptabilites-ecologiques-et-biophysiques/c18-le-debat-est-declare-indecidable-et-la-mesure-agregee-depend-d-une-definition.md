@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # REPRISE DU 2026-12-25, sur décision de l'auteur du même jour, après l'audit tiers des synthèses du
+  # livre. La règle arrêtée le 2026-12-24 pour tout le livre (aucun chapitre ne dit ce que F13 devient ;
+  # ce qu'il lui verse est dit sous hypothèse ; sa reformulation revient à l'auteur, une fois le livre
+  # fermé) est portée au § 5 : « la troisième des trois voies que F13 laissait ouvertes » devient un
+  # rapprochement que le corpus fait avec la troisième voie de F13, sans dire ce que F13 devient. Chaque
+  # passage retiré garde dans le corps une note datée qui dit ce qu'il écrivait. Aucune pièce n'est
+  # rouverte, aucun autre paragraphe n'est touché, et les lignes ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). Le § 3 dit en une phrase, sous hypothèse, ce que le chapitre verse à F13 ; « F13 tenait sur un
   # seul cadre », « confirmation » et « ce que F13 peut porter » sont retirés (question 6). Au § 5, la
@@ -211,7 +218,7 @@ renvois: [L18.C11, L18.C13, L18.C14, L18.C16, L18.C17, L24.C01, L24.C02, L12.C01
 
 ::hypothese:: **CELA RÉPOND À LA PIÈCE DE CONCEPTION CRITERE-L25 SUR SA NATURE, ET NON SUR SON CONTENU.** La pièce de conception demande **qui sélectionne, selon quel critère, par quelle autorité**. **Ce texte écrit que la question du seuil est éthique et politique, non scientifique ; il ne dit ni quelle autorité doit la trancher ni par quelle procédure.** Que l'autorité doive être délibérative est une lecture du corpus, que la pièce ne porte pas. **C'est une contrainte, pas une solution** : le corpus en tire pour son dispositif qu'il ne peut pas présenter son seuil comme un résultat de mesure, et la pièce ne dit pas comment le fixer.
 
-::hypothese:: **ET ELLE REJOINT PAR UN AUTRE CHEMIN CE QUE LE CORPUS TIENT DE LA RÈGLE CONTRE LA DISCRÉTION.** Un dispositif qui déclare sa pondération politique, révisable et attaquable **respecte cette contrainte** ; un dispositif qui la présente comme un fait scientifique **la viole**. **C'est la troisième des trois voies que F13 laissait ouvertes.** L'auteur ne dit pas qu'aucune autre n'existe : il écrit que la manière de résoudre la question est hors du champ de son livre, et il cite trois propositions qu'il dit intéressantes (p. 174).
+::hypothese:: **ET ELLE REJOINT PAR UN AUTRE CHEMIN CE QUE LE CORPUS TIENT DE LA RÈGLE CONTRE LA DISCRÉTION.** Un dispositif qui déclare sa pondération politique, révisable et attaquable **respecte cette contrainte** ; un dispositif qui la présente comme un fait scientifique **la viole**. **Le corpus y lit la troisième voie de F13**, sans dire ici ce que F13 devient : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-25, ce paragraphe écrivait que cette voie était de celles « que F13 laissait ouvertes » : c'est retiré. L'auteur ne dit pas qu'aucune autre n'existe : il écrit que la manière de résoudre la question est hors du champ de son livre, et il cite trois propositions qu'il dit intéressantes (p. 174).
 
 ## 6. Le verdict des comptes de richesse est conditionnel, et l'auteur pose la condition
 

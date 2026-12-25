@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,15 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # REPRISE DU 2026-12-25, sur décision de l'auteur du même jour, après l'audit tiers des synthèses du
+  # livre. La règle arrêtée le 2026-12-24 pour tout le livre (aucun chapitre ne dit ce que F13 devient ;
+  # ce qu'il lui verse est dit sous hypothèse ; sa reformulation revient à l'auteur, une fois le livre
+  # fermé) est portée au § 5, dont le titre change (avant : « Une réponse à F13, qui est une méthode »)
+  # sans que son numéro change : « elle ne lève pas F13 », « c'est là que se tient F13 » et ce que la
+  # section prêtait au texte de F13 sont retirés ; la section dit ce que le chapitre verse (un procédé
+  # pour décider) et ce qui reste ouvert (le pas de la décision au montant). Chaque passage retiré garde
+  # dans le corps une note datée qui dit ce qu'il écrivait. Aucune pièce n'est rouverte, aucun autre
+  # paragraphe n'est touché, et les lignes ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). Au § 2, la lecture de la parenthèse sur les coûts de transaction est dite comme celle du corpus
   # pour son dispositif, avec sa condition ; « vise le dispositif plus directement » et « par construction »
@@ -161,15 +170,15 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::hypothese:: **Le facteur dix dit l'ampleur de ce qui reste à défaire.** Il ne dit pas pourquoi la cible sur les incitations dommageables a échoué ; L18.C26 § 1, en brouillon, lit sur pièce ce que l'évaluation en dit. Mais un dispositif qui alloue en faveur du régénératif opérerait à côté de subventions dommageables que la pièce dit estimées dix fois supérieures aux subventions favorables à la biodiversité ; le rapport est entre ces deux flux, non entre elles et le dispositif. Le corpus y lit une contrainte de dimensionnement.
 
-## 5. Une réponse à F13, qui est une méthode
+## 5. Ce que l'approche multicritère verse à F13 : un procédé pour décider, non un montant
 
 ::etat:: **L'analyse des cas exemplaires fait ressortir, pour les instruments économiques, les approches multicritères** : « The analysis of the “brightspot” cases highlighted that multiple and diverse criteria can be critical for facilitating transformative governance, especially for economic instruments. » (folio 23) [S2]. Elle en énonce une propriété, rapportée d'un travail qu'elle cite : elles « allow flexibly defining the assessment criteria, not requiring all of them to abide by similar underlying frameworks or scales, but to exist and be weighted as measures in their own rights » (folio 23) [S2]. Ces cas sont des exemples de reprise d'une valorisation par la décision, triés pour leur traitement de valeurs diverses, et la pièce écrit de leur examen : « This assessment did not find sufficient evidence for transformative governance in these cases. » (folios 18 et 19) [S2].
 
 ::etat:: **L'évaluation en détaille les effets rapportés** : des critères informés par des visions du monde, des valeurs et des systèmes de connaissance différents éclairent la politique publique ; l'interaction, le dialogue et la négociation en sont soutenus ; les arbitrages sont rendus visibles et suivis ; la transparence des processus participatifs et l'acceptation des décisions en sont renforcées [S2]. Le processus hiérarchique analytique participatif est cité pour sa capacité « to integrate variables with different underlying assumptions » [S2].
 
-::hypothese:: **C'est une réponse à F13, le falsifieur de l'incommensurabilité, proposé et non arbitré, et c'est une méthode plutôt qu'un principe.** L18.C25 et L18.C28, en brouillon, sources ouvertes, portent l'un qu'aucun consensus n'existe sur l'agrégation entre personnes, l'autre que les biens à faible élasticité domineraient un agrégat d'élasticités. Celle-ci donne un procédé : ne pas ramener les critères à une échelle commune, mais les faire exister et les pondérer comme des mesures de plein droit.
+::hypothese:: **Ce que ce chapitre verse à F13, le falsifieur de l'incommensurabilité, proposé et non arbitré : une méthode plutôt qu'un principe.** L18.C25 et L18.C28, en brouillon, sources ouvertes, portent l'un qu'aucun consensus n'existe sur l'agrégation entre personnes, l'autre que les biens à faible élasticité domineraient un agrégat d'élasticités. Celle-ci donne un procédé : ne pas ramener les critères à une échelle commune, mais les faire exister et les pondérer comme des mesures de plein droit.
 
-::hypothese:: **Elle ne lève pas F13.** F13 pose qu'émettre par dimension détruit la fongibilité qui fait une monnaie, et qu'une agrégation assumée comme politique doit renoncer à se dire scientifique. L'approche multicritère organise une décision sans commune mesure, et une décision n'est pas un montant. Le corpus tient donc un procédé pour décider, et il lui manque toujours le pas qui va de la décision au montant : c'est là que se tient F13.
+::hypothese:: **Ce qui reste ouvert : le pas qui va de la décision au montant.** L'approche multicritère organise une décision sans commune mesure, et une décision n'est pas un montant. Le corpus tient donc un procédé pour décider, et il lui manque le pas qui va de la décision au montant. Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-25, cette section s'intitulait « Une réponse à F13, qui est une méthode », écrivait que l'approche « ne lève pas F13 » et que ce pas est « là que se tient F13 », et disait ce que F13 pose sans que son texte soit ouvert ici : c'est retiré.
 
 ::etat:: **Deux limites sont portées par la source.** « Certain values (such as economic values) may be more powerful or dominant in presenting the outcomes of valuation », et le suivi multicritère « may be more expensive and complicated, which can undermine its uptake, sustainability, and effectiveness » [S2].
 

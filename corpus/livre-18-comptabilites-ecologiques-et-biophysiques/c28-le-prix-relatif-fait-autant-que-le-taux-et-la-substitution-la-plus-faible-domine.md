@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-24
+revision_de_fond: 2026-12-25
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -18,6 +18,13 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-19
 verifications_en_attente:
+  # REPRISE DU 2026-12-25, sur décision de l'auteur du même jour, après l'audit tiers des synthèses du
+  # livre. La règle arrêtée le 2026-12-24 pour tout le livre (aucun chapitre ne dit ce que F13 devient ;
+  # ce qu'il lui verse est dit sous hypothèse ; sa reformulation revient à l'auteur, une fois le livre
+  # fermé) est portée au § 3 : « une issue partielle » donnée à F13 et « bute là où F13 attend » sont
+  # retirés ; le paragraphe dit ce que le chapitre verse (un principe de pondération, sans les valeurs).
+  # Chaque passage retiré garde dans le corps une note datée qui dit ce qu'il écrivait. Aucune pièce
+  # n'est rouverte, aucun autre paragraphe n'est touché, et les lignes ci-dessous ne sont pas réécrites.
   # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
   # note). « A établi » et « a montré » deviennent « rapporte », avec les ancres et l'état de lecture de
   # L18.C16 et de L18.C19 ; « exactement » sort (questions 7 et 9, § 2 et § 3). Ce que le chapitre donne à
@@ -151,7 +158,7 @@ renvois: [L18.C16, L18.C17, L18.C24, L18.C25, L24.C01, L11.C30]
 
 ::hypothese:: **ET ELLE CONVERGE AVEC CE QUE L18.C19 AVAIT TROUVÉ DANS UNE TOUT AUTRE LITTÉRATURE.** L'indice de soutenabilité environnementale forte agrège par une **moyenne géométrique**, choisie précisément pour que les indicateurs faibles pèsent davantage et pour éviter la substituabilité complète. **Deux littératures — l'économie du climat, dans cette pièce, et la mesure de la soutenabilité forte, dans le traité que lit L18.C19 — posent un principe voisin : l'élément le moins substituable pèse le plus dans l'agrégat.** Elles ne sont pas sans lien : le même traité cite un travail de Sterner et Persson (L18.C24 § 1, en brouillon, source ouverte).
 
-::hypothese:: **CE QUE CELA DONNE À F13 EST UNE ISSUE PARTIELLE, ET IL FAUT DIRE EN QUOI ELLE EST PARTIELLE.** **Elle fournit un PRINCIPE de pondération non arbitraire : pondérer par la rareté de substitution, non également.** **Elle ne fournit pas les VALEURS**, puisque les élasticités par dimension ne sont pas mesurées — et L18.C19 § 3, en brouillon, source ouverte, rapporte que l'indice existant, qui agrège par une moyenne géométrique, lui a donné un plancher. **Le principe est disponible ; son application bute là où F13 attend.**
+::hypothese:: **Ce que ce chapitre verse à F13 : un principe de pondération, sans les valeurs.** **Elle fournit un PRINCIPE de pondération non arbitraire : pondérer par la rareté de substitution, non également.** **Elle ne fournit pas les VALEURS**, puisque les élasticités par dimension ne sont pas mesurées — et L18.C19 § 3, en brouillon, source ouverte, rapporte que l'indice existant, qui agrège par une moyenne géométrique, lui a donné un plancher. **Le principe est disponible ; les valeurs qu'il demande ne sont pas mesurées.** Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-25, ce paragraphe écrivait que cela donnait à F13 « une issue partielle » et que l'application du principe « bute là où F13 attend » : c'est retiré.
 
 ::hypothese:: **« Règle » et « principe non arbitraire » vont plus loin que deux phrases au conditionnel.** La pièce écrit que le nombre agrégé ne sera vraisemblablement pas la moyenne, pour des biens dont la part dans l'utilité croît ; elle ne dit pas comment pondérer. Le rapprochement avec L18.C19, en brouillon, source ouverte, est du corpus. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
