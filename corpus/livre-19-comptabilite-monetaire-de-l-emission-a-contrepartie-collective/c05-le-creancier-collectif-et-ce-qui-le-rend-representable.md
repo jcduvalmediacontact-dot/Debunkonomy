@@ -23,6 +23,11 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-16
 verifications_en_attente: []
+  # RETOUCHES DU 2026-12-26 AU SOIR — sur le mot de l'auteur, pour porter ses réponses du même
+  # jour, que le registre des arbitrages porte à son entrée A49. Passe par Claude, non audit tiers.
+  # STATUT, TITRE ET NUMÉROS DE SECTION INCHANGÉS. CE QUI CHANGE : au § 5, une phrase dit que la
+  # règle du taux est une formule publiée d'avance. Le résumé n'est pas touché. Aucune source
+  # n'est ajoutée ni retirée ; aucune citation ne change.
   # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
   # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
   # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept
@@ -207,7 +212,7 @@ renvois: [L1.C29, L11.C07, L11.C09, L13.C01, L19.C01, L19.C02, L19.C03, L19.C06,
 
 ## 5. Trois conséquences
 
-::hypothese:: **Première — ce qui garantit l'actif n'est l'obligation de personne : c'est un pouvoir de régler un taux.** La décision règle le taux du reflux pour que ce qui est émis reflue. L'actif vaut donc le montant émis parce qu'une règle ajustera le prélèvement jusqu'à ce qu'il le rende, non parce que quelqu'un le doit. La règle du § 4 revient à ne pas inscrire d'avance le produit d'un prélèvement ; la norme nouvelle demande l'inverse, et c'est le point exact où elle s'écarte de la norme lue.
+::hypothese:: **Première — ce qui garantit l'actif n'est l'obligation de personne : c'est un pouvoir de régler un taux.** La décision règle le taux du reflux pour que ce qui est émis reflue. L'actif vaut donc le montant émis parce qu'une règle ajustera le prélèvement jusqu'à ce qu'il le rende, non parce que quelqu'un le doit. L'auteur a précisé le 26 décembre 2026, et le registre des arbitrages le porte à son entrée A49, que cette règle est une formule publiée d'avance, arrêtée par le GAÏA Economic Symposium (GES) et appliquée par les banques centrales ; c'est une règle de conception, qu'aucune source n'établit. La règle du § 4 revient à ne pas inscrire d'avance le produit d'un prélèvement ; la norme nouvelle demande l'inverse, et c'est le point exact où elle s'écarte de la norme lue.
 
 ::hypothese:: **Deuxième — la charge ne suit pas une clé politique unique : elle suit deux faits et un barème.** Sous le demurrage, elle suit la détention, et qui ne détient rien ne supporte rien. Sous le reflux transactionnel, elle suit l'échange, modulé par la pondération. L25.C05 § 3, vérifié, tient que le droit climatique donne une règle de différenciation et non une clé de répartition ; ici, la détention et l'échange sont des faits que personne ne choisit, et la pondération est le seul élément décidé.
 
