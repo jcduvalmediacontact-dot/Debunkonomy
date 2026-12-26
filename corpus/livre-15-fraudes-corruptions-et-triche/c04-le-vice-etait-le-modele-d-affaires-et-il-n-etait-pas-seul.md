@@ -109,9 +109,9 @@ renvois: [L1.C18, L11.C13, L15.C01, L15.C02, L15.C03, L18.C13, L18.C15]
 
 ::hypothese:: **Le premier grief est celui qui vise le dispositif le plus directement** : n'avoir pas vérifié l'exactitude des informations, « leaving that work to due diligence firms and other parties ».
 
-::hypothese:: **C'est la position exacte d'un Office qui mesure des états écosystémiques.** **Il ne produira pas lui-même l'imagerie satellitaire, ni les relevés de terrain, ni les inventaires nationaux.** **Il notera sur la foi de données produites par d'autres** — et L18.C13 § 4, en brouillon, rapporte d'une plateforme intergouvernementale que l'information biophysique est inégalement disponible, et le moins là où les besoins essentiels sont les moins couverts, sa pièce y étant à requalifier ; L1.C18 § 5, vérifié, rapporte du livre de l'auteur que les relevés de terrain sont **exposés à la falsification locale**.
+::hypothese:: **C'est la position exacte d'un Office qui mesure des états écosystémiques.** **Il ne produira pas lui-même l'imagerie satellitaire, ni les relevés de terrain, ni les inventaires nationaux.** **Il notera sur la foi de données produites par d'autres** — et L18.C13 § 4 rapporte d'une plateforme intergouvernementale que l'information biophysique est inégalement disponible, et le moins là où les besoins essentiels sont les moins couverts, sa pièce y étant à requalifier ; L1.C18 § 5, vérifié, rapporte du livre de l'auteur que les relevés de terrain sont **exposés à la falsification locale**.
 
-::etat:: **Le corpus tient donc trois occurrences convergentes du même point** : L18.C13, en brouillon, sur la capacité de mesure, qui manque là où les besoins sont les moins couverts ; L15.C01, en brouillon, qui propose que le coût du contrôle pousse à l'alléger ; et le reproche que le régulateur des marchés a fait à un certificateur d'avoir laissé la vérification à des tiers [S2].
+::etat:: **Le corpus tient donc trois occurrences convergentes du même point** : L18.C13, sur la capacité de mesure, qui manque là où les besoins sont les moins couverts ; L15.C01, en brouillon, qui propose que le coût du contrôle pousse à l'alléger ; et le reproche que le régulateur des marchés a fait à un certificateur d'avoir laissé la vérification à des tiers [S2].
 
 ## 4. Ce que le livre doit en conclure sur l'indépendance
 

@@ -160,7 +160,7 @@ renvois: [L1.C18, L11.C13, L11.C30, L18.C10, L18.C13, L18.C15, L25.C07, L15.C02,
 
 ::hypothese:: **Le second est un régime documentaire, et c'est le régime le plus anciennement fraudé de tous.** On ne falsifie pas une canopée vue du ciel ; on falsifie un ratio d'encadrement, une pièce justificative, un statut.
 
-::etat:: **Et le corpus a déjà tiré la conséquence, sans la ranger ici.** L1.C18 § 5, vérifié, tient en hypothèse que le biais de sélection serait écarté du côté des états physiques et subsisterait du côté des services, la capacité à documenter y redevenant discriminante. **La première version citait de L1.C18 une phrase qu'il ne porte plus.** L18.C15 § 3, en brouillon, rapporte d'une évaluation internationale que le coût de la certification et de la transparence pèse surtout sur les petits exploitants ; sa pièce y est à requalifier.
+::etat:: **Et le corpus a déjà tiré la conséquence, sans la ranger ici.** L1.C18 § 5, vérifié, tient en hypothèse que le biais de sélection serait écarté du côté des états physiques et subsisterait du côté des services, la capacité à documenter y redevenant discriminante. **La première version citait de L1.C18 une phrase qu'il ne porte plus.** L18.C15 § 3 rapporte d'une évaluation internationale que le coût de la certification et de la transparence pèse surtout sur les petits exploitants ; sa pièce y est à requalifier.
 
 ::hypothese:: **Le livre doit donc porter deux architectures et non une**, et elles n'ont ni les mêmes acteurs, ni les mêmes gains, ni les mêmes contrôleurs. **Traiter la fraude du dispositif comme un objet unique serait la première erreur.**
 
@@ -168,7 +168,7 @@ renvois: [L1.C18, L11.C13, L11.C30, L18.C10, L18.C13, L18.C15, L25.C07, L15.C02,
 
 ::etat:: **L1.C18 § 5, vérifié, rapporte que le livre nomme le conflit et déclare le traiter** par trois moyens : indépendance de l'Office, publication intégrale des données, saisine de la Chambre par la société civile.
 
-::hypothese:: **Ce livre doit éprouver ces trois moyens, et il ne peut pas les tenir pour acquis parce qu'ils sont écrits.** L18.C15 § 5, en brouillon, cite d'une évaluation internationale, qui le déclare bien établi, que les interactions entre pouvoir et savoir déterminent « what types of knowledge are given credence » ; sa pièce y est à requalifier. **Un Office indépendant qui mesure ce que l'État lui donne à mesurer n'est indépendant que de la décision, pas de la donnée.**
+::hypothese:: **Ce livre doit éprouver ces trois moyens, et il ne peut pas les tenir pour acquis parce qu'ils sont écrits.** L18.C15 § 5 cite d'une évaluation internationale, qui le déclare bien établi, que les interactions entre pouvoir et savoir déterminent « what types of knowledge are given credence » ; sa pièce y est à requalifier. **Un Office indépendant qui mesure ce que l'État lui donne à mesurer n'est indépendant que de la décision, pas de la donnée.**
 
 ## 5. Ce que le livre doit établir
 

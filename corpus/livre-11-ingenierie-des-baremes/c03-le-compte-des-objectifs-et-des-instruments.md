@@ -350,7 +350,7 @@ renvois: [L1.C18, L1.C20, L1.C21, L1.C26, L1.C28, L11.C01, L11.C02, L11.C04, L11
 
 ::etat:: **Annotation portée après l'instruction du *State of Finance for Nature 2026*, et revue par la passe de sources de ce chapitre.** Ce que ce chapitre reçoit **ne modifie pas ce qui précède** : il est versé pour que la passe 2 le trouve.
 
-::etat:: **Le corpus tient une cible chiffrée, et ce chapitre en avait besoin pour toute calibration.** L18.C09, en brouillon, rapporte du Programme des Nations unies pour l'environnement les investissements dans les solutions fondées sur la nature, le besoin estimé pour tenir les engagements des conventions de Rio, et l'écart entre les deux ; il rapporte aussi l'ampleur des flux dommageables à la nature, bien supérieure à cet écart. Les montants sont portés là-bas, avec leurs réserves ; **la première version les recopiait ici sans appel.**
+::etat:: **Le corpus tient une cible chiffrée, et ce chapitre en avait besoin pour toute calibration.** L18.C09 rapporte du Programme des Nations unies pour l'environnement les investissements dans les solutions fondées sur la nature, le besoin estimé pour tenir les engagements des conventions de Rio, et l'écart entre les deux ; il rapporte aussi l'ampleur des flux dommageables à la nature, bien supérieure à cet écart. Les montants sont portés là-bas, avec leurs réserves ; **la première version les recopiait ici sans appel.**
 
 ::hypothese:: **Le problème n'est pas que l'argent manque : c'est qu'il va dans l'autre sens à une échelle bien supérieure.** **Ce chapitre soutenait cette thèse sans la mesurer.**
 
