@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: verifie
-revision_de_fond: 2026-10-01
+revision_de_fond: 2026-12-26
 autorite: canonique
 citable: true
 regime: conception
@@ -36,6 +36,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-13
 verifications_en_attente: []
+  # 2026-12-26, ACCORD DE FOND, sur le mot de l'auteur du même jour (« Oui, accorde »), aux décisions
+  # de conception de l'auteur du 2026-12-26, que le registre des arbitrages porte à ses entrées A48
+  # et A49. Passe par Claude, non audit tiers ; la correction d'un chapitre vérifié part au
+  # recontrôle avant d'être tenue pour solide. Statut inchangé ; numéros et intitulés de section
+  # inchangés. CE QUI CHANGE : trois phrases, là où le chapitre dit qu'A35b laisse ouvertes la
+  # contrepartie et l'extinction du passif : la décision est rapportée comme une règle de
+  # conception, A35b restant ouvert au registre. Résumé inchangé. Aucune lecture d'une pièce
+  # n'est changée ; aucune source n'est ajoutée.
   # 2026-10-01, CORRECTION DE FOND, sur le mot de l'auteur du même jour (« corrige les renvois qui disent plus que leur cible »),
   # relevée par le dossier de clôture des renvois : au § 1, L1.C05 § 6 propose une définition de la monnaie, non de la création monétaire, et la déclare hypothèse.
   # Statut inchangé ; la correction d'un chapitre vérifié part au contrôle avant d'être tenue pour soldée.
@@ -74,7 +82,7 @@ Ce chapitre transforme une affirmation générale en programme de preuve. Il dem
 
 ::hypothese:: **Deuxième énoncé : les filtres ne se confondent pas.** Le crédit privé sélectionne notamment selon la **solvabilité anticipée** décrite en L1.C07. Le budget public est soumis à une autre contrainte, examinée en L1.C13 et L1.C15. NEMO n'apporte quelque chose que si ces filtres et les autres instruments disponibles laissent un ensemble d'activités essentielles insuffisamment servi. Il n'est pas nécessaire que chaque activité échoue simultanément à toutes les voies : la comparaison doit établir si NEMO obtient un meilleur résultat matériel, ou un résultat inaccessible au meilleur portefeuille effectivement construit.
 
-::hypothese:: **Troisième énoncé : le financement non remboursable change la position du bénéficiaire.** Un bénéficiaire financé sans obligation de remboursement n'a pas à produire le revenu futur exigé par un crédit. **Cette seule propriété du financement reçu ne permet pas de qualifier le passif de l'émetteur.** Séparément, A35 impose par règle de conception l'inscription de l'unité au passif de l'émetteur ; A35b laisse ouvertes la nature de l'obligation présente qui justifierait cette inscription, son exigibilité, sa contrepartie et son extinction. L10.C06 et L19.C10 exposent cette séparation.
+::hypothese:: **Troisième énoncé : le financement non remboursable change la position du bénéficiaire.** Un bénéficiaire financé sans obligation de remboursement n'a pas à produire le revenu futur exigé par un crédit. **Cette seule propriété du financement reçu ne permet pas de qualifier le passif de l'émetteur.** Séparément, A35 impose par règle de conception l'inscription de l'unité au passif de l'émetteur ; A35b laisse ouvertes la nature de l'obligation présente qui justifierait cette inscription, son exigibilité, sa contrepartie et son extinction. L10.C06 et L19.C10 exposent cette séparation. Le 2026-12-26, l'auteur a arrêté par règle de conception la contrepartie et l'extinction de ce passif, et le registre le consigne sous ses entrées A48 et A49 : la banque centrale inscrit à son actif, dès l'émission, le reflux collectif, sous une norme nouvelle qui reste à écrire, et le reflux qui rentre éteint ensemble la monnaie revenue et cet actif (L1.C29 § 1). A35b reste ouvert au registre : la nature de l'obligation présente et son exigibilité ne sont pas arrêtées, et les normes lues ne reconnaissent pas cet actif (L1.C29 § 3).
 
 ::norme:: **Quatrième énoncé : l'additionnalité porte sur les ressources.** Remplacer un financement existant par un autre canal n'est pas un apport propre. Financer une activité nouvelle en captant des ressources déjà utilisées ailleurs peut seulement déplacer le résultat. L'additionnalité exige donc un bilan matériel, économique et distributif, pas le seul constat d'une émission. Aucune littérature n'est encore ouverte dans ce chapitre pour mesurer cette réallocation lorsque les ressources sont déjà pleinement employées : cette limite reste portée par le test.
 
@@ -128,7 +136,7 @@ Ce chapitre transforme une affirmation générale en programme de preuve. Il dem
 
 ::norme:: **L'enquête empirique** doit éprouver l'existence et l'ampleur de l'essentiel insolvable, dans l'ordre fixé par `OPERATIONNALISATION-INSOLVABLE`. Elle doit aussi mesurer les ressources effectivement déplacées ou rendues disponibles.
 
-::norme:: **Le modèle comptable et macroéconomique** doit représenter la chaîne complète : émission de l'unité de réserve, inscription à la banque centrale, création ou conversion en monnaie nationale, versement au bénéficiaire, mobilisation ou réallocation des ressources, usages évincés, formation des prix, reflux et extinction. Il compare la situation actuelle, un financement budgétaire ou public et NEMO. Il ne commence qu'après la revue humaine d'A35b et doit garder ses branches ouvertes. L13.C01 et L19.C10 préparent ce travail.
+::norme:: **Le modèle comptable et macroéconomique** doit représenter la chaîne complète : émission de l'unité de réserve, inscription à la banque centrale, création ou conversion en monnaie nationale, versement au bénéficiaire, mobilisation ou réallocation des ressources, usages évincés, formation des prix, reflux et extinction. Il compare la situation actuelle, un financement budgétaire ou public et NEMO. Il ne commence qu'après la revue humaine d'A35b et doit garder ses branches ouvertes. La décision de conception du 2026-12-26 lui donne une écriture de plus à représenter, un actif inscrit à l'émission et éteint au retour de la monnaie (L1.C29 § 1) ; elle ne remplace pas cette revue. L13.C01 et L19.C10 préparent ce travail.
 
 ::norme:: **La comparaison institutionnelle** doit établir, pour chaque solution, le délai, les capacités administratives, le coût social, les risques et les mécanismes de gouvernance. Elle doit pouvoir conclure contre NEMO.
 
@@ -142,6 +150,6 @@ Ce chapitre transforme une affirmation générale en programme de preuve. Il dem
 
 ## 7. Ce qui reste ouvert
 
-::etat:: Aucun des quatre énoncés n'est mesuré. Les deux portefeuilles de comparaison ne sont pas construits. Le coût institutionnel propre de NEMO, ses délais de mise en place et ses risques macroéconomiques ne sont pas évalués. A35b reste ouvert. Les modèles de L13.C01 et L19.C10 ne remplacent ni l'enquête empirique ni la revue humaine.
+::etat:: Aucun des quatre énoncés n'est mesuré. Les deux portefeuilles de comparaison ne sont pas construits. Le coût institutionnel propre de NEMO, ses délais de mise en place et ses risques macroéconomiques ne sont pas évalués. A35b reste ouvert au registre : la décision de conception du 2026-12-26 n'en arrête que la contrepartie et l'extinction, par une règle qu'aucune source n'établit (L1.C29 § 1). Les modèles de L13.C01 et L19.C10 ne remplacent ni l'enquête empirique ni la revue humaine.
 
 ::etat:: Le chapitre établit donc une méthode de comparaison, pas l'apport propre de NEMO IMS. Un résultat favorable reste possible ; un résultat défavorable l'est aussi. Tant que F10 et `PORTEFEUILLE-COMPARAISON` ne sont pas instruits, le corpus peut présenter la proposition et son test, mais pas affirmer que NEMO est nécessaire, supérieur ou applicable.
