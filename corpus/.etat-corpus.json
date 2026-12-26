@@ -1830,10 +1830,10 @@
     "qualification": "fond, revision_de_fond du 2026-10-02, enregistrée le 2026-10-02"
   },
   "L11.C02": {
-    "editoriale": "abff16efa9d290c6",
-    "metadonnees": "63a301ed5b9a3ae9",
-    "revision_de_fond": "2026-12-25",
-    "qualification": "fond, déclarée le 2026-12-26"
+    "editoriale": "d0b997cf252df624",
+    "metadonnees": "53ff83f8ef2a8e30",
+    "revision_de_fond": "2026-12-26",
+    "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
   },
   "L11.C03": {
     "editoriale": "863a0eb3c14cb905",
@@ -2124,16 +2124,16 @@
     "qualification": "initialisation tardive, état antérieur non enregistré, enregistrée le 2026-09-10"
   },
   "L18.C01": {
-    "editoriale": "fdec8dbba6dcee4c",
-    "metadonnees": "5e477de3bc68b08c",
-    "revision_de_fond": "2026-12-25",
-    "qualification": "fond, déclarée le 2026-12-25"
-  },
-  "L18.C02": {
-    "editoriale": "f3d2558321a1401a",
-    "metadonnees": "f23021fab41deeef",
+    "editoriale": "9a7b296526c43e4f",
+    "metadonnees": "36a239859db4c73f",
     "revision_de_fond": "2026-12-26",
     "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
+  },
+  "L18.C02": {
+    "editoriale": "2e2a9d67d57f761e",
+    "metadonnees": "8dff893d6deb6261",
+    "revision_de_fond": "2026-12-26",
+    "qualification": "fond, déclarée le 2026-12-26"
   },
   "L18.C03": {
     "editoriale": "fb9a02ff8bc2d30c",
@@ -2142,10 +2142,10 @@
     "qualification": "editorial, déclaré le 2026-11-30"
   },
   "L18.C04": {
-    "editoriale": "9b874269199acb9d",
-    "metadonnees": "d60db56faf2f8452",
+    "editoriale": "d5bc293fad4bab8d",
+    "metadonnees": "cbd8347913b15465",
     "revision_de_fond": "2026-12-26",
-    "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
+    "qualification": "fond, déclarée le 2026-12-26"
   },
   "L18.C05": {
     "editoriale": "802c570c3ac44353",
@@ -2160,16 +2160,16 @@
     "qualification": "editorial, déclaré le 2026-11-30"
   },
   "L18.C07": {
-    "editoriale": "deb25ae6cf15dfe9",
-    "metadonnees": "1c16d7ca04bb0d0a",
+    "editoriale": "2ae3c1975eb702e3",
+    "metadonnees": "c9ad8b4745e7809f",
     "revision_de_fond": "2026-12-26",
-    "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
+    "qualification": "fond, déclarée le 2026-12-26"
   },
   "L18.C08": {
-    "editoriale": "072826e5ea9839f6",
-    "metadonnees": "0fa65344363206cc",
+    "editoriale": "2b47dabbb67cd289",
+    "metadonnees": "1caa950a0b863683",
     "revision_de_fond": "2026-12-26",
-    "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
+    "qualification": "fond, déclarée le 2026-12-26"
   },
   "L18.C09": {
     "editoriale": "1782f94e6fa30236",
@@ -2334,22 +2334,22 @@
     "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
   },
   "L18.C36": {
-    "editoriale": "224409198fb36919",
-    "metadonnees": "f197c72fd574a98f",
-    "revision_de_fond": "2026-12-25",
-    "qualification": "fond, déclarée le 2026-12-25"
-  },
-  "L18.C37": {
-    "editoriale": "2962c19a811fd929",
-    "metadonnees": "31a79299dfb1389e",
-    "revision_de_fond": "2026-12-25",
-    "qualification": "fond, déclarée le 2026-12-26"
-  },
-  "L18.C38": {
-    "editoriale": "65ed1f867af0c343",
-    "metadonnees": "84ac8f230bd90e11",
+    "editoriale": "2f883e5247ca0bd0",
+    "metadonnees": "de86d6819c13036f",
     "revision_de_fond": "2026-12-26",
     "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
+  },
+  "L18.C37": {
+    "editoriale": "b6080d2b883e0a75",
+    "metadonnees": "9d7abd0fe53e0c4e",
+    "revision_de_fond": "2026-12-26",
+    "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
+  },
+  "L18.C38": {
+    "editoriale": "a8256479d0b6fd8b",
+    "metadonnees": "a9b85d7138d841dd",
+    "revision_de_fond": "2026-12-26",
+    "qualification": "fond, déclarée le 2026-12-26"
   },
   "L19.C01": {
     "editoriale": "d865ca0501d90194",
@@ -2700,10 +2700,10 @@
     "qualification": "fond, revision_de_fond du 2026-12-17, enregistrée tardivement le 2026-12-21"
   },
   "L22.C04": {
-    "editoriale": "c677ba2a7b96b574",
-    "metadonnees": "0c240bbbd52f2354",
-    "revision_de_fond": "2026-12-25",
-    "qualification": "fond, déclarée le 2026-12-25"
+    "editoriale": "f979d0594489c220",
+    "metadonnees": "3bc8c6efd5063cf4",
+    "revision_de_fond": "2026-12-26",
+    "qualification": "fond, revision_de_fond du 2026-12-26, enregistrée le 2026-12-26"
   },
   "L22.C05": {
     "editoriale": "9aef118a5f43bce5",
