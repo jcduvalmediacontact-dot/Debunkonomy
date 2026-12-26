@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: synthese
 statut: brouillon
-revision_de_fond: 2026-12-25
+revision_de_fond: 2026-12-26
 autorite: preparatoire
 citable: false
 regime: conception
@@ -106,6 +106,7 @@ verifications_en_attente:
   # contrôlé par script sur le chapitre cible (section existante, passage présent dans la
   # section, statut, état de lecture des entrées). Aucun chapitre existant n'est modifié,
   # et protocoles/falsification.md n'est pas touché.
+  - "ACCORD DU 2026-12-26, sur le mot de l'auteur : ce que ce chapitre rappelle de L18.C08 § 2 sur la condition F9 est mis à la lettre de sa cible, reprise le même jour. § 1 : L18.C08 § 2 ne réécrit plus F9, il en propose une autre rédaction, sous hypothèse, et dit que la condition reste celle de L18.C06 § 4. § 2 : la première branche est dite tenir contre le référentiel fédéral lu, et l'opposition entre réguler et contrôler n'est plus prêtée à L18.C08. Rien d'autre n'est changé ; ce chapitre continue de ne pas dire ce que F9 devient. À RELIRE PAR L'AUTEUR. Aucun tiers n'a lu cet accord."
   - "ACCORD DU 2026-12-25, sur le mot de l'auteur : la phrase reprise de L18.C36 § 10 reçoit la borne que sa cible porte désormais, un actif de régénération, avec les dépôts reçus contre les pièces frappées ; la phrase en gras qui l'annonce reçoit la même borne. Aucune thèse ne change. NON TOUCHÉ : tout le reste. À RELIRE PAR L'AUTEUR. Aucun tiers n'a lu cet accord."
   - "SECOND ACCORD DU 2026-12-25, après l'audit de L18.C01 et de L18.C05 par des tiers et les choix de l'auteur portés le même jour : les phrases de ce chapitre qui disaient ces deux chapitres sans audit tiers, ou qui leur prêtaient ce qu'ils ne disent plus, sont accordées à leur texte de ce jour. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
   - "ACCORD DU 2026-12-25, après la réécriture de L18.C01 et de L18.C05 sur les textes comptables du gouvernement fédéral des États-Unis : les phrases de ce chapitre qui citaient ces deux chapitres sont accordées à leur nouveau texte, et ce qu'ils ne portent plus ne leur est plus prêté. Rien d'autre n'est changé. À RELIRE PAR L'AUTEUR."
@@ -131,7 +132,7 @@ renvois: []
 
 ## 1. Trois conditions d'échec, et d'où elles viennent
 
-::etat:: **F9 a été proposée dans ce livre, puis réécrite dans ce livre.** L18.C06 § 4 la propose sous le nom du titre : le dispositif échouerait si aucune construction juridique ne donnait à l'institution émettrice un droit d'exclure sur la ressource régénérée, et si aucun référentiel comptable ne reconnaissait d'actif sans un tel droit. Il précise que la condition est proposée, et qu'un chapitre ne modifie pas le protocole. L18.C08 § 2 la réécrit : elle porte désormais sur le référentiel et sur l'entité comptable. Le dispositif échouerait si aucun référentiel applicable à l'institution émettrice ne permettait de représenter la régénération autrement que par une charge.
+::etat:: **F9 a été proposée dans ce livre, et un chapitre du livre en propose une autre rédaction.** L18.C06 § 4 la propose sous le nom du titre : le dispositif échouerait si aucune construction juridique ne donnait à l'institution émettrice un droit d'exclure sur la ressource régénérée, et si aucun référentiel comptable ne reconnaissait d'actif sans un tel droit. Il précise que la condition est proposée, et qu'un chapitre ne modifie pas le protocole. L18.C08 § 2, repris le 2026-12-26 et en brouillon, en propose une autre rédaction, sous hypothèse et comme proposition du rédacteur : elle porterait sur le référentiel et sur l'entité comptable, le dispositif échouant si aucun référentiel applicable à l'institution émettrice ne permettait de représenter la régénération autrement que par une charge. Il écrit que cette proposition suppose deux choses que ses modèles ne montrent pas, qu'il ne dit pas ce que F9 devient, et que la condition reste celle de L18.C06 § 4 tant que l'auteur ne l'a pas changée.
 
 ::etat:: **F10 demande si le dispositif est nécessaire.** L18.C09 § 3 la nomme, sous hypothèse, l'objection de la superfluité : réaffecter une fraction des subventions dommageables pourrait suffire, sans institution nouvelle, sans traité, sans unité monétaire. L1.C31 § 3, vérifié, en fait un test : hors des conditions qu'il fixe, l'apport propre n'est pas démontré, l'avantage comparatif n'est pas écarté, et F10 demeure ouvert.
 
@@ -141,7 +142,7 @@ renvois: []
 
 ## 2. F9 : ce que les chapitres en rapportent, et la question a changé de lieu
 
-::etat:: **Un chapitre pose sous hypothèse que la première branche tient contre les référentiels que le livre a instruits.** L18.C08 § 2, en brouillon, dont une entrée, celle qui renvoie à L18.C06, est à requalifier, pose sous hypothèse que la branche de l'actif contrôlé tient toujours contre les référentiels instruits, et que réguler ne vaut pas contrôler. Il pose de même que deux modèles tiennent une comptabilité écologique sans titre, et qu'ils ne montrent pas qu'une écriture de bilan se tienne ainsi dans un référentiel applicable.
+::etat:: **Un chapitre pose sous hypothèse que la première branche tient contre le référentiel que le livre lit sur pièces.** L18.C08 § 2, en brouillon, dont une entrée, celle qui renvoie à L18.C06, est à requalifier, pose sous hypothèse que la branche de l'actif contrôlé tient contre le référentiel fédéral des États-Unis que le livre lit sur pièces, d'après L18.C05 § 1 et § 2 ; depuis sa reprise du 2026-12-26, il ne porte plus l'opposition entre réguler et contrôler, que ces pièces ne portent pas. Il pose de même que deux modèles tiennent une comptabilité écologique sans titre, et qu'ils ne montrent pas qu'une écriture de bilan se tienne ainsi dans un référentiel applicable.
 
 ::etat:: **Sur la seconde branche, un chapitre lit sa pièce comme allant plutôt dans le sens de l'échec, et donne cela pour sa lecture.** L18.C08 § 2 le pose sous hypothèse : au périmètre collectif, la pièce ne décrit aucune entité qui porte une écriture de bilan, et les coûts redescendent vers les acteurs. Il donne cela pour une lecture du rédacteur, à relire, et précise que la condition elle-même n'est pas touchée. Ce chapitre rapporte cette lecture sans la reprendre à son compte.
 
