@@ -23,6 +23,12 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-16
 verifications_en_attente: []
+  # RETOUCHES DU 2026-12-26 AU SOIR — sur le mot de l'auteur, pour porter ses réponses du même
+  # jour, que le registre des arbitrages porte à son entrée A49. Passe par Claude, non audit tiers.
+  # STATUT, TITRE ET NUMÉROS DE SECTION INCHANGÉS. CE QUI CHANGE : au § 3, la NGA ne se cède pas
+  # et une NGA non employée revient au Symposium, avec la lecture que le chapitre en tire ; au § 6,
+  # qui règle le taux du reflux ; au § 7, un renvoi sur l'étage de la norme nouvelle. Le résumé
+  # n'est pas touché. Aucune source n'est ajoutée ni retirée ; aucune citation ne change.
   # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
   # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
   # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept
@@ -117,7 +123,7 @@ verifications_en_attente: []
   #   pas."
 resume: "Ce chapitre répond à la première question de la grille du livre : ce que la norme statistique mondiale fait d'un ordre inscrit nulle part, la NEMO Green Allocation étant, par décision de l'auteur, un ordre administratif adressé à une banque centrale, hors de tout bilan. Il la confronte à la définition de l'actif et à trois cases de l'édition de 2008, l'actif financier, l'engagement conditionnel et le permis d'exercer une activité, et tient qu'aucune n'oblige à l'inscrire tant qu'elle ne se cède pas, la norme faisant d'un permis un actif dès que son détenteur peut le vendre. Il en tire que la décision a deux parts, dont la norme lue ne refuse qu'une : la NEMO Green Allocation hors bilan s'y accorde, le reflux collectif inscrit à l'actif dès l'émission ne s'y accorde pas. L'actif transitoire que le corpus plaçait en regard de la monnaie émise ayant disparu, la banque centrale reste seule devant son passif, et sa situation nette baisse du montant émis tant que cet actif n'est pas reconnu."
 concepts: [contrepartie_comptable, hierarchie_monetaire, creation_monetaire, nemo_green_allocation, reflux_collectif]
-renvois: [L1.C20, L1.C29, L10.C01, L11.C02, L19.C01, L19.C05, L19.C07, L19.C08, L21.C01, L21.C03]
+renvois: [L1.C20, L1.C29, L10.C01, L11.C02, L19.C01, L19.C05, L19.C06, L19.C07, L19.C08, L21.C01, L21.C03]
 ---
 
 # L'actif transitoire n'existe pas, et le problème change de bilan
@@ -156,6 +162,10 @@ renvois: [L1.C20, L1.C29, L10.C01, L11.C02, L19.C01, L19.C05, L19.C07, L19.C08, 
 
 ::hypothese:: **La NGA remplit une des conditions du permis et manque celle qui décide.** Son nombre est limité : le Symposium arrête le nombre de NGA par pays. Mais elle ne se vend pas. L1.C20 § 3, vérifié, écrit qu'elle n'est pas cessible ; ce chapitre du Livre 1 la fait émettre au nom d'une entité identifiée, ce que la décision du 26 décembre ne reprend pas en ces termes, et l'accord entre les deux reste à faire. Tant que la NGA ne se cède pas, la troisième case reste fermée. **Si une conception ultérieure laissait les banques centrales s'échanger des NGA, la norme lue y verrait un actif, et la décision « hors de tout bilan » ne tiendrait plus sans changement de norme.**
 
+::etat:: **L'auteur a fermé cette porte le 26 décembre 2026, et le registre des arbitrages le porte à son entrée A49.** Aucune banque centrale ne peut vendre ni prêter une NGA à une autre ; une NGA non employée revient au Symposium, qui peut l'attribuer ailleurs par un nouvel ordre. C'est une règle de conception, qu'aucune source n'établit.
+
+::hypothese:: **Cette règle tient la troisième case fermée.** La réattribution est un acte du Symposium, non une vente entre détenteurs : aucun marché des NGA n'en naît, et le détenteur ne peut rien céder. La règle ne dit pas dans quel texte elle s'écrit, les statuts du Symposium ou la norme nouvelle.
+
 ::etat:: La révision de 2025 garde ces trois traitements dans les paragraphes lus : les engagements conditionnels n'y sont pas inscrits [S5, § 12.22], les lignes de crédit non tirées n'y sont pas reconnues [S5, § 12.79], et la permission d'exercer une activité n'y est un actif que si son détenteur peut la vendre [S5, § 27.72]. Elle place aussi, parmi les actifs non financiers non produits, un type que l'édition de 2008 ne connaît pas : « crypto assets without a corresponding liability designed to act as a medium of exchange » [S5, § 4.112]. L19.C08, en brouillon, sources ouvertes, instruit ce type.
 
 ## 4. Le problème ne disparaît pas : il change de bilan
@@ -178,13 +188,13 @@ renvois: [L1.C20, L1.C29, L10.C01, L11.C02, L19.C01, L19.C05, L19.C07, L19.C08, 
 
 ::hypothese:: **La version précédente relevait une exposition : une banque centrale qui porterait à son actif une créance sur un émetteur supranational sans marché ni notation ne pourrait en établir ni la valeur ni la liquidité.** Elle tombe : la NGA n'est pas une créance sur le GES, et la banque centrale ne détient rien sur lui.
 
-::hypothese:: **Une dépendance la remplace.** La banque centrale émet sur l'ordre d'un organe extérieur, et la valeur de l'actif qu'elle inscrit dépend du taux et de l'assiette du reflux. Les deux pièces de la décision lues pour ce chapitre, l'entrée A48 du registre des arbitrages et l'entrée du vocabulaire, ne disent pas qui règle ce taux.
+::hypothese:: **Une dépendance la remplace.** La banque centrale émet sur l'ordre d'un organe extérieur, et la valeur de l'actif qu'elle inscrit dépend du taux et de l'assiette du reflux. Les deux pièces de la décision lues pour ce chapitre, l'entrée A48 du registre des arbitrages et l'entrée du vocabulaire, ne disaient pas qui règle ce taux. L'auteur l'a dit le 26 décembre 2026, et le registre le porte à son entrée A49 : le Symposium arrête d'avance une formule, que les banques centrales appliquent, et qui ne se révise qu'à dates fixes, pour les émissions à venir. La dépendance en est précisée, non levée : la valeur de l'actif que la banque centrale inscrit tient à une formule qu'un organe extérieur arrête.
 
 ::etat:: **Le corpus passe ici d'une écriture comptable à une question statutaire, sur laquelle ce chapitre ne tient aucune pièce. Il marque le passage et ne le franchit pas.** Il ne dit pas si le statut d'une banque centrale existante lui permet d'émettre sur l'ordre d'un tiers, ni à quelles conditions.
 
 ## 7. Ce que ce chapitre ne fait pas
 
-::etat:: **Il n'ouvre aucun référentiel de banque centrale.** Une norme statistique dit ce qu'un actif est dans les comptes d'une économie ; un référentiel de banque centrale dit ce que cette banque peut inscrire, et à quelle valeur. Les deux peuvent diverger, et le corpus ne sait pas de combien. L10.C01, en brouillon, source ouverte, lit le référentiel des banques centrales de la zone euro ; il n'est pas relu ici.
+::etat:: **Il n'ouvre aucun référentiel de banque centrale.** Une norme statistique dit ce qu'un actif est dans les comptes d'une économie ; un référentiel de banque centrale dit ce que cette banque peut inscrire, et à quelle valeur. Les deux peuvent diverger, et le corpus ne sait pas de combien. L10.C01, en brouillon, source ouverte, lit le référentiel des banques centrales de la zone euro ; il n'est pas relu ici. L'auteur a arrêté le 26 décembre 2026 que la norme nouvelle se place aux deux étages, par étapes, ce que L19.C06 § 6, en brouillon, sources ouvertes, rapporte ; ce chapitre n'en lit pas davantage.
 
 ::etat:: **Il ne lit aucun paragraphe de la norme sur un ordre administratif d'émettre.** Il procède par élimination, sur trois cases, et la norme peut en tenir d'autres qu'il n'a pas cherchées.
 
