@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S2
@@ -120,7 +120,7 @@ renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 
 ::etat:: Ce chapitre lit le chapitre 4 de l'évaluation méthodologique de la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) consacrée aux valeurs de la nature, publiée en 2022, qui porte l'expression des valeurs dans la décision : son résumé exécutif entier, ses sections sur les instruments de politique publique, et sa revue systématique de la reprise des évaluations par les décideurs. **Il établit ce que l'évaluation dit de l'échec des cibles internationales sur les incitations dommageables, des effets d'une incitation économique sur les motivations, du poids des valeurs de marché dans l'arbitrage, du coût de la certification et de la participation.** La pièce ne réduit pas l'échec au défaut de contrainte et au mandat sectoriel, et le § 1 dit pourquoi.
 
-::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31, vérifié, rapporte sur la même pièce, ouverte chez lui, le différentiel de progrès selon le mandat ministériel, et l'absence de mécanismes de conformité comme raison possible d'un progrès limité ; il ajoute : « L18.C26 en délimite la portée : ces constats n'établissent ni une causalité unique ni que toutes les difficultés seraient remédiables ». Le § 1 et le § 6 disent ce que ce chapitre porte de cette délimitation. L18.C25 § 6, en brouillon, source ouverte, rapporte que le chapitre 3 de la même évaluation renvoie à celui-ci pour la reprise des évaluations dans la décision.
+::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31, vérifié, rapporte sur la même pièce, ouverte chez lui, le différentiel de progrès selon le mandat ministériel, et l'absence de mécanismes de conformité comme raison possible d'un progrès limité ; il ajoute : « L18.C26 en délimite la portée : ces constats n'établissent ni une causalité unique ni que toutes les difficultés seraient remédiables ». Le § 1 et le § 6 disent ce que ce chapitre porte de cette délimitation. L18.C25 § 6, source ouverte, rapporte que le chapitre 3 de la même évaluation renvoie à celui-ci pour la reprise des évaluations dans la décision.
 
 ::hypothese:: **La thèse que le corpus tire de cette lecture.** Le motif de l'échec est le défaut de contrainte et le mandat sectoriel : la cible sur les incitations dommageables aurait échoué faute de contrainte et parce qu'elle sort du mandat d'un seul ministère, et un instrument qui porterait sa contrainte dans son mécanisme y répondrait. La pièce écrit moins : un progrès inégal selon les cibles, et des mécanismes de conformité qui font encore défaut, donnés au modal pour une raison possible, sans causalité établie (§ 1 et § 6). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
@@ -146,7 +146,7 @@ renvois: [L1.C31, L11.C30, L12.C01, L15.C04, L18.C15, L18.C25, L24.C07]
 
 ::etat:: **La sixième constatation, avec sa cote** [S2, *established but incomplete*] : « Economic incentives such as payment for ecosystem services programs can unintentionally affect people's existing motivations for nature conservation and environmental stewardship, in positive or negative ways, known as “crowding in” or “crowding out” », et la limite est déclarée avec ce qui la tempère : « Current literature provides some guidance, but still has limited predictive ability on the crowding effects » (folio 2) [S2]. Au corps, sur cinquante-trois études empiriques, elle conclut qu'« there is by now strong empirical evidence that all three potential outcomes are possible » (folio 25) : éviction, renforcement, ou aucun effet [S2].
 
-::hypothese:: **Ce que cette constatation fait à L18.C15.** L18.C15, en brouillon, source ouverte, lit la même pièce, et son titre disait jusqu'au 2026-12-24 que personne ne sait dans quel sens l'incitation déplace la motivation ; il dit depuis que la littérature le prédit mal. La pièce écrit moins que l'ancien titre : la littérature donne des repères, et sa capacité prédictive reste limitée. Ce paragraphe écrivait jusqu'au 2026-12-24 que la pièce « porte » l'énoncé de L18.C15 et « ne l'adoucit pas » : elle porte les deux sens possibles et la capacité limitée, non l'ignorance complète.
+::hypothese:: **Ce que cette constatation fait à L18.C15.** L18.C15, source ouverte, lit la même pièce, et son titre disait jusqu'au 2026-12-24 que personne ne sait dans quel sens l'incitation déplace la motivation ; il dit depuis que la littérature le prédit mal. La pièce écrit moins que l'ancien titre : la littérature donne des repères, et sa capacité prédictive reste limitée. Ce paragraphe écrivait jusqu'au 2026-12-24 que la pièce « porte » l'énoncé de L18.C15 et « ne l'adoucit pas » : elle porte les deux sens possibles et la capacité limitée, non l'ignorance complète.
 
 ::hypothese:: **Cela appuie ce que L11.C30 § 3 tient du type C de la règle de recalibrage.** L11.C30, en brouillon et dont la source n'est pas encore ouverte, tient en hypothèse que ce type, la réponse à l'instrument, n'admet aucune surveillance préalable. La pièce dit la capacité prédictive de la littérature limitée, non nulle : le corpus en tire qu'il lui faut une règle de mesure après coup, pièce différente d'une règle de calibrage. La déduction est du corpus.
 

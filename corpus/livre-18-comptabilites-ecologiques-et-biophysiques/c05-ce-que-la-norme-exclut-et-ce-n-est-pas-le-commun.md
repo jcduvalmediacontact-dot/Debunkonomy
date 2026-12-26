@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-25
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S4
@@ -47,74 +47,8 @@ sources_primaires:
     reference: "Federal Accounting Standards Advisory Board, Statement of Federal Financial Accounting Standards 59: Accounting and Reporting of Government Land, publié le 30 juillet 2021, tel que le donne le recueil FASAB Handbook, Version 24 (9/25) ; 64 pages au fichier. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-12-25 ; exemplaire (2026-12-25/livre-18-normes-federales/sffas-59/handbook_sffas_59.pdf, 3631612 octets, SHA-256 fba88c14134830c1f14b531fa7d8b031f2c3d5eb0792a562bb1177c22d7f1379), lu sur cet exemplaire le même jour. STATUT, d'après la page de statut (p. 1) : norme, qu'aucun texte n'a modifiée ; elle amende les normes n° 6, 7, 29, 32, 42 et 50. DROITS : voir l'entrée S8. RELEVÉ DES FOLIOS : folio imprimé = page du fichier, contrôlé sur les 64 pages. LU POUR CE CHAPITRE, la pièce dépassant trente pages : le résumé et la page de statut (p. 1-2), la table (p. 4), le § 1 et le début du § 2 (p. 5), puis les pages 23 à 28, soit la fin des amendements à la norme n° 6, le § 13 (amendements à la norme n° 7), le § 14 et les § 15 et 16 (date d'effet). NON LU : les amendements aux normes n° 6, 29 et 32 (p. 6-22), la base des conclusions, les illustrations et les sigles (p. 29-64). PASSAGES : § 13, texte amendé des § 258, 259, 296, 345, 346, 358 et 361 de la norme n° 7 et de la note 14 de son § 62 (p. 23-26) ; § 15, calendrier, les amendements du § 13 prenant effet à l'exercice 2026 (p. 27). CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : elle porte sur les terres, non sur la règle du don ; le § 13 reproduit les paragraphes amendés en y mêlant le texte retiré et le texte ajouté, que le texte extrait ne distingue pas, de sorte que le chapitre ne dit rien de leur rédaction antérieure ; les amendements à la norme n° 29, que ce chapitre cite dans leur état amendé, sont aux pages non lues de cette pièce. NATURE DE LA PIÈCE : norme."
     etat_lecture: ouverte
     date_verification: 2026-12-25
-verifications_en_attente:
-  # RÉÉCRITURE DU 2026-12-25, décidée par l'auteur le même jour. Le corps est récrit en entier sur des textes du gouvernement fédéral des États-Unis,
-  # publics, lus sur des exemplaires téléchargés le même jour. La version antérieure rapportait des normes
-  # comptables internationales du secteur public dont l'éditeur réserve l'usage : rien n'en est repris, ni
-  # citation, ni paraphrase, ni résumé. Les trois entrées de source antérieures, S1 à S3, sont retirées, et
-  # leurs numéros ne sont pas réattribués : les entrées neuves commencent à S4. Gardés : le numéro du
-  # chapitre, son titre, les numéros des sections et les titres des § 1, 4 et 5. Changés : les titres
-  # des § 2 et 3, que les pièces fédérales ne portent pas ; le titre en tête du corps, aligné sur le titre
-  # de l'en-tête. Retirés du champ concepts, le corps ne les traitant plus : valorisation_des_communs,
-  # architecture_invisible, monnaie_comme_registre, creation_monetaire. Retirés du champ renvois, le corps
-  # ne les citant plus : L1.C09, L1.C20, L1.C29, L6.C08, L18.C02, L18.C03, L18.C14, L20.C02. Statut,
-  # autorité et citabilité inchangés. Les lignes antérieures au 2026-12-25, plus bas, ne sont pas réécrites :
-  # elles parlent de la version antérieure et de ses sources.
-  - "CORRECTION DU 2026-12-25, après la lecture par trois auditeurs tiers du paragraphe du § 4 qui rapporte L18.C01 § 4, sur le mot de l'auteur : les deux capacités du critère de contrôle sont dites cumulatives, la condition d'un contrôle déjà acquis est rendue avec le passage du § 34 qui la porte, et l'opposabilité n'est plus donnée pour une capacité de régler l'accès. Rien d'autre n'est touché. À RELIRE PAR L'AUTEUR."
-  - "ACCORD DU 2026-12-25 AUX CHOIX DE L'AUTEUR portés dans L18.C01 le même jour : le titre du § 4 de L18.C01 ne dit plus que la question comptable renvoie au droit des biens. La dernière phrase du § 4 de ce chapitre, qui l'écrivait, dit maintenant qu'elle y touche sans s'y réduire, ce que le même § 4 rapporte du § 30 de l'énoncé de concepts (faire valoir un droit en justice n'est pas un préalable du contrôle). AUCUN TIERS n'a lu cet accord. À RELIRE PAR L'AUTEUR."
-  - "CHOIX DE L'AUTEUR DU 2026-12-25, portés le même jour. Titre du chapitre : « Ce que l'énoncé de concepts écarte de l'actif, et le commun reste une question », à la place de « Ce que la norme exclut, et ce n'est pas le commun ». Titres de section : celui du § 2 est validé ; celui du § 3 devient « L'écriture de celui qui reçoit, réglée entre entités fédérales seulement ». Hypothèse du commun, § 1 et § 4 : gardée comme test conditionnel, posé à l'entité qui tient les comptes ; titulaire, bénéficiaire, représentant et gestionnaire sont distingués d'après L6.C06 § 1 ; que l'émetteur ne puisse pas tenir un tel droit n'est plus une conclusion, c'est une question. Limites validées par l'auteur : chaque entrée de source dit ce qu'est la pièce ; les questions hors des pièces lues sont nommées comme ouvertes au § 5. Le seigneuriage est porté par L18.C01 § 3. Les lignes plus bas qui disent ces points non tranchés datent d'avant ces choix. À RELIRE PAR L'AUTEUR."
-  - "CORRECTIONS DU 2026-12-25 APRÈS AUDIT TIERS, sur le mot de l'auteur du même jour. Six corrections de lettre sont portées, chacune relue sur la pièce : l'accès général que l'entité ne peut pas régler, distingué de l'accès laissé libre, et les deux capacités qui font ensemble le contrôle (résumé, § 1, § 5) ; les restrictions de préservation, les deux conditions de l'impôt, le constat de vocabulaire sur le mot commons (§ 1, § 2) ; le bien à usage multiple reçu en don et la juste valeur en note, la règle générale des produits sans contrepartie, l'extension du § 259 (résumé, § 3, § 5) ; le transfert sans remboursement, la juste valeur de remplacement, les transferts qui ne sont pas en miroir, l'entité qui encaisse (§ 3) ; l'avertissement de l'avant-propos sur l'édition (§ 3) ; la Réserve fédérale hors de l'entité comptable et le moment où une subvention est fournie (§ 3). NE SONT PAS TRANCHÉS et attendent l'auteur : le titre du chapitre, que les rapports disent contraire au texte ; les titres des § 2 et § 3 ; le sort de l'hypothèse du commun (§ 1 et § 4), dont le titulaire, le bénéficiaire, le représentant et le gestionnaire ne sont pas distingués ; le seigneuriage, que la norme n° 7 traite en son § 305, non lu. À RELIRE PAR L'AUTEUR."
-  - "REPRISE DU 2026-12-25 : chapitre récrit en entier sur des pièces fédérales des États-Unis, entrées S4 à S9, toutes ouvertes et datées du même jour. Celles qui dépassent trente pages sont lues par sections nommées : chaque entrée dit ce qui est lu et ce qui ne l'est pas. Le chapitre ne lit pas le référentiel de l'émetteur du dispositif, qui n'est pas établi ; il lit celui du gouvernement fédéral des États-Unis."
-  - "AUCUN AUDIT TIERS sur cette version du chapitre."
-  - "TITRE PROPOSÉ PAR LE RÉDACTEUR, § 2 : « Régler l'accès marque le contrôle ; pouvoir le régler un jour ne fait pas un actif ». L'ancien titre, « Réguler n'est pas contrôler, et cela vise le barème », venait de la version antérieure ; l'énoncé de concepts fédéral dit l'inverse de sa première moitié, régler l'accès étant chez lui la marque du contrôle (§ 22, § 29, § 32). À valider ou à remplacer par l'auteur."
-  - "TITRE PROPOSÉ PAR LE RÉDACTEUR, § 3 : « L'écriture de celui qui reçoit, et la symétrie entre entités fédérales seulement ». L'ancien titre, « La symétrie de l'écriture, et elle est la partie double », n'est pas porté par les pièces lues, qui ne règlent de symétrie qu'entre deux entités fédérales. À valider ou à remplacer par l'auteur."
-  - "À RELIRE PAR L'AUTEUR : le titre du chapitre est gardé, mais sa seconde moitié, « et ce n'est pas le commun », repose désormais sur une lecture du rédacteur tenue en hypothèse au § 1, les pièces fédérales ne parlant pas des communs ; et sa première moitié dit « la norme » alors que la pièce qui porte l'exclusion est un énoncé de concepts, sans force de norme."
-  - "À RELIRE PAR L'AUTEUR, § 1 : qu'un commun délimité ne soit pas le bien en accès général que l'énoncé de concepts écarte est une lecture du rédacteur, appuyée sur L6.C06 § 1 et § 2 ; la pièce définit l'actif du seul gouvernement des États-Unis."
-  - "À RELIRE PAR L'AUTEUR, § 1 : l'absence du mot commons dans les textes fédéraux lus est relevée par recherche sur le texte extrait des exemplaires entiers, avec un contrôle de présence sur public goods, et non par lecture de toutes les pages."
-  - "À RELIRE PAR L'AUTEUR, § 2 : qu'un barème de qualification ne fasse pas de ce qu'il qualifie un actif de celui qui le tient est une lecture du rédacteur sur le § 22 de l'énoncé de concepts ; la pièce ne parle ni de barème ni d'émetteur de monnaie. La version antérieure concluait que cette voie était fermée par le texte : le chapitre ne le conclut plus."
-  - "À RELIRE PAR L'AUTEUR, § 3 : les normes lues ne décrivent que l'entité fédérale qui reçoit. Ce qu'écrirait le bénéficiaire du dispositif, et toute symétrie entre lui et l'émetteur, restent sans pièce ; le chapitre n'en tire rien."
-  - "À RELIRE PAR L'AUTEUR, § 4 : le rapprochement entre le contrôle de l'accès et le droit attaché au fonds que L6.C06 § 7 tient en hypothèse est du rédacteur. L'énoncé de concepts n'exige ni titre ni droit qu'on puisse faire valoir en justice (§ 30), ce qui borne ce rapprochement."
-  - "À VÉRIFIER : les § 258, 259, 345 et 346 de la norme n° 7 sont lus dans la rédaction que leur donne la norme n° 59, dont le § 15 place l'effet à l'exercice 2026, alors que l'avant-propos du recueil dit n'incorporer de cette norme que les exigences des exercices 2022 à 2025. Le chapitre ne dit rien de la rédaction antérieure de ces paragraphes."
-  - "NON LU : ce que la norme n° 7 dit de ce que le gouvernement donne, et la norme n° 6 à laquelle la note 14 de la norme n° 7 renvoie pour les critères d'inscription des biens donnés. Le côté de celui qui donne est laissé à L18.C01 § 3."
-  # 2026-10-02, CORRECTION ÉDITORIALE, sur le mot de l'auteur du même jour (« Oui, remets les minuscules ») : les capitales
-  # d'insistance que le chapitre mettait dans deux citations des publications de l'IPSASB sont remises en minuscules, la pièce ne les
-  # ayant pas (contrôle mécanique de l'auteur du 2026-09-30, relais-moteur/dossiers/ipsas-controle-mecanique.md ; passages du
-  # relevé ipsas-passages-L18-2026-09-30.md). Aucune publication lue par un modèle ; sigles conservés ; Fable en relais du Moteur (AD4).
-  # Statut inchangé.
-  - "RENOMMAGE CANONIQUE DU 2026-09-20. L'unité se nomme MONNAIE RÉGÉNÉRATIVE À
-     CONTREPARTIE COLLECTIVE, l'acte ÉMISSION À CONTREPARTIE COLLECTIVE (vocabulaire,
-     première occurrence L1.C20). AUCUNE SUBSTITUTION MÉCANIQUE : chaque occurrence a
-     été classée avant d'être touchée, entre QUALIFICATION DE DETTE, ABSENCE DE CRÉANCE
-     BILATÉRALE et ARCHITECTURE DU REFLUX COLLECTIF. Les occurrences qui relevaient de
-     la première ne sont pas renommées mais réécrites — « échappement à la
-     qualification de dette », « sans inscrire de dette » — parce que l'ancien nom y
-     désignait une qualification comptable et non le dispositif."
-  - "LE PÉRIMÈTRE DE CONSOLIDATION N'EST PAS ÉTABLI, et il commande la
-     section 3. Le corpus ne sait pas si l'institution émettrice et les
-     bénéficiaires appartiendraient à une même entité comptable consolidée.
-     **Si elles n'y appartiennent pas, la symétrie décrite ici ne s'annule dans
-     aucun compte** — elle reste une symétrie entre deux jeux d'états
-     financiers distincts, ce qui change sa portée sans changer son constat."
-  - "LA QUALIFICATION DU BÉNÉFICIAIRE N'EST PAS TENUE. IPSAS 47 § 18 exige que
-     le bénéficiaire CONTRÔLE ce qu'il reçoit et puisse le MESURER
-     FIABLEMENT. **Le corpus n'a jamais décrit ce que reçoit un bénéficiaire du
-     dispositif** — une unité, un droit à unité, une créance — et ne peut donc
-     pas dire si le côté bénéficiaire se comptabilise."
-  - "AUCUNE SOURCE NE RATTACHE UN DROIT RÉEL INHÉRENT À UNE ENTITÉ ÉMETTRICE
-     TIERCE. C'est la sortie nommée en L18.C01 et reprise ici : elle reste une
-     construction du corpus, non un montage attesté."
-  - "**LE CONCEPT D'`essentiel_insolvable` RENCONTRE SA FORMULATION ADVERSE LE
-     2026-09-08 PAR L18.C14, ET C'EST UN ACCORD SUR LE FAIT AVEC DÉSACCORD SUR LA
-     CONCLUSION.** La Banque mondiale écarte le prix de marché de l'eau **parce
-     que l'eau est essentielle** : « **water is an ESSENTIAL GOOD**, so while water
-     is transacted in markets, the price [...] is **almost always SUBSIDIZED** »,
-     et les fournisseurs « **do not seek to maximize profit but to provide an
-     ESSENTIAL SERVICE** ». **Elle reconnaît en outre que ces actifs ont une
-     « INTRINSIC VALUE BEYOND MONETARY CONSIDERATIONS ».** **LE CORPUS EN TIRE QUE
-     LE MARCHÉ NE SAIT PAS DIRE LA VALEUR DE L'ESSENTIEL ; L'ADVERSAIRE EN TIRE
-     QU'IL FAUT UN AUTRE ESTIMATEUR.** **Le désaccord porte sur ce qu'il convient
-     de faire, non sur ce qui est observé — et ce chapitre doit cesser de
-     présenter le fait comme une découverte faite CONTRE l'adversaire.**"
+verifications_en_attente: []
+  # 2026-12-26 : 21 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre lit, dans le référentiel comptable du gouvernement fédéral des États-Unis, ce qui sépare un actif d'un bien auquel tous ont accès et ce qu'écrit une entité qui reçoit un bien sans contrepartie ; ce référentiel n'est pas celui de l'émetteur du dispositif étudié, qui n'est pas établi. L'énoncé de concepts fédéral n° 5, qui n'est pas une norme, fait du contrôle de l'accès aux avantages d'une ressource le second caractère de l'actif : l'espace, et l'air et l'eau quand le gouvernement n'y a qu'un accès général qu'il ne peut régler, n'en sont pas, quelle que soit la dépense engagée, alors qu'un bien laissé en accès libre par celui qui garde le pouvoir de le régler en reste un, comme une ressource naturelle sous les terres fédérales, même non mesurable. Une entité fédérale qui reçoit en don une terre d'intendance ou un bien patrimonial qui n'est pas à usage multiple n'inscrit aucun montant, et les écritures des deux côtés ne sont réglées qu'entre entités fédérales. Qu'un commun n'échappe à cette exclusion que si l'entité qui tient les comptes contrôle l'accès à ses avantages, et qu'un barème ne vaille pas contrôle, sont des lectures du rédacteur, tenues en hypothèse ; à qui un droit attaché au fonds donnerait ce contrôle reste une question, et un audit tiers a porté sur ce texte le 2026-12-25."
 concepts: [communs, contrepartie_comptable]
 renvois: [L6.C06, L11.C13, L11.C16, L18.C01]
@@ -132,7 +66,7 @@ renvois: [L6.C06, L11.C13, L11.C16, L18.C01]
 
 ::etat:: **L'énoncé de concepts n° 5 définit l'actif par deux caractères, et le second est le contrôle de l'accès** [S4]. Un actif est « a resource that embodies economic benefits or services that the federal government controls » (§ 18), une ressource qui porte des avantages économiques ou des services et que le gouvernement fédéral contrôle. Le § 22 donne les deux caractères : la ressource porte des avantages ou des services utilisables à l'avenir ; le gouvernement en contrôle l'accès, et peut donc les obtenir « and deny or regulate the access of other entities », et refuser ou régler l'accès des autres entités. Les deux capacités vont ensemble : le pouvoir de régler, sans celui d'obtenir les avantages, n'y suffit pas.
 
-::etat:: **La définition ne dit rien de la mesure, et l'énoncé l'écrit lui-même** [S4]. « The definition of an asset addresses only whether an asset exists. It does not address whether the asset is measurable » (§ 19) : la définition dit seulement si un actif existe, non s'il est mesurable. La mesure vient ensuite, comme second critère de l'inscription aux états financiers (§ 5). L18.C01 § 2 porte ces critères ; L18.C01 est un brouillon, récrit le 2026-12-25, à sources ouvertes, audité par des tiers le même jour, choix de fond de l'auteur portés.
+::etat:: **La définition ne dit rien de la mesure, et l'énoncé l'écrit lui-même** [S4]. « The definition of an asset addresses only whether an asset exists. It does not address whether the asset is measurable » (§ 19) : la définition dit seulement si un actif existe, non s'il est mesurable. La mesure vient ensuite, comme second critère de l'inscription aux états financiers (§ 5). L18.C01 § 2 porte ces critères ; L18.C01, récrit le 2026-12-25, est à sources ouvertes, audité par des tiers le même jour, choix de fond de l'auteur portés.
 
 ::etat:: **Ce que l'énoncé écarte est le bien auquel le gouvernement n'a qu'un accès général, sans pouvoir le régler, quelle que soit la dépense engagée pour lui ; ce n'est ni la ressource naturelle, ni le bien laissé en accès libre par celui qui garde le pouvoir de le régler** [S4]. L'espace : « outer space is not an asset of the federal government because the government cannot deny or regulate the access of others » (§ 23), il n'est pas un actif, le gouvernement ne pouvant ni refuser ni régler l'accès des autres. Les biens publics sont donnés pour exemple au § 32. L'air et l'eau ne sont pas des actifs du gouvernement fédéral « when it has only general access to them along with all other entities, even if the government has incurred costs to help clean the environment » (§ 32), quand il n'y a qu'un accès général, comme toutes les autres entités, même s'il a engagé des dépenses pour assainir l'environnement. À l'inverse, les ressources naturelles situées sous les terres fédérales sont des actifs, le gouvernement pouvant en régler l'accès selon le droit fédéral ; elles le sont « even if they are not measurable and therefore are not candidates for recognition in the financial statements » (§ 23), même si elles ne sont pas mesurables et ne peuvent donc pas être inscrites aux états financiers. Et la gratuité de l'accès n'ôte rien : les parcs publics et les musées sont donnés pour des actifs qui rendent des services (§ 26), et la base des conclusions écrit que le gouvernement peut laisser un accès libre « without relinquishing its right to regulate or deny that access » (§ A31), sans abandonner son droit de le régler ou de le refuser.
 
@@ -176,4 +110,4 @@ renvois: [L6.C06, L11.C13, L11.C16, L18.C01]
 
 ::hypothese:: **Ce que le chapitre en tire pour le dispositif reste en hypothèse, et n'est pas dans les pièces.** Un commun n'échappe à l'exclusion que si l'entité qui tient les comptes obtient les avantages de la ressource et en règle l'accès : c'est un test, à poser entité par entité. Un barème de qualification ne donne pas, par soi, le contrôle de ce qu'il qualifie. Qu'un droit opposable à tous et attaché au fonds donne ce contrôle, et à qui, reste une question.
 
-::etat:: **Des limites bornent le tout.** Les textes lus règlent les comptes du gouvernement fédéral des États-Unis, non ceux de l'émetteur du dispositif, dont le référentiel n'est pas établi. L'énoncé de concepts n° 5 n'est pas une norme. Au-delà de trente pages, les pièces sont lues par sections, que chaque entrée de source nomme. Dans la norme n° 29, le conseil écrit qu'il n'a pas réexaminé les règles de définition, d'inscription et de mesure, et qu'il pourra le faire (§ 8 et § 53) [S5]. Ce chapitre est un brouillon ; un audit tiers a porté sur sa rédaction du 2026-12-25, ses objections de lettre sont portées, et l'auteur a tranché ses objections de fond le même jour. Deux questions restent hors des pièces lues, et le chapitre les nomme comme ouvertes : la littérature sur les ressources communes, qu'aucune pièce lue ne porte, et le régime comptable de celui qui reçoit, avec ses conditions.
+::etat:: **Des limites bornent le tout.** Les textes lus règlent les comptes du gouvernement fédéral des États-Unis, non ceux de l'émetteur du dispositif, dont le référentiel n'est pas établi. L'énoncé de concepts n° 5 n'est pas une norme. Au-delà de trente pages, les pièces sont lues par sections, que chaque entrée de source nomme. Dans la norme n° 29, le conseil écrit qu'il n'a pas réexaminé les règles de définition, d'inscription et de mesure, et qu'il pourra le faire (§ 8 et § 53) [S5]. Un audit tiers a porté sur la rédaction de ce chapitre du 2026-12-25, ses objections de lettre sont portées, et l'auteur a tranché ses objections de fond le même jour. Deux questions restent hors des pièces lues, et le chapitre les nomme comme ouvertes : la littérature sur les ressources communes, qu'aucune pièce lue ne porte, et le régime comptable de celui qui reçoit, avec ses conditions.

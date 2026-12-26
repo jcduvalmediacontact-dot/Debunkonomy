@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -22,109 +22,8 @@ sources_primaires:
     reference: "Banque mondiale, The Changing Wealth of Nations 2024. Revisiting the Measurement of Comprehensive Wealth, © 2024 International Bank for Reconstruction and Development / The World Bank, 208 pages de fichier. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-09-08 ; l'adresse inscrite est celle du dépôt de reproductibilité que le rapport imprime en tête, l'adresse de téléchargement de l'exemplaire n'ayant pas été consignée. EXEMPLAIRE, dans 2026-09-08/acquisitions-claude/ : cwon-2024-flagship.pdf (8003873 octets, SHA-256 d011d18f9ddfeeae1e93f38ac5ecfa8918766d9fab908ed00fc5e11e8f7b1bf1). C'est l'exemplaire de la source S1 de L18.C23, qui en porte d'autres sections. DROITS : « this work may be reproduced, in whole or in part, for noncommercial purposes as long as full attribution to this work is given » (page des droits). Régime retenu : citation_seule. FOLIOS : ceux de l'imprimé, page du fichier moins trois, relevés sur chaque page lue. LU EN ENTIER à la passe du 2026-12-19, pour ce chapitre : la page des droits ; la première page du résumé exécutif (p. 11) ; la page 42 et l'encadré 1.2, « ACCOUNTING FOR WATER IN CWON—CHALLENGES AND OPPORTUNITIES » (p. 42 et 43). NON LU à cette passe : tout le reste, dont la suite du résumé exécutif, le reste du chapitre 1 et le chapitre 4 sur la soutenabilité faible et forte. Passages lus, au mot. P. 11 : « At present, it is not possible to measure all the assets that support a nation’s production and consumption opportunities. Consider the example of water. » ; « Moreover, its value may be partly embedded in other assets, such as agricultural land or hydropower. It is not feasible to account for the value of water. This is also true for many other assets. » P. 42 : « the measurement of wealth is still not comprehensive, as key natural capital assets, such as water, aquaculture, and climate regulation services cannot be included due to theoretical and practical concerns. Therefore, changes in real wealth per capita cannot yet be used to make inferences about changes in welfare, but they can be used to track economic progress. » ; « By tracking changes in real comprehensive wealth per capita over time, policy makers can assess the sustainability of a nation’s progress. » ; « For these reasons, water valuation is contentious and the observed water prices are seldom a true reflection of the marginal value of water. » P. 43 : « Each approach to water valuation has its advantages and drawbacks, with the service-by-service approach being the most feasible in the short term. » CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : la réserve sur l'eau n'arrête pas la conclusion ; la même page écrit que le suivi de la richesse permet d'apprécier la soutenabilité du progrès d'une nation. L'annonce d'estimations de mauvaise qualité, que porte le rapport technique, n'est pas reprise dans les pages lues. Le résumé exécutif est une partie du rapport, non un communiqué. RELU le 2026-12-23, au mot, après audit tiers : les mêmes trois pages. Passages ajoutés, au mot. P. 11 : « Measuring and valuing water is challenging and contentious due to its physical characteristics, the way it is regulated and used within the economy, and the fact that it is an essential good. » P. 43 : « Confounding the difficulties of water valuation is that the value of water is already embedded in the value of other assets included or intended to be included in CWON. » ; « If a separate valuation of water is included in CWON, then it could be presented as a standalone value, independent of asset values, or deducted from the value of other assets. » Les références de l'encadré 1.2, page 43, portent le titre de l'article de Dietz et Neumayer (2007), « Weak and Strong Sustainability in the SEEA: Concepts and Measurement » ; c'est la seule occurrence de ces termes dans les trois pages lues."
     etat_lecture: ouverte
     date_verification: 2026-12-19
-verifications_en_attente:
-  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
-  # note). Le § 4 dit en une phrase, sous hypothèse, ce que le chapitre verse à F13, et ne dit plus ce que
-  # le falsifieur devient (question 6). « A montré » devient « dit », avec l'ancre et l'état de lecture
-  # (question 9, § 5). Ce que le bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
-  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
-  # 2 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
-  # section 1. Hors des paragraphes d'hypothèse, « adversaire » et « camp adverse » cèdent la place à la
-  # Banque mondiale et à la soutenabilité faible, résumé compris. Les comptes « quatrième source », «
-  # deuxième source », « deux sources indépendantes » et « deux fois » sont retirés (§ 5 et § 6). NON TOUCHÉ
-  # : le rapprochement avec l'essentiel insolvable et « le même fait » (§ 3), ce que F13 devient. Les lignes
-  # ci-dessous datent d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des
-  # comptes de confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
-  # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 2 du Livre 18
-  # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
-  # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : la phrase des
-  # remerciements rendue à sa place, et son assimilation à la soutenabilité faible passée en
-  # hypothèse (§ 1) ; les six énoncés quittent la balise de norme et retrouvent la lettre de la
-  # pièce : « not yet recognized » et la valeur incorporée aux terres, une approche dite
-  # impossible et deux gardées, « probably » et la phrase qui suit, le prix « problematic » et
-  # relevé dans plusieurs pays, la valeur intrinsèque du capital naturel en général (§ 2) ;
-  # l'attribution à l'auteur du rapport et non à la Banque (§ 2, § 3, § 7) ; le bilan des pièces
-  # de F13 mis à jour, sans ses phrases contradictoires, et les conditions du résultat de Solow
-  # (§ 4) ; « tractable » rendu comme l'un de deux critères (§ 5) ; ce qui est lu du rapport
-  # phare, et ce qu'il retient pour l'eau (§ 6 et § 7) ; le jugement sur le barème sorti du
-  # paragraphe d'état (§ 7) ; le résumé accordé au corps. Une erreur de la passe du 2026-12-19
-  # est corrigée : les termes de soutenabilité faible et forte ne sont pas dans S1. Les
-  # capitales ajoutées aux citations touchées sont retirées. NON TOUCHÉ, laissé à l'auteur :
-  # le titre du chapitre (« sera de mauvaise qualité ») et ceux des sections 1, 2 et 5 ; le
-  # rapprochement avec le concept d'essentiel insolvable et « le même fait » (§ 3) ; les comptes
-  # « quatrième source », « deuxième source », « deux sources indépendantes », « deux fois »
-  # (§ 5 et § 6) ; ce que F13 devient. NON INSTRUIT : la part du double compte dans l'argument,
-  # que deux auditeurs opposent au chapitre. Les lignes ci-dessous ne sont pas réécrites.
-  # PASSE DES SOURCES DU 2026-12-19, sur le mot de l'auteur du même jour : « Oui, commite et C14 ». Rédaction seule,
-  # instance 02 ; aucun état enregistré. S1 refaite ; S2 ajoutée, sur l'exemplaire que L18.C23 porte déjà.
-  - "PASSE DU 2026-12-19, À RELIRE PAR L'AUTEUR. Sept endroits où les pièces bornent le corps ont été marqués par le
-     rédacteur seul, et aucun ne vaut arbitrage. Un : le rapport a un auteur déclaré, universitaire, et sa page des
-     droits écrit que ses conclusions n'engagent pas nécessairement la Banque ; « l'institution elle-même » est à
-     borner (§ 1 et § 2). Deux : la phrase sur la mesure de la soutenabilité est dans les remerciements et décrit la
-     série (§ 1). Trois, le plus lourd : la phrase qui suit l'annonce de mauvaise qualité annonce des estimations
-     meilleures dans un avenir proche (§ 2). Quatre : l'approche usage par usage n'est pas écartée ; elle est l'une
-     des deux options qui restent (§ 2). Cinq : de comptes incomplets, la pièce tire qu'il faut valoriser davantage,
-     et elle tient que des marchés concurrentiels établissent la valeur économique (§ 2 et § 3). Six : « tractable »
-     vient après « relevant », et la pièce donne un motif de fond à son choix (§ 5). Sept : la question de ce que
-     l'édition 2024 a retenu est soldée par S2 : l'eau n'y est pas comptée, et le résumé exécutif l'écrit (§ 6 et
-     § 7)."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, SANS ÊTRE RÉÉCRITES. La première est soldée pour sa
-     question : le rapport phare est au Codex, L18.C23 en porte d'autres sections, et S2 dit ce qu'il a retenu pour
-     l'eau. La deuxième tient. La troisième est périmée pour Neumayer, ouvert par L18.C18, en brouillon, source
-     ouverte ; elle tient pour Hartwick, pour Pearce et Atkinson, que S1 cite page 7 sans que le corpus les ait
-     lus, et pour Dietz et Neumayer. La quatrième est entamée, non soldée : le résumé exécutif du rapport phare
-     garde la réserve sur l'eau, mais aucun communiqué n'est lu. La cinquième tient ; ses citations de Solow sont
-     retrouvées par script dans la pièce de L18.C16, et L18.C16 a montré depuis que la condition de Solow est une
-     borne inférieure."
-  - "TITRES ET BALISES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Le titre du chapitre et celui de la section 2 prêtent à
-     l'adversaire lui-même ce qu'écrit un auteur extérieur sous réserve, et le titre du chapitre dit « sera » là où
-     la pièce écrit « probably ». Les six énoncés du § 2 portent la balise de norme ; la pièce est une étude de
-     faisabilité. Le régime des droits de S1 était écrit libre ; L18.C23 retient citation_seule pour la même
-     clause, et cette passe s'y aligne."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C11, L18.C12, L18.C16, L18.C17, L18.C18 et
-     L18.C23 : brouillon, sources ouvertes. L18.C05, L18.C10 et L25.C01 : brouillon, sources à
-     requalifier ; L18.C13 : brouillon, source ouverte depuis sa passe du même jour, et la citation qui lui est
-     prêtée au § 5 est à la page 6 de sa pièce."
-  - "**CE N'EST PAS LE RAPPORT PHARE, C'EST UN RAPPORT TECHNIQUE PRÉPARATOIRE.**
-     Il évalue **la faisabilité** d'ajouter l'eau aux comptes ; **il ne publie
-     aucune valeur de l'eau pour aucun pays.** **Le corpus ne sait donc pas ce que
-     l'édition 2024 du rapport phare a effectivement retenu**, ni si l'eau y
-     figure. **ACQUISITION DE RANG 1 : *The Changing Wealth of Nations 2024*
-     lui-même.**"
-  - "**LE CORPUS N'A OUVERT AUCUNE DES ÉTUDES DE VALORISATION QUE CE RAPPORT
-     ÉVALUE**, ni les modèles hydrologiques mondiaux, ni la méta-analyse dont il
-     dit que les prix seraient tirés. **Il rapporte le jugement de la Banque
-     mondiale SUR sa propre littérature, non ce que cette littérature contient.**"
-  - "**LE VERSANT THÉORIQUE EST OUVERT POUR UN AUTEUR SUR QUATRE, DEPUIS LE
-     2026-09-08 AU SOIR.** **SOLOW est ouvert** (MIT WP 103, 1973, par L18.C16),
-     obtenu du dépôt institutionnel du MIT après refus de l'éditeur. **RESTENT
-     FERMÉS :** Hartwick 1977 (mur anti-robot) — le corpus n'en tient que **la
-     règle telle que la Banque mondiale l'énonce** ; Pearce et Atkinson 1993
-     (**déclaré fermé** par les registres d'accès libre) — le corpus n'en tient que
-     **l'indicateur opérationnalisé sous le nom d'épargne nette ajustée** ;
-     Neumayer, **qui porte la taxonomie faible/forte et dont aucune source libre ne
-     l'énonce de sa main** ; et Dietz et Neumayer sur la comptabilité
-     écosystémique, **mur Cloudflare déclaré et non franchi après trois
-     tentatives**. **LE CORPUS PEUT DONC JUGER LA RÈGLE ET L'INDICATEUR, ET LE
-     RAISONNEMENT DE SOLOW SEUL.**"
-  - "**LA CANDEUR RELEVÉE ICI N'EST PAS MESURÉE.** Le chapitre observe que
-     l'adversaire déclare ses limites plus nettement que le corpus ne le supposait,
-     et que c'est la deuxième fois. **DEUX OCCURRENCES NE SONT PAS UNE TENDANCE**,
-     et le corpus n'a pas examiné les publications où la même institution
-     présenterait ses résultats sans ces réserves — **notamment ses communiqués et
-     ses résumés à l'intention des décideurs, où la réserve pourrait ne pas
-     survivre.** **À VÉRIFIER, et c'est la vérification qui déciderait.**"
-  - "**LE BILAN DRESSÉ PAR CE CHAPITRE EST CORRIGÉ DANS SON CORPS LE MÊME JOUR PAR
-     L18.C16.** Il écrivait que F13 ne tenait **aucune pièce de la THÉORIE** du camp
-     adverse. **Le document de travail de Solow (MIT WP 103, 1973) a été ouvert le
-     soir même**, obtenu du dépôt institutionnel du MIT après refus de l'éditeur.
-     **ET IL DIT PLUS QUE CE CHAPITRE N'ESPÉRAIT :** Solow nomme la condition de son
-     résultat — une élasticité de substitution **non inférieure à l'unité** — la
-     qualifie de « **the educated guess at the moment** », et écrit qu'en dessous
-     « **the only level of aggregate consumption maintainable for infinite time is
-     ZERO** ». **LA CANDEUR RELEVÉE PAR CE CHAPITRE EST DONC UNE TROISIÈME
-     OCCURRENCE, ET LA PLUS FORTE** — et elle affaiblit d'autant l'accusation de
-     dissimulation que F13 porte."
+verifications_en_attente: []
+  # 2026-12-26 : 9 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre ouvre un rapport technique de 2024 de la série de la Banque mondiale sur la richesse des nations, consacré à la faisabilité d'ajouter l'eau à ses comptes, signé d'un auteur universitaire et publié sous la réserve que ses conclusions n'engagent pas nécessairement la Banque. Il en cite six énoncés : le coût de la dépletion et de la dégradation de l'eau n'est encore reconnu dans les estimations de richesse nationale d'aucun pays, la valeur de l'eau étant déjà incorporée à celle des terres ; ni le bilan de la comptabilité nationale ni les comptes de la série ne donnent une image complète du capital naturel ; des trois approches de valorisation examinées, une est dite impossible à présent et deux sont gardées ; l'approche jugée la plus faisable donnera probablement des estimations de faible qualité, le rapport en annonçant de meilleures à court terme ; le prix observé de l'eau, bien essentiel presque toujours subventionné, est une mesure problématique ; et le capital naturel a une valeur intrinsèque au-delà des considérations monétaires. Le rapport phare de 2024, lu pour trois pages, écrit qu'il n'est pas faisable de compter la valeur de l'eau et maintient que le suivi de la richesse permet d'apprécier la soutenabilité du progrès d'une nation. Le chapitre en tire, comme lecture du corpus, que le falsifieur de la soutenabilité faible reçoit une seconde pièce de la pratique de la soutenabilité faible, et que la série de la Banque mondiale déclare ses limites plus nettement que le corpus ne le supposait."
 concepts: [essentiel_insolvable, valorisation_des_communs, indicateur_de_progres, fausse_richesse, communs]
 renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16]
@@ -176,19 +75,19 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ## 4. Ce que cela apporte à F13, et ce que cela n'apporte pas
 
-::etat:: **F13 tient deux pièces de la pratique de la soutenabilité faible** — l'ouvrage de 2011 de la même série par L18.C11, ce rapport technique ici — **et deux pièces de sa théorie** : le document de travail de Solow (1973), ouvert par L18.C16, et le traité de Neumayer sur la soutenabilité faible et la soutenabilité forte, ouvert par L18.C18, tous deux en brouillon, sources ouvertes. **Restent fermés le raisonnement de Hartwick et celui de Pearce et Atkinson.** Pearce et Atkinson 1993 est déclaré fermé par les registres d'accès libre ; Dietz et Neumayer sur la comptabilité écosystémique est derrière un mur anti-robot, déclaré et non franchi le 2026-09-08.
+::etat:: **F13 tient deux pièces de la pratique de la soutenabilité faible** — l'ouvrage de 2011 de la même série par L18.C11, ce rapport technique ici — **et deux pièces de sa théorie** : le document de travail de Solow (1973), ouvert par L18.C16, et le traité de Neumayer sur la soutenabilité faible et la soutenabilité forte, ouvert par L18.C18, tous deux à sources ouvertes. **Restent fermés le raisonnement de Hartwick et celui de Pearce et Atkinson.** Pearce et Atkinson 1993 est déclaré fermé par les registres d'accès libre ; Dietz et Neumayer sur la comptabilité écosystémique est derrière un mur anti-robot, déclaré et non franchi le 2026-09-08.
 
 ::etat:: **Ce que ce bilan écrivait jusqu'au 2026-12-23.** Il portait à la fois « une pièce de sa théorie » et « Solow, Hartwick, Pearce et Atkinson, Neumayer : aucun n'est ouvert », et rangeait la taxonomie de Neumayer parmi les textes fermés : ces phrases périmées sont retirées. S1 cite Pearce et Atkinson (1993) page 7, à l'appui de l'idée que l'ignorance de la vraie valeur conduit à la surexploitation, et le corpus n'a pas lu ce texte. Les termes de soutenabilité faible et de soutenabilité forte ne figurent pas dans S1 : relevé par script le 2026-12-23 sur le texte entier, avec contrôle positif. La passe du 2026-12-19 écrivait qu'ils y figuraient au titre d'un article ; c'est dans les trois pages lues de S2 qu'ils figurent, au seul titre de l'article de Dietz et Neumayer, parmi les références de l'encadré 1.2 (p. 43).
 
-::hypothese:: **Ce que ce chapitre verse à F13.** Une pratique de la soutenabilité faible, la comptabilité de la richesse de la Banque mondiale, déclare elle-même les limites de sa mesure ; et L18.C16 § 1 et § 2, en brouillon, sources ouvertes, rapporte que la théorie déclare les siennes, Solow nommant la condition de son résultat, une élasticité de substitution non inférieure à l'unité, qu'il qualifie de « educated guess » et dont ce chapitre ne porte aucune mesure. Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-24, ce paragraphe écrivait que le falsifieur « ne peut toujours pas être tranché, mais la raison a changé », et qu'il « ne bute donc plus sur un manque de sources » : c'est retiré.
+::hypothese:: **Ce que ce chapitre verse à F13.** Une pratique de la soutenabilité faible, la comptabilité de la richesse de la Banque mondiale, déclare elle-même les limites de sa mesure ; et L18.C16 § 1 et § 2, sources ouvertes, rapporte que la théorie déclare les siennes, Solow nommant la condition de son résultat, une élasticité de substitution non inférieure à l'unité, qu'il qualifie de « educated guess » et dont ce chapitre ne porte aucune mesure. Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-24, ce paragraphe écrivait que le falsifieur « ne peut toujours pas être tranché, mais la raison a changé », et qu'il « ne bute donc plus sur un manque de sources » : c'est retiré.
 
-::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23.** Il écrivait qu'en dessous de l'unité la consommation soutenable est nulle, sans les conditions du modèle ; que F13 bute sur « une grandeur que personne ici n'a mesurée » ; et, au présent, que le corpus ignore comment le camp adverse se justifie. L18.C17, en brouillon, source ouverte, porte une méta-analyse de la substitution entre capital et énergie, qu'il déclare voisine de la grandeur de Solow et non identique.
+::etat:: **Ce que le paragraphe précédent écrivait jusqu'au 2026-12-23.** Il écrivait qu'en dessous de l'unité la consommation soutenable est nulle, sans les conditions du modèle ; que F13 bute sur « une grandeur que personne ici n'a mesurée » ; et, au présent, que le corpus ignore comment le camp adverse se justifie. L18.C17, source ouverte, porte une méta-analyse de la substitution entre capital et énergie, qu'il déclare voisine de la grandeur de Solow et non identique.
 
 ## 5. Deux rapprochements : la mesurabilité comme critère, et la répartition géographique des études
 
 ::hypothese:: **LE BIAIS DE VISIBILITÉ.** Le rapport retient deux services écosystémiques liés à l'eau parce qu'ils sont *« the most relevant and **tractable to measure** »* (p. III) [S1]. **La facilité de mesure est l'un des deux critères écrits, après la pertinence, et elle est déclarée.** **L18.C11 l'avait vu chez un adversaire, L18.C12 chez une critique, L18.C13 chez une institution intergouvernementale ; il est ici chez celui qui construit le chiffre.**
 
-::etat:: **Le critère a deux termes, et la pièce donne un motif de fond** [S1]. Elle écrit « the most relevant and tractable to measure » (p. III), puis : « The two most important services for valuation are water supply and water purification. » (p. 20), la qualité de l'eau décidant de ses usages. L18.C12 § 2, en brouillon, source ouverte, dit depuis sa passe que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle ; L18.C13 est en brouillon, source ouverte depuis sa passe du 2026-12-19.
+::etat:: **Le critère a deux termes, et la pièce donne un motif de fond** [S1]. Elle écrit « the most relevant and tractable to measure » (p. III), puis : « The two most important services for valuation are water supply and water purification. » (p. 20), la qualité de l'eau décidant de ses usages. L18.C12 § 2, source ouverte, dit depuis sa passe que la phrase qu'il cite sur le visible est rapportée par sa pièce, non soutenue par elle ; L18.C13 a sa source ouverte depuis sa passe du 2026-12-19.
 
 ::hypothese:: **Ce que le paragraphe sur le biais de visibilité écrivait jusqu'au 2026-12-23.** Il écrivait que « tractable to measure » est le critère de sélection. La mesurabilité est l'un des deux critères écrits, et le premier vient avec un motif. « Quatrième source », que ce paragraphe portait, est retiré le 2026-12-24 : L18.C13 borne sa source à une famille de méthodes sur quatre, et L18.C12 rapporte la sienne sans la soutenir. Lecture du rédacteur, à relire.
 
@@ -208,7 +107,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L25.C01, L18.C16
 
 ::etat:: **Ce n'est pas le rapport phare : c'est un rapport technique de faisabilité** [S1]. **Il ne publie aucune valeur de l'eau pour aucun pays.**
 
-::etat:: **Ce que l'édition 2024 du rapport phare a retenu pour l'eau** [S2]. Elle ne compte pas l'eau comme actif distinct : « It is not feasible to account for the value of water. » (p. 11), sa valeur y étant dite en partie incorporée à d'autres actifs. Son encadré 1.2 reprend les trois approches du rapport technique, conclut que l'approche par services est « the most feasible in the short term », et écrit qu'une valeur séparée de l'eau pourrait être présentée à part ou déduite de celle des autres actifs (p. 43). Ce chapitre n'a lu que trois pages de ce rapport ; L18.C23, en brouillon, sources ouvertes, porte d'autres sections du même exemplaire. Jusqu'au 2026-12-23, la tête de cette section écrivait que le corpus ne savait pas ce que l'édition 2024 avait retenu et inscrivait le rapport phare comme acquisition de rang 1 : c'est retiré.
+::etat:: **Ce que l'édition 2024 du rapport phare a retenu pour l'eau** [S2]. Elle ne compte pas l'eau comme actif distinct : « It is not feasible to account for the value of water. » (p. 11), sa valeur y étant dite en partie incorporée à d'autres actifs. Son encadré 1.2 reprend les trois approches du rapport technique, conclut que l'approche par services est « the most feasible in the short term », et écrit qu'une valeur séparée de l'eau pourrait être présentée à part ou déduite de celle des autres actifs (p. 43). Ce chapitre n'a lu que trois pages de ce rapport ; L18.C23, sources ouvertes, porte d'autres sections du même exemplaire. Jusqu'au 2026-12-23, la tête de cette section écrivait que le corpus ne savait pas ce que l'édition 2024 avait retenu et inscrivait le rapport phare comme acquisition de rang 1 : c'est retiré.
 
 ::etat:: **Le corpus rapporte le jugement de l'auteur du rapport sur la littérature de valorisation qu'il passe en revue** [S1], sans avoir ouvert ni les études de valorisation, ni les modèles hydrologiques, ni la méta-analyse.
 

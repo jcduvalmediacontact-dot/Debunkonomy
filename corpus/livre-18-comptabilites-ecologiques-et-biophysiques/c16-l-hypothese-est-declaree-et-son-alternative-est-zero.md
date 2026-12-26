@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -21,108 +21,8 @@ sources_primaires:
     reference: "Banque mondiale, The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, Washington, 2011, ISBN 978-0-8213-8488-6, DOI 10.1596/978-0-8213-8488-6. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-09-08 ; l'adresse n'a pas été consignée. EXEMPLAIRE, dans 2026-09-08/acquisitions-claude/ : cwon2011.pdf (2507220 octets, SHA-256 5d09de2a8db83ab02bd90cf3def239d1eb7762869a5404cfb400777e3bc3526a), 242 pages de fichier, couche de texte. DROITS : « © 2011 The International Bank for Reconstruction and Development / The World Bank » ; « All rights reserved » ; « The material in this publication is copyrighted. » Régime retenu : citation_seule. FOLIOS : ceux de l'ouvrage, page du fichier moins dix-huit, relevés en tête de chaque page lue. LU EN ENTIER à la passe du 2026-12-19 : la page des droits ; le chapitre 1, « Introduction and Main Findings » (p. 3 à 26), avec son encadré 1.1, son annexe, ses notes et sa bibliographie ; le chapeau de l'appendice D (p. 185). NON LU à cette passe : les chapitres 2 à 8, les appendices hors ce chapeau, les tableaux par pays, l'index ; les figures 1.1 à 1.3 sont des images, dont seuls les titres, les étiquettes et les notes sont lus. Passages lus, au mot. P. 8 : « Losses and degradation of natural capital may lead to irreversible changes in the provision of ecosystem services and biodiversity, and the potential for substitution is limited (for example, in the case of the ozone layer). » P. 9 : « The Hartwick rule (Hartwick 1977; Solow 1986) provides a simple rule of thumb for sustainable development in countries that depend on nonrenewable natural resources. The Hartwick rule holds that consumption can be maintained—the definition of sustainable development—if the rents from nonrenewable resources are continuously invested rather than used for consumption. But, in fact, many resource-rich developing countries do not reinvest the rents. » ; « What would total capital be if, each year since 1980, countries had invested all the resource rent in produced capital? » P. 10 : « A few of these countries have followed the Hartwick rule. » P. 11 : « However, many resource-rich countries have not followed the Hartwick rule. In fact, the greater the dependence on mineral rents, the greater the gap between actual produced capital and hypothetical capital. All countries in which rents account for 15 percent or more of GDP have underinvested. » P. 18 : « The companion to total or comprehensive wealth is adjusted net saving (ANS), also called genuine saving » ; « the potential for substitution is often limited ». P. 23 : « Comprehensive wealth accounting combines all forms of wealth into a single measure that assumes a very high degree of substitutability among different forms of capital. Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. » P. 24, note 6 : « In principle, the rents could be invested in human capital or renewable natural capital, but it is easiest to demonstrate the Hartwick counterfactual by assuming that all rents go into produced capital. » P. 185 : « Adjusted net saving is equal to gross savings minus consumption of fixed capital, plus education expenditure, minus energy depletion, mineral depletion, net forest depletion, carbon dioxide damages, and particulate matter (PM) damages. » CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : « Where Has the Hartwick Rule Been Applied? » est le titre de la figure 1.3, non d'une section ; la section s'intitule « Harnessing Natural Capital for Development ». Le constat est gradué : quelques pays ont suivi la règle, deux ont investi bien davantage, et « all » ne vaut que pour ceux dont les rentes atteignent 15 % du produit. La définition de l'épargne nette ajustée que le chapitre cite est coupée avant les dommages des particules. L'ouvrage ne nomme nulle part Pearce et Atkinson ensemble : relevé par script sur le texte entier, contrôle positif sur Hartwick ; les termes weak sustainability et strong sustainability n'y figurent pas non plus. Le même chapitre écrit que le potentiel de substitution est limité (p. 8 et 18) et que la mesure agrégée n'exprime pas les limites de la substituabilité (p. 23). Le texte de Solow que l'ouvrage cite avec Hartwick est de 1986, non celui de 1973. La page des droits écrit que les conclusions « do not necessarily reflect the views of the Executive Directors of The World Bank or the governments they represent ». RELU le 2026-12-23, au mot, après audit tiers : pages 9 à 11. Figure 1.2, d'après son titre et sa note (p. 10) : « Produced Capital Per Capita, Actual and Hypothetical, in Five Resource-Rich Countries, 2005 » ; « Hypothetical produced capital is the amount the country could have accumulated if it had followed the Hartwick rule and reinvested all resource rents since 1980. » P. 10 : « Countries falling at or below the zero line have produced capital that meets or exceeds the Hartwick rule. » RECTIFIÉ le 2026-12-23 : ce sont des grandeurs calculées dans un contrefactuel, que le corps donnait pour ce que cinq pays ont perdu. CHERCHÉ PAR MOTS le 2026-12-23, non lu : le chapitre 2 porte « Two important assets are missing: agricultural land and parts of intangible capital » (p. 37) et « ANS captures change in total wealth » (p. 41) ; le chapitre 5 porte « Hamilton and Hartwick (2005) show how to estimate a comprehensive measure of national wealth » (p. 94). Un auditeur oppose ces deux chapitres aux § 5 et § 6 du corps. LU EN ENTIER à la passe du 2026-12-24, sur décision de l'auteur du même jour : le chapitre 2, « Wealth and Changes in Wealth, 1995–2005 » (p. 27 à 50), avec son encadré 2.1, ses annexes 2.1 et 2.2, ses notes et sa référence ; le chapitre 5, « Intangible Capital and Development » (p. 93 à 104), avec ses notes et sa bibliographie. Les figures 2.1 à 2.9 et 5.1 sont des images, dont seuls les titres, les étiquettes et les notes sont lus ; les tableaux sont lus sur la couche de texte ; les formules 5.1 à 5.6 n'y sont pas lisibles et aucune n'est citée ; les pages 37 et 95 sont relues sur leur image. RESTENT NON LUS : les chapitres 3, 4, 6, 7 et 8, les appendices hors le chapeau de l'appendice D, les tableaux par pays, l'index. Passages lus, au mot. P. 37 : « ANS measures the annual change in a country’s national wealth » ; « The major difference is that comprehensive wealth includes capital gains—changes in the real prices of assets over time. » ; « ANS is measured as net national savings minus the value of environmental degradation, depletion of subsoil assets, and deforestation, and credited for education expenditures » ; « Two important assets are missing: agricultural land and parts of intangible capital (box 2.1). » ; « a worrisome trend ». P. 38 : « it is measured from the cost side, by expenditures on education, rather than as the value of the asset created » ; « ANS, therefore, puts a bound around what is necessary to achieve sustainability. » P. 39 : « if ANS is negative, then we are running down our capital stocks and reducing future social welfare; if ANS is positive, then we are adding to wealth », la phrase se poursuivant par le bien-être futur. P. 41 : « ANS captures change in total wealth, but for development, we are concerned with per capita wealth » ; « When ANS is positive, on the other hand, the signal for development is less clear. » ; « ANS does not include agricultural land and intangible capital ». P. 42 : « the wealth accounts confirm that development is a process of building wealth and shifting its composition from natural capital to produced and intangible capital ». P. 49, note 3 : « high-value ecosystem services associated with nonagricultural land, such as aesthetic services provided by natural landscapes, are missing from the wealth accounts due to lack of data ». P. 94 : « there is a risk that the intangible capital estimates derived in this book are simply a black box » ; « total or comprehensive wealth is measured as the present value of future consumption, and intangible wealth is the residual derived by subtracting physical, natural, and net financial assets from total wealth » ; « Hamilton and Hartwick (2005) show how to estimate a comprehensive measure of national wealth for a competitive economy with constant returns to scale. » ; « The intuition behind this result is clear: future consumption must be bounded by current wealth. » P. 95 : « the underlying growth theory assumes an infinite lifetime for the analysis » ; « Our total wealth estimates are therefore calculated as the present value of the current level of consumption (held constant), taken over 25 years and discounted at the pure rate of time preference, 1.5 percent. » P. 96 : « calculating a value for total wealth involves questions of judgment, including the choice of the pure rate of time preference, the elasticity of the marginal utility of consumption, and the lifetime over which present values are calculated. Alternatives to the choices we have made are clearly possible, but the calculation of the implicit rate of return on wealth provides an essential reality check for any total wealth estimates that result. » ; « Since intangible capital is measured residually, it implicitly includes all “missing” asset values. » ; « these natural assets are implicitly (and erroneously) included as part of the intangible capital for countries where these resources are important ». P. 101 : « the underlying functional form for the production function is Cobb-Douglas ». P. 102 : « This suggests that the accumulation of tangible factors—produced and natural capital—is not a significant contributor to growth in high-income economies. » CE QUE CES DEUX CHAPITRES DISENT CONTRE L'USAGE QUI ÉTAIT FAIT DE LA PIÈCE : l'épargne nette ajustée, que le corps tenait par sa seule définition, omet les terres agricoles et une part du capital immatériel, compte l'éducation par sa dépense, porte sur la richesse totale et non par tête, et la pièce dit elle-même qu'elle ne fait que borner ce que la soutenabilité demande (p. 37 à 41) ; le fondement théorique de la mesure de la richesse, ses choix de taux et d'horizon et le caractère résiduel du capital immatériel sont exposés au chapitre 5 (p. 94 à 96), que le corps disait ne pas avoir lu ; l'estimation de la fonction de production y pose la forme de Cobb-Douglas (p. 101) et ne mesure pas d'élasticité de substitution."
     etat_lecture: ouverte
     date_verification: 2026-12-24
-verifications_en_attente:
-  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
-  # note). Le § 2 dit en une phrase, sous hypothèse, ce que le chapitre verse à F13 ; « une question
-  # empirique à un paramètre » et « F13 doit être reformulé » sont retirés (question 6, § 2 et § 3). «
-  # Exactement » sort (§ 1). Les chapitres 2 et 5 de l'ouvrage de la Banque mondiale sont lus en entier, sur
-  # la pièce au disque (question 10) : le § 5 reçoit ce que le chapitre 2 écrit de l'épargne nette ajustée,
-  # les actifs qu'elle omet, sa règle de lecture et ses bornes, et le § 6 ce que le chapitre 5 écrit du
-  # fondement de la mesure de la richesse, de ses choix de taux et d'horizon, du capital immatériel calculé
-  # par résidu et de la forme de Cobb-Douglas de son estimation ; chacun se clôt par une lecture du corpus,
-  # sous hypothèse. Le § 8 et l'entrée S2 disent ce qui est lu et ce qui ne l'est pas ; aucun titre n'est
-  # touché, ni le résumé. Ce que le bloc suivant donne pour NON TOUCHÉ sur ces points est périmé.
-  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2,
-  # 3, 5 et 7 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant
-  # la section 1. Hors des paragraphes d'hypothèse, « corpus adverse » et « thèse adverse » sont retirés. Le
-  # compte « une troisième fois » est retiré (§ 3). NON TOUCHÉ : « une question empirique à un paramètre »
-  # (§ 2), « F13 doit être reformulé » (§ 3), « LA DÉFINITION du développement durable » (§ 4), le défaut de
-  # lecture prêté à L18.C11 et la règle prêtée à L20.C24 (§ 6). Les lignes ci-dessous datent d'avant ces
-  # décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de confirmations est
-  # périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
-  # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 2 du Livre 18
-  # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
-  # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : « citable » retiré de
-  # l'ouverture, le collationnement restant dû ; « non une mesure » rendu par l'appui que la
-  # note 16 déclare (§ 1) ; « valide qu'à l'unité exactement » et « sur un fil » retirés, la
-  # borne et les conditions du modèle dites (§ 2) ; « dans le cas contraire » rendu par le cas
-  # strict, lu sur l'image du feuillet 18 (§ 2) ; ce que chacune des trois pièces déclare (§ 3) ;
-  # le bilan des pièces de F13 mis à jour, Neumayer étant ouvert par L18.C18 (§ 3) ; le calcul
-  # des cinq pays rendu comme contrefactuel, « faible » et « peu suivie » rendus par le constat
-  # gradué (§ 4) ; la définition de l'épargne nette ajustée citée en entier, et la filiation
-  # dite non établie (§ 5) ; l'état de L18.C11 mis au passé (§ 6) ; le critère rendu à Rawls au
-  # corps et au résumé (§ 7) ; le compte prêté à L25.C07, qui ne l'écrit pas aujourd'hui (§ 7) ;
-  # la note de bas de page et « cinquante-trois ans » retirés, les jugements sortis des
-  # paragraphes d'état (§ 2 et § 8) ; les citations quittent la balise de norme et perdent les
-  # capitales ajoutées ; le résumé accordé au corps. NON TOUCHÉ, laissé à l'auteur : le titre du
-  # chapitre (« son alternative est zéro ») et ceux des sections 2, 3, 5 et 7 ; « une question
-  # empirique à un paramètre » (§ 2) ; « F13 doit être reformulé » et le compte « une troisième
-  # fois » (§ 3) ; « LA DÉFINITION du développement durable » comme cœur de F13 (§ 4) ; le
-  # défaut de lecture prêté à L18.C11 et la règle prêtée à L20.C24 (§ 6). NON LU : les
-  # chapitres 2 et 5 de l'ouvrage de 2011, qu'un auditeur oppose aux § 5 et § 6.
-  # Les lignes ci-dessous ne sont pas réécrites.
-  # PASSE DES SOURCES DU 2026-12-19, sur le mot de l'auteur du même jour : « Oui, commite et C16 ». Rédaction seule,
-  # instance 02 ; aucun état enregistré. S1 et S2 refaites. Solow est lu en entier ; du rapport, le chapitre 1.
-  - "PASSE DU 2026-12-19, À RELIRE PAR L'AUTEUR. Sept endroits où les pièces bornent le corps ont été marqués par le
-     rédacteur seul, et aucun ne vaut arbitrage. Un : le critère du max-min est celui de Rawls, que Solow applique
-     et critique ; ce n'est pas « son propre critère » (§ 7, résumé). Deux, le plus lourd pour F13 : la condition
-     est une borne inférieure, « no less than unity » et « at least one » ; « valide qu'à l'unité exactement » ne
-     se lit pas dans la pièce (§ 2). Trois : la conjecture est adossée aux calculs de Nordhaus et Tobin, à la note
-     16, que le chapitre n'avait pas lue (§ 1). Quatre : l'élasticité n'est pas la seule condition ; le rapport des
-     parts, la population, le recyclage et le progrès technique en sont d'autres (§ 2). Cinq : le constat du
-     rapport sur le réinvestissement des rentes est gradué (§ 4). Six : le rapport de 2011 ne nomme pas Pearce et
-     Atkinson, et la définition citée de l'épargne nette ajustée est coupée (§ 5). Sept : trois énoncés sur des
-     voisins datent de la rédaction (§ 3 et § 6)."
-  - "FAC-SIMILÉ. La pièce de Solow est une image avec une couche de texte reconnue. Les passages cités ont été lus
-     sur l'image de leur page ; le reste, sur la couche de texte, où quatre fautes de reconnaissance ont été
-     relevées dans les passages cités. Les formules et les deux figures ne sont pas lues."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, SANS ÊTRE RÉÉCRITES. La première tient : l'article
-     de 1974 n'est pas ouvert. La deuxième tient et se précise : le rapport ne nomme pas Pearce et Atkinson. La
-     troisième est périmée : L18.C18, en brouillon, source ouverte, a ouvert depuis le traité de Neumayer. Les
-     deux dernières renvoient à L18.C17, dont la passe du 2026-12-19 a borné les chiffres qu'elles rapportent."
-  - "À CHERCHER EN ACCÈS LIBRE. L'article de Solow paru en 1974. Nordhaus et Tobin (1972), que la note 16 invoque.
-     Hartwick (1977) et Solow (1986), que le rapport cite pour la règle. Pearce et Atkinson (1993)."
-  - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui du chapitre et celui de la section 2 disent l'alternative sans
-     la borne. Celui de la section 7 dit le critère propre à Solow. Celui de la section 5 attribue l'indicateur à
-     des auteurs que la pièce ne nomme pas. Celui de la section 3 porte un compte recopié à la main."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C12, L18.C17, L18.C18, L18.C23 et L26.C01 :
-     brouillon, sources ouvertes. L18.C05, L18.C10, L20.C24, L25.C01 et L25.C07 :
-     brouillon, sources à requalifier ; L18.C11, L18.C13 et L18.C14 : brouillon, sources ouvertes depuis leur passe du même jour. L20.C24 est cité au corps et absent des renvois."
-  - "**LE CORPUS LIT UN DOCUMENT DE TRAVAIL, NON L'ARTICLE PUBLIÉ.** Solow 1973
-     (MIT WP 103) contre Solow 1974 (*Review of Economic Studies*). **Aucune
-     citation retenue ici ne doit être publiée sans collationnement avec l'article
-     paru** — la rédaction d'une note de bas de page est précisément ce qui porte
-     le résultat le plus lourd du chapitre, et c'est ce qui varie le plus d'une
-     version à l'autre. **ACQUISITION DE RANG 1.**"
-  - "**HARTWICK LUI-MÊME N'EST TOUJOURS PAS OUVERT.** Le corpus lit **la règle
-     telle que la Banque mondiale l'énonce et l'applique**, non l'article de 1977.
-     **Il peut donc juger la RÈGLE et son EMPLOI ; il ne peut pas juger le
-     RAISONNEMENT de Hartwick.** Même chose pour Pearce et Atkinson : le corpus
-     tient **leur indicateur opérationnalisé**, pas leur argument."
-  - "**NEUMAYER RESTE ABSENT, ET C'EST LUI QUI PORTE LA TAXONOMIE.** La distinction
-     soutenabilité faible / forte est ce que le corpus emploie pour poser F13, et
-     **aucune source libre ne la porte de sa main.** **ACQUISITION MAINTENUE.**"
-  - "**L'ÉTAT DE LA CONJECTURE DE SOLOW EST INSTRUIT LE MÊME SOIR PAR L18.C17, ET
-     IL RESTE INCOMPLET.** Une méta-analyse de la substitution **capital-énergie**
-     est ouverte : 0,64 à court terme, 0,89 à moyen, 1,21 à long. **La présomption
-     est contredite à court terme et indécidée ailleurs.** **MAIS CE N'EST PAS LA
-     GRANDEUR DE SOLOW** — énergie et non ressources, Morishima et non sigma d'une
-     CES, horizons finis et non infini. **CE QUI RESTE DONC À ACQUÉRIR, ET C'EST
-     TOUJOURS LE RANG 1 DE CE LIVRE : une estimation portant sur les RESSOURCES en
-     général, dans une spécification comparable à celle de Solow, et postérieure à
-     2006.**"
-  - "**L'ACQUISITION DE RANG 1 INSCRITE PAR CE CHAPITRE EST FAITE LE MÊME SOIR PAR
-     L18.C17, ET LA MESURE NE SOUTIENT PAS LA PRÉSOMPTION.** Méta-analyse de
-     régression sur les estimations publiées de substitution **capital-énergie** :
-     élasticité de substitution **0,64 à court terme** (intervalle 0,40–0,89,
-     **entièrement inférieur à l'unité**), **0,89 à moyen terme** (0,64–1,14),
-     **1,21 à long terme** (0,70–1,73). **La présomption de Solow — non
-     inférieure à l'unité — est CONTREDITE à l'horizon où la mesure est la plus
-     serrée, et INDÉCIDÉE aux deux autres.** **RÉSERVE QUI COMMANDE TOUT :
-     capital-ÉNERGIE n'est pas capital-RESSOURCES, une élasticité de Morishima
-     n'est pas le sigma d'une CES, et un long terme économétrique n'est pas
-     l'infini.** **Le corpus n'a PAS mesuré la condition de Solow : il a ouvert la
-     mesure la plus voisine qui existe.**"
+verifications_en_attente: []
+  # 2026-12-26 : 11 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre verse au falsifieur de la soutenabilité faible deux pièces : le document de travail de 1973 où Solow applique entre générations le critère du max-min de Rawls à une économie dotée de ressources épuisables, et l'ouvrage de 2011 de la Banque mondiale sur la richesse des nations. De Solow, il retient que sa conclusion, selon laquelle les ressources épuisables ne renversent pas les principes de base, dépend de la présomption que l'élasticité de substitution entre les ressources et l'ensemble du travail et du capital n'est pas inférieure à l'unité, présomption qu'il nomme la conjecture éclairée du moment ; que, si le produit moyen des ressources est borné, ce qui est le cas en dessous de l'unité dans la famille de fonctions qu'il retient, aucune consommation positive ne se maintient indéfiniment ; que d'autres conditions entrent dans le résultat, sur les parts du capital et des ressources, la population, le recyclage et le progrès technique ; et que le max-min, qu'il examine sans le faire sien, perpétue la pauvreté quand le capital de départ est insuffisant. De l'ouvrage, il cite la règle de Hartwick, qui donne le maintien de la consommation pour la définition du développement durable, le calcul contrefactuel selon lequel beaucoup de pays riches en ressources n'ont pas réinvesti leurs rentes entre 1980 et 2005, et la définition de l'épargne nette ajustée, que la pièce n'attribue pas à Pearce et Atkinson. Le chapitre en tire, comme lecture du corpus, que l'hypothèse de substituabilité est déclarée par ceux qui l'emploient et que le falsifieur doit porter sur ce que vaut la conjecture."
 concepts: [essentiel_insolvable, indicateur_de_progres, valorisation_des_communs, fausse_richesse, plancher_social]
 renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01, L25.C07, L26.C01, L18.C17]
@@ -174,13 +74,13 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **F13 reproche à la soutenabilité faible de POSTULER la substituabilité sans le dire.** **Le corpus a maintenant ouvert trois pièces du camp adverse, et chacune déclare une limite que ce chapitre attendait cachée.** L18.C11 : l'ouvrage de 2011 de la Banque mondiale écrit que sa mesure *« assumes a very high degree of substitutability among different forms of capital »* [S2]. L18.C14 : un rapport technique de la même série écrit que l'estimation de la valeur de l'eau sera probablement de faible qualité, ce qui est une limite de faisabilité et non l'hypothèse de substituabilité. **Et Solow, ici, nomme la condition, la qualifie de conjecture et écrit ce qui se passe quand elle n'est pas remplie.**
 
-::hypothese:: **L'accusation de dissimulation échoue donc ici plus nettement que dans L18.C11 et L18.C14 : l'adversaire en dit PLUS que le corpus ne lui reprochait de taire.** **Ce qui reste en cause est ce que vaut la conjecture** — c'est-à-dire une grandeur mesurable dont ce chapitre ne porte aucune mesure, et dont L18.C17, en brouillon, source ouverte, porte une voisine. « F13 doit être reformulé », que ce paragraphe écrivait jusqu'au 2026-12-24, est retiré.
+::hypothese:: **L'accusation de dissimulation échoue donc ici plus nettement que dans L18.C11 et L18.C14 : l'adversaire en dit PLUS que le corpus ne lui reprochait de taire.** **Ce qui reste en cause est ce que vaut la conjecture** — c'est-à-dire une grandeur mesurable dont ce chapitre ne porte aucune mesure, et dont L18.C17, source ouverte, porte une voisine. « F13 doit être reformulé », que ce paragraphe écrivait jusqu'au 2026-12-24, est retiré.
 
-::etat:: **La phrase de la Banque mondiale est dans la seconde pièce de ce chapitre** [S2], à l'annexe de son chapitre 1 (p. 23), où la suivante la borne : « Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. » L18.C11 et L18.C14, en brouillon, ont leurs sources ouvertes depuis leur passe du 2026-12-19.
+::etat:: **La phrase de la Banque mondiale est dans la seconde pièce de ce chapitre** [S2], à l'annexe de son chapitre 1 (p. 23), où la suivante la borne : « Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. » L18.C11 et L18.C14 ont leurs sources ouvertes depuis leur passe du 2026-12-19.
 
-::etat:: **Le bilan des pièces de F13.** La théorie de Solow est ouverte ici, dans sa version de travail [S1] ; le traité de Neumayer sur la soutenabilité faible et la soutenabilité forte l'est par L18.C18, en brouillon, source ouverte. **Restent fermés le raisonnement de Hartwick et celui de Pearce et Atkinson.**
+::etat:: **Le bilan des pièces de F13.** La théorie de Solow est ouverte ici, dans sa version de travail [S1] ; le traité de Neumayer sur la soutenabilité faible et la soutenabilité forte l'est par L18.C18, source ouverte. **Restent fermés le raisonnement de Hartwick et celui de Pearce et Atkinson.**
 
-::etat:: **Ce que ce bilan écrivait jusqu'au 2026-12-23.** Il citait de L18.C14 une phrase qui n'y est plus, « deux pièces de la PRATIQUE du camp adverse et AUCUNE de sa THÉORIE », et rangeait la taxonomie de Neumayer parmi les textes fermés. L18.C14 § 4, en brouillon, sources ouvertes, écrit aujourd'hui que F13 tient deux pièces de la pratique et deux de la théorie. Jusqu'à la même date, le premier paragraphe de cette section écrivait que les trois pièces « DÉCLARENT l'hypothèse » et que la Banque mondiale « annonce que son estimation sera de mauvaise qualité ».
+::etat:: **Ce que ce bilan écrivait jusqu'au 2026-12-23.** Il citait de L18.C14 une phrase qui n'y est plus, « deux pièces de la PRATIQUE du camp adverse et AUCUNE de sa THÉORIE », et rangeait la taxonomie de Neumayer parmi les textes fermés. L18.C14 § 4, sources ouvertes, écrit aujourd'hui que F13 tient deux pièces de la pratique et deux de la théorie. Jusqu'à la même date, le premier paragraphe de cette section écrivait que les trois pièces « DÉCLARENT l'hypothèse » et que la Banque mondiale « annonce que son estimation sera de mauvaise qualité ».
 
 ## 4. La règle de Hartwick, telle que la Banque mondiale l'énonce
 
@@ -206,7 +106,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::hypothese:: **Ce chapitre tient cet indicateur pour celui de Pearce et Atkinson, opérationnalisé pour chaque pays ; aucune pièce lue ici n'établit cette filiation.** **Le corpus tient donc l'INSTRUMENT sans l'ARTICLE** — il peut examiner ce que l'indicateur compte et ce qu'il omet, il ne peut pas examiner l'argument qui l'a justifié. L'édition 2024 du même rapport cite ces auteurs dans une note, ce qui ne suffit pas à l'établir.
 
-::etat:: **La filiation n'est donc pas portée par la pièce de ce chapitre.** L'édition de 2024, pièce de L18.C23, en brouillon, sources ouvertes, cite Pearce et Atkinson (1993) dans une note sur une règle d'épargne, à la page 31 de son fichier : relevé par script, passage non relu à cette passe.
+::etat:: **La filiation n'est donc pas portée par la pièce de ce chapitre.** L'édition de 2024, pièce de L18.C23, sources ouvertes, cite Pearce et Atkinson (1993) dans une note sur une règle d'épargne, à la page 31 de son fichier : relevé par script, passage non relu à cette passe.
 
 ::etat:: **Le chapitre 2 de l'ouvrage dit ce que l'indicateur mesure, et ce qui lui manque** [S2]. Il le définit comme l'épargne nationale brute corrigée des variations annuelles du volume de toutes les formes de capital, et écrit : « ANS measures the annual change in a country’s national wealth » (p. 37) ; ANS abrège *adjusted net saving*, l'épargne nette ajustée. Tel qu'il est calculé à l'échelle mondiale, l'indicateur s'en écarte : « ANS is measured as net national savings minus the value of environmental degradation, depletion of subsoil assets, and deforestation, and credited for education expenditures » ; « Two important assets are missing: agricultural land and parts of intangible capital (box 2.1). » (p. 37). L'encadré 2.1 précise que le capital humain y entre par son coût : « it is measured from the cost side, by expenditures on education, rather than as the value of the asset created » (p. 38). Et la mesure de la richesse globale s'en distingue par un autre trait : « The major difference is that comprehensive wealth includes capital gains—changes in the real prices of assets over time. » (p. 37).
 
@@ -218,7 +118,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ## 6. Ce que L18.C11 avait laissé dans un document qu'il avait ouvert
 
-::etat:: **L18.C11 a ouvert ce rapport le 2026-09-08 et en a tiré l'aveu de substituabilité.** **À sa première rédaction, il n'en avait lu ni l'énoncé de la règle, ni le passage qui la calcule, ni la définition de l'indicateur** — trois passages du même document. L18.C11, en brouillon, source ouverte, porte aujourd'hui l'énoncé de la règle dans ses vérifications.
+::etat:: **L18.C11 a ouvert ce rapport le 2026-09-08 et en a tiré l'aveu de substituabilité.** **À sa première rédaction, il n'en avait lu ni l'énoncé de la règle, ni le passage qui la calcule, ni la définition de l'indicateur** — trois passages du même document. L18.C11, source ouverte, porte aujourd'hui l'énoncé de la règle dans ses vérifications.
 
 ::hypothese:: **C'est un défaut de lecture, non de procédure, et il faut le nommer comme tel.** **Le corpus est allé chercher dans ce rapport ce qu'il y cherchait — un aveu — et a laissé le reste.** **La règle qui en sort rejoint celle que L20.C24 a dû s'appliquer le même jour** : **quand un document est ouvert pour un motif, ce qu'il contient d'autre n'est pas lu, et le corpus ne le sait pas.**
 
@@ -250,7 +150,7 @@ renvois: [L11.C13, L18.C05, L18.C10, L18.C11, L18.C12, L18.C13, L18.C14, L25.C01
 
 ::etat:: **Hartwick et Pearce & Atkinson restent fermés, et l'article de Hamilton et Hartwick que le chapitre 5 de l'ouvrage cite n'est pas ouvert.** Le corpus tient la règle et l'indicateur **tels que la Banque mondiale les énonce et les calcule**, non les arguments qui les ont établis.
 
-::etat:: **Et ce chapitre ne dit pas ce que vaut aujourd'hui la conjecture de Solow.** Il la déclarait en 1973 « the educated guess at the moment » [S1]. Ce chapitre ne porte aucune estimation empirique de cette élasticité ; L18.C17, en brouillon, source ouverte, porte une méta-analyse de la substitution entre capital et énergie, qui n'est pas la grandeur de Solow.
+::etat:: **Et ce chapitre ne dit pas ce que vaut aujourd'hui la conjecture de Solow.** Il la déclarait en 1973 « the educated guess at the moment » [S1]. Ce chapitre ne porte aucune estimation empirique de cette élasticité ; L18.C17, source ouverte, porte une méta-analyse de la substitution entre capital et énergie, qui n'est pas la grandeur de Solow.
 
 ::hypothese:: **C'est, pour ce chapitre, la question qui pèse le plus sur F13** — Solow ayant écrit qu'en dessous de l'unité, dans son modèle, aucune consommation positive ne se maintient indéfiniment — **et elle prime sur les autres acquisitions de ce livre.** D'autres conditions que l'élasticité entrent dans son résultat (§ 2).
 

@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S2
@@ -119,7 +119,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 
 # Instruments socioculturels et droits coutumiers : ce que l'IPBES en retient, et son avertissement sur l'intégration par le haut
 
-::etat:: Ce chapitre lit, dans le chapitre 6 de l'évaluation méthodologique que la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature (2022), les sous-sections qui évaluent les instruments sociaux et culturels et les instruments de droits coutumiers, et celle qui compare les quatre familles d'instruments, avec leurs tableaux et leur figure. **Il établit ce que ces deux familles contiennent, ce que l'évaluation y retient, et l'avertissement qu'elle donne sur leur combinaison avec d'autres instruments.** L18.C27 et L18.C29, en brouillon, s'étaient imposé cette lecture : tant que le corpus n'aurait pas examiné ces deux familles, il ne pourrait pas soutenir que son instrument est nécessaire. **Ce chapitre décharge cette obligation au niveau de l'évaluation, non au niveau des travaux qu'elle évalue.**
+::etat:: Ce chapitre lit, dans le chapitre 6 de l'évaluation méthodologique que la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature (2022), les sous-sections qui évaluent les instruments sociaux et culturels et les instruments de droits coutumiers, et celle qui compare les quatre familles d'instruments, avec leurs tableaux et leur figure. **Il établit ce que ces deux familles contiennent, ce que l'évaluation y retient, et l'avertissement qu'elle donne sur leur combinaison avec d'autres instruments.** L18.C27 et L18.C29 s'étaient imposé cette lecture : tant que le corpus n'aurait pas examiné ces deux familles, il ne pourrait pas soutenir que son instrument est nécessaire. **Ce chapitre décharge cette obligation au niveau de l'évaluation, non au niveau des travaux qu'elle évalue.**
 
 ::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31 § 4, vérifié, écrit, sur la même pièce ouverte chez lui, que « les mécanismes d'autorité, de consentement et de contrôle ne constituent pas, par eux-mêmes, des instruments de financement », et que « L18.C30 en donne la lecture détaillée ». Le § 2 la donne.
 
@@ -137,7 +137,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 
 ::etat:: **Deux autres instruments de cette famille touchent le dispositif.** De la certification : « Certification could better contribute to sustainability goals if targeted on areas of high nature conservation value (Hole et al., 2005), and social and economic development priorities. » (folio 29) [S2] ; le ciblage que la pièce demande porte sur les deux, et ce paragraphe coupait la phrase jusqu'au 2026-12-24 avant sa seconde moitié. De la responsabilité sociale des entreprises : peu de progrès a été obtenu dans l'engagement des entreprises pour la protection de la diversité biologique, « partly because corporate social responsibility activities are often detached from everyday business operations » (folio 30) [S2] ; la raison est donnée pour partielle.
 
-::hypothese:: **Ce second constat est un argument pour le dispositif.** Ce qui échoue, c'est ce qui reste à côté de l'activité ; un instrument qui agit dans le mécanisme monétaire lui-même n'est pas détachable des opérations quotidiennes. L18.C26 § 3, en brouillon, rapporte sur pièce, ouverte là-bas, que les valeurs de marché l'emportent quand l'arbitrage est inévitable.
+::hypothese:: **Ce second constat est un argument pour le dispositif.** Ce qui échoue, c'est ce qui reste à côté de l'activité ; un instrument qui agit dans le mécanisme monétaire lui-même n'est pas détachable des opérations quotidiennes. L18.C26 § 3 rapporte sur pièce, ouverte là-bas, que les valeurs de marché l'emportent quand l'arbitrage est inévitable.
 
 ## 2. La famille des droits coutumiers, et ce qu'elle contient
 
@@ -153,9 +153,9 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C26, L18.C27, L18.C29, L24.C06]
 
 ::etat:: **L'évaluation écrit la difficulté d'intégration** : ces instruments « are not always well-integrated across sectors leading to policy incoherence and hindering institutional transformation » [S2]. **Et elle nomme le risque de la combinaison** : la reconnaissance légale est déterminante, mais les combiner avec d'autres types d'instruments « might have adverse effects especially if integration happens in a top-down fashion » [S2].
 
-::hypothese:: **L'avertissement vise ce qui est imposé d'en haut à une gouvernance locale, et il atteint le dispositif dans la mesure où la qualification locale n'y a pas la main.** Un dispositif monétaire défini globalement et appliqué à des actes qualifiés localement s'y expose : si le barème et la qualification descendent tout faits sur ceux qui tiennent ces instruments, c'est une intégration par le haut, et la source dit qu'elle peut nuire. Si la qualification se décide au plus près de l'acte, l'avertissement ne l'atteint pas de la même façon. La subsidiarité est la réponse que le corpus se donne ; il ne l'a pas encore écrite, et la pièce ne la propose pas : le guide de la même évaluation la nomme une fois, sans la lier à cet avertissement (L18.C31 § 3, en brouillon, source ouverte). Ce paragraphe écrivait jusqu'au 2026-12-24 qu'un tel dispositif est une intégration par le haut « par sa forme même » : c'est retiré, et L18.C31 § 3 porte la même lecture que celui-ci.
+::hypothese:: **L'avertissement vise ce qui est imposé d'en haut à une gouvernance locale, et il atteint le dispositif dans la mesure où la qualification locale n'y a pas la main.** Un dispositif monétaire défini globalement et appliqué à des actes qualifiés localement s'y expose : si le barème et la qualification descendent tout faits sur ceux qui tiennent ces instruments, c'est une intégration par le haut, et la source dit qu'elle peut nuire. Si la qualification se décide au plus près de l'acte, l'avertissement ne l'atteint pas de la même façon. La subsidiarité est la réponse que le corpus se donne ; il ne l'a pas encore écrite, et la pièce ne la propose pas : le guide de la même évaluation la nomme une fois, sans la lier à cet avertissement (L18.C31 § 3, source ouverte). Ce paragraphe écrivait jusqu'au 2026-12-24 qu'un tel dispositif est une intégration par le haut « par sa forme même » : c'est retiré, et L18.C31 § 3 porte la même lecture que celui-ci.
 
-::etat:: **Le corpus écrivait que « trois sources indépendantes disent la même chose » : il le retire.** Les trois passages qu'il rapprochait — la recentralisation que L18.C29 § 3 rapporte, la participation de façade que L18.C26 § 5 rapporte, et l'avertissement lu ici — viennent de la même évaluation, de son chapitre 4 et de son chapitre 6 ; ils sont concordants, non indépendants. L18.C29 et L18.C26 sont des brouillons, et ces pièces y sont ouvertes.
+::etat:: **Le corpus écrivait que « trois sources indépendantes disent la même chose » : il le retire.** Les trois passages qu'il rapprochait — la recentralisation que L18.C29 § 3 rapporte, la participation de façade que L18.C26 § 5 rapporte, et l'avertissement lu ici — viennent de la même évaluation, de son chapitre 4 et de son chapitre 6 ; ils sont concordants, non indépendants. Ces pièces sont ouvertes dans L18.C29 et dans L18.C26.
 
 ::hypothese:: **Ils disent pourtant tous trois qu'un flux ou une règle descendant sur une gouvernance locale peut la déplacer.** Le corpus doit établir ce qui, dans son dispositif, l'en empêcherait, et il n'a rien écrit.
 

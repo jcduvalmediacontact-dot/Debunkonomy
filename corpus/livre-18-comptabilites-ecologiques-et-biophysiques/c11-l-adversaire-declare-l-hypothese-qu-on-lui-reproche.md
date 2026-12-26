@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -16,113 +16,8 @@ sources_primaires:
     reference: "Banque mondiale, The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, Washington, 2011, ISBN 978-0-8213-8488-6, DOI 10.1596/978-0-8213-8488-6. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-09-08 ; l'adresse n'a pas été consignée. EXEMPLAIRE, dans 2026-09-08/acquisitions-claude/ : cwon2011.pdf (2507220 octets, SHA-256 5d09de2a8db83ab02bd90cf3def239d1eb7762869a5404cfb400777e3bc3526a), 242 pages de fichier, couche de texte ; le dernier folio imprimé est 221, et l'entrée d'origine écrivait 148 pages. C'est l'exemplaire de la source S2 de L18.C16. DROITS : « © 2011 The International Bank for Reconstruction and Development / The World Bank » ; « All rights reserved » ; « The material in this publication is copyrighted. Copying and/or transmitting portions or all of this work without permission may be a violation of applicable law. » Régime retenu : citation_seule. FOLIOS : ceux de l'ouvrage, page du fichier moins dix-huit, relevés en tête de chaque page lue. LU EN ENTIER à la passe du 2026-12-19 : la page des droits ; le chapitre 1, « Introduction and Main Findings » (p. 3 à 26), avec son encadré 1.1, son annexe, ses notes et sa bibliographie ; le chapeau de l'appendice D (p. 185). NON LU : les chapitres 2 à 8, dont le chapitre 5 qui porte la méthode d'estimation de la richesse totale ; les appendices hors ce chapeau ; les tableaux par pays ; l'index. Les figures du chapitre 1 sont des images, dont seuls les titres, les étiquettes et les notes sont lus. Passages lus, au mot. P. 3 : « we set forth broad wealth accounts for over 120 countries for the years 1995, 2000, and 2005 » ; « measuring changes in wealth permits us to measure the sustainability of development ». P. 4 : « The measure of total (or comprehensive) wealth is built upon the intuitive notion that current wealth must constrain future consumption. » ; « This asset is measured as a residual, the difference between total wealth and produced and natural capital. » P. 6 : « For countries dependent on nonrenewable natural capital, transforming natural capital into other forms of wealth is the path to sustainable development. » P. 8 : « the potential for substitution is limited (for example, in the case of the ozone layer) ». P. 16 : « Constructing detailed wealth accounts for 152 countries on a regular basis that are comparable both across countries and over time is a daunting task. » P. 17 : « Fully accounting for the value of these ecosystem services would not add to the wealth of nations but would change the composition ». P. 18 : « it differs in key ways from produced and intangible capital » ; « Losses of natural capital may lead to irreversible changes, and the potential for substitution is often limited. While produced and intangible capital share these characteristics to some degree—for example, provision of public goods, and limited substitutability—the danger of irreversible change is far less than for natural capital. If produced capital is damaged or destroyed, it can usually be replaced. » ; « The companion to total or comprehensive wealth is adjusted net saving (ANS), also called genuine saving ». P. 19 : « The rule for interpreting ANS is simple: if ANS is negative, then we are running down our capital stocks and future well-being will suffer; if ANS is positive, then we are adding to wealth and future well-being. » P. 21 : « Annex: Missing Natural Capital and Ecosystem Services » ; « As a result, the value of natural capital is underestimated, and for certain countries this omission can be significant. » P. 23 : « If this value were included, it would likely increase the share of natural capital in total wealth, especially in high-income countries. » ; « Public goods, such as carbon storage and biodiversity, pose special challenges and are not well represented in the wealth accounts. » ; « This is certainly an underestimate because it does not include other ecosystem services that protected areas may provide, such as tourism, which is often far more economically valuable than the agricultural alternative, and biodiversity, whose value we do not know. » ; « Comprehensive wealth accounting combines all forms of wealth into a single measure that assumes a very high degree of substitutability among different forms of capital. Such a measure does not convey the very real limits to substitutability, impending thresholds for natural capital, or possible irreversibilities and catastrophic events. Given the poor state of many of the world’s ecosystems, these are serious concerns » ; « In addition, economic sustainability is not the same as human well-being. » ; « despite the limitations, the report recommends comprehensive wealth as one useful indicator of economic performance ». CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : la richesse totale n'y est pas la somme de trois capitaux mesurés ; le capital intangible est un reste, et la méthode du total est renvoyée au chapitre 5, non lu. La section sur la substituabilité est la dernière de l'annexe du chapitre 1 ; le corps du même chapitre écrit les limites de la substitution (p. 8 et p. 18), et conclut pourtant de l'agrégat sans cette réserve (p. 3 et p. 19). Le même chapitre tient la transformation du capital naturel en d'autres richesses pour la voie du développement durable (p. 6) ; les termes weak sustainability et strong sustainability ne figurent pas dans l'ouvrage (relevé par script sur le texte entier, avec contrôle positif). L'annexe nomme davantage d'omissions que le chapitre n'en relève : minéraux, pêcheries, eau, services de régulation, et elle donne le sens de l'écart pour plusieurs. La phrase sur l'indicateur utile rapporte la recommandation d'un rapport tiers ; elle ne dit ni qu'il ne doit jamais être seul, ni trois grandeurs à publier ensemble. Le nombre de cent quarante-six pays n'est pas dans le chapitre lu, qui écrit plus de cent vingt et cent cinquante-deux. La page des droits écrit que l'ouvrage est un produit des services de la Banque, dont les conclusions « do not necessarily reflect the views of the Executive Directors of The World Bank or the governments they represent ». Les capitales que le chapitre met dans les citations ne sont pas de la pièce. RELU le 2026-12-23, au mot, après audit tiers, sur le même exemplaire ; les pages données sont les folios imprimés, FOLIO = PAGE DU FICHIER MOINS 18. La phrase de la page 23 porte un renvoi que le chapitre du corpus avait retiré : « Given the poor state of many of the world’s ecosystems, these are serious concerns (Millennium Ecosystem Assessment 2003). ». Même page, du service esthétique des paysages naturels : « embodied in nonagricultural land values » ; « The value of this important service of natural capital is not included in the comprehensive wealth accounts due to a lack of data. ». « Wetland ecosystem services and the recreational value of water bodies are at least partly captured in land and produced capital » (p. 22). LU le 2026-12-23 dans le chapitre 2, qui reste non lu pour le reste : la page 41 en entier, « If ANS is negative, it is clearly an indication that wealth is declining. When ANS is positive, on the other hand, the signal for development is less clear. » ; « ANS does not include agricultural land and intangible capital ». CHERCHÉ PAR MOTS dans l'annexe 2.1 : « The world wealth database for 1995 included 124 countries; over time, data for 28 additional countries became available and country coverage for 2000 and 2005 expanded to 152 countries. » (p. 44). « 146 countries », cherché sur le texte entier des 242 pages du fichier, n'y figure pas."
     etat_lecture: ouverte
     date_verification: 2026-12-19
-verifications_en_attente:
-  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
-  # note). Le résumé est ramené à quatre phrases (question 12). La section 6 dit en une phrase, sous
-  # hypothèse, ce que le chapitre verse à F13, et ne dit plus ce que F13 devient ; son titre est accordé
-  # (question 6). La conséquence pour le barème passe sous hypothèse, introduite comme lecture du corpus
-  # pour son dispositif, avec sa condition (question 7). « Avait établi » et « mot pour mot » sortent,
-  # l'état de lecture des chapitres cités est corrigé (question 9). Ce que le bloc suivant donne pour NON
-  # TOUCHÉ sur ces points est périmé.
-  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2,
-  # 4 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
-  # section 1. Hors des paragraphes d'hypothèse, « adversaire » et « camp adverse » cèdent la place à la
-  # Banque mondiale et à la soutenabilité faible, résumé compris. Le compte « quatre fois » est retiré (§
-  # 7). NON TOUCHÉ : le titre de la section 6 et ce que F13 devient, « mot pour mot », « légitimement », et
-  # le reste du résumé. Les lignes ci-dessous datent d'avant ces décisions : ce qu'elles disent des titres,
-  # de « l'adversaire » et des comptes de confirmations est périmé, le reste demeure laissé à l'auteur.
-  # L'état n'est pas enregistré.
-  # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 1 du Livre 18
-  # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
-  # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : le nombre de pays et
-  # les années sont ceux de la pièce, « en vigueur » devient « publiée », « additionne »
-  # est retiré (§ 1) ; la déclaration est située dans l'annexe dès le paragraphe qui la cite,
-  # et la citation de la page 23 reprend son renvoi à une évaluation tierce (§ 2) ; la page
-  # 41 du chapitre 2, lue, entre au § 2 ; le compte des omissions est corrigé (§§ 4 et 6).
-  # NON TOUCHÉ, et laissé à l'auteur : le titre du chapitre et ceux des sections, « ce
-  # n'était pas caché », « la proposition centrale de la soutenabilité forte », « jamais
-  # seul » et « mot pour mot », « légitimement », ce que F13 devient, et le résumé.
-  # L'état n'est pas enregistré.
-  # PASSE DES SOURCES DU 2026-12-19, sur le mot de l'auteur du même jour : « Oui, commite et C11 ». Rédaction seule,
-  # instance 02 ; aucun état enregistré. S1 refaite ; le chapitre 1 de l'ouvrage est lu en entier.
-  - "PASSE DU 2026-12-19, À RELIRE PAR L'AUTEUR. Six endroits où la pièce borne le corps ont été marqués par le
-     rédacteur seul, et aucun ne vaut arbitrage. Un : la richesse totale n'est pas la somme de trois mesures ; le
-     capital intangible est un reste (§ 1). Deux, le plus lourd pour F13 : la déclaration de ce que l'agrégat
-     suppose est en annexe, et le corps du même chapitre conclut de l'agrégat par une règle simple, sans cette
-     réserve (§ 2 et § 6). Trois : le même chapitre tient la transformation du capital naturel pour la voie du développement
-     durable ; « soutenabilité forte » est une qualification du corpus (§ 3). Quatre : l'annexe nomme plus de trois
-     omissions, et donne le sens de l'écart pour plusieurs (§ 4 et § 6). Cinq : « one useful indicator » n'est pas
-     la règle des trois publications ; « mot pour mot » ne tient pas à la lettre (§ 5). Six : le nombre de cent
-     quarante-six pays n'est pas dans le chapitre lu, et l'entrée d'origine donnait 148 pages à l'ouvrage (§ 1). Ce
-     nombre est celui que la pièce de L18.C14 donne, page 4, pour l'édition de 2021."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, SANS ÊTRE RÉÉCRITES. La première est périmée pour
-     Solow, ouvert par L18.C16, et pour Neumayer, ouvert par L18.C18, tous deux en brouillon, sources ouvertes ;
-     elle tient pour Hartwick et pour Pearce et Atkinson. La deuxième tient : l'édition de 2024 est la pièce de
-     L18.C23, en brouillon, sources ouvertes, et aucun énoncé de méthode n'a été recoupé contre elle. La troisième
-     tient. La quatrième cite la pièce de L18.C12, dont la passe a montré que la phrase y est rapportée, sous
-     « it has been argued that », et coupée. La cinquième cite la pièce de L18.C14, ouverte par sa passe du même
-     jour : ses trois fragments sont aux pages II et III de la pièce, et la phrase qui suit le premier annonce
-     des estimations de meilleure qualité. La sixième est soldée pour la lecture : le chapitre 1 est lu en entier ; son
-     troisième point attribue l'indicateur à Pearce et Atkinson, que l'ouvrage ne nomme pas ensemble."
-  - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui de la section 2 dit une section là où la pièce a une
-     sous-section d'annexe. Celui de la section 4 dit que la source chiffre l'omission ; elle n'en chiffre aucune."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L11.C13, L18.C12, L18.C16, L18.C18 et L18.C23 : brouillon,
-     sources ouvertes. L12.C01, L17.C05, L18.C01, L18.C10, L20.C24, L24.C05 et L26.C10 : brouillon,
-     sources à requalifier ; L18.C14 : brouillon, sources ouvertes depuis sa passe du même jour. La règle des trois publications est invoquée au § 5 sans renvoi : L18.C10 et L26.C10
-     la nomment."
-  - "**LE VERSANT THÉORIQUE DU CORPUS ADVERSE RESTE ABSENT, ET CE CHAPITRE NE LE
-     REMPLACE PAS.** Solow, Hartwick, Pearce et Atkinson, Neumayer ne sont pas
-     ouverts. **Ce chapitre tient la PRATIQUE de la soutenabilité faible, pas sa
-     THÉORIE** — la règle de Hartwick n'y est lue que sous sa forme appliquée.
-     **Une tentative d'acquisition du texte de Neumayer sur cette norme même a
-     échoué le 2026-09-08 contre un contrôle automatisé de navigateur, non
-     franchi.**"
-  - "**L'ÉDITION LUE DATE DE 2011 ET LA SÉRIE A CONTINUÉ.** Des éditions
-     postérieures existent, dont un rapport technique de 2024 acquis le même jour
-     et non ouvert. **Les chiffres cités ici sont datés ; les énoncés de méthode
-     doivent être revérifiés contre l'édition courante avant tout usage
-     citable.**"
-  - "**AUCUN CHIFFRE DE RICHESSE N'EST REPRIS PAR CE CHAPITRE.** Il lit des
-     ÉNONCÉS DE MÉTHODE et une admission d'hypothèse. **Il n'établit rien sur le
-     niveau ou la composition de la richesse d'un pays**, et le corpus ne doit
-     pas s'en autoriser pour avancer un montant."
-  - "**CONVERGENCE ÉTABLIE LE 2026-09-08 PAR L18.C12, ET ELLE VIENT DU CAMP
-     OPPOSÉ À CELUI DE CE CHAPITRE.** Ce chapitre a lu un adversaire déclarer que
-     la biodiversité est « **whose value we do not know** ». **La critique
-     écologique de la valorisation dit la même chose en la retournant contre
-     l'instrument** : « **monetary valuation privileges the VISIBLE AND KNOWN
-     [...] over what is INVISIBLE AND UNKNOWN**, [...] lend[ing] itself to the
-     **underestimation of values** ». **LA NORME CRITIQUÉE ET SA CRITIQUE
-     S'ACCORDENT DONC SUR LE FAIT**, et divergent seulement sur ce qu'il faut en
-     conclure. **C'est un accord entre adversaires, et il vaut mieux qu'une
-     confirmation par un allié.**"
-  - "**SECONDE OCCURRENCE DU MÊME PHÉNOMÈNE, ÉTABLIE LE 2026-09-08 PAR L18.C14, ET
-     ELLE PORTE SUR LA MÉTHODE DU CORPUS AUTANT QUE SUR SON ADVERSAIRE.** Ce
-     chapitre avait trouvé l'hypothèse de substituabilité **déclarée** par
-     l'adversaire au lieu d'être cachée. **Le rapport technique de 2024 sur l'ajout
-     de l'eau déclare de la même manière que sa seule méthode réalisable produira
-     « probably LOW-QUALITY ESTIMATES », que les variations d'un lieu à l'autre y
-     seront « HIDDEN », et que le coût de la dépletion de l'eau n'est reconnu
-     « IN ANY COUNTRY ».** **DEUX FOIS, LE CORPUS A OUVERT UN ADVERSAIRE EN
-     S'ATTENDANT À DÉMASQUER UNE HYPOTHÈSE, ET A TROUVÉ UNE HYPOTHÈSE PUBLIÉE.**
-     **BORNAGE OBLIGATOIRE : deux occurrences ne sont pas une tendance, et LES DEUX
-     DOCUMENTS SONT TECHNIQUES.** **Le corpus n'a pas vérifié si ces réserves
-     survivent dans les communiqués et les résumés aux décideurs — or c'est là que
-     le chiffre agit.**"
-  - "**CE CHAPITRE A OUVERT UN DOCUMENT ET N'EN A LU QU'UNE PAGE, ET C'EST ÉTABLI LE
-     MÊME JOUR PAR L18.C16.** Il est allé chercher dans le rapport de 2011 **un
-     aveu de substituabilité** — qu'il a trouvé — **et a laissé dans le même
-     document TROIS PIÈCES qu'il cherchait ailleurs** : **(1)** l'énoncé de la règle
-     de Hartwick, attribué « Hartwick 1977 ; Solow 1986 », avec la définition entre
-     tirets — « **consumption can be maintained — THE DEFINITION OF SUSTAINABLE
-     DEVELOPMENT** » ; **(2)** une section entière qui TESTE l'application de la
-     règle, avec contrefactuel chiffré sur cinq pays et le constat que « **many
-     resource-rich developing countries do not reinvest the rents** » ; **(3)** la
-     définition opératoire de **l'épargne nette ajustée**, qui est l'indicateur de
-     Pearce et Atkinson calculé pour chaque économie. **DÉFAUT DE LECTURE, NON DE
-     PROCÉDURE.** **RÈGLE : quand un document est ouvert POUR UN MOTIF, ce qu'il
-     contient d'autre n'est pas lu, et le corpus ne le sait pas** — même forme que
-     la négligence que L20.C24 a dû s'appliquer le même jour."
+verifications_en_attente: []
+  # 2026-12-26 : 10 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre lit le premier chapitre, annexe comprise, d'un ouvrage de 2011 de la Banque mondiale sur la comptabilité de la richesse, première pièce de la soutenabilité faible que le corpus ait ouverte pour son falsifieur de l'incommensurabilité. L'annexe écrit que réunir toutes les formes de richesse en une mesure unique suppose un très haut degré de substituabilité, et que cette mesure ne rend compte ni des limites à la substituabilité, ni des seuils, ni des irréversibilités possibles ; le corps du chapitre conclut de l'agrégat par une règle simple, sans cette réserve. La pièce distingue le capital naturel des autres formes, dit la biodiversité et les biens publics mal représentés, et rapporte qu'un rapport tiers tient l'agrégat pour un indicateur utile. Le chapitre dit, sous hypothèse, ce que cette lecture verse au falsifieur : l'hypothèse que le corpus tenait pour cachée est écrite par l'institution qui publie l'agrégat."
 concepts: [valorisation_des_communs, indicateur_de_progres, fausse_richesse]
 renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12, L18.C14, L18.C16]
@@ -192,7 +87,7 @@ renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12
 
 ::hypothese:: **Le corpus rapproche cette phrase de la règle des trois publications** arrêtée le 2026-09-08 : pression physique absolue multidimensionnelle, empreinte importée, ratio — **les trois ensemble, jamais le ratio seul.** **Le camp adverse et le corpus arrivent à la même règle d'emploi en partant de deux positions opposées sur la commensurabilité.** **C'est le résultat le plus inattendu de ce chapitre, et il vaut mieux qu'une victoire.**
 
-::etat:: **Ce que la phrase citée dit, et ce qu'elle ne dit pas** [S1]. Elle rapporte la recommandation d'un rapport tiers, celui de Stiglitz, Sen et Fitoussi (2009), et écrit « one useful indicator » (p. 23) ; elle n'écrit ni que cet indicateur ne doit jamais être seul, ni trois grandeurs à publier ensemble. La règle des trois publications est celle du corpus, que L18.C10, en brouillon, source ouverte, et L26.C10, vérifié, nomment ; L17.C05 est en brouillon, source à requalifier.
+::etat:: **Ce que la phrase citée dit, et ce qu'elle ne dit pas** [S1]. Elle rapporte la recommandation d'un rapport tiers, celui de Stiglitz, Sen et Fitoussi (2009), et écrit « one useful indicator » (p. 23) ; elle n'écrit ni que cet indicateur ne doit jamais être seul, ni trois grandeurs à publier ensemble. La règle des trois publications est celle du corpus, que L18.C10, source ouverte, et L26.C10, vérifié, nomment ; L17.C05 est en brouillon, source à requalifier.
 
 ::hypothese:: **« Mot pour mot », que le paragraphe d'hypothèse précédent écrivait jusqu'au 2026-12-24, ne tenait pas à la lettre et est retiré.** La pièce et le corpus se rejoignent sur un point : un agrégat de richesse est un indicateur utile parmi d'autres. La forme en trois publications et l'interdit du ratio seul ne sont pas dans la pièce. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
@@ -208,7 +103,7 @@ renvois: [L11.C13, L12.C01, L17.C05, L18.C01, L18.C10, L24.C05, L26.C10, L18.C12
 
 ::etat:: **Il ne tient pas la théorie de la soutenabilité faible.** La règle de Hartwick n'y est lue que **sous sa forme appliquée** — un contrefactuel calculé pour des pays riches en ressources — et non dans le texte qui la fonde. **Solow, Hartwick, Pearce et Atkinson, Neumayer restent à ouvrir.**
 
-::etat:: **Ce bilan date de la rédaction.** Solow est ouvert par L18.C16, sur son document de travail de 1973, et le traité de Neumayer par L18.C18 : tous deux en brouillon, sources ouvertes au 2026-12-19. Hartwick (1977) et Pearce et Atkinson (1993) restent fermés ; l'ouvrage lu ici ne nomme pas ces deux derniers ensemble.
+::etat:: **Ce bilan date de la rédaction.** Solow est ouvert par L18.C16, sur son document de travail de 1973, et le traité de Neumayer par L18.C18 : tous deux à sources ouvertes au 2026-12-19. Hartwick (1977) et Pearce et Atkinson (1993) restent fermés ; l'ouvrage lu ici ne nomme pas ces deux derniers ensemble.
 
 ::etat:: **Il ne reprend aucun chiffre de richesse.** Le chapitre lit des énoncés de méthode et une admission d'hypothèse ; **il n'établit rien sur le niveau ou la composition de la richesse d'un pays.**
 

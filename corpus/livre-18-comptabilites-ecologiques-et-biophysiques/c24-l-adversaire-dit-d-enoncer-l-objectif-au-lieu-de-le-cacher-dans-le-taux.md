@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -17,94 +17,8 @@ sources_primaires:
     reference: "Eric Neumayer (London School of Economics), Weak versus Strong Sustainability. Exploring the Limits of Two Opposing Paradigms, Edward Elgar Publishing, ISBN 978-1-03532-789-8, chapitre 2 « Sustainable development: conceptual, ethical, and paradigmatic foundations », p. 8 à 49, DOI du chapitre 10.4337/9781035327898-2. Cinquième édition d'après la préface, lue à la passe de L18.C18 ; l'année de publication n'est pas dans les pages lues, et les mots de l'entrée précédente sur une révision rédigée en 2024 ne sont pas dans ce chapitre : ils sont au chapitre 3, que L18.C20 porte. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-09-08 depuis elgaronline.com, chaque page portant « Downloaded from https://www.elgaronline.com/ at 09/08/2026 » ; relu en entier le 2026-12-19. EXEMPLAIRE, dans 2026-09-08/acquisitions-claude/ : neumayer-9781035327898-chapter2.pdf (841295 octets, SHA-256 08a4dee259a659475c64a2982fcc95e5fcb66a366fafdc7b0d908af898624daa), 42 pages, couche de texte. DROITS : « This is an open access work distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International » license, mention portée au bas de chaque page. Régime retenu : citation_seule — la clause NoDerivatives interdit l'œuvre dérivée, le corpus cite avec attribution et n'incorpore pas. FOLIOS : ceux de l'imprimé, relevés sur chacune des quarante-deux pages, 8 à 49. LU : le chapitre entier, sections 2.1 à 2.5 et notes (p. 48-49). La première lecture, le 2026-09-08, n'avait porté que sur les sections 2.4.4 et 2.4.5, p. 41 à 46. NON LUS : les équations 2.1 à 2.3, que la couche de texte rend illisibles ; la courbe de la figure 2.1 (p. 22), qui est une image ; aucun des travaux que le chapitre examine, dont Nordhaus (1999) et Sterner et Persson (2008). Les autres chapitres du livre ne relèvent pas de cette entrée. Passages lus, au mot. P. 8 : « should really be about the substitutability of natural capital rather than about the right rate of discount » ; « development is defined here to be sustainable if it does not decrease the capacity to provide non-declining per capita utility for infinity ». P. 9 : « There is no value independent of human valuation in the definition of sustainability used here. » P. 14 : « Ignoring, to a large extent, intra-generational distributional issues makes the analysis much easier. » P. 15 : « In terms of political economy, this assumption is utterly naive, of course. » P. 24 : « WS is built upon the assumption that natural capital is either abundant or substitutable both as an input into the production of consumption goods and services and as a provider of direct utility. » P. 26 : « the essence of SS is that it regards natural capital as fundamentally non-substitutable through other forms of capital ». P. 27 : « If the flows from these forms of natural capital are used, then their regenerative capacity must not be exceeded, so that their environmental function remains intact » ; « In Chapter 4, I shall argue that the second interpretation of SS is more plausible. » P. 28 : « it cannot substitute for a declining stock of directly utility-relevant renewable resources and a rising stock of pollution. Such a position is often derived from a normative rights-based theory of inter-generational justice. » P. 32 : « much higher than the international policy targets », mots de Nordhaus (2019) que l'auteur cite. P. 35 : « I shall argue that the likely non-substitutability of natural capital loss inflicted by climate change provides the most persuasive criticism of Nordhaus’s approach. » P. 37 : « the discount rate, which has an overwhelming impact on the economics of climate change ». P. 41 : « has dismissed this case for stringent emission abatement as largely speculative » ; « they fail to deal with what I regard as the weakest point of Nordhaus’s approach, namely, the assumption of substitutability of natural capital ». P. 42 : « They presume that environmental benefits are likely to increase relative to other benefits in the economy » ; « The developmental benefits from dam construction, for example, are likely to depreciate over time as superior technologies become available. » ; « Note the words de facto: formally, the same uniform discount rate is applied to all values; it is rather the values that appreciate or depreciate, respectively, before they are uniformly discounted to present values. » ; « Sterner and Persson (2008) use Nordhaus’s model with modifications, showing that under the assumption that the supply of environmental services is negatively affected by climate change and that environmental services enter a utility function with a constant relative risk aversion, then much more aggressive emission reductions will follow from Nordhaus’s model, despite using the same discount rate as Nordhaus does. » ; « The Krutilla–Fisher approach and related arguments go some way in departing from the substitutability paradigm. » P. 43 : « At the same time, the approach still assumes some form of substitutability. Not surprisingly, proponents of SS, with their belief in the non-substitutability of natural capital, go all the way and represent the opposite extreme to Nordhaus’s computations. » ; « a consensus is emerging (see IPCC 2021) that it will lead to or at least can lead to », et la liste de onze dommages qui suit. P. 44 : « climate change must be contained as much as possible regardless of the costs of doing so (Spash 2002) » ; « The proponents of SS regard the disturbance of the global atmospheric cycle as a harm to future generations that cannot be compensated for by higher consumption, even if future generations are materially much better off. » ; « Of course, such an argument must ultimately rest on a normative judgement. This is for two reasons. First, there is no way of knowing future generations’ preferences. » ; « His recommendation to those who want to limit climate change because of perceived limits to the substitutability of natural capital is that they should not mess around with the discount rate to achieve the desired outcome but should argue for the desired outcome explicitly and directly. This becomes clear from the following quotation (Nordhaus 1999, p. 145): ». P. 45 : « The best approach will generally be to identify the long-term objective and to directly override market decisions or conventional benefit–cost tests to achieve the ultimate goals. Focusing on ultimate objectives shows trade-offs explicitly, makes the cost of violating benefit–cost rules transparent, and allows public decisionmakers to weigh options explicitly rather than allowing technicians to hide the choices in abstruse arguments. », mots de Nordhaus (1999) que l'auteur cite ; « Whether and how to act against climate change cannot be decided on the basis of ‘hard numbers’ because there are no ‘hard numbers’ when it comes to climate change. » ; « there is no ‘right’ discount rate, particularly not for such long time spans as those relevant to climate change (that is, several centuries) » ; « need to go beyond arguing for a low discount rate and make the case for limited or even zero substitutability of certain forms of natural capital impacted by climate change » ; « independently of the issue of substitutability of natural capital ». P. 46 : « The upshot is that resting one’s case on a low discount rate alone is utterly unconvincing. » ; « I also contend that the non-substitutability issue is much closer to the real concerns of people. » P. 47 : « should therefore mainly be about the substitutability of natural capital, not about the ‘correct’ rate of discount ». LU ET NON EMPLOYÉ : les raisons de s'engager pour le développement soutenable, le problème d'incohérence temporelle et les deux malentendus (p. 16-23) ; l'approche de Nordhaus et la formule de Ramsey (p. 32-35) ; la critique par le taux d'actualisation, dont la revue Stern (p. 35-40) ; la critique par les issues extrêmes (p. 40-41). CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : le chapitre fait du résultat obtenu à taux inchangé celui de la soutenabilité forte ; la pièce le range parmi des approches qui supposent encore une substituabilité, et place la soutenabilité forte à l'extrême opposé. Le chapitre dit de cesser de discuter le taux ; la pièce n'écarte que l'argument du taux seul, tient le taux pour décisif dans le calcul et nomme une seconde voie, l'assurance contre la catastrophe. Le chapitre lit dans la citation de Nordhaus une autorisation ; la pièce rapporte un conseil de méthode de 1999 à des contradicteurs dont les limites sont dites perçues, et donne l'optimum propre de Nordhaus, plus de trois degrés en 2100. La non-substituabilité est, dans la pièce, une thèse à plaider pour certaines formes de capital naturel, non un acquis. L'auteur est lui-même du côté de cette critique sur le climat. Les gras que le chapitre met dans les citations ne sont pas de la pièce. RELU le 2026-12-24, après audit tiers, sur le même exemplaire du chapitre 2. Passages ajoutés, au mot. P. 33 : « The social discount rate r should be equal to the sum of the pure rate of time preference ρ and the product of the elasticity of the marginal utility of consumption […] and the per capita growth rate of consumption », formule 2.3, dite de Ramsey, dont la couche de texte ne rend pas les symboles. P. 41 : « The discussions about the ‘correct’ discount rate to use and the possibility of truly catastrophic climate change damages are important ones, but they fail to deal with what I regard as the weakest point of Nordhaus’s approach, namely, the assumption of substitutability of natural capital. » P. 42 : « They presume that environmental benefits are likely to increase relative to other benefits in the economy – for example, because future richer people will appreciate relatively more environmental amenities if the income elasticity of demand for environmental amenities is bigger than 1 » ; « Krutilla and Fisher also presume that some of the benefits from environmental destruction are likely to depreciate over time. » ; « Sterner and Persson (2008) use Nordhaus’s model with modifications, showing that under the assumption that the supply of environmental services is negatively affected by climate change and that environmental services enter a utility function with a constant relative risk aversion, then much more aggressive emission reductions will follow from Nordhaus’s model, despite using the same discount rate as Nordhaus does. » P. 43 : « While not every effect of climate change will be detrimental to natural capital, a consensus is emerging (see IPCC 2021) that it will lead to or at least can lead to » ; dernier terme de la liste : « an increase in the potential transmission of infectious diseases like malaria and yellow fever ». P. 45 : « Of course, the two lines of argumentation can, in principle, be combined with each other. » RECTIFIÉ le 2026-12-24 : le corps ne dit plus que le travail de 2008 obtient le résultat de la soutenabilité forte, ni qu'il inverse une conclusion, ni que la liste des dommages est portée telle quelle ; les présomptions de Krutilla et Fisher sont rendues avec leur « likely »."
     etat_lecture: ouverte
     date_verification: 2026-12-19
-verifications_en_attente:
-  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
-  # note). « A établi » et « a donné » deviennent « pose sous hypothèse » et « rapporte », avec leurs ancres
-  # (question 9, § 3). « La plus défendable » et « exactement » sortent, la lecture étant dite comme celle
-  # du corpus pour son dispositif (question 7, § 3). Ce sur quoi la position du corpus repose, que le § 4
-  # pose, est porté ouvert à la synthèse du livre (question 11). À la fin de la section 6, objection de fond
-  # inscrite ouverte, sans réponse, ni résolue ni déplacée, d'après l'audit contradictoire du chapitre
-  # (question 8) : le coût d'opportunité réel d'une émission sans dette. Ce que le bloc suivant donne pour
-  # NON TOUCHÉ sur ces points est périmé.
-  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 1,
-  # 3 et 5 disent ce que la pièce porte ; la thèse de l'ancien titre est au corps, sous hypothèse, avant la
-  # section 1, et Nordhaus n'y est nommé que pour ce que la pièce rapporte de lui. Le compte « la cinquième
-  # fois » est retiré (§ 3). NON TOUCHÉ : « le corpus doit cesser de discuter le taux » (§ 1), la «
-  # troisième voie » d'un barème à valeur relative croissante (§ 2), « l'autorisation par le camp opposé »,
-  # sous hypothèse (§ 3), l'usage des conventions contre l'objection (§ 5). Les lignes ci-dessous datent
-  # d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et des comptes de
-  # confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas enregistré.
-  # CORRECTIONS DE LETTRE DU 2026-12-24, après les trois audits tiers du lot 4 du Livre 18
-  # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du 2026-12-23.
-  # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : les débats sur le
-  # taux et sur la catastrophe dits importants par la pièce (ouverture) ; « le démontre »
-  # rendu par la phrase de la pièce, sur un modèle modifié, et « le résultat de la
-  # soutenabilité forte » retiré (§ 1) ; les deux voies dites combinables (§ 1) ; les
-  # présomptions de Krutilla et Fisher rendues avec « likely » et « some of » (§ 2) ; la
-  # liste des dommages rendue avec sa réserve et « potential transmission » (§ 4) ; la
-  # composition du taux d'après la formule 2.3 (§ 5) ; « qui inverse une conclusion » retiré
-  # (§ 6) ; le résumé ramené à quatre phrases et accordé au corps. NON TOUCHÉ, laissé à
-  # l'auteur : le titre du chapitre et ceux des sections 1 et 5, dont « un résultat
-  # inverse » ; « le corpus doit cesser de discuter le taux » (§ 1) ; la « troisième voie »
-  # d'un barème à valeur relative croissante (§ 2) ; « l'autorisation par le camp opposé »
-  # et la « condition posée par l'adversaire » (§ 3) ; l'usage des conventions contre
-  # l'objection (§ 5). NON INSTRUIT sur ce dossier : Nordhaus (1999, 2019), Sterner et
-  # Persson (2008), Krutilla et Fisher (1975), le rapport d'évaluation de 2021. Les lignes
-  # ci-dessous ne sont pas réécrites.
-  # PASSE DES SOURCES DU 2026-12-19, sur le mot de l'auteur du même jour : « Oui, commite et C24 ». Rédaction seule,
-  # instance 02 ; aucun état enregistré. S1 refaite sur le chapitre 2 du livre, lu en entier.
-  - "PASSE DU 2026-12-19, À RELIRE PAR L'AUTEUR. Cinq endroits où la pièce borne le corps ont été marqués par le
-     rédacteur seul, et aucun ne vaut arbitrage. Un : la pièce range le résultat de Sterner et Persson dans une
-     position intermédiaire, qui suppose encore une substituabilité, et non dans celle de la soutenabilité forte (§ 1).
-     Deux : elle nomme deux voies pour qui veut agir et n'écarte que l'argument du taux seul ; dire de cesser de
-     discuter le taux va plus loin qu'elle (§ 1). Trois : la non-substituabilité y est une thèse à plaider pour
-     certaines formes de capital naturel, non un acquis (§ 1). Quatre : la recommandation de Nordhaus est un conseil
-     de méthode de 1999 à des contradicteurs, et la pièce rapporte que son propre optimum dépasse trois degrés en
-     2100 ; y lire une autorisation va plus loin qu'elle (§ 3). Cinq : l'auteur du traité est lui-même du côté de la
-     critique par la non-substituabilité, et il décrit la soutenabilité forte comme l'extrême opposé (§ 4)."
-  - "LA DEUXIÈME VÉRIFICATION ANCIENNE CI-DESSOUS EST SOLDÉE ET N'EST PAS RÉÉCRITE : les sections 2.1 à 2.4.3 sont lues
-     depuis cette passe, et le § 6 du corps porte les définitions. Restent non lues les équations 2.1 à 2.3 et la
-     courbe de la figure 2.1, que la couche de texte de l'exemplaire ne rend pas."
-  - "UNE PHRASE CORRIGÉE. Le § 5 écrivait que l'auteur ferme la section par les deux énoncés : il ouvre par eux sa
-     dernière section, 2.4.5 (p. 45)."
-  - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Le titre du chapitre dit que l'adversaire dit d'énoncer l'objectif : la
-     pièce rapporte un conseil à des contradicteurs. Celui de la section 1 dit un résultat inverse : la pièce dit des
-     réductions bien plus fortes. Celui de la section 4 fait de la position décrite celle du corpus."
-  - "RENVOIS À VOIR. La troisième vérification ancienne inscrit Sterner et Persson (2008) en acquisition : L18.C28
-     porte depuis un document de travail des mêmes auteurs daté de 2007, en brouillon, source ouverte depuis sa
-     passe du 2026-12-19 ; que ce soit le même travail que celui que la pièce cite n'est pas vérifié. Le § 3 écrit « la
-     cinquième fois » : ce compte, recopié à la main, n'a pas été recompté. CRITERE-L25 renvoie au registre, non relu
-     à cette passe, et l'affirmation du § 2 selon laquelle le corpus n'a jamais examiné cette famille de barèmes n'est
-     pas vérifiée."
-  - "L'ENTRÉE PRÉCÉDENTE DISAIT LA RÉVISION RÉDIGÉE EN 2024 : ces mots ne sont pas dans le chapitre 2. Ils sont au
-     chapitre 3 (p. 102), que L18.C20 porte, source ouverte. L'année de publication de la cinquième édition n'est pas
-     dans les pages lues."
-  - "**LA CITATION DE NORDHAUS EST UNE CITATION DE SECONDE MAIN, ET C'EST LA
-     PIÈCE LA PLUS LOURDE DU CHAPITRE.** Elle est rapportée dans l'ouvrage lu,
-     avec sa référence — une publication de 1999, page 145. **Le corpus ne l'a
-     pas vérifiée à sa source, et il ne connaît pas son contexte immédiat.**
-     **Avant tout usage qui déciderait, elle doit être ouverte** : une phrase
-     méthodologique de 1999 peut avoir été nuancée ou abandonnée par son auteur
-     dans les vingt-cinq années suivantes. **ACQUISITION DE RANG 1.**"
-  - "**LE CORPUS N'A LU NI LES DÉFINITIONS DE L'OUVRAGE NI SON EXPOSÉ DES DEUX
-     PARADIGMES**, qui sont dans les sections 2.1 et 2.3 non ouvertes. **Il
-     emploie donc depuis six chapitres les termes de cet auteur sans avoir lu la
-     page où il les pose.** **C'est une dette de lecture qui s'accumule, et elle
-     est sur le disque.**"
-  - "**LE RÉSULTAT DE STERNER ET PERSSON EST RAPPORTÉ SANS SES CONDITIONS
-     CHIFFRÉES.** L'ouvrage indique que ces auteurs obtiennent des réductions
-     d'émissions bien plus fortes en modifiant le modèle de Nordhaus, à taux
-     d'actualisation inchangé, sous deux hypothèses — que l'offre de services
-     environnementaux soit atteinte par le changement climatique, et que ces
-     services entrent dans une fonction d'utilité à aversion relative au risque
-     constante. **Ni l'ampleur du déplacement ni les valeurs de paramètres ne
-     sont rapportées.** **Le corpus tient la DIRECTION du résultat, non sa
-     taille.** **ACQUISITION DE RANG 1 : Sterner et Persson, 2008.**"
-  - "**LA LISTE DES DOMMAGES ÉCOLOGIQUES EST RAPPORTÉE D'APRÈS UN RÉSUMÉ DE
-     L'ÉTAT DE LA SCIENCE, ET LE CORPUS N'EN A OUVERT AUCUNE PIÈCE.** L'auteur
-     l'introduit par la formule d'un consensus émergent et renvoie au rapport
-     d'évaluation de 2021 du groupe intergouvernemental sur le climat. **Le
-     corpus reproduit une liste, non des résultats.**"
+verifications_en_attente: []
+  # 2026-12-26 : 10 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre lit en entier le chapitre 2 du traité d'Eric Neumayer, qui définit les deux paradigmes de la soutenabilité et prend le changement climatique pour étude de cas. La pièce tient les débats sur le taux d'actualisation et sur les dommages catastrophiques pour importants, mais juge que le point le plus faible de l'approche de Nordhaus est l'hypothèse de substituabilité du capital naturel ; elle rapporte un travail qui, sur le modèle de Nordhaus modifié et au même taux, obtient des réductions d'émissions bien plus fortes, et range ce résultat, avec l'approche de Krutilla et Fisher où les valeurs environnementales s'apprécient vraisemblablement avec le revenu, dans une position intermédiaire qui suppose encore une substituabilité. Elle rapporte la recommandation de Nordhaus, datée de 1999, d'énoncer l'objectif de long terme et d'écarter directement le test coûts-bénéfices plutôt que de jouer sur le taux, écrit que la position de la soutenabilité forte repose en dernier ressort sur un jugement normatif, qu'il n'y a ni chiffres durs ni taux correct, et que plaider un taux bas seul ne convainc pas : il faut plaider la substituabilité limitée de certaines formes de capital naturel, ou l'assurance contre la catastrophe, les deux pouvant se combiner. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le désaccord ne se joue pas sur le taux, qu'une famille de barèmes à valeur relative croissante existe, et que le dispositif doit déclarer son objectif et publier ce que l'écart au calcul coûte."
 concepts: [essentiel_insolvable, valorisation_des_communs, regle_contre_discretion, qualification_regenerative, indicateur_de_progres]
 renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
@@ -136,7 +50,7 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 
 ::hypothese:: **CETTE VOIE EST DISPONIBLE POUR LE CORPUS, ET ELLE A UN PRIX QU'IL FAUT DIRE.** **Elle donne le résultat sans exiger l'énoncé de non-substituabilité que L18.C20 a déclaré non falsifiable.** **Elle demande seulement que la valeur relative du capital naturel croisse — proposition empirique, contestable, et donc discutable.** **Son prix est qu'elle SUPPOSE ENCORE UNE SUBSTITUABILITÉ**, comme l'auteur le note : elle dit que le capital naturel devient plus difficile à substituer avec le temps, non qu'il ne l'est pas.
 
-::etat:: **L18.C20, cité ci-dessus, est en brouillon ; sa source est ouverte depuis sa passe du 2026-12-19**, qui borne la formule : la pièce y dit non falsifiables les deux paradigmes pris dans leur généralité, et renvoie la question aux formes particulières de capital naturel (L18.C20 § 1).
+::etat:: **La source de L18.C20, cité ci-dessus, est ouverte depuis sa passe du 2026-12-19**, qui borne la formule : la pièce y dit non falsifiables les deux paradigmes pris dans leur généralité, et renvoie la question aux formes particulières de capital naturel (L18.C20 § 1).
 
 ::hypothese:: **ET ELLE A UNE CONSÉQUENCE DIRECTE SUR LE BARÈME.** **Un barème dont la valeur relative croît avec la richesse est une famille de barèmes possible, distincte de celle qui pose un seuil absolu.** **Le corpus n'a jamais examiné cette famille**, et elle relie la valorisation des communs à une grandeur observable — l'élasticité-revenu de la demande d'aménités — plutôt qu'à une convention. **À porter à CRITERE-L25 comme une troisième voie.**
 
@@ -152,7 +66,7 @@ renvois: [L18.C18, L18.C20, L18.C21, L18.C22, L24.C07, L12.C01, L11.C30]
 
 ::hypothese:: **LE CORPUS EN TIRE POUR SON DISPOSITIF UNE FORME DÉFENDABLE, ET ELLE EST EXIGEANTE.** **Un dispositif qui déclare son objectif, qui assume d'écarter le calcul coûts-bénéfices, et qui PUBLIE CE QUE CET ÉCART COÛTE, satisfait la prescription de celui qu'il conteste.** **Un dispositif qui présenterait son barème comme la traduction d'un optimum calculé la violerait — et se placerait dans le rôle du technicien qui cache le choix.** **La règle contre la discrétion cesse ici d'être une préférence du corpus : elle est la condition posée par l'adversaire pour que le débat soit loyal.**
 
-::hypothese:: **Parler d'une autorisation donnée par le camp opposé, et d'une condition posée par l'adversaire, va plus loin que la pièce.** Elle rapporte un conseil de méthode, adressé à des contradicteurs dont Nordhaus ne reprend pas la prémisse ; elle ne dit pas qu'il tient pour légitime d'écarter le test, et son propre optimum reste celui du calcul. La citation reste de seconde main. L18.C20 et L18.C21, cités ci-dessus, sont en brouillon, sources ouvertes depuis le 2026-12-19 ; la passe de L18.C20 borne ce que ce paragraphe lui fait établir (L18.C20 § 2). Le titre du chapitre a dit « l'adversaire » jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
+::hypothese:: **Parler d'une autorisation donnée par le camp opposé, et d'une condition posée par l'adversaire, va plus loin que la pièce.** Elle rapporte un conseil de méthode, adressé à des contradicteurs dont Nordhaus ne reprend pas la prémisse ; elle ne dit pas qu'il tient pour légitime d'écarter le test, et son propre optimum reste celui du calcul. La citation reste de seconde main. L18.C20 et L18.C21, cités ci-dessus, ont leurs sources ouvertes depuis le 2026-12-19 ; la passe de L18.C20 borne ce que ce paragraphe lui fait établir (L18.C20 § 2). Le titre du chapitre a dit « l'adversaire » jusqu'au 2026-12-24. Lecture du rédacteur à la passe du 2026-12-19, à relire.
 
 ## 4. Ce sur quoi la position du corpus repose, dit sans détour
 

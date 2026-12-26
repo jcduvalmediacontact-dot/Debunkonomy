@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-25
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S4
@@ -201,7 +201,7 @@ renvois: [L1.C11, L1.C15, L1.C18, L1.C31, L5.C07, L10.C04, L10.C06, L11.C03, L11
 
 ::hypothese:: **Ce qui reste de l'objection.** F10 tient : une réforme des subventions est disponible en droit ; le rapport la dit difficile et incertaine dans ses effets, ce qui affaiblit l'arithmétique de l'objection sans la lever ; et le corpus n'a conduit aucune comparaison d'instruments.
 
-::etat:: **Ce que ce chapitre ne porte pas, et qu'il nomme.** Les bases de données dont le rapport tire ses agrégats — le suivi des subventions aux énergies fossiles de l'Institut international du développement durable et de l'Organisation de coopération et de développement économiques (OCDE), les estimations de soutien à l'agriculture de l'OCDE, EarthTrack, les données de transactions de LSEG et l'outil ENCORE — ne sont pas ouvertes. L'histoire des tentatives de réforme des subventions n'est pas au dossier : combien, sur quelle période, défaites par quels mécanismes ; le rapport n'en donne pas. Le motif de l'échec de la cible internationale de suppression des incitations dommageables, que L18.C15 § 4 rapporte et que L18.C26 instruit, deux brouillons, sources ouvertes, n'est pas établi ici. Les chapitres 1, 3 et 5 du rapport ne sont pas lus en entier.
+::etat:: **Ce que ce chapitre ne porte pas, et qu'il nomme.** Les bases de données dont le rapport tire ses agrégats — le suivi des subventions aux énergies fossiles de l'Institut international du développement durable et de l'Organisation de coopération et de développement économiques (OCDE), les estimations de soutien à l'agriculture de l'OCDE, EarthTrack, les données de transactions de LSEG et l'outil ENCORE — ne sont pas ouvertes. L'histoire des tentatives de réforme des subventions n'est pas au dossier : combien, sur quelle période, défaites par quels mécanismes ; le rapport n'en donne pas. Le motif de l'échec de la cible internationale de suppression des incitations dommageables, que L18.C15 § 4 rapporte et que L18.C26 instruit, sources ouvertes, n'est pas établi ici. Les chapitres 1, 3 et 5 du rapport ne sont pas lus en entier.
 
 ::hypothese:: **Ce qui reste ouvert.** Si l'écart mesure une insuffisance d'allocation ou une insuffisance d'instrument. L26.C05 § 1, vérifié, source ouverte, rapporte que l'année où les renouvelables sont devenus la première source de croissance de l'approvisionnement énergétique mondial, toutes les sources ont augmenté : réorienter des flux financiers ne met aucune installation à l'arrêt, et le falsifieur F14, proposé sur ce fondement, n'est pas arbitré. L1.C18 § 5, vérifié, tient l'additionnalité en ressources réelles pour la condition que L1.C31 énonce pour le dispositif entier. C'est là que L1.C31 situe le déplacement de F10 ; ce chapitre le nomme et ne l'instruit pas.
 

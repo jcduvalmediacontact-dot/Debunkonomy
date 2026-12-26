@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-24
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S1
@@ -23,126 +23,8 @@ sources_primaires:
     reference: "Eric Neumayer (London School of Economics), Weak versus Strong Sustainability. Exploring the Limits of Two Opposing Paradigms, Edward Elgar Publishing, ISBN 978-1-03532-789-8, chapitre 5 « Measuring weak sustainability », p. 125 à 145, DOI du chapitre 10.4337/9781035327898-5. Cinquième édition d'après la préface, lue à la passe de L18.C18 ; l'année de publication n'est pas dans les pages lues. OUVERT PAR TÉLÉCHARGEMENT DIRECT le 2026-09-08 depuis elgaronline.com, chaque page portant « Downloaded from https://www.elgaronline.com/ at 09/08/2026 » ; lu en entier à la passe de L18.C22, le 2026-12-19, et relu le même jour pour les p. 125 et 131. EXEMPLAIRE, dans 2026-09-08/acquisitions-claude/ : neumayer-9781035327898-chapter5.pdf (481650 octets, SHA-256 3eb29651aaa099b5fde4f5b2c4fb2eb1f6c8764b5672c2633039228dca3250d3), 21 pages, couche de texte. DROITS : « This is an open access work distributed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International » license. Régime retenu : citation_seule. Rappelé ici pour les seuls chiffres qu'il rapporte de l'édition de 2021 des comptes de la Banque mondiale, que le corpus n'a pas ouverte. Passages lus, au mot. P. 125 : « the most recent World Bank data published as part of its report on The Changing Wealth of Nations 2021 ». P. 131, tableau 5.1, « Percentage change in wealth per capita, 1995 to 2018 », colonnes Total, Man-made, Natural, Human, ligne du monde : « World +44 +38 +26 +49 » ; source donnée : « World Bank (2021) ». P. 131 : « even when it comes to natural capital, its per capita value has increased in all groups except for the set of countries located in Sub-Saharan Africa ». CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : rien sur la comparaison des deux éditions, qu'elle ne fait pas ; elle ne connaît que celle de 2021, qu'elle dit la plus récente. Son chiffre porte sur le capital naturel entier, que le chapitre rapproche de deux composantes de l'édition suivante."
     etat_lecture: ouverte
     date_verification: 2026-12-19
-verifications_en_attente:
-  # SECONDE SÉRIE DE DÉCISIONS DE L'AUTEUR, DU 2026-12-24, portée le même jour (questions 6 à 12 de la
-  # note). « Par construction » sort, et la lecture sur l'atmosphère est dite comme celle du corpus pour son
-  # dispositif, sous condition (question 7, § 1). « Avait établi » et « établit » deviennent « rapporte »,
-  # avec l'ancre et l'état de lecture de L19.C09 (question 9, § 3). À la fin de la section 6, objection de
-  # fond inscrite ouverte, sans réponse, ni résolue ni déplacée, d'après l'audit contradictoire du chapitre
-  # (question 8) : la compensation entre formes de capital dans un barème en monnaie unique. Ce que le bloc
-  # suivant donne pour NON TOUCHÉ sur ces points est périmé.
-  # DÉCISIONS DE L'AUTEUR DU 2026-12-24, portées le même jour. Le titre du chapitre et ceux des sections 2
-  # et 3 disent ce que la pièce porte ; le titre du chapitre dit « périmètre des actifs », comme celui de la
-  # section 1. La thèse de l'ancien titre est au corps, sous hypothèse, avant la section 1. NON TOUCHÉ : «
-  # la dimension la plus franchie » et « par construction, hors bilan » (§ 1), « elle le voit décroître » (§
-  # 2), la dérive « chez l'adversaire », sous hypothèse (§ 3), le choix « arbitré par personne » (§ 5). Les
-  # lignes ci-dessous datent d'avant ces décisions : ce qu'elles disent des titres, de « l'adversaire » et
-  # des comptes de confirmations est périmé, le reste demeure laissé à l'auteur. L'état n'est pas
-  # enregistré.
-  # LECTURE DU CHAPITRE 4 DU RAPPORT, 2026-12-24, sur l'ordre de l'auteur du même jour. Le
-  # chapitre 4 (p. 83 à 94) est lu en entier ; le bloc du 2026-12-23, ci-dessous, le disait
-  # non lu : il est périmé sur ce point et n'est pas réécrit. PORTÉ : trois paragraphes
-  # d'état au § 4 (ce que le chapitre 4 écrit de l'hypothèse de substituabilité, ses deux
-  # jeux d'estimations indicatives, ce qu'il retient contre une lecture plus forte) ; un
-  # paragraphe d'état au § 1 (le rapport invoque lui-même les limites planétaires) ; les
-  # phrases qui disaient ce chapitre non lu, aux § 1, 4, 5 et 6 ; le résumé. NON TOUCHÉ,
-  # laissé à l'auteur : les titres, et les thèses que cette lecture rencontre — « par
-  # construction, hors bilan » (§ 1), la dérive « chez l'adversaire » (§ 3), l'objection à
-  # porter « sur ce que l'hypothèse de substituabilité autorise » (§ 4). NON LU : les
-  # courbes des figures 4.2 à 4.5 ; les chapitres 5, 6, 8 et 9 ; le reste des chapitres 1
-  # et 7. NON INSTRUIT : les travaux que le chapitre 4 rapporte de seconde main (Smulders et
-  # van Soest 2023, Karayalcin et Onder 2023, Drupp et al. 2023).
-  # CORRECTIONS DE LETTRE DU 2026-12-23, après les trois audits tiers du lot 4 du Livre 18
-  # (rapports déposés tels quels au dossier d'audit), sur l'ordre de l'auteur du même jour.
-  # Chaque passage est relu sur l'exemplaire avant d'être porté. PORTÉ : la citation de
-  # constat sortie de la balise de norme, et le périmètre rendu aux comptes nationaux (§ 1) ;
-  # l'absence de méthode d'attribution par pays citée (§ 1) ; les poissons marins rendus par
-  # habitant et en termes réels, les 12 % détaillés, la figure 3.7 lue sur image, la qualité
-  # des actifs dite reflétée pour partie par les prix relatifs (§ 2) ; « prévisions de
-  # salaires » complété par les rentes, « pendant vingt-cinq ans » retiré, la borne
-  # inférieure rendue aux aires protégées terrestres (§ 3) ; les 40 % rapportés aux pays dont
-  # la richesse recule, la raison du critère citée (§ 4) ; « sans en discuter aucune » borné à
-  # la note (§ 5) ; « borne inférieure déclarée » rendu par « likely underestimates » (§ 6) ;
-  # le résumé ramené à quatre phrases et accordé au corps. NON TOUCHÉ, laissé à l'auteur : le
-  # titre du chapitre et ceux des sections 2 et 3 ; « la dimension la plus franchie » et « par
-  # construction, hors bilan » (§ 1) ; « elle le voit décroître » (§ 2) ; « le signe s'est
-  # inversé », la dérive « chez l'adversaire » et l'explication « pour l'essentiel par le
-  # changement d'objet » (§ 3) ; le choix « arbitré par personne » (§ 5). NON LU, et opposé au
-  # chapitre par les trois auditeurs : le chapitre 4 du rapport, sur la substituabilité
-  # limitée ; sa lecture serait un passage de plus et attend un mot de l'auteur. NON INSTRUIT
-  # sur ce dossier : l'édition de 2021, le rapport de méthode de 2024, les comptes du
-  # Programme des Nations unies. Les lignes ci-dessous ne sont pas réécrites.
-  # PASSE DES SOURCES DU 2026-12-19, sur le mot de l'auteur du même jour : « Oui, commite et C23 ». Rédaction seule,
-  # instance 02 ; aucun état enregistré. S1 et S2 refaites ; du rapport, le résumé exécutif, les chapitres 2 et 3 et
-  # les conclusions sont lus en entier.
-  - "PASSE DU 2026-12-19, À RELIRE PAR L'AUTEUR. Sept endroits où les pièces bornent le corps ont été marqués par le
-     rédacteur seul, et aucun ne vaut arbitrage. Un, le plus lourd : le rapport écrit dans une note de ses conclusions
-     (p. 200, note 221) qu'il n'est pas possible de comparer les bases de ses éditions ; le rapprochement dont ce
-     chapitre tire une inversion de signe est celui-là (§ 3). Deux : le chiffre de 2021 porte sur le capital naturel
-     entier, ceux de 2024 sur deux composantes séparées (§ 3). Trois : le recul de plus de 20 % est un recul par
-     habitant, sur des quantités physiques non corrigées de la qualité, et le rapport relève une hausse dans
-     certaines régions (§ 2). Quatre : l'exclusion de l'atmosphère décrit la frontière des comptes nationaux, que le
-     programme dit dépasser ; le service de régulation du climat est écarté de cette édition pour des raisons de
-     données et de concepts, non de propriété (§ 1). Cinq : « pendant vingt-cinq ans » et « une hausse des prix des
-     ressources » ne sont pas dans la pièce (§ 3). Six : le rapport nomme son critère soutenabilité faible et ouvre
-     lui-même la question de la substituabilité limitée ; le mot « adversaire » lui convient mal (§ 4). Sept : la
-     note sur le programme des Nations unies n'est lue que d'un côté (§ 5)."
-  - "DEUX PARAGRAPHES REFAITS. Au § 3, celui qui disait que le rapport ne met pas en garde contre la comparaison des
-     éditions : l'avertissement existe, et la troisième vérification ancienne ci-dessous, qui l'envisageait, est
-     soldée sans être réécrite. Au § 6, le premier : il disait n'avoir lu que le résumé exécutif, comptait huit
-     chapitres là où la table des matières en donne neuf, et donnait le chapitre 4 pour celui du capital naturel
-     renouvelable."
-  - "CE QUE LES VÉRIFICATIONS ANCIENNES CI-DESSOUS DEVIENNENT, SANS ÊTRE RÉÉCRITES. La première : les chapitres 2 et 3
-     sont lus en entier ; l'acquisition qu'elle nomme n'existe pas sous ce titre, le chapitre 4 portant la
-     substituabilité limitée (p. 83 à 94) et le capital naturel renouvelable étant aux chapitres 6 à 8. La deuxième
-     tient : l'édition de 2021 n'est pas ouverte. La cinquième : la liste des actifs inclus est lue (p. 48-49) ; les
-     critères d'inclusion des services d'écosystèmes ne le sont que pour la rétention du carbone."
-  - "À OUVRIR EN PREMIER : le chapitre 4 du rapport, sur la substituabilité limitée, douze pages, sur le disque. Un
-     relevé par script, qui ne vaut pas lecture, y trouve les limites planétaires nommées (p. 83 et 85) ; le § 1
-     écrit que le rapprochement avec ce cadre est du corpus, ce qui ne vaut que pour les pages lues."
-  - "TITRES NON TOUCHÉS, À VOIR PAR L'AUTEUR. Celui du chapitre et celui de la section 3 disent que le signe s'est
-     inversé entre deux éditions : c'est la comparaison que le rapport déclare impossible. Celui de la section 2 dit
-     un recul de plus d'un cinquième sans dire par habitant."
-  - "RENVOIS ET ÉTATS, relevés par script le 2026-12-19. L18.C22, qui porte les chiffres de 2021 : brouillon, source
-     ouverte. L19.C09 : brouillon, sources ouvertes. L24.C07 et L11.C30, que le § 3 invoque : brouillon, sources à
-     requalifier ; le type B de L11.C30 n'a pas été relu. L'adresse de S1 est celle du dépôt de reproductibilité que
-     le rapport imprime ; celle du téléchargement de l'exemplaire n'est pas consignée."
-  - "**LE CORPUS A LU LE RÉSUMÉ EXÉCUTIF ET DEUX PASSAGES DU CORPS**, soit une
-     vingtaine de pages sur deux cent huit. **Le chapitre 2 n'est ouvert que sur
-     l'indice de volume, et le chapitre 3 que sur l'interprétation des
-     variations.** **Ne sont pas lus : le reste de la méthode, les comptes par
-     actif, et les études de cas.** **Aucun chiffre rapporté ici ne peut être
-     opposé à une objection portant sur sa PRODUCTION.** **ACQUISITION DE RANG 1,
-     SUR LE DISQUE : le chapitre 4 sur le capital naturel renouvelable, qui porte
-     le résultat le plus lourd de ce chapitre.**"
-  - "**LA COMPARAISON ENTRE LES DEUX ÉDITIONS PASSE PAR UN TIERS POUR LES
-     CHIFFRES, ET PAR LE RAPPORT LUI-MÊME POUR LA MÉTHODE.** Les chiffres de
-     l'édition de 2021 sont lus dans l'ouvrage qui les rapporte [S2] ; **la
-     description de la méthode antérieure est lue DANS LE RAPPORT DE 2024**, qui
-     écrit que les valeurs réelles y étaient obtenues en appliquant un déflateur
-     du produit intérieur brut aux valeurs nominales d'actifs. **Le corpus tient
-     donc de première main que les deux éditions ne mesurent pas la même
-     chose.** **CE QU'IL NE TIENT PAS : la part exacte du renversement
-     imputable à la méthode.** Aucune décomposition n'est publiée dans ce qu'il
-     a lu, et il n'en propose aucune. **ACQUISITION, DÉSORMAIS DE RANG 2 : les
-     séries de l'édition de 2021, pour une comparaison de première main.**"
-  - "**LE RAPPORT NE MET PAS EN GARDE CONTRE LA COMPARAISON DES ÉDITIONS, ET LE
-     CORPUS N'A PAS TROUVÉ CET AVERTISSEMENT DANS CE QU'IL A LU.** Il est
-     possible qu'il figure dans un chapitre non ouvert ou dans la documentation
-     technique du dépôt de reproductibilité. **Le corpus déclare l'ABSENCE
-     CONSTATÉE dans son périmètre de lecture, et non l'absence tout court.**"
-  - "**LE RAPPORT DÉCLARE LUI-MÊME QUE SON CAPITAL NATUREL RENOUVELABLE EST
-     SOUS-ESTIMÉ**, les limites de données et de concepts bornant la capacité à
-     le mesurer et à le valoriser. **Le corpus ne doit donc pas traiter le
-     chiffre de recul comme une mesure, mais comme une BORNE INFÉRIEURE
-     DÉCLARÉE.** **Et il ne peut rien inférer du niveau : seule la direction est
-     tenue.**"
-  - "**LE PÉRIMÈTRE D'ACTIFS EST CONNU DANS SES EXCLUSIONS PRINCIPALES ET NON
-     DANS SON DÉTAIL.** Le résumé nomme l'atmosphère, la haute mer et les
-     gisements non économiquement extractibles ; **il ne donne pas la liste
-     complète de ce qui est exclu, ni les critères d'inclusion des services
-     écosystémiques retenus.** **Le chapitre 2, non lu, la donne
-     vraisemblablement.**"
+verifications_en_attente: []
+  # 2026-12-26 : 11 lignes de vérification en attente levées pour le passage à vérifié, sur le mot de l'auteur du même jour. Elles ne sont pas toutes résolues : ce qui reste ouvert est dit au corps, et les lignes sont gardées telles quelles dans une note de la coordination.
 resume: "Ce chapitre lit, dans l'édition de 2024 du rapport de la Banque mondiale sur la richesse des nations, le résumé exécutif, les chapitres 2, 3 et 4, les conclusions et des pages isolées des chapitres 1 et 7. Le rapport rappelle que la frontière d'actifs des comptes nationaux exclut l'atmosphère et la haute mer, dit la dépasser pour certains services d'écosystèmes sans marché, et n'inscrit pas à cette édition le service de rétention du carbone, pour des raisons de données, de double compte et d'attribution par pays. Il donne, de 1995 à 2020 et par habitant, un capital naturel renouvelable en recul de plus de vingt pour cent, recul qu'il dit vraisemblablement sous-estimé, remplace le déflateur de prix des éditions passées par un indice de volume enchaîné, écrit qu'on ne peut pas comparer les bases de ses éditions, et tient la non-décroissance de la richesse par habitant pour une condition minimale et non suffisante ; son chapitre 4 écrit que sa méthode suppose implicitement des actifs très substituables, que cette hypothèse a peu de chances de tenir, et donne des estimations indicatives où la part du capital naturel renouvelable double, sans changer les comptes publiés. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le climat n'a pas d'actif dans ces comptes, que le signe rapporté pour le capital naturel a changé d'une édition à l'autre, et qu'un chiffre de comptabilité se cite avec son édition, sa période et sa convention."
 concepts: [contrepartie_comptable, fausse_richesse, indicateur_de_progres, essentiel_insolvable, valorisation_des_communs]
 renvois: [L18.C19, L18.C22, L24.C07, L19.C09, L11.C30, L20.C25, L12.C01]

@@ -5,10 +5,10 @@ livre: 18
 langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
-statut: brouillon
+statut: verifie
 revision_de_fond: 2026-12-25
-autorite: preparatoire
-citable: false
+autorite: canonique
+citable: true
 regime: hybride
 sources_primaires:
   - ref: S2
@@ -128,7 +128,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::etat:: Ce chapitre lit, dans le chapitre 6 de l'évaluation méthodologique que la Plateforme intergouvernementale scientifique et politique sur la biodiversité et les services écosystémiques (IPBES) a consacrée aux valeurs de la nature (2022), la section qui évalue trente-sept instruments de politique publique selon leur potentiel de changement transformateur, avec ses tableaux de notation. **Il établit où la pièce range les instruments d'allocation voisins du dispositif, ce qu'elle en écrit, et ce qu'elle retient.** Il retire une lecture que le corpus avait faite du verdict sur la logique marchande, faute d'avoir vu le tableau qui le porte.
 
-::etat:: **La réserve qu'il ferme.** L18.C27, en brouillon, source ouverte, avait laissé ouverte la question de savoir si un instrument de la famille du dispositif figurait parmi les treize instruments économiques et financiers évalués. **Ils y figurent.** L1.C31, vérifié, cite ce chapitre pour le coût institutionnel propre du dispositif, « encore non évalué » : le § 2 dit ce que la pièce en porte.
+::etat:: **La réserve qu'il ferme.** L18.C27, source ouverte, avait laissé ouverte la question de savoir si un instrument de la famille du dispositif figurait parmi les treize instruments économiques et financiers évalués. **Ils y figurent.** L1.C31, vérifié, cite ce chapitre pour le coût institutionnel propre du dispositif, « encore non évalué » : le § 2 dit ce que la pièce en porte.
 
 ::hypothese:: **La thèse que le corpus tire de cette lecture.** Les instruments d'allocation étaient bien parmi les treize, et aucun n'est retenu : l'évaluation aurait donc examiné la famille du dispositif sans la retenir. La pièce écrit moins : elle note un potentiel, qu'elle dit difficile à juger, elle ne décrit aucun de ses instruments comme une émission de monnaie, et le dispositif n'est pas dans sa liste (§ 1 et § 7). Le titre de ce chapitre portait cette thèse jusqu'au 2026-12-24 ; il dit depuis ce que la pièce porte, et la thèse reste ici, sous hypothèse.
 
@@ -150,7 +150,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::etat:: **Des paiements pour services écosystémiques, la pièce écrit ce qui peut en miner le potentiel** : s'ils peuvent incorporer des valeurs diverses et s'accompagner d'un fort développement des capacités, « high transaction costs as well as uneven power relations and unequal distribution of benefits can undermine its transformative potential » (folio 21) [S2]. Ce paragraphe parlait jusqu'au 2026-12-24 du « même reproche » : la phrase sur les transferts fiscaux n'en est pas un, elle leur prête un avantage possible.
 
-::hypothese:: **Ces trois défauts, le corpus les a rencontrés par d'autres chemins.** Le coût de transaction rejoint le coût de la preuve que L18.C26 § 4, en brouillon, relève sur la certification, sur une pièce ouverte là-bas. Le dispositif ne peut pas prétendre y échapper par sa seule nouveauté.
+::hypothese:: **Ces trois défauts, le corpus les a rencontrés par d'autres chemins.** Le coût de transaction rejoint le coût de la preuve que L18.C26 § 4 relève sur la certification, sur une pièce ouverte là-bas. Le dispositif ne peut pas prétendre y échapper par sa seule nouveauté.
 
 ## 3. Le mécanisme REDD+, et ce que la pièce rapporte de la gouvernance des forêts
 
@@ -168,7 +168,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::etat:: **Sur la comptabilité du capital naturel, le jugement est nuancé** : sa signification repose sur la prémisse que davantage d'information conduira à de meilleures décisions — « still, it fits into the current economic paradigm and fosters transformation only if technical, negotiation and governance capacities are promoted » [S2].
 
-::hypothese:: **Le facteur dix dit l'ampleur de ce qui reste à défaire.** Il ne dit pas pourquoi la cible sur les incitations dommageables a échoué ; L18.C26 § 1, en brouillon, lit sur pièce ce que l'évaluation en dit. Mais un dispositif qui alloue en faveur du régénératif opérerait à côté de subventions dommageables que la pièce dit estimées dix fois supérieures aux subventions favorables à la biodiversité ; le rapport est entre ces deux flux, non entre elles et le dispositif. Le corpus y lit une contrainte de dimensionnement.
+::hypothese:: **Le facteur dix dit l'ampleur de ce qui reste à défaire.** Il ne dit pas pourquoi la cible sur les incitations dommageables a échoué ; L18.C26 § 1 lit sur pièce ce que l'évaluation en dit. Mais un dispositif qui alloue en faveur du régénératif opérerait à côté de subventions dommageables que la pièce dit estimées dix fois supérieures aux subventions favorables à la biodiversité ; le rapport est entre ces deux flux, non entre elles et le dispositif. Le corpus y lit une contrainte de dimensionnement.
 
 ## 5. Ce que l'approche multicritère verse à F13 : un procédé pour décider, non un montant
 
@@ -176,7 +176,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::etat:: **L'évaluation en détaille les effets rapportés** : des critères informés par des visions du monde, des valeurs et des systèmes de connaissance différents éclairent la politique publique ; l'interaction, le dialogue et la négociation en sont soutenus ; les arbitrages sont rendus visibles et suivis ; la transparence des processus participatifs et l'acceptation des décisions en sont renforcées [S2]. Le processus hiérarchique analytique participatif est cité pour sa capacité « to integrate variables with different underlying assumptions » [S2].
 
-::hypothese:: **Ce que ce chapitre verse à F13, le falsifieur de l'incommensurabilité, proposé et non arbitré : une méthode plutôt qu'un principe.** L18.C25 et L18.C28, en brouillon, sources ouvertes, portent l'un qu'aucun consensus n'existe sur l'agrégation entre personnes, l'autre que les biens à faible élasticité domineraient un agrégat d'élasticités. Celle-ci donne un procédé : ne pas ramener les critères à une échelle commune, mais les faire exister et les pondérer comme des mesures de plein droit.
+::hypothese:: **Ce que ce chapitre verse à F13, le falsifieur de l'incommensurabilité, proposé et non arbitré : une méthode plutôt qu'un principe.** L18.C25 et L18.C28, sources ouvertes, portent l'un qu'aucun consensus n'existe sur l'agrégation entre personnes, l'autre que les biens à faible élasticité domineraient un agrégat d'élasticités. Celle-ci donne un procédé : ne pas ramener les critères à une échelle commune, mais les faire exister et les pondérer comme des mesures de plein droit.
 
 ::hypothese:: **Ce qui reste ouvert : le pas qui va de la décision au montant.** L'approche multicritère organise une décision sans commune mesure, et une décision n'est pas un montant. Le corpus tient donc un procédé pour décider, et il lui manque le pas qui va de la décision au montant. Ce que F13 devient après cette lecture n'est pas dit ici : sa reformulation revient à l'auteur, une fois le livre fermé. Jusqu'au 2026-12-25, cette section s'intitulait « Une réponse à F13, qui est une méthode », écrivait que l'approche « ne lève pas F13 » et que ce pas est « là que se tient F13 », et disait ce que F13 pose sans que son texte soit ouvert ici : c'est retiré.
 
@@ -188,7 +188,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::etat:: **Deux difficultés sont nommées** : éviter la simplification excessive des systèmes de valeurs des peuples autochtones et des communautés locales, et donner voix aux écosystèmes dans les prétoires [S2].
 
-::etat:: **Les deux autres familles, que le corpus devait examiner, sont notées aussi.** Des sept instruments sociaux et culturels, la cogestion seule est classée plus transformatrice ; des quatre instruments de droits coutumiers — aires de conservation hors des aires protégées, revitalisation des savoirs autochtones et locaux, codes d'éthique conduits par les peuples autochtones et les communautés locales, consentement préalable, libre et éclairé —, aucun ne l'est, tous étant plus incrémentaux [S2]. L'évaluation tient pourtant cette dernière famille pour « the most capable of addressing diverse values », et avertit que les combiner à d'autres instruments « might have adverse effects especially if integration happens in a top-down fashion » [S2]. L18.C30, en brouillon, en fait la lecture détaillée.
+::etat:: **Les deux autres familles, que le corpus devait examiner, sont notées aussi.** Des sept instruments sociaux et culturels, la cogestion seule est classée plus transformatrice ; des quatre instruments de droits coutumiers — aires de conservation hors des aires protégées, revitalisation des savoirs autochtones et locaux, codes d'éthique conduits par les peuples autochtones et les communautés locales, consentement préalable, libre et éclairé —, aucun ne l'est, tous étant plus incrémentaux [S2]. L'évaluation tient pourtant cette dernière famille pour « the most capable of addressing diverse values », et avertit que les combiner à d'autres instruments « might have adverse effects especially if integration happens in a top-down fashion » [S2]. L18.C30 en fait la lecture détaillée.
 
 ::hypothese:: **Trois sur vingt-six, et aucun n'alloue.** Sur les vingt-six instruments économiques et juridiques évalués, l'évaluation en range trois parmi les plus transformateurs : deux changements de cadre et une reconnaissance de droits [S2]. Le corpus doit porter ce fait sans le commenter à son avantage.
 
@@ -198,7 +198,7 @@ renvois: [L1.C31, L11.C30, L15.C04, L18.C25, L18.C26, L18.C27, L18.C28, L18.C30,
 
 ::etat:: **Il ne place pas le dispositif dans la liste.** La pièce ne décrit aucun de ses instruments comme une émission de monnaie adossée à une qualification, et le dispositif n'y est pas évalué [S2]. Ce paragraphe écrivait jusqu'au 2026-12-24 que tous les instruments décrits « allouent des ressources existantes » : la pièce ne l'écrit pas, et des taxes, des permis, une comptabilité ou un modèle économique alternatif n'allouent pas. Que le dispositif échappe au verdict et se prive d'un précédent est une lecture du corpus, portée au § 1 sous hypothèse.
 
-::etat:: **Il ne dit pas que le dispositif est nécessaire.** Le corpus n'a pas comparé au sien les instruments que l'évaluation retient ; le reste du chapitre de la pièce n'est pas lu ici, et L18.C27, L18.C30 et L18.C31, en brouillon, source ouverte, en portent d'autres sections. Ce paragraphe écrivait jusqu'au 2026-12-24 que les instruments retenus « ne passent pas par la monnaie » : la pièce ne l'écrit pas.
+::etat:: **Il ne dit pas que le dispositif est nécessaire.** Le corpus n'a pas comparé au sien les instruments que l'évaluation retient ; le reste du chapitre de la pièce n'est pas lu ici, et L18.C27, L18.C30 et L18.C31, source ouverte, en portent d'autres sections. Ce paragraphe écrivait jusqu'au 2026-12-24 que les instruments retenus « ne passent pas par la monnaie » : la pièce ne l'écrit pas.
 
 ::etat:: **Il rapporte un potentiel, non un résultat.** La pièce dit sa notation difficile : « Assessing how far policy instruments can support transformative or incremental change was challenging for several reasons. First, for many instruments there is a lack of detailed empirical evidence on place-based implementation. » (folio 18) [S2]. Et des modèles économiques alternatifs, qu'elle classe en tête, elle écrit : « However, the evidence base is weak especially regarding place-based implementation » (folio 21) [S2].
 
