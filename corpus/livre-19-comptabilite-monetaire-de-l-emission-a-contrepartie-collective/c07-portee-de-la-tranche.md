@@ -23,6 +23,14 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-16
 verifications_en_attente: []
+  # RETOUCHES DU 2026-12-26 AU SOIR — sur le mot de l'auteur, pour porter ses réponses du même
+  # jour, que le registre des arbitrages porte à son entrée A49. Passe par Claude, non audit tiers.
+  # STATUT, TITRE ET NUMÉROS DE SECTION INCHANGÉS. CE QUI CHANGE : au § 2, une incise à la
+  # question 1 ; au § 5, les lignes sur la valeur, l'extinction, la dépréciation, l'étage, la NGA
+  # hors du bilan et le contrôle portent les réponses, une ligne « Qui porte l'écart » est ajoutée,
+  # et l'alinéa final dit ce qui est répondu et ce qui reste posé ; au § 7, une phrase accordée ;
+  # la dernière phrase du résumé est accordée. Aucune source n'est ajoutée ni retirée ; aucune
+  # citation ne change.
   # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
   # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
   # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept
@@ -125,7 +133,7 @@ verifications_en_attente: []
   #   ALL RELEVANT JURISDICTIONS** » — soit autant de juridictions que de membres
   #   d'une coalition. **RÉSERVE : l'applicabilité de cette norme au dispositif
   #   n'est pas établie, personne n'ayant qualifié sa couche de règlement.**"
-resume: "Ce chapitre répond à la sixième question de la grille du livre, ce que la norme nouvelle doit porter, en rapportant d'abord où en sont les cinq premières après la reprise des chapitres deux à six. Il en retient que la norme statistique lue n'oblige pas à inscrire la NEMO Green Allocation tant qu'elle ne se cède pas, que l'actif inscrit par la banque centrale n'a pas de débiteur à la date de l'émission, que les deux instruments du reflux ne s'écrivent pas de la même façon, que la norme nouvelle déplace la date de la perte sans la supprimer, et que le précédent des droits de tirage spéciaux a bougé vers plus d'obligation. Il rassemble ensuite, en hypothèse, ce que ces chapitres demandent à la norme nouvelle : dire ce que l'actif est, à quelle valeur il s'inscrit et sous quelle règle de taux, comment il s'éteint, quand il se déprécie, à quel étage la norme se place, ce qui tient la NEMO Green Allocation hors du bilan et qui contrôle. Ce cahier des charges est une lecture de chapitres en brouillon et non une norme, chacune de ses lignes étant une question posée à l'auteur."
+resume: "Ce chapitre répond à la sixième question de la grille du livre, ce que la norme nouvelle doit porter, en rapportant d'abord où en sont les cinq premières après la reprise des chapitres deux à six. Il en retient que la norme statistique lue n'oblige pas à inscrire la NEMO Green Allocation tant qu'elle ne se cède pas, que l'actif inscrit par la banque centrale n'a pas de débiteur à la date de l'émission, que les deux instruments du reflux ne s'écrivent pas de la même façon, que la norme nouvelle déplace la date de la perte sans la supprimer, et que le précédent des droits de tirage spéciaux a bougé vers plus d'obligation. Il rassemble ensuite, en hypothèse, ce que ces chapitres demandent à la norme nouvelle : dire ce que l'actif est, à quelle valeur il s'inscrit et sous quelle règle de taux, comment il s'éteint, quand il se déprécie, à quel étage la norme se place, ce qui tient la NEMO Green Allocation hors du bilan et qui contrôle. Ce cahier des charges est une lecture de chapitres en brouillon et non une norme : l'auteur a répondu le 26 décembre 2026 à cinq de ses points, l'étage, l'extinction, la règle du taux, la cession de la NEMO Green Allocation et l'écart, et les autres restent des questions qui lui sont posées."
 concepts: [contrepartie_comptable, reflux_collectif, hierarchie_monetaire, creation_monetaire, nemo_green_allocation, demurrage, reflux_transactionnel]
 renvois: [L1.C29, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08, L19.C09, L19.C10, L21.C08]
 ---
@@ -142,7 +150,7 @@ renvois: [L1.C29, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08,
 
 ## 2. L'état de la grille, question par question
 
-::hypothese:: **Question 1 — la norme lue n'oblige pas à inscrire la NGA, tant qu'elle ne se cède pas** (L19.C04 §§ 2 et 3, en brouillon, sources ouvertes). Elle n'est pas un actif financier, faute de débiteur ; la norme n'inscrit pas un engagement conditionnel ; et elle ne fait d'un permis un actif que si son détenteur peut le vendre. La part « hors de tout bilan » de la décision s'accorde donc à la norme lue. Le poste que le corpus appelait transitoire est sorti de la conception.
+::hypothese:: **Question 1 — la norme lue n'oblige pas à inscrire la NGA, tant qu'elle ne se cède pas** (L19.C04 §§ 2 et 3, en brouillon, sources ouvertes). Elle n'est pas un actif financier, faute de débiteur ; la norme n'inscrit pas un engagement conditionnel ; et elle ne fait d'un permis un actif que si son détenteur peut le vendre. La part « hors de tout bilan » de la décision s'accorde donc à la norme lue, et l'auteur a arrêté le 26 décembre 2026 que la NGA ne se cède pas (§ 5). Le poste que le corpus appelait transitoire est sorti de la conception.
 
 ::hypothese:: **Question 2 — l'actif inscrit n'a pas de débiteur à la date de l'émission** (L19.C05 §§ 2 à 4, en brouillon, sources ouvertes). L'ensemble de ceux qui paieront le reflux n'est pas une unité, et il n'est pas non plus une somme de débiteurs identifiés. La part du reflux prélevée sur les échanges deviendrait, échange après échange, des créances sur des unités identifiées ; la part prélevée par le demurrage ne serait jamais une créance, mais la réduction attendue du passif de la banque centrale. La norme ne connaît qu'un actif financier sans passif en regard : « Gold bullion held as a reserve asset is the only financial asset with no corresponding liability » [S2, § 11.46].
 
@@ -174,19 +182,21 @@ renvois: [L1.C29, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08,
 
 ::hypothese:: **Ce que l'actif est.** Il n'est pas une créance : il n'a pas de débiteur à la date où il est inscrit (L19.C05 § 3). La norme nouvelle doit le nommer pour ce qu'il est, un prélèvement attendu, et dire si elle distingue sa part de créances à naître et sa part de baisse du passif (L19.C05 § 4).
 
-::hypothese:: **À quelle valeur il s'inscrit.** La décision l'inscrit pour le montant émis, parce que le taux du reflux se règle pour que ce qui est émis reflue. La valeur ne tient donc qu'avec la règle du taux : la norme nouvelle doit porter cette règle, ou renvoyer au texte qui la porte. La norme lue demande au contraire d'écarter d'un prélèvement ce qui ne sera vraisemblablement jamais perçu (L19.C05 § 4, d'après la règle d'enregistrement des impôts).
+::hypothese:: **À quelle valeur il s'inscrit.** La décision l'inscrit pour le montant émis, parce que le taux du reflux se règle pour que ce qui est émis reflue. La valeur ne tient donc qu'avec la règle du taux : la norme nouvelle doit porter cette règle, ou renvoyer au texte qui la porte. L'auteur a arrêté que cette règle est une formule publiée d'avance, que le Symposium arrête et que les banques centrales appliquent ; la formule elle-même n'est pas écrite. La norme lue demande au contraire d'écarter d'un prélèvement ce qui ne sera vraisemblablement jamais perçu (L19.C05 § 4, d'après la règle d'enregistrement des impôts).
 
-::hypothese:: **Comment il s'éteint.** Le reflux qui rentre réduit l'actif et le passif du même montant (L19.C03 § 6). La norme nouvelle doit dire ce que devient la monnaie revenue, que la règle du 5 septembre 2026 dit retenue et non annulée, et exclure que le reflux soit un revenu distribuable (L19.C06 § 3).
+::hypothese:: **Comment il s'éteint.** Le reflux qui rentre réduit l'actif et le passif du même montant (L19.C03 § 6). L'auteur a arrêté que la monnaie revenue s'éteint au bilan, la règle du 5 septembre 2026, qui la disait retenue et non annulée, se lisant « sortie de la circulation ». La norme nouvelle doit encore dire où va le surplus si le reflux dépasse ce qui a été émis, et exclure que le reflux soit un revenu distribuable (L19.C06 § 3).
 
-::hypothese:: **Quand il se déprécie.** Un actif garanti par un pouvoir de régler un taux n'est jamais en défaut tant que ce pouvoir n'est pas épuisé. Sans horizon ni test, il ne baisserait jamais (L19.C06 § 1).
+::hypothese:: **Quand il se déprécie.** Un actif garanti par un pouvoir de régler un taux n'est jamais en défaut tant que ce pouvoir n'est pas épuisé. Sans horizon ni test, il ne baisserait jamais (L19.C06 § 1). Les réponses de l'auteur donnent un seuil écrit d'avance, au-delà duquel un fonds commun couvre l'écart ; l'horizon et le test restent à écrire.
 
-::hypothese:: **À quel étage elle se place.** Un référentiel de banque centrale laisse les comptes nationaux montrer l'écart ; une révision de la norme statistique ne dépend pas du dispositif (L19.C06 § 6). Dans le premier cas, la banque devrait publier les deux lectures.
+::hypothese:: **À quel étage elle se place.** Aux deux, par étapes : l'auteur l'a arrêté. Une règle comptable commune aux banques centrales participantes d'abord, que le dispositif écrit lui-même ; une demande de révision de la norme statistique en parallèle ; et, d'ici là, les deux lectures du bilan publiées par chaque banque (L19.C06 § 6). Tant que la seconde étape n'a pas abouti, les comptes nationaux montrent l'écart.
 
-::hypothese:: **Ce qui tient la NGA hors du bilan.** La norme lue l'admet tant que la NGA ne se cède pas (L19.C04 § 3). Cette condition doit être écrite quelque part, dans la norme ou dans les statuts du Symposium.
+::hypothese:: **Ce qui tient la NGA hors du bilan.** La norme lue l'admet tant que la NGA ne se cède pas (L19.C04 § 3). L'auteur a arrêté qu'aucune banque centrale ne peut la vendre ni la prêter, et qu'une NGA non employée revient au Symposium, qui peut l'attribuer ailleurs. Cette règle doit être écrite quelque part, dans la norme ou dans les statuts du Symposium.
 
-::hypothese:: **Qui le contrôle.** La grille le demande, et aucun chapitre de cette tranche ne l'instruit : qui certifie la valeur de l'actif, qui constate le manque, qui règle le taux. L'entrée A48 du registre et le vocabulaire ne le disent pas (L19.C04 § 6).
+::hypothese:: **Qui porte l'écart.** La banque centrale du pays d'abord, puis un fonds commun des banques centrales participantes au-delà d'un seuil écrit d'avance : l'auteur l'a arrêté. Le seuil, ce qui abonde le fonds et l'écriture de sa part dans les comptes de chaque économie restent à dire (L19.C06 §§ 3 et 4).
 
-::etat:: **Ce cahier des charges est une lecture de cinq chapitres en brouillon, non une norme.** Chacune de ses lignes est une question posée à l'auteur ; aucune n'est une réponse. Une condition lui est extérieure et le commande : la compétence de prélever sur les échanges, que le registre des arbitrages, à son entrée A36, dit non arrêtée (L19.C03 § 6).
+::hypothese:: **Qui le contrôle.** La grille le demande. L'auteur a dit qui règle le taux : le Symposium, par une formule publiée d'avance. Qui certifie la valeur de l'actif et qui constate le manque ne sont dits nulle part, et aucun chapitre de cette tranche ne l'instruit (L19.C04 § 6).
+
+::etat:: **Ce cahier des charges est une lecture de cinq chapitres en brouillon, non une norme.** L'auteur a répondu le 26 décembre 2026 à cinq de ses points, et le registre des arbitrages porte ces réponses à son entrée A49 : l'étage, l'extinction, la règle du taux, la cession de la NGA et l'écart. Ce sont des règles de conception, qu'aucune source n'établit. Les autres lignes restent des questions posées à l'auteur : ce que l'actif est et si ses deux parts se distinguent, la règle de dépréciation, le surplus, le seuil et l'abondement du fonds commun, qui certifie et qui constate. Une condition lui est extérieure et le commande : la compétence de prélever sur les échanges, que le registre des arbitrages, à son entrée A36, dit non arrêtée (L19.C03 § 6).
 
 ## 6. Un fait de classement, qui dit où l'écart se verra
 
@@ -200,7 +210,7 @@ renvois: [L1.C29, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08,
 
 ::etat:: **Les chapitres ne confrontent la norme à aucun autre référentiel.** Ils en lisent deux éditions, et ne peuvent pas dire si un autre référentiel classerait autrement.
 
-::etat:: **Aucun référentiel comptable de banque centrale n'est ouvert dans cette tranche**, alors que la décision du 21 septembre 2026 fait de la banque centrale l'émetteur, et que la norme nouvelle pourrait être un tel référentiel.
+::etat:: **Aucun référentiel comptable de banque centrale n'est ouvert dans cette tranche**, alors que la décision du 21 septembre 2026 fait de la banque centrale l'émetteur, et que la norme nouvelle est d'abord, par la réponse de l'auteur, une règle comptable commune à ces banques.
 
 ::etat:: **Toute la tranche porte sur la représentabilité, aucune ligne sur l'auditabilité.** Une norme statistique dit comment un instrument est classé dans les comptes d'une économie ; elle ne dit pas comment la banque l'inscrit dans ses propres états financiers, ni qui le vérifie.
 
