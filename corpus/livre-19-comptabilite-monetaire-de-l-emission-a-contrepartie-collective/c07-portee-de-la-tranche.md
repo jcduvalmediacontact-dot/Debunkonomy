@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-16
+revision_de_fond: 2026-12-26
 autorite: preparatoire
 citable: false
 regime: descriptif
@@ -23,6 +23,20 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-16
 verifications_en_attente: []
+  # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
+  # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
+  # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept
+  # sections numérotées conservées, aux mêmes numéros ; les intitulés des §§ 5 et 6 sont accordés au
+  # corps. La version précédente est dans l'historique du dépôt.
+  # CE QUI CHANGE : le chapitre rapportait l'état des cinq questions de la grille précédente, pour
+  # un émetteur distinct des banques centrales nationales. Il répond à la question 6 de la grille
+  # nouvelle. Le § 2 rapporte l'état des questions 1 à 5 d'après les chapitres L19.C02 à L19.C06
+  # repris le même jour, et les renvois de section sont accordés à ces chapitres. Le § 5 est neuf :
+  # il rassemble, en hypothèse, ce que la norme nouvelle doit porter. Les six citations de la norme
+  # sont gardées au mot et retrouvées sur les pièces le même jour. Aucune entrée de source n'est
+  # retirée ni ajoutée ; le corps ne s'appuie plus sur le Cahier technique de l'auteur.
+  # NON FAIT : la norme nouvelle n'est pas écrite ; aucun référentiel de banque centrale n'est
+  # ouvert ; la question de qui contrôle n'est instruite par aucun chapitre de la tranche.
   # PASSE DE SOURCES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, C01 à C07 »).
   # Règles V2 et W2 de l'auteur (2026-09-28), règle 12, règle éditoriale du 2026-09-08. Passe
   # par Claude, non audit tiers. STATUT, TITRE, TYPE ET RÉGIME INCHANGÉS. Sept sections
@@ -111,81 +125,87 @@ verifications_en_attente: []
   #   ALL RELEVANT JURISDICTIONS** » — soit autant de juridictions que de membres
   #   d'une coalition. **RÉSERVE : l'applicabilité de cette norme au dispositif
   #   n'est pas établie, personne n'ayant qualifié sa couche de règlement.**"
-resume: "Ce chapitre rapporte où en sont les cinq questions de la grille du livre après ses six premiers chapitres, relus contre leurs pièces le seize décembre deux mille vingt-six. Ces chapitres lisent une seule norme, le Système de comptes nationaux, dans son édition de deux mille huit et pour quelques paragraphes dans sa révision de deux mille vingt-cinq. Le précédent des droits de tirage spéciaux existe, mais la norme lui a reconnu un passif qu'elle lui refusait, de sorte qu'il ne porte pas une émission sans passif. Un débiteur collectif pris comme totalité n'est pas représentable, alors qu'un ensemble de débiteurs identifiés l'est. Les fonds propres négatifs relèvent de trois registres, le comptable, où leur représentabilité est une hypothèse et non un acquis, le prudentiel, suspendu au champ d'application de règles non ouvertes, et le statutaire, non instruit. Le poste que le Cahier technique de l'auteur appelle transitoire n'est pas classé. Et le reflux serait un intérêt s'il est écrit avant l'émission, une répudiation s'il est décidé après, la première moitié de cette règle étant une inférence. Le chapitre était à l'origine un verdict, et plusieurs des réponses qu'il donnait pour acquises sont aujourd'hui des hypothèses. Il tenait pour résultat principal que le statut de l'émetteur décidait de quatre réponses. La décision de conception du vingt et un septembre deux mille vingt-six a arrêté ce statut, l'émetteur étant une banque centrale participante dont l'unité est le passif, et ce qui reste ouvert est l'écart entre ce passif et l'absence d'actif. Aucun des six chapitres n'est repris sous cette architecture, et aucun référentiel comptable de banque centrale n'y est ouvert."
-concepts: [contrepartie_comptable, reflux_collectif, monnaie_fondante, hierarchie_monetaire, architecture_invisible, creation_monetaire]
-renvois: [L1.C29, L10.C06, L11.C01, L11.C02, L11.C07, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08, L19.C09, L19.C10, L21.C01, L21.C03, L21.C08]
+resume: "Ce chapitre répond à la sixième question de la grille du livre, ce que la norme nouvelle doit porter, en rapportant d'abord où en sont les cinq premières après la reprise des chapitres deux à six. Il en retient que la norme statistique lue n'oblige pas à inscrire la NEMO Green Allocation tant qu'elle ne se cède pas, que l'actif inscrit par la banque centrale n'a pas de débiteur à la date de l'émission, que les deux instruments du reflux ne s'écrivent pas de la même façon, que la norme nouvelle déplace la date de la perte sans la supprimer, et que le précédent des droits de tirage spéciaux a bougé vers plus d'obligation. Il rassemble ensuite, en hypothèse, ce que ces chapitres demandent à la norme nouvelle : dire ce que l'actif est, à quelle valeur il s'inscrit et sous quelle règle de taux, comment il s'éteint, quand il se déprécie, à quel étage la norme se place, ce qui tient la NEMO Green Allocation hors du bilan et qui contrôle. Ce cahier des charges est une lecture de chapitres en brouillon et non une norme, chacune de ses lignes étant une question posée à l'auteur."
+concepts: [contrepartie_comptable, reflux_collectif, hierarchie_monetaire, creation_monetaire, nemo_green_allocation, demurrage, reflux_transactionnel]
+renvois: [L1.C29, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08, L19.C09, L19.C10, L21.C08]
 ---
 
 # Portée de la tranche
 
-::etat:: **Ce chapitre dit où en sont les cinq questions que L19.C01 § 7 a fixées, après les six premiers chapitres du livre.** Il a été écrit le 8 septembre 2026 comme un verdict ; il est repris le 16 décembre 2026, après que les six chapitres ont été relus contre leurs pièces. Plusieurs des réponses qu'il donnait pour acquises sont aujourd'hui des hypothèses, et la décision de conception du 21 septembre 2026 a changé l'émetteur.
+::etat:: **La question 6 de la grille du livre demande ce que la norme nouvelle doit porter (L19.C01 § 7, en brouillon, sources ouvertes).** L'auteur a arrêté que la banque centrale inscrit le reflux collectif à son actif dès l'émission, et que ce traitement est une norme nouvelle, à écrire. Ce chapitre rapporte où en sont les cinq premières questions après les chapitres L19.C02 à L19.C06, repris le 26 décembre 2026, puis rassemble ce que ces chapitres demandent à la norme nouvelle. Il ne l'écrit pas : il en dresse le cahier des charges, en hypothèse, et dit ce qui reste à l'auteur.
 
 ## 1. Ce que le livre devait faire
 
-::etat:: **Le livre devait dire ce que l'unité émise est, à l'actif comme au passif de chacun de ceux qui la portent.** L19.C01 § 1, en brouillon, sources ouvertes, en donne le motif : L21.C03, en brouillon, sources non ouvertes, a écrit trois jeux d'écritures du circuit sans nommer l'instrument.
+::etat:: **Le livre devait dire ce que l'unité émise est, à l'actif comme au passif de celui qui la porte.** Deux décisions de conception fixent aujourd'hui ce porteur et ces postes. Celle du 21 septembre 2026 fait émettre la monnaie par les banques centrales participantes, à leur passif, le GAÏA Economic Symposium (GES) qualifiant sans porter de bilan d'émission (L1.C29 § 1, vérifié). Celle du 26 décembre 2026, que le registre des arbitrages porte à son entrée A48, fait de la NEMO Green Allocation (NGA) un ordre administratif hors de tout bilan, et inscrit à l'actif de la banque centrale, dès l'émission, le reflux collectif.
 
-::etat:: **Les six chapitres lisent une seule norme, le Système de comptes nationaux**, dans son édition de 2008 et, pour quelques paragraphes, dans sa révision de 2025 en version soumise à l'endossement. Ils lisent aussi le Cahier technique de l'auteur, qui décrit le dispositif.
-
-::etat:: **Trois décisions de l'auteur sont postérieures à leur rédaction.** L1.C29 § 1, vérifié, les rapporte : l'unité est inscrite au passif de l'émetteur ; les banques centrales participantes émettent et perçoivent le reflux ; le GAÏA Economic Symposium qualifie sans porter de bilan d'émission. Aucun des six chapitres n'est repris sous cette architecture.
+::etat:: **Les chapitres lisent une seule norme, le Système de comptes nationaux**, dans son édition de 2008 et, pour quelques paragraphes, dans sa révision de 2025 en version soumise à l'endossement. Ils ne lisent aucun référentiel comptable de banque centrale.
 
 ## 2. L'état de la grille, question par question
 
-::etat:: **Question 1 — le précédent existe, et il ne porte pas une émission sans passif** (L19.C02 §§ 2 et 3, en brouillon, sources ouvertes). Les droits de tirage spéciaux du Fonds monétaire international étaient classés sans passif en regard par l'édition de 1993 : « The 1993 SNA classified SDRs as assets without corresponding liabilities » [S2, § A3.119]. L'édition de 2008 leur en reconnaît un, et la révision de 2025 en fait le passif de chaque membre : « the allocation of SDRs is recorded as the incurrence of a liability of the member receiving them » [S3, § 12.49]. La version du 8 septembre 2026 de ce chapitre chiffrait à quinze ans la période sans passif ; la pièce ne porte pas ce chiffre.
+::hypothese:: **Question 1 — la norme lue n'oblige pas à inscrire la NGA, tant qu'elle ne se cède pas** (L19.C04 §§ 2 et 3, en brouillon, sources ouvertes). Elle n'est pas un actif financier, faute de débiteur ; la norme n'inscrit pas un engagement conditionnel ; et elle ne fait d'un permis un actif que si son détenteur peut le vendre. La part « hors de tout bilan » de la décision s'accorde donc à la norme lue. Le poste que le corpus appelait transitoire est sorti de la conception.
 
-::hypothese:: **Question 2 — un débiteur collectif n'existe pas comme totalité, et un ensemble de débiteurs identifiés est représentable** (L19.C05 §§ 2 à 4, en brouillon, sources ouvertes). L19.C05 propose que la charge du dispositif soit supportée par le détenteur, à proportion de ce qu'il détient. Cela dépend de la règle de la question 5, qui est une hypothèse ; et sous la décision du 21 septembre 2026, le débiteur en droit est l'émetteur.
+::hypothese:: **Question 2 — l'actif inscrit n'a pas de débiteur à la date de l'émission** (L19.C05 §§ 2 à 4, en brouillon, sources ouvertes). L'ensemble de ceux qui paieront le reflux n'est pas une unité, et il n'est pas non plus une somme de débiteurs identifiés. La part du reflux prélevée sur les échanges deviendrait, échange après échange, des créances sur des unités identifiées ; la part prélevée par le demurrage ne serait jamais une créance, mais la réduction attendue du passif de la banque centrale. La norme ne connaît qu'un actif financier sans passif en regard : « Gold bullion held as a reserve asset is the only financial asset with no corresponding liability » [S2, § 11.46].
 
-::hypothese:: **Question 3 — trois registres et non un** (L19.C06 §§ 1 à 3, en brouillon, sources ouvertes). Sur le registre comptable, la norme définit les fonds propres comme une différence : ils sont « calculated as the sum of its assets less the sum of its liabilities other than shares » [S2, § 13.88], et L19.C06 en tire, en hypothèse, que des fonds propres négatifs sont représentables. La version du 8 septembre 2026 donnait ce registre pour réglé, sur une phrase de la norme qui parle de la valeur nette et non des fonds propres. Le registre prudentiel est suspendu au champ d'application de règles que le livre n'a pas ouvertes. Le registre statutaire est nommé et non instruit.
+::hypothese:: **Question 3 — les deux instruments du reflux ne s'écrivent pas de la même façon** (L19.C03 §§ 3 et 6, en brouillon, sources ouvertes). Le demurrage serait un intérêt de signe négatif s'il est écrit avant l'émission, une répudiation s'il est décidé après. La seconde moitié s'appuie sur la norme : « Unilateral cancellation of a financial claim by a debtor (debt repudiation) is not recognized in the SNA » [S2, § 12.41]. La première est une inférence : la règle étendue vise des titres de dette indexés sur l'inflation. Le reflux transactionnel serait un transfert, qui suppose une compétence de prélever. Si tout ce qui est émis reflue, un compte tenu sous la norme lue et un compte tenu sous la norme nouvelle finissent au même point.
 
-::hypothese:: **Question 4 — le poste que le Cahier technique appelle transitoire n'est pas classé** (L19.C04 §§ 2 à 4, en brouillon, sources ouvertes). La version du 8 septembre 2026 écrivait que ce poste n'existe pas. L19.C04 tient aujourd'hui que, d'après le Cahier, le poste subsiste tant que le reflux n'est pas achevé ; que la case des actifs financiers désigne alors un débiteur, l'émetteur ; que la case des contrats, baux et licences se ferme, en hypothèse ; et que, si le poste ne subsiste pas, l'écart passe au bilan de la banque centrale nationale. La norme ne connaît qu'un actif financier sans passif en regard : « Gold bullion held as a reserve asset is the only financial asset with no corresponding liability » [S2, § 11.46].
+::hypothese:: **Question 4 — la norme nouvelle déplace la date de la perte** (L19.C06 §§ 1 à 3, en brouillon, sources ouvertes). La norme définit les fonds propres comme une différence : ils sont « calculated as the sum of its assets less the sum of its liabilities other than shares » [S2, § 13.88]. Sous la norme lue, ils baissent du montant émis à l'émission ; sous la norme nouvelle, ils ne bougent qu'au jour où l'actif est déprécié, et ce jour dépend d'une règle qui n'est pas écrite. Le registre prudentiel est suspendu au champ d'application de règles que le livre n'a pas ouvertes ; le registre statutaire est nommé et non instruit.
 
-::hypothese:: **Question 5 — le reflux serait un intérêt s'il est écrit avant l'émission, une répudiation s'il est décidé après** (L19.C03 § 3, en brouillon, sources ouvertes). La seconde moitié s'appuie sur la norme : « Unilateral cancellation of a financial claim by a debtor (debt repudiation) is not recognized in the SNA » [S2, § 12.41]. La première est une inférence : la règle que L19.C03 étend vise des titres de dette indexés sur l'inflation, non une unité de paiement dont la valeur décroît.
-
-::etat:: La version du 8 septembre 2026 ajoutait que cette règle tranchait la bifurcation de L11.C01, et non dans le sens du Cahier. L11.C01 § 4, en brouillon, sources non ouvertes, porte que l'auteur avait retenu dès le 5 septembre 2026 la lecture où le reflux demeure chez l'émetteur.
+::etat:: **Question 5 — le précédent existe, et la norme a bougé vers plus d'obligation** (L19.C02 §§ 2 et 3, en brouillon, sources ouvertes). Les droits de tirage spéciaux du Fonds monétaire international étaient classés sans passif en regard par l'édition de 1993 : « The 1993 SNA classified SDRs as assets without corresponding liabilities » [S2, § A3.119]. L'édition de 2008 leur en reconnaît un, et la révision de 2025 en fait le passif de chaque membre : « the allocation of SDRs is recorded as the incurrence of a liability of the member receiving them » [S3, § 12.49]. L19.C08 et L19.C09, en brouillon, sources ouvertes, portent ce que la révision de 2025 change par ailleurs.
 
 ## 3. Ce que la tranche coûte au corpus
 
-::hypothese:: **Deux mots.** « Sans dette » recouvrait deux propositions, pas de créancier contractuel et pas de passif, dont L19.C01 § 6 tient la première pour tenable et la seconde pour beaucoup plus difficile. « Sans intérêt » en recouvrirait deux aussi, si la règle de la question 5 vaut : pas d'intérêt positif versé au détenteur, et pas d'intérêt du tout (L19.C03 § 5).
+::hypothese:: **Trois mots.** « Sans dette » recouvrait deux propositions, pas de créancier contractuel et pas de passif, dont L19.C01 § 6 tient la première pour tenable et la seconde pour écartée par les décisions de l'auteur. « Sans intérêt » en recouvrirait deux aussi, si la règle de la question 3 vaut : pas d'intérêt positif versé au détenteur, et pas d'intérêt du tout (L19.C03 § 5). Et « collectif », dans le nom de l'actif, ne désigne pas un débiteur : il désigne un prélèvement attendu de tous, que personne ne doit encore (L19.C05 § 3).
 
 ::etat:: **Le premier coût est déjà payé.** Le vocabulaire du corpus a été renommé le 20 septembre 2026 : l'unité y porte le nom `monnaie_regenerative_contrepartie_collective`, l'acte le nom `emission_contrepartie_collective`. Les occurrences de « sans dette » qui restent dans ce chapitre analysent l'ancien terme.
 
-::hypothese:: Dans les deux cas, ce qui est en cause est le nom et non le mécanisme. La version du 8 septembre 2026 ajoutait que le dispositif fonctionne exactement comme le corpus le décrit ; aucun des six chapitres ne l'établit.
+::hypothese:: Dans les trois cas, ce qui est en cause est le nom et non le mécanisme. Aucun des chapitres n'établit que le dispositif fonctionne comme le corpus le décrit ; ils disent ce qu'une norme en ferait.
 
 ## 4. Ce que la tranche propose au corpus
 
-::hypothese:: **Un mécanisme pour l'érosion** (L19.C05 § 5) : l'assiette du demurrage est l'encours détenu, et le dispositif vise à réduire les encaisses oisives. Le mécanisme est décrit, non mesuré. Le registre des arbitrages porte aujourd'hui pour A30 : « Un mécanisme est versé ; le point bloquant est levé, la qualification ne l'est pas. »
+::hypothese:: **Une séparation** (L19.C04 § 5) : la décision du 26 décembre a deux parts, et la norme lue n'en refuse qu'une. La norme nouvelle n'a pas à porter la NGA ; elle n'a à porter que l'actif.
 
-::hypothese:: **Une seconde raison pour F7**, septième condition du protocole de falsification, qui porte sur le mode de fixation des taux (L19.C03 § 4) : si la règle de la question 5 vaut, un prélèvement discrétionnaire ne serait pas enregistrable comme transaction, et la règle deviendrait une condition de représentabilité.
+::hypothese:: **Un mécanisme pour l'érosion** (L19.C05 § 5) : les deux assiettes du reflux ne bougent pas dans le même sens quand la monnaie circule, et le produit du reflux transactionnel baisse à taux égal si l'activité se déplace vers ce qui pèse peu. Le mécanisme est décrit, non mesuré.
 
-::hypothese:: **Un appui pour la branche que L10.C06 § 3, en brouillon, source ouverte, tient pour la plus favorable** (L19.C03 § 6) : si l'unité est le passif de l'émetteur, la fonte serait un intérêt sur sa propre dette et n'exigerait aucune compétence fiscale.
+::hypothese:: **Une seconde raison pour F7**, septième condition du protocole de falsification, qui porte sur le mode de fixation des taux (L19.C03 § 4) : si la règle de la question 3 vaut, un demurrage discrétionnaire ne serait pas enregistrable comme transaction, et la règle deviendrait une condition de représentabilité.
 
-::hypothese:: **Et une propriété** (L19.C05 § 5) : qui ne détient rien ne supporte rien.
+::hypothese:: **Et une propriété** (L19.C05 § 5) : sous le demurrage, qui ne détient rien ne supporte rien.
 
-## 5. Le résultat structurel, daté
+## 5. Le résultat structurel : ce que la norme nouvelle doit porter
 
-::etat:: **À la date de ce chapitre, quatre réponses dépendaient du statut de l'émetteur, que l'arbitrage A37 n'avait pas arrêté** : qui porte le passif (L19.C02 § 4), si le reflux exige une compétence de prélèvement (L19.C03 § 6), quel bilan porte l'écart (L19.C04 § 4), si l'objection prudentielle s'applique (L19.C06 § 2). Le chapitre en faisait le nœud du livre.
+::hypothese:: **Ce que l'actif est.** Il n'est pas une créance : il n'a pas de débiteur à la date où il est inscrit (L19.C05 § 3). La norme nouvelle doit le nommer pour ce qu'il est, un prélèvement attendu, et dire si elle distingue sa part de créances à naître et sa part de baisse du passif (L19.C05 § 4).
 
-::etat:: **La décision de conception du 21 septembre 2026 a orienté A37** : l'émetteur est une banque centrale participante, et l'unité est son passif (L1.C29 § 1, vérifié). Des deux branches que L19.C03 § 6 oppose, c'est la première : l'émetteur prélève sur sa propre dette, et il porte l'écart entre son passif et son actif.
+::hypothese:: **À quelle valeur il s'inscrit.** La décision l'inscrit pour le montant émis, parce que le taux du reflux se règle pour que ce qui est émis reflue. La valeur ne tient donc qu'avec la règle du taux : la norme nouvelle doit porter cette règle, ou renvoyer au texte qui la porte. La norme lue demande au contraire d'écarter d'un prélèvement ce qui ne sera vraisemblablement jamais perçu (L19.C05 § 4, d'après la règle d'enregistrement des impôts).
 
-::hypothese:: **Ce qui reste ouvert est cet écart**, que L1.C29 § 1 expose comme deux chemins : un actif qui réponde au passif, ou la situation nette qui l'absorbe. La version du 8 septembre 2026 écrivait que le corpus avait établi par trois chemins indépendants qu'aucune combinaison des branches n'est favorable ; ces chemins partagent la même norme et la même règle en hypothèse, et ne sont pas indépendants.
+::hypothese:: **Comment il s'éteint.** Le reflux qui rentre réduit l'actif et le passif du même montant (L19.C03 § 6). La norme nouvelle doit dire ce que devient la monnaie revenue, que la règle du 5 septembre 2026 dit retenue et non annulée, et exclure que le reflux soit un revenu distribuable (L19.C06 § 3).
 
-## 6. Un fait de classement, qui ne vise plus l'émetteur
+::hypothese:: **Quand il se déprécie.** Un actif garanti par un pouvoir de régler un taux n'est jamais en défaut tant que ce pouvoir n'est pas épuisé. Sans horizon ni test, il ne baisserait jamais (L19.C06 § 1).
+
+::hypothese:: **À quel étage elle se place.** Un référentiel de banque centrale laisse les comptes nationaux montrer l'écart ; une révision de la norme statistique ne dépend pas du dispositif (L19.C06 § 6). Dans le premier cas, la banque devrait publier les deux lectures.
+
+::hypothese:: **Ce qui tient la NGA hors du bilan.** La norme lue l'admet tant que la NGA ne se cède pas (L19.C04 § 3). Cette condition doit être écrite quelque part, dans la norme ou dans les statuts du Symposium.
+
+::hypothese:: **Qui le contrôle.** La grille le demande, et aucun chapitre de cette tranche ne l'instruit : qui certifie la valeur de l'actif, qui constate le manque, qui règle le taux. L'entrée A48 du registre et le vocabulaire ne le disent pas (L19.C04 § 6).
+
+::etat:: **Ce cahier des charges est une lecture de cinq chapitres en brouillon, non une norme.** Chacune de ses lignes est une question posée à l'auteur ; aucune n'est une réponse. Une condition lui est extérieure et le commande : la compétence de prélever sur les échanges, que le registre des arbitrages, à son entrée A36, dit non arrêtée (L19.C03 § 6).
+
+## 6. Un fait de classement, qui dit où l'écart se verra
 
 ::norme:: « International organizations are resident in an economic territory of their own and not of the economy in which they are physically located » [S2, § 26.44].
 
-::hypothese:: L19.C06 § 4 en tire qu'un émetteur supranational n'entrerait dans les comptes d'aucune économie nationale, et son § 6 qu'il ne pourrait se réclamer à la fois de cette invisibilité et de la redevabilité. Son § 5 propose que le traitement collectif du précédent soit un effet de cette règle de résidence, sans pouvoir trancher.
+::hypothese:: L19.C06 § 4 en tire que le bilan d'une organisation internationale n'entre dans les comptes d'aucune économie nationale, et que la banque centrale, que la norme range parmi les sociétés financières, est toujours dans ceux de la sienne. Le GES, s'il est constitué en organisation internationale, n'a rien à y montrer, puisqu'il ne porte pas de bilan d'émission. L'écart entre la monnaie émise et un actif non reconnu se lirait donc pays par pays.
 
-::etat:: Sous la décision du 21 septembre 2026, l'émetteur est une banque centrale, que la norme classe parmi les sociétés financières de son économie (L19.C06 § 4). Le fait ne le vise plus.
+::etat:: Le § 5 de L19.C06 propose que le traitement collectif du précédent soit un effet de cette règle de résidence, sans pouvoir trancher.
 
 ## 7. Ce qui reste, et ce que ce chapitre ne fait pas
 
-::etat:: **Les six chapitres ne confrontent la norme à aucun autre référentiel.** Ils en lisent deux éditions, et ne peuvent pas dire si un autre référentiel classerait autrement.
+::etat:: **Les chapitres ne confrontent la norme à aucun autre référentiel.** Ils en lisent deux éditions, et ne peuvent pas dire si un autre référentiel classerait autrement.
 
-::etat:: **La révision de 2025 est ouverte depuis**, par L19.C08, L19.C09 et L19.C10, en brouillon, sources ouvertes, et pour quelques paragraphes par les six chapitres. Elle est lue dans sa version soumise à l'endossement, non dans un texte arrêté.
+::etat:: **Aucun référentiel comptable de banque centrale n'est ouvert dans cette tranche**, alors que la décision du 21 septembre 2026 fait de la banque centrale l'émetteur, et que la norme nouvelle pourrait être un tel référentiel.
 
-::etat:: **Aucun référentiel comptable de banque centrale n'est ouvert dans ces six chapitres.** Les écritures de la banque centrale nationale y restent appuyées sur le Cahier technique de l'auteur, alors que la décision du 21 septembre 2026 fait d'elle l'émetteur.
+::etat:: **Toute la tranche porte sur la représentabilité, aucune ligne sur l'auditabilité.** Une norme statistique dit comment un instrument est classé dans les comptes d'une économie ; elle ne dit pas comment la banque l'inscrit dans ses propres états financiers, ni qui le vérifie.
 
-::etat:: **Toute la tranche porte sur la représentabilité, aucune ligne sur l'auditabilité.** Une norme statistique dit comment un instrument est classé dans les comptes d'une économie ; elle ne dit pas comment l'émetteur l'inscrit dans ses propres états financiers.
+::etat:: **L'exigence de fonds propres des normes d'infrastructures de marché n'est pas instruite ici.** L21.C08 § 4, en brouillon, source non ouverte, l'oppose à l'émetteur ; l'applicabilité de ces normes à une banque centrale n'est pas établie.
 
-::etat:: **L'exigence de fonds propres des normes d'infrastructures de marché n'est pas instruite ici.** L21.C08 § 4, en brouillon, source non ouverte, l'oppose à l'émetteur en s'appuyant sur L19.C06, dont l'appui comptable est aujourd'hui une hypothèse ; l'applicabilité de ces normes au dispositif n'est pas établie.
+::etat:: **La révision de 2025 est lue dans sa version soumise à l'endossement, non dans un texte arrêté.** L19.C10, en brouillon, sources ouvertes, tient une matrice de bilans.
 
-::etat:: **Ce chapitre ne lit aucune pièce que les six chapitres n'aient lue**, et il ne les reprend pas sous l'architecture du 21 septembre 2026 : il rapporte leur état.
+::etat:: **Ce chapitre ne lit aucune pièce que les chapitres qu'il rassemble n'aient lue**, et il n'écrit pas la norme nouvelle : il dit ce qu'elle aurait à dire.
