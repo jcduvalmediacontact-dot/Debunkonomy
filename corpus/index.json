@@ -1,8 +1,8 @@
 {
- "genere_le": "2026-12-25T15:06:10Z",
+ "genere_le": "2026-12-26T09:09:26Z",
  "licence": "https://creativecommons.org/licenses/by-sa/4.0/",
- "publies": 109,
- "non_publies": 390,
+ "publies": 145,
+ "non_publies": 354,
  "chapitres": [
   {
    "id": "L0.C02",
@@ -1358,6 +1358,629 @@
    "statut": "verifie",
    "autorite": "canonique",
    "revision_de_fond": "2026-12-14",
+   "sources": 0
+  },
+  {
+   "id": "L18.C01",
+   "titre": "Ce que ce livre doit établir, et le repli au titre d'un actif suppose le contrôle",
+   "livre": 18,
+   "url": "/corpus/livre-18/c01/",
+   "resume": "Ce chapitre ouvre le dix-huitième livre et dit ce qu'il doit établir : quelle écriture et quelle mesure une comptabilité existante donnerait à un versement fait pour une régénération écologique. Récrit le 2026-12-25, il ne lit plus que le référentiel comptable public du gouvernement fédéral des États-Unis, qui n'est pas celui de l'émetteur du dispositif. Il y relève que la mention en note d'une ressource non inscrite, au titre d'un actif établi, suppose qu'elle réponde à la définition de l'actif, donc que l'accès à ses avantages soit contrôlé, une autre candidature restant ouverte quand l'existence de l'actif est incertaine, que l'acquisition des terres gardées en intendance passe en charge, que ces terres sont rapportées en surface et que certaines ressources naturelles le sont par une estimation des redevances et des autres recettes à venir, et que le gain tiré de la frappe de pièces de monnaie y est une source de financement qui augmente la situation nette. Ce qu'il en tire pour le dispositif est posé sous hypothèse, comme lecture du rédacteur ; quatre audits tiers ont porté sur ce texte les 2026-12-25 et 2026-12-26, et il a été retouché après chacun.",
+   "concepts": [
+    "contrepartie_comptable",
+    "valorisation_des_communs",
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 8
+  },
+  {
+   "id": "L18.C02",
+   "titre": "La métrologie existe, et sa valeur monétaire est une valeur d'échange prise dans le contexte institutionnel courant",
+   "livre": 18,
+   "url": "/corpus/livre-18/c02/",
+   "resume": "Ce chapitre lit le cadre statistique des Nations unies pour la comptabilité des écosystèmes et rapporte que son cadre comptable et ses comptes physiques forment la norme statistique internationale, tandis que sa valorisation monétaire n'est qu'un ensemble de principes et de recommandations, non obligatoire. Il rapporte que ce cadre valorise en valeur d'échange, que son texte dit que les prix de marché employés doivent refléter le contexte institutionnel courant et reflètent vraisemblablement des imperfections de marché, et que la valeur ainsi comptée exclut le surplus du consommateur et les valeurs de non-usage. Le rédacteur en tire, sous hypothèse, qu'une contrepartie de régénération mesurée ainsi dépendrait du régime de prix que le dispositif veut changer, et que le coût de restauration, rangé parmi les approches complémentaires, dépend lui aussi d'hypothèses de prix. Il ne tient aucune mesure de la dispersion de ces valeurs, et laisse ouverte la question de savoir si elles répondraient à l'exigence de mesure d'un référentiel comptable.",
+   "concepts": [
+    "valorisation_des_communs",
+    "contrepartie_comptable",
+    "bareme",
+    "essentiel_insolvable",
+    "indicateur_de_progres",
+    "fausse_richesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 3
+  },
+  {
+   "id": "L18.C04",
+   "titre": "Les grandeurs physiques, et l'endroit où elles frappent le dispositif",
+   "livre": 18,
+   "url": "/corpus/livre-18/c04/",
+   "resume": "Ce chapitre lit le rapport des Nations unies sur les ressources mondiales de 2024 et en rapporte les ordres de grandeur : l'extraction et la transformation des matières portent plus de la moitié des émissions de gaz à effet de serre, et la biomasse plus de neuf dixièmes de la perte de biodiversité liée à l'usage des terres. Il rapporte qu'aucune preuve d'un découplage absolu généralisé entre la croissance et l'usage des ressources n'a été observée au niveau mondial, que son avant-propos tient pourtant pour possible et rentable de découpler la croissance des impacts et de l'usage des ressources, sans dire ce découplage absolu, et que, dans son scénario favorable, l'extraction mondiale reste au-dessus de son niveau de 2020 avec une croissance forte. Le rédacteur pose sous hypothèse, pour le seul droit minier français et sur un chiffre que seul l'avant-propos porte, que les minéraux de la transition viendraient d'un lieu que le barème n'atteindrait pas si son assiette tenait à la propriété du sol et s'il n'atteignait pas autrement l'exploitant, ce qu'aucune pièce lue n'établit. Il compare le programme du rapport au dispositif sans l'en dire l'appui, et rapporte que les pays à haut revenu déplacent leurs impacts vers les autres par le commerce.",
+   "concepts": [
+    "decouplage",
+    "effet_rebond",
+    "externalisation",
+    "limites_planetaires",
+    "sobriete",
+    "fausse_richesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 3
+  },
+  {
+   "id": "L18.C05",
+   "titre": "Ce que l'énoncé de concepts écarte de l'actif, et le commun reste une question",
+   "livre": 18,
+   "url": "/corpus/livre-18/c05/",
+   "resume": "Ce chapitre lit, dans le référentiel comptable du gouvernement fédéral des États-Unis, ce qui sépare un actif d'un bien auquel tous ont accès et ce qu'écrit une entité qui reçoit un bien sans contrepartie ; ce référentiel n'est pas celui de l'émetteur du dispositif étudié, qui n'est pas établi. L'énoncé de concepts fédéral n° 5, qui n'est pas une norme, fait du contrôle de l'accès aux avantages d'une ressource le second caractère de l'actif : l'espace, et l'air et l'eau quand le gouvernement n'y a qu'un accès général qu'il ne peut régler, n'en sont pas, quelle que soit la dépense engagée, alors qu'un bien laissé en accès libre par celui qui garde le pouvoir de le régler en reste un, comme une ressource naturelle sous les terres fédérales, même non mesurable. Une entité fédérale qui reçoit en don une terre d'intendance ou un bien patrimonial qui n'est pas à usage multiple n'inscrit aucun montant, et les écritures des deux côtés ne sont réglées qu'entre entités fédérales. Qu'un commun n'échappe à cette exclusion que si l'entité qui tient les comptes contrôle l'accès à ses avantages, et qu'un barème ne vaille pas contrôle, sont des lectures du rédacteur, tenues en hypothèse ; à qui un droit attaché au fonds donnerait ce contrôle reste une question, et un audit tiers a porté sur ce texte le 2026-12-25.",
+   "concepts": [
+    "communs",
+    "contrepartie_comptable"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 6
+  },
+  {
+   "id": "L18.C07",
+   "titre": "CARE/TDL : un capital naturel inscrit au passif, mesuré à son coût de maintien",
+   "livre": 18,
+   "url": "/corpus/livre-18/c07/",
+   "resume": "Ce chapitre lit le modèle comptable CARE/TDL dans une présentation de son concepteur et dans une fiche comparative de praticiens : le modèle inscrit les capitaux naturel et humain au passif, comme des capitaux à conserver, ne place à l'actif qu'un coût d'usage amorti, et mesure à un coût de maintien fixé contre des seuils scientifiques, sans juste valeur ni actualisation. Il rapporte que le concepteur tient cette comptabilité pour un changement de normes ou pour des comptes tenus en parallèle, et que le seul exemple chiffré du coût de maintien est un budget arrêté pour un achat. Le rédacteur en tire deux lectures, sous hypothèse : rien n'y devient, dans les pièces lues, un actif mobilisable en face d'une émission, l'extinction d'une dette n'étant portée que par la fiche ; et le refus d'un marché mondial du carbone, que le concepteur exprime, ne s'étend à un barème administré que par une lecture que la pièce ne fait pas. Les articles du concepteur et les critiques académiques du modèle ne sont pas lus.",
+   "concepts": [
+    "contrepartie_comptable",
+    "bareme",
+    "valorisation_des_communs",
+    "communs",
+    "architecture_invisible",
+    "fausse_richesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 3
+  },
+  {
+   "id": "L18.C08",
+   "titre": "AfME : une comptabilité pour un collectif, autour d'une entité écologique",
+   "livre": 18,
+   "url": "/corpus/livre-18/c08/",
+   "resume": "Ce chapitre lit, dans le résumé d'un mémoire de master, le modèle AfME, une comptabilité de gestion tenue pour un collectif d'organisations autour d'une entité écologique : trois niveaux de comptes, dont le premier, partagé publiquement et servant de référence commune, porte notamment le compte des pressions. Il rapporte que ce périmètre est mobile et que le collectif peut l'étendre, que le cas étudié est local et fictif, que la pièce range le niveau d'un État dans la comptabilité nationale, et que la répartition des coûts y reste un sujet de négociation entre les acteurs. Le rédacteur en tire, sous hypothèse, qu'une comptabilité écologique peut se tenir sans titre de propriété, sans que cela montre qu'une écriture de bilan se tienne ainsi dans un référentiel applicable, et il propose une autre rédaction de la condition F9 sans dire ce que cette condition devient. Le passage de ce modèle au niveau du dispositif n'est pas établi par la pièce, et ses textes d'origine ne sont pas lus.",
+   "concepts": [
+    "contrepartie_comptable",
+    "communs",
+    "valorisation_des_communs",
+    "polycentricite",
+    "essentiel_insolvable",
+    "indicateur_de_progres"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 3
+  },
+  {
+   "id": "L18.C09",
+   "titre": "Les ordres de grandeur du financement de la nature, et la réforme des subventions dommageables",
+   "livre": 18,
+   "url": "/corpus/livre-18/c09/",
+   "resume": "Ce chapitre lit le rapport du Programme des Nations unies pour l'environnement sur l'état du financement de la nature, édition 2026, dans son résumé, son chapitre sur les flux dommageables, sa section sur les besoins et son annexe de méthode. Le rapport chiffre à sept mille trois cents milliards de dollars les flux dommageables à la nature en 2023, à deux cent vingt milliards les investissements dans les solutions fondées sur la nature, publics à neuf dixièmes, et à cinq cent soixante et onze milliards le besoin modélisé pour 2030. Le chapitre dit comment ces grandeurs sont construites, et ce que le rapport écrit de la réforme des subventions dommageables, qui dépassent deux mille milliards par an : elles ne sont pas toutes des dépenses votées, leur réforme est politiquement difficile, et les sommes libérées peuvent ne pas aller à la nature. Il pose sous hypothèse ce que le corpus en tire pour son dispositif, que cette réforme concurrence, et ce que la part publique des financements fait à la branche juridique d'une émission.",
+   "concepts": [
+    "essentiel_insolvable",
+    "valorisation_des_communs",
+    "externalisation",
+    "additionnalite",
+    "fausse_richesse",
+    "degeneratif"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C10",
+   "titre": "Le cadre de comptabilité des écosystèmes déduit la dégradation du revenu, et renvoie l'amélioration à son agenda de recherche",
+   "livre": 18,
+   "url": "/corpus/livre-18/c10/",
+   "resume": "Ce chapitre lit le cadre international de comptabilité des écosystèmes, adopté en 2021 et relu sur son édition de 2024, pour savoir par quelles écritures une restauration écologique entre dans les comptes. La pièce répartit l'opération sur trois emplacements : le service de restauration acheté est une production, l'amélioration de l'écosystème est inscrite aux comptes physiques et au compte d'actif, et la dégradation est déduite d'agrégats de revenu ajustés, tandis que les écritures de l'amélioration dans la séquence des revenus sont renvoyées à une étude supplémentaire. Ces trois emplacements sont dans des chapitres reconnus comme principes et recommandations ou simplement notés, le statut de norme statistique internationale ne couvrant que les sept premiers chapitres. Le chapitre rapporte enfin les deux frontières que le cadre se donne, l'emploi de valeurs d'échange et un champ qui ne traite pas directement la valeur d'existence, et pose sous hypothèse ce que le corpus en tire pour un rapport de pression sur activité.",
+   "concepts": [
+    "essentiel_insolvable",
+    "valorisation_des_communs",
+    "indicateur_de_progres",
+    "contrepartie_comptable"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C11",
+   "titre": "La Banque mondiale déclare l'hypothèse de substituabilité que son agrégat suppose",
+   "livre": 18,
+   "url": "/corpus/livre-18/c11/",
+   "resume": "Ce chapitre lit le premier chapitre, annexe comprise, d'un ouvrage de 2011 de la Banque mondiale sur la comptabilité de la richesse, première pièce de la soutenabilité faible que le corpus ait ouverte pour son falsifieur de l'incommensurabilité. L'annexe écrit que réunir toutes les formes de richesse en une mesure unique suppose un très haut degré de substituabilité, et que cette mesure ne rend compte ni des limites à la substituabilité, ni des seuils, ni des irréversibilités possibles ; le corps du chapitre conclut de l'agrégat par une règle simple, sans cette réserve. La pièce distingue le capital naturel des autres formes, dit la biodiversité et les biens publics mal représentés, et rapporte qu'un rapport tiers tient l'agrégat pour un indicateur utile. Le chapitre dit, sous hypothèse, ce que cette lecture verse au falsifieur : l'hypothèse que le corpus tenait pour cachée est écrite par l'institution qui publie l'agrégat.",
+   "concepts": [
+    "valorisation_des_communs",
+    "indicateur_de_progres",
+    "fausse_richesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C12",
+   "titre": "Quatre objections à la valorisation monétaire de la nature, et ce qu'elles posent au barème",
+   "livre": 18,
+   "url": "/corpus/livre-18/c12/",
+   "resume": "Ce chapitre lit un chapitre de synthèse sur la valorisation monétaire de la nature, dont trois des six auteurs se présentent comme économistes écologiques. La pièce rapporte, au conditionnel et d'après des travaux que le corpus n'a pas ouverts, quatre objections : la valorisation privilégierait le visible et le connu, le paiement pourrait évincer les motivations morales, le prix peut transmettre l'idée d'un substitut équivalent, et ces marchés ont, dans certains cas, accru les inégalités. Elle borne elle-même ces objections, en rapportant une échelle de degrés de marchandisation qu'elle tient pour réversible, et elle écrit sans référence que la plupart des paiements pour services écosystémiques sont conduits par des États. Le chapitre pose sous hypothèse ce que ces objections demandent à un barème qui qualifie des activités régénératives et alloue contre elles une unité émise, et renvoie à L18.C15 pour la deuxième, que l'évaluation intergouvernementale nuance.",
+   "concepts": [
+    "valorisation_des_communs",
+    "bareme",
+    "qualification_regenerative",
+    "essentiel_insolvable",
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C13",
+   "titre": "Plus de cinquante méthodes de valorisation, et aucun consensus sur la façon d'agréger les valeurs des individus",
+   "livre": 18,
+   "url": "/corpus/livre-18/c13/",
+   "resume": "Ce chapitre ouvre le chapitre 3 de l'évaluation des valeurs de la nature publiée par la plateforme intergouvernementale sur la biodiversité et les services écosystémiques, qui dresse le catalogue des méthodes de valorisation. Il en retient que plus de cinquante méthodes distinctes existent, rangées en quatre familles, et que la comptabilité écosystémique des Nations unies y est décrite parmi les méthodes d'intégration. Il en cite quatre constats : aucun consensus n'existe sur la meilleure pratique pour agréger les valeurs que tiennent des individus en vue d'une décision collective, ce qui n'est pas la réduction de dimensions hétérogènes à une grandeur unique ; soixante-douze pour cent des valorisations d'une revue de 1163 études se font en deçà du niveau national et six pour cent au-dessus ; quatre pour cent ont la justice pour but déclaré ; et cinquante-six pour cent ne réunissent pas des valeurs différentes, ce que la plateforme ne donne pas pour un refus d'une grandeur commune. Ce que le chapitre en tire pour un barème d'allocation est une lecture du corpus, non un résultat de la plateforme.",
+   "concepts": [
+    "valorisation_des_communs",
+    "bareme",
+    "indicateur_de_progres",
+    "essentiel_insolvable",
+    "polycentricite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C14",
+   "titre": "L'eau dans les comptes de richesse : des estimations probablement de faible qualité, d'après le rapport lui-même",
+   "livre": 18,
+   "url": "/corpus/livre-18/c14/",
+   "resume": "Ce chapitre ouvre un rapport technique de 2024 de la série de la Banque mondiale sur la richesse des nations, consacré à la faisabilité d'ajouter l'eau à ses comptes, signé d'un auteur universitaire et publié sous la réserve que ses conclusions n'engagent pas nécessairement la Banque. Il en cite six énoncés : le coût de la dépletion et de la dégradation de l'eau n'est encore reconnu dans les estimations de richesse nationale d'aucun pays, la valeur de l'eau étant déjà incorporée à celle des terres ; ni le bilan de la comptabilité nationale ni les comptes de la série ne donnent une image complète du capital naturel ; des trois approches de valorisation examinées, une est dite impossible à présent et deux sont gardées ; l'approche jugée la plus faisable donnera probablement des estimations de faible qualité, le rapport en annonçant de meilleures à court terme ; le prix observé de l'eau, bien essentiel presque toujours subventionné, est une mesure problématique ; et le capital naturel a une valeur intrinsèque au-delà des considérations monétaires. Le rapport phare de 2024, lu pour trois pages, écrit qu'il n'est pas faisable de compter la valeur de l'eau et maintient que le suivi de la richesse permet d'apprécier la soutenabilité du progrès d'une nation. Le chapitre en tire, comme lecture du corpus, que le falsifieur de la soutenabilité faible reçoit une seconde pièce de la pratique de la soutenabilité faible, et que la série de la Banque mondiale déclare ses limites plus nettement que le corpus ne le supposait.",
+   "concepts": [
+    "essentiel_insolvable",
+    "valorisation_des_communs",
+    "indicateur_de_progres",
+    "fausse_richesse",
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 2
+  },
+  {
+   "id": "L18.C15",
+   "titre": "L'incitation peut renforcer ou évincer la motivation, et la littérature le prédit mal",
+   "livre": 18,
+   "url": "/corpus/livre-18/c15/",
+   "resume": "Ce chapitre ouvre le chapitre 4 de l'évaluation des valeurs de la nature de la plateforme intergouvernementale sur la biodiversité et les services écosystémiques, consacré à ce que deviennent les valeurs dans la décision. Il en retient d'abord que les incitations économiques peuvent renforcer la motivation existante, l'évincer ou la laisser inchangée, que le sens de l'effet dépend de la conception, du processus et du contexte, et que la littérature n'a qu'une capacité limitée à le prédire ; le chapitre soutient que cette dépendance au contexte gêne un barème conçu d'avance. Il cite ensuite quatre constats : les valeurs de marché l'emportent communément là où un arbitrage économique ne peut être évité ; des dispositifs conçus à l'échelle internationale et non adaptés au contexte local peuvent exclure des pratiques locales et accroître les inégalités ; le coût de la certification pèse surtout sur les petits producteurs ; et les cibles internationales de biodiversité ont moins progressé là où elles exigeaient une coopération entre secteurs, la cible visant les incitations dommageables n'étant pas atteinte en 2020. Il ne sait pas pourquoi cette cible n'a pas été atteinte, et ce qu'il tire de ces constats pour un dispositif d'émission est une lecture du corpus, non un résultat de la pièce.",
+   "concepts": [
+    "valorisation_des_communs",
+    "bareme",
+    "qualification_regenerative",
+    "essentiel_insolvable",
+    "additionnalite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C16",
+   "titre": "Solow fait dépendre sa conclusion d'une élasticité de substitution, et la nomme une conjecture",
+   "livre": 18,
+   "url": "/corpus/livre-18/c16/",
+   "resume": "Ce chapitre verse au falsifieur de la soutenabilité faible deux pièces : le document de travail de 1973 où Solow applique entre générations le critère du max-min de Rawls à une économie dotée de ressources épuisables, et l'ouvrage de 2011 de la Banque mondiale sur la richesse des nations. De Solow, il retient que sa conclusion, selon laquelle les ressources épuisables ne renversent pas les principes de base, dépend de la présomption que l'élasticité de substitution entre les ressources et l'ensemble du travail et du capital n'est pas inférieure à l'unité, présomption qu'il nomme la conjecture éclairée du moment ; que, si le produit moyen des ressources est borné, ce qui est le cas en dessous de l'unité dans la famille de fonctions qu'il retient, aucune consommation positive ne se maintient indéfiniment ; que d'autres conditions entrent dans le résultat, sur les parts du capital et des ressources, la population, le recyclage et le progrès technique ; et que le max-min, qu'il examine sans le faire sien, perpétue la pauvreté quand le capital de départ est insuffisant. De l'ouvrage, il cite la règle de Hartwick, qui donne le maintien de la consommation pour la définition du développement durable, le calcul contrefactuel selon lequel beaucoup de pays riches en ressources n'ont pas réinvesti leurs rentes entre 1980 et 2005, et la définition de l'épargne nette ajustée, que la pièce n'attribue pas à Pearce et Atkinson. Le chapitre en tire, comme lecture du corpus, que l'hypothèse de substituabilité est déclarée par ceux qui l'emploient et que le falsifieur doit porter sur ce que vaut la conjecture.",
+   "concepts": [
+    "essentiel_insolvable",
+    "indicateur_de_progres",
+    "valorisation_des_communs",
+    "fausse_richesse",
+    "plancher_social"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 2
+  },
+  {
+   "id": "L18.C17",
+   "titre": "La conjecture de Solow rencontre une mesure",
+   "livre": 18,
+   "url": "/corpus/livre-18/c17/",
+   "resume": "Ce chapitre ouvre une méta-analyse de régression de 2006 sur les estimations publiées de la substitution entre capital et énergie, grandeur voisine et non identique à celle dont Solow fait dépendre sa conclusion, puisqu'elle porte sur l'énergie et non sur les ressources en général et emploie des élasticités de Morishima et de prix croisés plutôt que le paramètre d'une fonction à élasticité constante. L'élasticité de substitution idéal-typique y vaut zéro virgule soixante-quatre, zéro virgule quatre-vingt-neuf et un virgule vingt et un sur trois types de données que la pièce nomme court, moyen et long terme sans leur donner de durée, à savoir séries temporelles, panel et coupe transversale, cette dernière ne reposant que sur deux études ; seul le premier intervalle de confiance est entièrement inférieur à l'unité, en sorte que la présomption de Solow n'est confirmée sur aucun des trois. Les élasticités de prix croisés, qui mesurent la demande de capital et non celle d'énergie, ne sont pas statistiquement différentes de zéro en séries temporelles et en panel, et les auteurs concluent que les possibilités techniques de substitution sont considérables, que l'effet de revenu les compense presque entièrement à ces deux horizons et que la hausse du prix de l'énergie stimule la substitution à long terme ; la complémentarité du capital et de l'énergie est l'un des deux résultats de la littérature qu'ils opposent en introduction, non leur conclusion. Les estimations viennent pour la plupart de l'industrie manufacturière de pays développés, sur des données de 1947 à 1990, les estimations négatives de l'élasticité de Morishima qui diffèrent significativement de zéro étant écartées, et le chapitre en tire, comme lecture du corpus, que le falsifieur F13 n'est pas tranché.",
+   "concepts": [
+    "indicateur_de_progres",
+    "decouplage",
+    "effet_rebond",
+    "fausse_richesse",
+    "essentiel_insolvable"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C18",
+   "titre": "Le débat est déclaré indécidable, et la mesure agrégée dépend d'une définition non tranchée",
+   "livre": 18,
+   "url": "/corpus/livre-18/c18/",
+   "resume": "Ce chapitre lit l'introduction et les conclusions du traité d'Eric Neumayer sur la soutenabilité faible et la soutenabilité forte, dont l'auteur explore les limites des deux paradigmes sans parler pour aucun. La pièce tient les deux paradigmes pour non falsifiables au sens strict, sans en conclure que la recherche ne peut éclairer la décision ; elle juge l'hypothèse de substitution mieux soutenue pour le capital naturel pris comme ressource de production, la non-substitution mieux soutenue pour la capacité d'absorption des pollutions et pour l'utilité directe, et ne voit pas de raison de protéger expressément les ressources non renouvelables employées à produire des biens de consommation. Elle écrit que la soutenabilité forte, entendue comme préservation de formes critiques désignées, demande une mesure par forme et que ces mesures ne s'agrègent pas, que les flux de matières seraient le plus utiles différenciés selon leur menace, ce qui ne se fait pas aujourd'hui, que le seuil de coût inacceptable est une question éthique et politique dont la solution est hors de son champ, et que le verdict de soutenabilité des comptes de richesse de 2021 n'est probablement exact que si l'hypothèse de substitution l'est. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que la position du dispositif est aussi peu falsifiable que celle qu'il conteste, qu'il n'a pas dit sur quelle fonction du capital naturel porte sa qualification, et que son barème dépend de celle des deux définitions de la soutenabilité forte qu'il retient.",
+   "concepts": [
+    "bareme",
+    "qualification_regenerative",
+    "limites_planetaires",
+    "indicateur_de_progres",
+    "decouplage"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C19",
+   "titre": "Mesurer la soutenabilité forte : l'indice que Neumayer juge le plus prometteur, et ses conventions",
+   "livre": 18,
+   "url": "/corpus/livre-18/c19/",
+   "resume": "Ce chapitre lit en entier le chapitre 6 du traité d'Eric Neumayer, consacré aux mesures de la soutenabilité forte, c'est-à-dire du paradigme qui tient le capital naturel pour non substituable. La pièce écrit que toute mesure unique contredit la seconde définition de cette soutenabilité, celle qui demande de préserver des formes critiques désignées et qu'elle dit sans doute bien plus plausible, et juge le plus prometteur un indice appliqué à vingt-huit pays européens, bâti sur des normes tirées de la littérature scientifique et agrégé par une moyenne géométrique qui pèse davantage les indicateurs faibles, ramène à cinq toute valeur inférieure et admet encore une part de compensation ; elle lui reconnaît de nombreux problèmes, dont une pondération égale faute de consensus et des écarts qui, typiquement, ne disent pas leur gravité. Elle rejoint, tant que la méthode de conversion du carbone en surface reste inchangée, les critiques qui jugent l'empreinte écologique impropre à éclairer la décision, tient les flux de matières très agrégés pour presque inutiles et note que peu de chose a suivi une méthode qui les pondérait par leur impact, et rapporte pour les Pays-Bas de 1990 un calcul statique où respecter moins de soixante-dix pour cent des normes réduit le revenu national d'environ un dixième et les respecter toutes le ramène d'environ 450 à environ 250 milliards de florins, coûts de transition exclus, ce qu'elle tient pour une borne supérieure. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que l'impossibilité d'agréger est analytique et conditionnelle à une définition qu'il n'a pas choisie, que le plancher défait ce que la moyenne géométrique devait garantir, et qu'un barème à nombre unique émet contre des conventions à déclarer.",
+   "concepts": [
+    "bareme",
+    "qualification_regenerative",
+    "additionnalite",
+    "indicateur_de_progres",
+    "decouplage"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C20",
+   "titre": "Aucune des deux hypothèses ne se tranche en général : ce que Neumayer dit des ressources et de la croissance",
+   "livre": 18,
+   "url": "/corpus/livre-18/c20/",
+   "resume": "Ce chapitre lit en entier le chapitre 3 du traité d'Eric Neumayer, qui examine si l'hypothèse de substitution de la soutenabilité faible ou l'hypothèse inverse de la soutenabilité forte peut être tranchée, et conclut qu'aucune ne le peut dans sa généralité. La pièce écrit que l'optimisme des ressources n'est fondé que si, à tout moment de l'avenir, l'une au moins de ses quatre propositions vaut, qu'aucune n'a pu être réfutée ni ne peut être tenue pour sûre, et que la non-substituabilité du capital naturel comme fournisseur direct d'utilité est non réfutable si on la prend pour une position normative. Elle juge que toutes les preuves disponibles jusqu'ici semblent soutenir fortement la substitution pour le capital naturel pris comme entrée de production, avec un tableau de dix-sept matières où le rapport des ressources à la production dépasse mille ans pour quatre d'entre elles et se chiffre en millénaires pour le fer seul, tout en disant ce verdict plus plausible et non correct, et que les améliorations environnementales procèdent d'abord de choix de politique et non de la croissance, dont elle dit ne pas savoir si elle sera bénéfique ou nuisible à long terme ; elle se range à une vue agnostique sur la croissance plutôt qu'à la décroissance. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, qu'aucune acquisition ne lèvera le falsifieur F13 par ce chemin, que la position du corpus est irréfutable parce qu'elle énonce un droit, et que la qualification régénérative doit dire sur quelle fonction du capital naturel elle porte.",
+   "concepts": [
+    "decouplage",
+    "limites_planetaires",
+    "qualification_regenerative",
+    "sobriete"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C21",
+   "titre": "Le coût inacceptable n'a pas de réponse scientifique, et la valeur totale n'aide pas à juger une décision",
+   "livre": 18,
+   "url": "/corpus/livre-18/c21/",
+   "resume": "Ce chapitre lit en entier le chapitre 4 du traité d'Eric Neumayer, consacré à la préservation du capital naturel sous le risque, l'incertitude et l'ignorance. La pièce plaide pour préserver certaines formes de capital naturel qui assurent des fonctions de support de la vie, et pose pour l'essentiel deux réponses au dilemme du coût, ignorer le coût d'opportunité ou le borner ; elle trouve de bonnes raisons aux deux, argumente pour la seconde, et écrit que la question de ce qu'est un coût inacceptable n'a pas de réponse scientifique ni même générale. Elle écrit que les estimations de la valeur totale des écosystèmes n'aident pas à juger une décision de prélèvement, qui porte toujours sur des valeurs marginales, que la protection de la biodiversité a dans une certaine mesure le caractère d'un bien public mondial, en sorte qu'il se peut qu'aucun protecteur n'ait d'impulsion suffisante, et rapporte deux chiffrages mondiaux à manier avec précaution ; de la critique par le rendement comparé des dépenses, elle dit ne pas soutenir qu'elle est juste, tout en accordant que dans certaines circonstances la santé ou l'éducation peuvent être mieux justifiées. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le dispositif doit dire laquelle des deux options il retient, qu'il ne peut pas fonder son échelle sur une valeur totale, et qu'une position de droit bornée par un seuil de conséquence lui est disponible.",
+   "concepts": [
+    "valorisation_des_communs",
+    "essentiel_insolvable",
+    "limites_planetaires",
+    "bareme",
+    "qualification_regenerative"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C22",
+   "titre": "Deux comptabilités de la richesse totale divergent, et les premiers indices de bien-être soutenable tenaient à leurs hypothèses",
+   "livre": 18,
+   "url": "/corpus/livre-18/c22/",
+   "resume": "Ce chapitre lit en entier le chapitre 5 du traité d'Eric Neumayer, consacré à la mesure de la soutenabilité faible par la variation de la richesse totale par habitant. La pièce oppose deux comptabilités, celle de la Banque mondiale, selon laquelle cette richesse croît de quarante-quatre pour cent dans le monde de 1995 à 2018, et celle du Programme des Nations unies pour l'environnement, qui donne une croissance annuelle de 0,12 pour cent de 1990 à 2019, rapporte d'après une étude de 2024 une corrélation de 0,144 entre les deux sur les points communs, et relève que la valeur d'une ressource non renouvelable dépend des prix, des coûts et des réserves attendus. Elle écrit qu'aucune règle simple n'alloue entre États un dommage de pollution globale, juge que l'écart croissant des premiers indices de bien-être économique soutenable était créé par leurs hypothèses, soupçon d'intention compris, et que beaucoup d'études récentes, non toutes, trouvent un indice qui croît moins vite que le produit ; elle dit difficile de contester la conclusion générale de la Banque mondiale au niveau du monde et des groupes de pays, le problème étant selon elle l'hypothèse de substitution plus que la mesure. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que la soutenabilité faible n'est pas mesurée de façon reproductible, qu'un dispositif doit qualifier des grandeurs physiques et non des valeurs, et qu'un barème dont les conventions garantissent la conclusion subirait le sort de cet indice.",
+   "concepts": [
+    "indicateur_de_progres",
+    "fausse_richesse",
+    "bareme",
+    "contrepartie_comptable",
+    "decouplage"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C23",
+   "titre": "L'atmosphère est hors du périmètre des actifs, et les éditions des comptes de richesse ne se comparent pas",
+   "livre": 18,
+   "url": "/corpus/livre-18/c23/",
+   "resume": "Ce chapitre lit, dans l'édition de 2024 du rapport de la Banque mondiale sur la richesse des nations, le résumé exécutif, les chapitres 2, 3 et 4, les conclusions et des pages isolées des chapitres 1 et 7. Le rapport rappelle que la frontière d'actifs des comptes nationaux exclut l'atmosphère et la haute mer, dit la dépasser pour certains services d'écosystèmes sans marché, et n'inscrit pas à cette édition le service de rétention du carbone, pour des raisons de données, de double compte et d'attribution par pays. Il donne, de 1995 à 2020 et par habitant, un capital naturel renouvelable en recul de plus de vingt pour cent, recul qu'il dit vraisemblablement sous-estimé, remplace le déflateur de prix des éditions passées par un indice de volume enchaîné, écrit qu'on ne peut pas comparer les bases de ses éditions, et tient la non-décroissance de la richesse par habitant pour une condition minimale et non suffisante ; son chapitre 4 écrit que sa méthode suppose implicitement des actifs très substituables, que cette hypothèse a peu de chances de tenir, et donne des estimations indicatives où la part du capital naturel renouvelable double, sans changer les comptes publiés. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le climat n'a pas d'actif dans ces comptes, que le signe rapporté pour le capital naturel a changé d'une édition à l'autre, et qu'un chiffre de comptabilité se cite avec son édition, sa période et sa convention.",
+   "concepts": [
+    "contrepartie_comptable",
+    "fausse_richesse",
+    "indicateur_de_progres",
+    "essentiel_insolvable",
+    "valorisation_des_communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 2
+  },
+  {
+   "id": "L18.C24",
+   "titre": "D'après Neumayer, Nordhaus recommande d'énoncer l'objectif plutôt que de jouer sur le taux d'actualisation",
+   "livre": 18,
+   "url": "/corpus/livre-18/c24/",
+   "resume": "Ce chapitre lit en entier le chapitre 2 du traité d'Eric Neumayer, qui définit les deux paradigmes de la soutenabilité et prend le changement climatique pour étude de cas. La pièce tient les débats sur le taux d'actualisation et sur les dommages catastrophiques pour importants, mais juge que le point le plus faible de l'approche de Nordhaus est l'hypothèse de substituabilité du capital naturel ; elle rapporte un travail qui, sur le modèle de Nordhaus modifié et au même taux, obtient des réductions d'émissions bien plus fortes, et range ce résultat, avec l'approche de Krutilla et Fisher où les valeurs environnementales s'apprécient vraisemblablement avec le revenu, dans une position intermédiaire qui suppose encore une substituabilité. Elle rapporte la recommandation de Nordhaus, datée de 1999, d'énoncer l'objectif de long terme et d'écarter directement le test coûts-bénéfices plutôt que de jouer sur le taux, écrit que la position de la soutenabilité forte repose en dernier ressort sur un jugement normatif, qu'il n'y a ni chiffres durs ni taux correct, et que plaider un taux bas seul ne convainc pas : il faut plaider la substituabilité limitée de certaines formes de capital naturel, ou l'assurance contre la catastrophe, les deux pouvant se combiner. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le désaccord ne se joue pas sur le taux, qu'une famille de barèmes à valeur relative croissante existe, et que le dispositif doit déclarer son objectif et publier ce que l'écart au calcul coûte.",
+   "concepts": [
+    "essentiel_insolvable",
+    "valorisation_des_communs",
+    "regle_contre_discretion",
+    "qualification_regenerative",
+    "indicateur_de_progres"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C25",
+   "titre": "L'évaluation de l'IPBES dit l'absence de consensus sur l'agrégation des valeurs, et chiffre la pratique des études",
+   "livre": 18,
+   "url": "/corpus/livre-18/c25/",
+   "resume": "Ce chapitre lit le chapitre 3 de l'évaluation que la plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) a consacrée en 2022 aux valeurs de la nature : son résumé exécutif, ses sections sur la pertinence et la robustesse des valorisations, sa section sur le transfert de valeurs et sa conclusion, avec quatre figures lues sur image. La pièce tient pour bien établi qu'aucun consensus n'existe sur la meilleure manière d'agréger les valeurs que tiennent des personnes vers une valeur collective, et elle demande des options pratiques pour une agrégation plus robuste ; ce qu'elle écrit des valeurs de types différents porte d'autres cotes, et elle dit leurs résultats souvent incommensurables, la partialité de tout indicateur étant seule dite inévitable. Sa revue de 1163 études académiques compte 56 % de valorisations qui ne réunissent pas les types de valeur, 17 % qui les convertissent en une unité commune et 12 % qui les tiennent séparés ou en faisceaux, 4 % dont la justice de répartition est le but, des finalités déclarées où la conception d'un instrument pèse 7 % au résumé et 3 % à la figure, l'usage réel étant dit largement non rapporté, et 72 % d'études menées à une échelle administrative inférieure à la nation. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, un appui pour son falsifieur de l'incommensurabilité, une réserve sur le transfert de valeurs par un barème, et le constat que cette littérature renseigne peu la conception d'un instrument d'allocation.",
+   "concepts": [
+    "valorisation_des_communs",
+    "bareme",
+    "indicateur_de_progres",
+    "qualification_regenerative",
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C26",
+   "titre": "Pourquoi les cibles de biodiversité ont peu progressé : ce que l'évaluation dit des mandats sectoriels et de la conformité",
+   "livre": 18,
+   "url": "/corpus/livre-18/c26/",
+   "resume": "Ce chapitre lit le chapitre 4 de l'évaluation que la plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) a consacrée en 2022 aux valeurs de la nature, qui porte l'expression des valeurs dans la décision : son résumé exécutif entier, ses sections sur les instruments de politique publique et sa revue systématique de la reprise des évaluations. La pièce tient pour bien établi que le progrès a été plus élevé pour les cibles du mandat d'un ministère de l'environnement que pour celles qui demandent une coopération et un coïnvestissement entre secteurs, et que les valeurs de marché l'emportent couramment quand un arbitrage économique ne peut être évité ; elle écrit que des mécanismes de conformité font encore défaut, sans dire pourquoi la cible sur les incitations dommageables a été manquée. Elle rapporte que les incitations économiques peuvent renforcer ou évincer les motivations, la littérature gardant une capacité prédictive limitée, que la reprise documentée des évaluations dans la littérature publiée se situe entre 3,6 et 15,7 % et n'a pas augmenté, que les incitations offertes aux exploitants sont souvent insuffisantes au regard du coût de la certification, surtout pour les petits, et qu'une participation de façade peut nuire. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, une orientation pour son falsifieur de la superfluité, qui reste ouvert, une contrainte de conception pour son barème, et le retrait de l'énoncé selon lequel le dispositif serait dirigé exactement sur le mode d'échec constaté.",
+   "concepts": [
+    "additionnalite",
+    "bareme",
+    "qualification_regenerative",
+    "communs",
+    "affectation_des_instruments"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C27",
+   "titre": "Trente-sept instruments de politique évalués : ce que l'IPBES retient des instruments économiques et des instruments de droits",
+   "livre": 18,
+   "url": "/corpus/livre-18/c27/",
+   "resume": "Ce chapitre lit le chapitre 6 de l'évaluation que la plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) a consacrée en 2022 aux valeurs de la nature, sur les options de politique publique : son résumé exécutif et ses quinze constats, sa section sur les instruments et les initiatives, avec le tableau des treize instruments économiques lu sur image. La pièce évalue le potentiel de trente-sept instruments en quatre types, potentiel qu'elle dit avoir retenu faute de preuves détaillées de mise en œuvre ; elle met en avant, parmi les instruments économiques, les modèles économiques alternatifs et les mesures alternatives du bien-être, dont elle dit la base de preuves faible, et range les paiements pour services écosystémiques, les subventions et les transferts fiscaux parmi les instruments plus incrémentaux. Elle tient pour bien établi que les instruments socioculturels et coutumiers, au potentiel plus élevé pour traiter des valeurs diverses que les instruments économiques et juridiques, sont peu employés, et elle recommande de les combiner aux autres ; elle rapporte que 91 % de quarante-six initiatives internationales évoquent plus d'une approche de la valeur sur leur site, quand dix des quarante-trois cas rattachés à ces initiatives traitent les trois types de valeur. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le dispositif n'est aucun des instruments évalués, qu'il lui reste à dire pourquoi les instruments coutumiers et de cogestion ne suffisent pas à son objet, et qu'un écart sépare l'affichage international de la pratique des cas.",
+   "concepts": [
+    "affectation_des_instruments",
+    "qualification_regenerative",
+    "communs",
+    "bareme",
+    "polycentricite"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C28",
+   "titre": "Sterner et Persson : les prix relatifs peuvent peser sur l'abattement autant qu'un changement de taux d'actualisation",
+   "livre": 18,
+   "url": "/corpus/livre-18/c28/",
+   "resume": "Ce chapitre lit en entier le document de travail de Sterner et Persson, paru en juillet 2007 chez Resources for the Future, sur les prix relatifs dans le débat de l'actualisation. Les auteurs y modifient un modèle coûts-bénéfices du climat pour que l'utilité dépende aussi d'un bien environnemental, en posant sans les estimer une part de 10 % de ce bien dans l'utilité, une élasticité de substitution de 0,5 et des dommages non marchands égaux aux dommages marchands, soit un dommage total d'un peu plus de 2 % du produit pour 2,5 degrés ; sous ces hypothèses, la trajectoire calculée au taux d'actualisation élevé avec prix relatifs atteint environ 450 parties par million en 2100, comme celle du taux bas, quand le taux élevé seul dépasse 600. Ils en concluent que les prix relatifs peuvent avoir sur l'abattement un effet du même ordre de grandeur qu'un changement de taux, effet presque nul quand l'élasticité vaut un, tout en défendant aussi le taux bas, et ils écrivent que le nombre agrégé pertinent ne sera vraisemblablement pas la moyenne des élasticités, les biens à faible élasticité dominant le calcul. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, un rapprochement avec les élasticités de L18.C16 et de L18.C17, qui ne sont pas la même grandeur, et un principe de pondération pour son falsifieur de l'incommensurabilité, que la pièce énonce en deux phrases sans le démontrer.",
+   "concepts": [
+    "valorisation_des_communs",
+    "essentiel_insolvable",
+    "bareme",
+    "qualification_regenerative",
+    "indicateur_de_progres"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C29",
+   "titre": "Les instruments économiques et financiers dans l'évaluation de l'IPBES : ce qu'elle en retient, et ses réserves",
+   "livre": 18,
+   "url": "/corpus/livre-18/c29/",
+   "resume": "Ce chapitre lit, dans le chapitre 6 de l'évaluation que la plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) a consacrée en 2022 aux valeurs de la nature, la section qui évalue le potentiel de changement de trente-sept instruments de politique publique, avec ses tableaux de notation lus sur image. La pièce range ses treize instruments économiques et financiers en trois groupes : plus transformateurs, les modèles économiques alternatifs et les mesures alternatives du bien-être ; plus incrémentaux, les paiements pour services écosystémiques, les subventions environnementales, les transferts fiscaux écologiques, la comptabilité des écosystèmes et le financement de la biodiversité ; maintien du statu quo, les permis échangeables, les compensations, des taxes, les produits dérivés et la réduction des émissions dues à la déforestation, groupe auquel va son verdict sur la logique marchande. Elle écrit que les transferts fiscaux se répandent en partie parce qu'ils pourraient coûter moins en transaction que les paiements pour services écosystémiques, qu'on a observé que la réduction des émissions dues à la déforestation contribue à recentraliser la gouvernance forestière, que les subventions dommageables sont estimées dix fois supérieures aux subventions favorables à la biodiversité, et que les approches multicritères font exister des critères sans échelle commune, sur des cas où elle dit n'avoir pas trouvé de preuves suffisantes d'une gouvernance transformatrice. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que le dispositif n'est aucun des instruments évalués, qu'un système d'allocation nouveau aurait un coût de transaction propre, et qu'un procédé multicritère organise une décision sans donner de montant.",
+   "concepts": [
+    "affectation_des_instruments",
+    "valorisation_des_communs",
+    "bareme",
+    "polycentricite",
+    "qualification_regenerative"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C30",
+   "titre": "Instruments socioculturels et droits coutumiers : ce que l'IPBES en retient, et son avertissement sur l'intégration par le haut",
+   "livre": 18,
+   "url": "/corpus/livre-18/c30/",
+   "resume": "Ce chapitre lit, dans le chapitre 6 de l'évaluation que la plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) a consacrée en 2022 aux valeurs de la nature, les sous-sections sur les instruments sociaux et culturels et sur les instruments coutumiers et fondés sur les droits, et celle qui compare les quatre familles, avec leurs tableaux et leur figure lus sur image. La pièce évalue sept instruments sociaux et culturels, dont elle attribue le plus fort potentiel à la cogestion, qui accroît vraisemblablement les résultats des aires protégées mais dont les contextes rendent tout modèle difficile à étendre, et quatre instruments coutumiers, tous classés plus incrémentaux et tous fondés sur des valeurs relationnelles et intrinsèques. Elle avertit que combiner ces derniers à d'autres types d'instruments pourrait avoir des effets défavorables, surtout si l'intégration vient d'en haut, recommande par ailleurs de les appliquer en combinaison avec les outils juridiques et économiques, et dit le potentiel de toutes les familles plus incrémental que transformateur, la famille coutumière étant la plus capable de traiter des valeurs diverses. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que ces instruments portent sur l'autorité et la légitimité plutôt que sur l'allocation, qu'un instrument monétaire pourrait leur être complémentaire, ce que la pièce n'écrit pas, et que son avertissement vise aussi le dispositif.",
+   "concepts": [
+    "polycentricite",
+    "communs",
+    "affectation_des_instruments",
+    "qualification_regenerative",
+    "robustesse"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-24",
+   "sources": 1
+  },
+  {
+   "id": "L18.C31",
+   "titre": "Le guide de l'IPBES pour conduire une valorisation : six lignes directrices et huit étapes",
+   "livre": 18,
+   "url": "/corpus/livre-18/c31/",
+   "resume": "Ce chapitre lit en entier la section 6.5 du chapitre 6 de l'évaluation que la plateforme intergouvernementale sur la biodiversité et les services écosystémiques (IPBES) a consacrée en 2022 aux valeurs de la nature : un guide en huit étapes et six lignes directrices pour faire entrer des valeurs diverses dans une décision, avec son schéma d'ensemble et son tableau des actions lus sur image. La pièce donne ce guide pour une synthèse de guides existants, établie mais incomplète, aux étapes non prescriptives et itératives ; à la troisième étape, elle écrit que des arbitrages et une incommensurabilité entre valeurs se rencontreront parfois, qu'il faut alors les reconnaître, et que cela demande de traiter les rapports de pouvoir inégaux entre ceux qui les portent. Elle pose à la quatrième étape la question de qui gagne et qui perd, distingue à la sixième des points de levier superficiels et profonds, parmi lesquels l'établissement d'institutions pour un gouvernement plus inclusif et les réformes fiscales écologiques, et écrit à la septième qu'aucune structure claire ne règle la recherche des points d'entrée, qui servent à inscrire une question à l'agenda politique. Le chapitre en tire, comme lectures du corpus laissées à l'auteur, que la pondération d'un barème serait une décision plutôt qu'une mesure, que le dispositif se rangerait parmi les leviers profonds, ce que la pièce ne porte que de loin, et que ce guide de valorisation ne dit pas comment calculer un montant.",
+   "concepts": [
+    "valorisation_des_communs",
+    "qualification_regenerative",
+    "polycentricite",
+    "regle_contre_discretion",
+    "communs"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 1
+  },
+  {
+   "id": "L18.C32",
+   "titre": "Le rapport de durabilité des entreprises en droit de l'Union : qui publie, où, et sous quelle assurance",
+   "livre": 18,
+   "url": "/corpus/livre-18/c32/",
+   "resume": "Ce chapitre décrit le cadre légal du rapport de durabilité des entreprises dans l'Union européenne, d'après trois directives lues par parties nommées, sans les normes d'information, le droit national ni le texte consolidé. La directive de 2022 oblige des entreprises à publier, dans une section de leur rapport de gestion, des informations dans deux sens, leurs incidences sur les questions de durabilité et l'effet de ces questions sur elles, que la version française nomme double importance relative, selon des normes arrêtées par la Commission européenne et sous un avis d'assurance limitée ; un de ses considérants nomme deux cadres de comptabilisation du capital naturel dont ces normes doivent tenir compte. Une directive de 2025 a repoussé de deux ans deux des trois vagues d'application, et une directive de 2026 a resserré le champ aux entreprises et aux groupes qui dépassent à la fois 450 millions d'euros de chiffre d'affaires et 1 000 salariés, supprimé le régime des petites et moyennes entreprises et les normes par secteur, borné ce qui peut être demandé aux entreprises de la chaîne de valeur, et retiré l'obligation d'adopter des normes d'assurance raisonnable, tout en gardant les deux sens de l'information et une évaluation qui peut étendre de nouveau le champ. Le chapitre en tire, comme lecture laissée à l'auteur, que ce cadre crée dans les pages lues une obligation de publier à côté des comptes, non une écriture au bilan.",
+   "concepts": [
+    "architecture_invisible"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 3
+  },
+  {
+   "id": "L18.C33",
+   "titre": "Les normes européennes d'information en matière de durabilité : ce que l'entreprise publie, par quel filtre, et ce que 2026 a changé",
+   "livre": 18,
+   "url": "/corpus/livre-18/c33/",
+   "resume": "Ce chapitre décrit les normes européennes d'information en matière de durabilité, adoptées en 2023 par un règlement de la Commission européenne et remplacées par un règlement de 2026, applicable aux exercices ouverts à partir de 2027 : elles disent ce qu'une entreprise tenue au rapport de durabilité doit y publier, et n'imposent par elles-mêmes aucune conduite, sans dispenser des autres obligations du droit de l'Union. L'entreprise publie sous deux angles, ses impacts sur la population et l'environnement et les risques que ces questions lui font courir, et ne publie, hors ce qu'elle décide d'ajouter, que ce qu'elle juge matériel, sans évaluation détaillée lorsque la conclusion lui apparaît évidente. Les impacts se jugent sur leur gravité, et sur leur probabilité s'ils sont potentiels, sans montant ; dans les pages lues, la monnaie entre par les effets financiers sur l'entreprise, que les normes relient aux états financiers sans y créer d'écriture et dont le chiffrage connaît des dispenses à expliquer, par les ressources financières allouées aux actions et, pour la biodiversité, par les compensations. Sur les pages comparées, la norme sur la biodiversité de 2026 n'a plus la mesure des sites en hectares ni l'exigence propre de chiffrage en monnaie des effets financiers attendus, que celle de 2023 levait déjà en cas de coûts ou d'efforts excessifs et que la norme générale reprend avec ses dispenses ; huit normes thématiques sur dix ne sont pas lues, et les trois lectures du § 8 sont du rédacteur, sous hypothèse.",
+   "concepts": [
+    "architecture_invisible"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-25",
+   "sources": 2
+  },
+  {
+   "id": "L18.C34",
+   "titre": "Le cadre international du reporting intégré : six capitaux nommés, et un rapport qui n'a pas pour objet de les chiffrer",
+   "livre": 18,
+   "url": "/corpus/livre-18/c34/",
+   "resume": "Ce chapitre décrit le cadre international du reporting intégré, paru en 2013, remplacé par une édition de janvier 2021 et placé depuis 2022 sous la responsabilité de la Fondation IFRS, du nom des normes internationales d'information financière : il range en six capitaux, financier, manufacturier, intellectuel, humain, social et sociétal, environnemental, les ressources et les relations dont une organisation se sert. Le rapport qu'il organise s'adresse d'abord à ceux qui apportent le capital financier ; le cadre pose des principes, ne prescrit aucun indicateur ni aucune méthode de mesure en particulier, et la liste des six capitaux n'oblige pas. Il écrit que le rapport n'a pas pour objet de quantifier ni de monétiser la valeur ou les effets sur tous les capitaux, y fait entrer des indicateurs quantitatifs là où c'est praticable et pertinent, et ne demande pas de solder l'impact net de l'organisation ; aucun paragraphe ne demande qu'un capital soit maintenu, et la pièce ne contient ni compte, ni bilan, ni unité. Une question n'entre au rapport que si elle peut affecter la capacité de l'organisation à créer de la valeur, effets sur autrui compris ; le chapitre lit l'édition de 2021 en entier, en anglais, et n'ouvre que cette pièce, non la famille des méthodes dites multicapitaux.",
+   "concepts": [
+    "architecture_invisible"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 2
+  },
+  {
+   "id": "L18.C35",
+   "titre": "CARE dans ses textes : une dette de conservation que l'entreprise budgète, et des lecteurs qui ne mettent pas le compte à l'épreuve",
+   "livre": 18,
+   "url": "/corpus/livre-18/c35/",
+   "resume": "Ce chapitre ouvre six pièces sur le modèle comptable CARE, pour Comprehensive Accounting in Respect of Ecology : un document de travail de 2016, un rapport technique de 2019 dont les pages portent la mention de projet et un livre de 2020 qui se nomme un manifeste, tous trois des auteurs du modèle, une présentation de 2025, une recension et un article de revue ; l'article de 2015 que cinq d'entre elles donnent pour référence n'est pas ouvert. Le capital naturel y est une dette inscrite au passif, évaluée à la somme non actualisée des coûts que l'entreprise prévoit pour préserver ce dont elle se soucie, pour des niveaux que le rapport dit fixés en amont, scientifiquement et collectivement, et dont le livre laisse les limites pratiques, le plus souvent, à l'entreprise, sous un audit qui reste à créer. Les trois textes des auteurs n'écrivent pas de la même façon, sur trois cas différents, ce que devient la dette une fois la préservation faite, et le rapport dit lui-même que le modèle ne suffit pas seul : il lui manque des normes collectives, des comptes tenus à l'échelle de l'écosystème et une évolution du droit. Les deux textes de lecteurs n'éprouvent pas le mécanisme, aucune pièce ne traite d'une institution émettrice, et le chapitre conclut en hypothèse que le modèle fournit une méthode de chiffrage propre à chaque entreprise, non une unité commune ni une contrepartie.",
+   "concepts": [
+    "dette_ecologique",
+    "contrepartie_comptable"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 6
+  },
+  {
+   "id": "L18.C36",
+   "titre": "Ce que chaque méthode mesure, dans quelle unité, qui tient le compte, et ce qu'elle déclare ne pas mesurer",
+   "livre": 18,
+   "url": "/corpus/livre-18/c36/",
+   "resume": "Ce chapitre range par famille les méthodes de mesure que le Livre 18 a décrites et pose à chacune quatre questions : ce qu'elle mesure, dans quelle unité, qui tient le compte, ce qu'elle déclare ne pas mesurer ; il n'ouvre aucune pièce et rapporte les chapitres du livre, section par section. Il passe ainsi les normes comptables du secteur public, la comptabilité des écosystèmes des Nations unies, les comptes de richesse, les mesures physiques et les indices, les méthodes de valorisation, deux modèles de comptes, les rapports de l'entreprise et une mesure des flux financiers. Il en tire cinq rapprochements, donnés comme lectures du rédacteur : l'unité monétaire, là où elle existe, vient d'un prix, d'un coût ou d'un financement, les mesures non monétaires ne se réunissent en un chiffre qui dise l'effet que par convention, celui qui tient le compte change avec la méthode, sous un contrôle extérieur inégal, aucune méthode lue ne décrit un actif inscrit en face d'une émission monétaire, et, sur l'échelle de quatre instruments que L18.C03 ordonne, l'instrument est d'autant plus faible que l'objet s'éloigne de ce qui se vend, trait qui ne se retrouve pas partout. Les chapitres rapportés ont été passés à vérifié à la fermeture du livre, le 2026-12-26, sauf L18.C03, resté en brouillon ; le chapitre a reçu le 2026-12-25 un audit contradictoire par trois tiers sans que l'auteur l'ait relu, et il ne dit ni ce que ces méthodes deviendraient sous le dispositif ni ce que le livre verse aux conditions de falsification du corpus.",
+   "concepts": [
+    "communs",
+    "dette_ecologique",
+    "indicateur_de_progres",
+    "contrepartie_comptable"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 0
+  },
+  {
+   "id": "L18.C37",
+   "titre": "La place que chaque méthode pourrait tenir sous le dispositif arbitré",
+   "livre": 18,
+   "url": "/corpus/livre-18/c37/",
+   "resume": "Ce chapitre prend les familles de méthodes que le Livre 18 a décrites et dit, sous hypothèse, la place que chacune pourrait tenir sous le dispositif tel que quatre chapitres vérifiés du Livre 1 le rapportent : les banques centrales participantes émettent, des seuils physiques non compensables valent veto, la priorité se décide politiquement, le montant est fixé par les coûts réels, les capacités disponibles et la contrainte macroéconomique, et, dans le régime des états physiques, le paiement porte sur un état constaté par une mesure extérieure à celui qui déclare, le régime des services payant des moyens. Il n'ouvre aucune pièce, et en tire quatre places pour une mesure : dire si un seuil est franchi, constater un état, chiffrer un coût, écrire aux comptes. Les mesures physiques iraient aux seuils et au constat, sans qu'aucune section lue les rapporte à l'échelle d'un acte, et les mesures de coût au montant, comme des coûts prévus ou estimés ; les valeurs d'échange, les comptes de richesse et les méthodes de valorisation n'ont pas de place écrite dans la chaîne, et les rapports de l'entreprise sont des déclarations. Aucune méthode lue ne décrit un actif de régénération inscrit en face d'une émission monétaire, ni ne fournit, telle quelle, une mesure d'état extérieure aux déclarations à l'échelle d'un site, et ce que des montants versés dans une même unité établissent entre des fonctions différentes reste une question ouverte.",
+   "concepts": [
+    "contrepartie_comptable",
+    "dette_ecologique"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
+   "sources": 0
+  },
+  {
+   "id": "L18.C38",
+   "titre": "La portée du livre",
+   "livre": 18,
+   "url": "/corpus/livre-18/c38/",
+   "resume": "Ce chapitre clôt le Livre 18 : sans ouvrir de pièce ni modifier le protocole de falsification, il dit ce que les chapitres du livre rapportent au regard de trois conditions d'échec que le corpus s'est données, F9, F10 et F13. Pour chacune, il rassemble, avec leurs ancres, leur régime et leur état, ce que les chapitres lui versent et ce qui reste ouvert, sans dire ce qu'elle devient, sa reformulation revenant à l'auteur une fois le livre fermé. Il inscrit sans réponse des objections de fond et une question de doctrine, et dit ce que le livre ne tient pas. Le livre est fermé le 2026-12-26, L18.C03 et L18.C06 restant en brouillon ; les trois synthèses ont reçu le 2026-12-25 un audit contradictoire par trois tiers, qui n'a pu contrôler aucun renvoi aux quatre chapitres alors sous normes réservées, dont deux le sont encore, l'auteur ne les a pas relues, et ce chapitre ne vaut pas audit.",
+   "concepts": [
+    "contrepartie_comptable",
+    "essentiel_insolvable",
+    "bareme"
+   ],
+   "statut": "verifie",
+   "autorite": "canonique",
+   "revision_de_fond": "2026-12-26",
    "sources": 0
   },
   {
