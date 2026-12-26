@@ -34,7 +34,7 @@ renvois: [L1.C08, L1.C15, L1.C31, L10.C06, L11.C13, L17.C01, L18.C04, L18.C09, L
 
 ## 1. Le chiffre que le corpus portait est vérifié
 
-::etat:: **L18.C04, en brouillon, tient que la transition exige plus de trois milliards de tonnes de minéraux.** L'avant-propos du rapport le dit ainsi : « To stay below a 2°C temperature rise by 2050, we will need over three billion tonnes of energy transition minerals and metals for wind power, solar and more » [S5]. C'est une phrase de l'avant-propos, non d'un chapitre du rapport, et les pages lues n'en donnent pas la méthode ; elle vaut pour un objectif de 2 °C, à l'horizon 2050, et pour les minéraux et métaux de la transition énergétique.
+::etat:: **L18.C04 tient que la transition exige plus de trois milliards de tonnes de minéraux.** L'avant-propos du rapport le dit ainsi : « To stay below a 2°C temperature rise by 2050, we will need over three billion tonnes of energy transition minerals and metals for wind power, solar and more » [S5]. C'est une phrase de l'avant-propos, non d'un chapitre du rapport, et les pages lues n'en donnent pas la méthode ; elle vaut pour un objectif de 2 °C, à l'horizon 2050, et pour les minéraux et métaux de la transition énergétique.
 
 ::etat:: **Et il ajoute une phrase qui touche la justice climatique** : « Aiming for 1.5°C to maximize climate justice would mean even greater demand » [S5].
 
@@ -100,7 +100,7 @@ renvois: [L1.C08, L1.C15, L1.C31, L10.C06, L11.C13, L17.C01, L18.C04, L18.C09, L
 
 ::etat:: Le tableau d'où viennent ces quatre obstacles s'intitule « Examples of barriers and lock-ins to a transition to sustainable resource use » et se dit adapté de deux autres publications [S5]. Il en range sept sous les verrous économiques et seize autres sous six rubriques — modes de vie, gouvernance fragmentée, qualité des institutions, compétences, information, effets de rebond. Les quatre cités ici sont un choix du corpus dans cette liste, non un classement de la pièce.
 
-::hypothese:: **F10 n'est donc pas simplement renforcé : il est déplacé.** La question n'est pas de savoir si une monnaie est nécessaire, mais ce qui débloque des mesures dont la source chiffre l'effet et que personne ne prend. C'est le déplacement que L1.C31 attribue à ce chapitre. L18.C09 § 3, en brouillon, lit sur pièce, ouverte là-bas, ce qu'un autre rapport du PNUE dit de la réforme des subventions dommageables : un levier disponible, politiquement difficile, dont les sommes libérées peuvent ne pas aller à la nature ; l'histoire de ces réformes n'est pas au dossier.
+::hypothese:: **F10 n'est donc pas simplement renforcé : il est déplacé.** La question n'est pas de savoir si une monnaie est nécessaire, mais ce qui débloque des mesures dont la source chiffre l'effet et que personne ne prend. C'est le déplacement que L1.C31 attribue à ce chapitre. L18.C09 § 3 lit sur pièce, ouverte là-bas, ce qu'un autre rapport du PNUE dit de la réforme des subventions dommageables : un levier disponible, politiquement difficile, dont les sommes libérées peuvent ne pas aller à la nature ; l'histoire de ces réformes n'est pas au dossier.
 
 ## 7. Portée
 
