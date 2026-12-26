@@ -128,7 +128,7 @@ renvois: []
 
 ::hypothese:: **Ces familles financent ce qui produit un flux, et ce que le dispositif paie n'en produit pas.** Un prêt se rembourse sur des recettes, et une titrisation regroupe des prêts. L1.C15 § 2 définit l'activité que le dispositif vise par l'échec d'au moins une des conditions du financement par le crédit. Aucune de ces familles ne s'y substitue donc au dispositif.
 
-::hypothese:: **Une question en découle, que le rédacteur pose sans y répondre.** Un prestataire payé par émission pour un service qualifié reçoit un paiement. Si ce paiement est récurrent et attendu, il ressemble à un flux, et un prêteur pourrait avancer contre lui. Le crédit privé et la titrisation sont les familles qui font ce métier. Le dispositif émet sans dette ; rien dans les chapitres lus ne dit s'il admet ou interdit qu'une dette privée se forme en aval, adossée aux paiements qu'il promet. La question n'est écrite nulle part, et elle est à l'auteur.
+::hypothese:: **Une question en découle, que le rédacteur pose sans y répondre.** Un prestataire payé par émission pour un service qualifié reçoit un paiement. Si ce paiement est récurrent et attendu, il ressemble à un flux, et un prêteur pourrait avancer contre lui. Le crédit privé et la titrisation sont les familles qui font ce métier. Le dispositif émet sans créance individualisée contre le bénéficiaire ; rien dans les chapitres lus ne dit s'il admet ou interdit qu'une dette privée se forme en aval, adossée aux paiements qu'il promet. La question n'est écrite nulle part, et elle est à l'auteur.
 
 ## 10. Les liens avec les banques, les marges et les ventes forcées
 
