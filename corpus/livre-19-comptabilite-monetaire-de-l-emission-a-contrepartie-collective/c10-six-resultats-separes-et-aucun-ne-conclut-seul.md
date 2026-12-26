@@ -29,6 +29,12 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # RETOUCHES DU 2026-12-26 AU SOIR — sur le mot de l'auteur, pour porter ses réponses du même
+  # jour, que le registre des arbitrages porte à son entrée A49. Passe par Claude, non audit tiers.
+  # STATUT, TITRE ET NUMÉROS DE SECTION INCHANGÉS. CE QUI CHANGE : au § 5, l'hypothèse sur l'emploi
+  # des unités collectées porte la réponse de l'auteur sur la monnaie revenue, qui s'éteint au
+  # bilan. Le résumé n'est pas touché. Ni le modèle ni ses tests ne sont touchés. Aucune source
+  # n'est ajoutée ni retirée ; aucune citation ne change.
   # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
   # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
   # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Huit
@@ -247,7 +253,7 @@ renvois: [L1.C18, L1.C29, L1.C31, L10.C06, L13.C01, L19.C01, L19.C02, L19.C03, L
 
 ::etat:: **L'énoncé correct est donc celui-ci.** *À circuit ultérieur inchangé, le choix du collecteur modifie l'encours immédiatement après perception. L'encours final dépend ensuite de l'emploi des unités collectées.*
 
-::hypothese:: **C'est le résultat de la matrice qui passe le mieux à la conception en vigueur, où celui qui collecte est celui qui a émis.** Dans la matrice, une unité qui revient à son émetteur sort de l'encours : c'est le cas où l'émetteur perçoit lui-même. L19.C03 § 6 laisse ouverte l'écriture de la monnaie revenue à la banque centrale, que la règle du 5 septembre 2026 dit retenue et non annulée. Dans les écritures de la matrice, une unité détenue par son propre émetteur ne compte plus dans l'encours, qu'on la dise retenue ou éteinte ; la différence ne reparaît que si elle est remise en circulation, et c'est alors l'emploi qui décide. C'est une lecture du chapitre, sur des écritures faites pour un autre émetteur.
+::hypothese:: **C'est le résultat de la matrice qui passe le mieux à la conception en vigueur, où celui qui collecte est celui qui a émis.** Dans la matrice, une unité qui revient à son émetteur sort de l'encours : c'est le cas où l'émetteur perçoit lui-même. L'auteur a arrêté le 26 décembre 2026 que la monnaie revenue à la banque centrale s'éteint au bilan, la règle du 5 septembre 2026, qui la disait retenue et non annulée, se lisant « sortie de la circulation » (L19.C03 § 6 ; registre des arbitrages, entrée A49). Les écritures de la matrice vont dans ce sens : une unité détenue par son propre émetteur n'y compte plus dans l'encours. La remettre en circulation, que la réponse de l'auteur tient pour une émission nouvelle passant par une NGA, n'est pas une branche de la matrice. C'est une lecture du chapitre, sur des écritures faites pour un autre émetteur.
 
 ## 6. Deux architectures concurrentes, et le précédent en désigne une
 
