@@ -167,7 +167,7 @@ arbitrages:
     objet: "La NGA et la contrepartie à l'actif de la banque centrale émettrice"
     statut: oriente
     tranche_par: auteur
-    lie_a: [A35b]
+    lie_a: [A35b, A49]
     decision: >
       2026-12-26, DÉCISION DE CONCEPTION DE L'AUTEUR, QU'AUCUNE SOURCE
       N'ÉTABLIT : la NGA est un ordre administratif du GES à la banque
@@ -175,9 +175,26 @@ arbitrages:
       inscrit à son ACTIF, DÈS L'ÉMISSION, LE REFLUX COLLECTIF, ce qui remplace
       « recette future et non créance » (A35b). NORME NOUVELLE, À ÉCRIRE.
       ASSIETTE LARGE : toutes les transactions refluent, pondérées ; deux
-      instruments (A36). OUVERT : ce que la NGA mesure.
+      instruments (A36). OUVERT : ce que la NGA mesure. Voir A49.
     texte: protocoles/arbitrage-auteur-2026-12-26.md
     chapitres: [L1.C29, L19.C04]
+    maj: 2026-12-26
+
+  - id: A49
+    objet: "La norme nouvelle : étage, extinction, taux du reflux, cession de la NGA, écart"
+    statut: oriente
+    tranche_par: auteur
+    lie_a: [A48]
+    decision: >
+      2026-12-26, CINQ RÉPONSES DE L'AUTEUR, RÈGLES DE CONCEPTION QU'AUCUNE
+      SOURCE N'ÉTABLIT. NORME NOUVELLE AUX DEUX ÉTAGES, PAR ÉTAPES : règle
+      commune des banques centrales, puis norme statistique ; deux lectures du
+      bilan d'ici là. LA MONNAIE REVENUE S'ÉTEINT, avec l'actif. TAUX DU
+      REFLUX : FORMULE PUBLIÉE D'AVANCE par le GES. NGA NON CESSIBLE,
+      réallouable par le GES. ÉCART : la banque centrale, puis un FONDS COMMUN
+      au-delà d'un seuil. OUVERT : surplus, seuil, dépréciation.
+    texte: protocoles/arbitrage-auteur-2026-12-26.md
+    chapitres: [L19.C03, L19.C04, L19.C06, L19.C07]
     maj: 2026-12-26
 
   - id: A36

@@ -21,3 +21,25 @@ Ce que la NGA mesure : une enveloppe par pays, un barème local par écorégion,
 ## Ce qui reste à faire, et que cette note ne fait pas
 
 La nature de l'obligation portée au passif, son exigibilité et son extinction restent ouvertes sous A35b. Les chapitres qui portent la décision du 21 septembre 2026, dont L1.C29 et L1.C31, ne sont pas accordés. Le Livre 19 n'est pas repris. La norme nouvelle n'est pas écrite : ce qu'elle doit établir, comment l'actif se mesure, ce qu'il devient si le reflux manque, et qui le contrôle.
+
+## Complément du 26 décembre 2026 au soir : cinq réponses de plus
+
+Ce complément fait foi pour l'entrée A49 du registre des arbitrages. Entre la note et lui, les dix chapitres du Livre 19 ont été repris en premier tour sous les décisions qui précèdent, et cette reprise a fait apparaître des questions que la note ne tranchait pas. L'auteur a répondu à cinq d'entre elles le même jour, par des réponses cochées. Ce sont, comme les précédentes, des règles de conception : aucune source ne les établit ni ne les interdit.
+
+6. L'étage de la norme nouvelle : les deux, par étapes. La norme nouvelle est d'abord une règle comptable commune aux banques centrales participantes, que le dispositif écrit lui-même. En parallèle, NEMO IMS demande la révision de la norme statistique mondiale, celle des comptes nationaux. D'ici là, chaque banque centrale publie les deux lectures de son bilan : avec l'actif, et sans lui.
+
+7. La monnaie revenue à la banque centrale s'éteint au bilan. Le reflux réduit du même montant la monnaie émise et l'actif inscrit. La règle du 5 septembre 2026, qui disait la monnaie revenue « retenue, non annulée », se lit, pour une banque centrale qui émet : sortie de la circulation. La remettre en circulation est une émission nouvelle, qui passe par une NGA.
+
+8. Le taux du reflux suit une formule publiée d'avance. Le Symposium arrête le barème et sa règle d'ajustement avant l'émission ; les banques centrales l'appliquent ; la formule ne se révise qu'à dates fixes, pour les émissions à venir.
+
+9. La NGA ne se cède pas. Aucune banque centrale ne peut vendre ni prêter une NGA à une autre. Une NGA non employée revient au Symposium, qui peut l'attribuer ailleurs par un nouvel ordre.
+
+10. Quand le reflux manque dans un pays, sa banque centrale porte d'abord l'écart, et le taux s'y ajuste selon la formule. Au-delà d'un seuil écrit d'avance, un fonds commun des banques centrales participantes couvre le reste.
+
+### Ce que ces réponses laissent ouvert
+
+Où va le surplus si le reflux dépasse ce qui a été émis. Le seuil du fonds commun, et qui l'abonde. Les dates de révision de la formule. La règle de dépréciation de l'actif : son horizon et son test. Si la norme nouvelle distingue les deux parts de l'actif, celle qui deviendra des créances sur les échanges et celle qui est une baisse à venir du passif par le prélèvement sur la détention. Et, comme dans la note, ce que la NGA mesure.
+
+### Ce qui reste à faire, et que ce complément ne fait pas
+
+Les chapitres du Livre 19 posent encore ces cinq points comme des questions : ils ne sont pas accordés à ces réponses. Le vocabulaire n'est pas accordé non plus. Les chapitres en ligne qui portent la décision du 21 septembre 2026 restent tels. La norme nouvelle n'est pas écrite.
