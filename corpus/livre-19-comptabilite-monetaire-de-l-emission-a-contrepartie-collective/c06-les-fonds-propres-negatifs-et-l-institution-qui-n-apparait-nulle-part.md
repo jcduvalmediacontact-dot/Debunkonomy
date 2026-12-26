@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-16
+revision_de_fond: 2026-12-26
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -23,6 +23,22 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-16
 verifications_en_attente: []
+  # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
+  # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
+  # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept
+  # sections numérotées conservées, aux mêmes numéros ; les intitulés des §§ 1, 3, 4, 5 et 6 sont
+  # accordés au corps. La version précédente est dans l'historique du dépôt.
+  # CE QUI CHANGE : le chapitre demandait si les fonds propres négatifs d'un émetteur supranational
+  # sont un problème comptable ou prudentiel ; il répond à la question 4 de la grille nouvelle, ce
+  # qui s'écrit quand le reflux manque, pour une banque centrale participante. Le § 1 ajoute la
+  # comparaison des deux comptes et le besoin d'une règle de dépréciation. Le § 3 ajoute deux
+  # questions statutaires. Le § 4 garde les lectures de la norme et en tire où le manque se verra.
+  # Le § 6 est récrit : il ne pèse plus l'invisibilité d'un émetteur supranational, il relève que
+  # la même banque serait vue sous deux comptes. Les citations de la norme sont gardées au mot et
+  # retrouvées sur les pièces le même jour. Aucune entrée de source n'est retirée ni ajoutée.
+  # NON FAIT : la règle de dépréciation n'est pas écrite ; aucune règle prudentielle ni aucun statut
+  # de banque centrale n'est ouvert ; les paragraphes 13.89 et suivants de l'édition de 2008 ne
+  # sont pas lus.
   # PASSE DE SOURCES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, C01 à C07 »).
   # Règles V2 et W2 de l'auteur (2026-09-28), règle éditoriale du 2026-09-08. Passe par Claude,
   # non audit tiers. STATUT ET TITRE INCHANGÉS. Sept sections numérotées conservées ; les
@@ -99,50 +115,60 @@ verifications_en_attente: []
   #   chapitre à la norme n'ont pas été recontrôlés, et **la révision RENUMÉROTE** :
   #   un renvoi qui ne porte que le numéro, sans la formule citée, ne se retrouve
   #   pas."
-resume: "Ce chapitre répond à la troisième question de la grille du livre, celle de savoir si les fonds propres négatifs de l'émetteur sont un problème comptable ou prudentiel, en la scindant en trois registres. Sur le registre comptable, la norme statistique mondiale définit la valeur nette comme un solde auquel elle n'impose aucun signe, et les fonds propres comme l'actif moins les passifs autres que les actions. Le chapitre en tire, en hypothèse, que des fonds propres négatifs sont représentables. La phrase que sa première version citait, selon laquelle la valeur nette d'une société peut être positive ou négative, ne porte pas cet énoncé, parce que cette valeur nette se calcule une fois les actions déduites à leur prix de marché. Sur le registre prudentiel, les règles que le corpus oppose au dispositif ne s'appliquent qu'à des entités qualifiées, et aucun texte fixant leur champ d'application n'est ouvert. Sur le registre statutaire, une situation nette négative met en cause l'actionnaire, la distribution et la continuité d'exploitation. Le chapitre lit ensuite que la norme tient les organisations internationales pour résidentes d'un territoire économique qui leur est propre, et en tire qu'un émetteur supranational n'entrerait dans les comptes d'aucune économie nationale, sous la borne des organisations régionales, qui entrent dans les statistiques de leur région. Il propose que le traitement collectif des droits de tirage spéciaux dans l'édition de deux mille huit soit un effet de cette règle de résidence plutôt qu'une doctrine, sans pouvoir trancher. La décision de conception du vingt et un septembre deux mille vingt-six confie l'émission à des banques centrales, que la norme classe toujours parmi les sociétés financières résidentes. Le fait de classement ne vise donc plus l'émetteur, et le chapitre n'est pas repris à cette lumière."
-concepts: [contrepartie_comptable, solvabilite_anticipee, architecture_invisible, hierarchie_monetaire, robustesse]
-renvois: [L1.C07, L1.C29, L7.C06, L11.C02, L14.C01, L19.C01, L19.C02, L19.C03, L19.C04, L19.C09, L21.C01, L21.C03, L21.C04]
+resume: "Ce chapitre répond à la quatrième question de la grille du livre, ce qui s'écrit quand le reflux manque, pour une banque centrale qui a inscrit le reflux collectif à son actif en émettant. Il tient que la norme nouvelle posée par l'auteur ne supprime pas la perte mais en déplace la date : sous la norme statistique lue, les fonds propres baissent du montant émis à l'émission et remontent avec le reflux ; sous la norme nouvelle, ils ne bougent qu'au jour où l'actif est déprécié, et ce jour dépend d'une règle de dépréciation qui n'est pas écrite, le taux du reflux pouvant toujours être relevé. Il garde les trois registres où l'écart se juge, comptable, prudentiel et statutaire, et ajoute au dernier deux questions, qui couvre la dépréciation et comment empêcher que le reflux reçu devienne un bénéfice distribuable. Il lit enfin que la norme range toujours la banque centrale dans les comptes de son économie et les organisations internationales hors de toute économie, de sorte que le manque se lirait pays par pays, et que la même banque serait vue sous deux comptes si la norme nouvelle n'est qu'un référentiel de banque centrale."
+concepts: [contrepartie_comptable, solvabilite_anticipee, architecture_invisible, hierarchie_monetaire, robustesse, reflux_collectif, nemo_green_allocation]
+renvois: [L1.C29, L11.C02, L14.C01, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L21.C01, L21.C03, L21.C04]
 ---
 
 # Les fonds propres négatifs, et l'institution qui n'apparaît dans les comptes de personne
 
-::etat:: **La question 3 de la grille demandait si les fonds propres négatifs de l'émetteur sont un problème comptable ou prudentiel.** Ce chapitre la scinde en trois registres, comptable, prudentiel et statutaire, puis lit ce que le Système de comptes nationaux, norme statistique mondiale, dit de la résidence des organisations internationales. Il a été écrit pour un émetteur supranational ; la décision de conception du 21 septembre 2026 confie l'émission aux banques centrales participantes (L1.C29 § 1, vérifié), et il n'est pas repris à cette lumière.
+::etat:: **La question 4 de la grille du livre demande ce qui s'écrit quand le reflux manque (L19.C01 § 7, en brouillon, sources ouvertes).** La banque centrale a inscrit le reflux collectif à son actif en émettant ; si une part n'en rentre pas, cet actif vaut moins que ce qui est inscrit, et l'écart retombe sur ses fonds propres. Ce chapitre garde les trois registres où cet écart se juge, comptable, prudentiel et statutaire, puis lit ce que le Système de comptes nationaux, norme statistique mondiale, dit de la place d'une banque centrale et d'une organisation internationale dans les comptes. Il en tire que la norme nouvelle ne supprime pas la perte : elle en déplace la date, de l'émission au jour où le manque est reconnu, et ce jour dépend d'une règle de dépréciation qui n'est pas écrite.
 
-## 1. Registre comptable : la norme n'impose aucun signe, et la phrase citée ne parle pas des fonds propres
+## 1. Registre comptable : la norme n'impose aucun signe, et la norme nouvelle déplace la date de la perte
 
 ::norme:: « Net worth is the difference between the value of all financial and non-financial assets and all liabilities at a particular point in time » [S2, § 13.85]. C'est un solde ; l'édition de 2008 ne lui impose aucun signe.
 
 ::norme:: Pour une société, elle ajoute : « Thus, even though a corporation is wholly owned by its shareholders collectively, it is seen to have a net worth (which could be positive or negative) in addition to the value of the shareholders' equity » [S2, § 13.87].
 
-::etat:: **La version du 8 septembre 2026 de ce chapitre tirait de cette phrase que des fonds propres négatifs sont prévus par la norme sans réserve. La phrase ne dit pas cela.** Le même paragraphe compte les actions parmi les passifs de la société, et à leur prix de marché : « Shares are included at their market price on the balance sheet date » [S2, § 13.87]. La valeur nette dont il parle est ce qui reste une fois les actions déduites ; son signe ne dit pas si l'actif couvre les dettes.
+::etat:: **Cette phrase ne dit pas que des fonds propres négatifs sont prévus par la norme sans réserve, ce que la version du 8 septembre 2026 de ce chapitre en tirait.** Le même paragraphe compte les actions parmi les passifs de la société, et à leur prix de marché : « Shares are included at their market price on the balance sheet date » [S2, § 13.87]. La valeur nette dont il parle est ce qui reste une fois les actions déduites ; son signe ne dit pas si l'actif couvre les dettes.
 
 ::norme:: La grandeur que le corpus appelle fonds propres est définie au paragraphe suivant : elle « is called own funds and is calculated as the sum of its assets less the sum of its liabilities other than shares » [S2, § 13.88].
 
-::hypothese:: **Ce que le chapitre peut tenir.** Les fonds propres ainsi définis sont une différence, et aucun des paragraphes lus ne leur interdit d'être négatifs ni ne prescrit d'ajustement s'ils le sont. Des fonds propres négatifs seraient donc représentables dans cette norme. C'est une lecture du chapitre : la norme ne l'écrit pas en toutes lettres, et le registre comptable n'est pas clos par la phrase que la première version citait.
+::hypothese:: **Ce que le chapitre peut tenir.** Les fonds propres ainsi définis sont une différence, et aucun des paragraphes lus ne leur interdit d'être négatifs ni ne prescrit d'ajustement s'ils le sont. Des fonds propres négatifs seraient donc représentables dans cette norme. C'est une lecture du chapitre : la norme ne l'écrit pas en toutes lettres.
 
-::etat:: L11.C02 § 1 et L21.C03 § 2, en brouillon, sources non ouvertes, écrivent des fonds propres négatifs du montant émis ; L21.C01 § 1, en brouillon, sources non ouvertes, leur oppose un principe. Aucun des trois ne dit de quel ordre est la difficulté, et c'est ce que les deux registres suivants séparent.
+::hypothese:: **Les deux comptes ne montrent pas le manque à la même date.** Sous la norme lue, l'actif n'est pas reconnu : les fonds propres de la banque centrale baissent du montant émis à l'émission, et remontent à mesure que le reflux rentre (L19.C03 § 6, en brouillon, sources ouvertes). Si le reflux manque, il n'y a rien de plus à écrire : la baisse est déjà là, et la part qui ne rentre pas y reste. Sous la norme que le dispositif pose, les fonds propres ne bougent pas à l'émission ; le manque n'apparaît que le jour où l'actif est déprécié.
+
+::hypothese:: **La norme nouvelle ne supprime donc pas la perte : elle la rend conditionnelle et la diffère.** La norme lue montre d'abord une perte certaine, que le reflux répare. La norme nouvelle ne montre rien, puis une perte si le reflux manque. La somme finale est la même ; ce qui change est qui porte le risque d'information entre-temps.
+
+::hypothese:: **Et le jour de la dépréciation n'est fixé par rien.** La décision de conception du 26 décembre 2026, que le registre des arbitrages porte à son entrée A48, règle le taux du reflux pour que ce qui est émis reflue. Tant que le taux peut monter, le manque peut toujours être dit provisoire : un actif garanti par un pouvoir de régler un taux (L19.C05 § 5, en brouillon, sources ouvertes) n'est jamais en défaut tant que ce pouvoir n'est pas épuisé. La norme nouvelle a donc besoin d'une règle de dépréciation, avec un horizon et un test, sans quoi l'actif ne baisserait jamais et le compte ne dirait rien. Cette règle n'est pas écrite, et ce chapitre ne la propose pas.
+
+::etat:: L11.C02 § 1 et L21.C03 § 2, en brouillon, sources non ouvertes, écrivent des fonds propres négatifs du montant émis pour un émetteur distinct ; L21.C01 § 1, en brouillon, sources non toutes ouvertes, leur oppose un principe. Aucun des trois ne dit de quel ordre est la difficulté, et c'est ce que les deux registres suivants séparent.
 
 ## 2. Registre prudentiel : ouvert, et suspendu au champ d'application
 
-::etat:: **Le corpus tient deux règles, dans des chapitres dont les sources ne sont pas ouvertes.** L21.C01 § 1 oppose le principe 15 des normes applicables aux infrastructures de marché financier, qui exige des actifs nets liquides financés par des fonds propres. L21.C04 § 1 rapporte un ratio de levier minimal de 3 % du capital de première catégorie, et en tire en hypothèse, à son § 5, un capital immobilisé de 3 % de l'encours moyen de réserves créées.
+::etat:: **Le corpus tient deux règles, dans des chapitres dont les sources ne sont pas toutes ouvertes.** L21.C01 § 1 oppose le principe 15 des normes applicables aux infrastructures de marché financier, qui exige des actifs nets liquides financés par des fonds propres. L21.C04 § 1 rapporte un ratio de levier minimal de 3 % du capital de première catégorie, et en tire en hypothèse, à son § 5, un capital immobilisé de 3 % de l'encours moyen de réserves créées.
 
-::hypothese:: **Ces règles s'appliquent à des entités qualifiées**, une infrastructure de marché désignée, un établissement de crédit agréé. Savoir si l'émetteur en est une dépendait, à la date de ce chapitre, de l'arbitrage A37 sur son statut, que le chapitre disait non rendu et dont il faisait le nœud de tout le livre. A37 est orienté depuis par la décision du 21 septembre 2026 : l'émetteur est une banque centrale participante. La question devient celle de l'application de ces règles à une banque centrale, et le corpus ne l'a pas instruite.
+::hypothese:: **Ces règles s'appliquent à des entités qualifiées**, une infrastructure de marché désignée, un établissement de crédit agréé. Depuis la décision de conception du 21 septembre 2026, l'émetteur est une banque centrale participante (L1.C29 § 1, vérifié). La question est donc celle de l'application de ces règles à une banque centrale, et le corpus ne l'a pas instruite.
 
 ::etat:: **Aucun texte établissant le champ d'application de ces règles n'est ouvert dans ce chapitre.** Tant qu'il ne l'est pas, l'objection prudentielle n'est ni opposée ni écartée.
 
-## 3. Registre statutaire : ouvert
+## 3. Registre statutaire : ouvert, et il porte deux questions de plus
 
 ::hypothese:: **Une situation nette négative ne met pas d'abord en cause un superviseur : elle met en cause un actionnaire, une règle de distribution et une continuité d'exploitation.** Ces trois questions relèvent des statuts, non de la comptabilité ni de la supervision.
 
 ::hypothese:: **Pour une institution à créer, c'était un degré de liberté** : des statuts peuvent prévoir une situation nette structurellement négative, comme ils peuvent prévoir une dotation, un appel de fonds ou une garantie des membres. L19.C04 § 4, en brouillon, sources ouvertes, tient en hypothèse que la décision du 21 septembre 2026 retire cette liberté : une banque centrale existante ne pourrait recevoir des fonds propres négatifs sans que son statut et son régime de distribution soient en cause.
 
-## 4. Le fait de classement : les organisations internationales résident hors de toute économie
+::hypothese:: **Première question de plus : qui couvre la dépréciation.** Si l'actif est déprécié, la perte entre dans les fonds propres de la banque centrale, et la question se pose à celui qui en détient le capital. Les statuts devraient dire si cette perte est reportée, couverte par lui, ou partagée entre banques centrales participantes. Rien n'est arrêté, et aucune pièce de ce chapitre n'en traite.
+
+::hypothese:: **Seconde question de plus : le reflux ne doit pas devenir un bénéfice distribuable.** Sous la norme lue, le reflux qui rentre est un revenu de la banque centrale (L19.C03 § 6). Un revenu entre dans le résultat, et le résultat d'une banque centrale se distribue selon ses statuts. Si rien ne l'exclut, la monnaie revenue repartirait vers l'État au lieu de quitter la circulation. Sous la norme nouvelle, le reflux éteint l'actif et n'est pas un revenu ; mais tant que les deux comptes coexistent, la règle de distribution devrait l'écarter expressément. C'est une lecture du chapitre, sans pièce.
+
+## 4. Le fait de classement : la banque centrale est dans les comptes d'une économie, l'organisation internationale n'y est pas
 
 ::norme:: « For purposes of the SNA, international organizations are treated as units that are resident in the rest of the world » [S2, § 4.175]. Et : « International organizations are resident in an economic territory of their own and not of the economy in which they are physically located » [S2, § 26.44]. La révision de 2025, lue dans sa version soumise à l'endossement, garde cette phrase [S3, § 5.273].
 
 ::norme:: L'annexe de l'édition de 2008 consacrée au programme de recherche ajoute : « It would in principle be possible to treat international organizations as a standard subset of the rest of the world and indeed to compile a full set of accounts for them » [S2, § A4.22].
 
-::hypothese:: **Le chapitre en tire que le bilan d'un émetteur supranational n'entrerait dans les comptes d'aucune économie nationale**, ni ceux du pays où il siège, ni ceux d'un membre. Que des comptes complets ne soient pas établis pour ces organisations est une inférence tirée de ce que la norme range la possibilité dans son programme de recherche ; elle ne l'écrit pas.
+::hypothese:: **Le chapitre en tire que le bilan d'une organisation internationale n'entre dans les comptes d'aucune économie nationale**, ni ceux du pays où elle siège, ni ceux d'un membre. Que des comptes complets ne soient pas établis pour ces organisations est une inférence tirée de ce que la norme range la possibilité dans son programme de recherche ; elle ne l'écrit pas.
 
 ::etat:: **Une borne, que la pièce porte.** Le même paragraphe prévoit le cas régional : « these regional organizations are residents of the region as a whole, even though they are not residents of any member economy » [S2, § 26.44] ; lorsque des statistiques sont établies pour une région, l'organisation y entre.
 
@@ -150,32 +176,38 @@ renvois: [L1.C07, L1.C29, L7.C06, L11.C02, L14.C01, L19.C01, L19.C02, L19.C03, L
 
 ::norme:: **La banque centrale, elle, est toujours dans les comptes d'une économie** : « As long as the central bank is a separate institutional unit, it is always allocated to the financial corporations sector even if it is primarily a non-market producer » [S2, § 22.150]. Et : « It is the single exception to the rule that a unit whose output is primarily non-market is not to be classified as a corporation » [S2, § 22.151]. La révision garde l'exception en retirant l'adverbe : « a unit whose output is non-market » [S3, § 30.152].
 
-::etat:: **Sous la décision du 21 septembre 2026, le fait de classement de ce paragraphe ne vise donc plus l'émetteur.** Une banque centrale participante est une société financière résidente, et son bilan entre dans les comptes de son économie. Le fait vaudrait pour le GAÏA Economic Symposium s'il est constitué en organisation internationale, mais celui-ci ne porte pas de bilan d'émission.
+::etat:: **Sous les deux décisions de conception, ce classement désigne où le manque se verra.** Le GAÏA Economic Symposium (GES), s'il est constitué en organisation internationale, résiderait hors de toute économie ; mais il ne porte pas de bilan d'émission, et l'ordre qu'il donne, la NEMO Green Allocation (NGA), n'entre dans aucun compte (L19.C04 § 3, en brouillon, sources ouvertes). Il n'a rien à montrer. La banque centrale participante, elle, est une société financière résidente : la monnaie qu'elle émet, et ce qui lui fait face ou ne lui fait pas face, entrent dans les comptes de son économie.
 
-## 5. Une réserve sur la lecture que L19.C02 faisait du précédent
+::hypothese:: **Le manque se lirait donc pays par pays, et il ne serait pas le même partout.** Le Symposium arrête le nombre de NGA par pays. Un pays qui en reçoit beaucoup au regard des échanges sur lesquels le reflux est prélevé porterait, à taux égal, un écart plus large qu'un autre. Rien dans les pièces lues ne dit si les banques centrales participantes mettent cet écart en commun.
 
-::etat:: **L19.C02 § 3, en brouillon, sources ouvertes, rapporte le traitement de l'édition de 2008, où les avoirs en droits de tirage spéciaux du Fonds monétaire international « represent claims on the participants collectively and not on the IMF » [S2, § 11.49].** Sa version du 8 septembre 2026 y lisait une doctrine sur qui porte la dette ; il porte aujourd'hui la réserve qui suit, en hypothèse.
+## 5. Une réserve sur la lecture du précédent
 
-::hypothese:: **Si le débiteur est hors de toute économie, aucun compte national ne peut porter le passif, et les comptes doivent pourtant boucler.** Assigner la créance aux participants n'est peut-être pas une thèse sur la dette : c'est peut-être l'écriture qui ferme le système. Ce serait alors un effet de la règle de résidence.
+::etat:: **L19.C02 § 3, en brouillon, sources ouvertes, rapporte le traitement de l'édition de 2008, où les avoirs en droits de tirage spéciaux du Fonds monétaire international « represent claims on the participants collectively and not on the IMF » [S2, § 11.49].** Il y lit le texte qui se rapproche le plus d'un actif adossé à un ensemble, et porte la réserve qui suit.
+
+::hypothese:: **Si le débiteur est hors de toute économie, aucun compte national ne peut porter le passif, et les comptes doivent pourtant boucler.** Assigner la créance aux participants n'est peut-être pas une thèse sur la dette : c'est peut-être l'écriture qui ferme le système. Ce serait alors un effet de la règle de résidence du § 4.
 
 ::etat:: **Le chapitre ne peut pas trancher.** Les paragraphes lus énoncent le traitement sans le motiver, et les travaux préparatoires de l'édition de 2008 ne sont pas ouverts. La révision de 2025 fait de l'allocation le passif du membre qui la reçoit (L19.C02 § 3), ce qui retire à la question une part de son objet.
 
-## 6. Ce que l'invisibilité donnerait, et ce qu'elle coûterait
+## 6. Ce que la visibilité coûte : deux comptes pour une même banque
 
-::hypothese:: **Pour un émetteur supranational, elle donnerait ceci** : aucun compte national ne ferait apparaître son déficit. **Elle coûterait ceci** : une institution dont le bilan n'entre dans aucun compte national n'est suivie par aucune statistique nationale. Le chapitre y voyait une absence de contrôle plutôt qu'une protection.
+::etat:: **La version précédente de ce chapitre pesait ce qu'un émetteur supranational gagnerait et perdrait à n'apparaître dans aucun compte national.** Sous la décision du 21 septembre 2026, ni l'avantage ni le coût ne valent : l'émetteur est dans les comptes de son économie (§ 4).
 
-::hypothese:: Le dispositif ne pourrait pas se réclamer à la fois de cette invisibilité et de la redevabilité. S'il veut la seconde, il devrait la produire lui-même, par une publication, un audit externe ou une règle de transparence inscrite aux statuts. Le Livre 14, dont L14.C01, en brouillon, sources non ouvertes, ouvre la question de la gouvernance de la preuve, n'a pas instruit ce point.
+::hypothese:: **La difficulté s'inverse : l'émetteur est vu deux fois, et pas de la même façon.** Les états financiers d'une banque centrale suivent son propre référentiel ; les comptes nationaux de son économie sont établis par des statisticiens selon la norme statistique. Si la norme nouvelle est un référentiel de banque centrale, la banque montrera un actif et des fonds propres intacts, pendant que les comptes nationaux, établis sous la norme lue, ne reconnaîtront pas cet actif et montreront l'écart. Si la norme nouvelle est une révision de la norme statistique elle-même, les deux comptes s'accordent, mais le changement ne dépend plus du dispositif.
 
-::etat:: Sous la décision du 21 septembre 2026, ni l'avantage ni le coût ne valent pour l'émetteur (§ 4).
+::etat:: **La décision du 26 décembre pose une norme nouvelle, à écrire, sans dire à quel étage.** Les deux étages n'ont ni le même auteur ni la même procédure, et L19.C04 § 7 relève que les deux peuvent diverger. Ce chapitre marque la question et la laisse à l'auteur.
+
+::hypothese:: La redevabilité que la version précédente demandait au dispositif de produire lui-même garde son objet sous une autre forme : un actif inscrit sous une norme que les comptes nationaux ne suivent pas demande que la banque publie les deux lectures. Le Livre 14, dont L14.C01, en brouillon, sources non ouvertes, ouvre la question de la gouvernance de la preuve, n'a pas instruit ce point.
 
 ## 7. Ce que ce chapitre ne fait pas
 
-::etat:: **Il n'ouvre aucune règle prudentielle et n'établit aucun champ d'application.** C'est la pièce qui manque à la question 3, et elle relève du Livre 21.
+::etat:: **Il n'écrit pas la règle de dépréciation.** Il dit qu'il en faut une (§ 1) ; il ne propose ni horizon, ni test, ni seuil.
 
-::etat:: **Il nomme le registre statutaire et ne l'instruit pas** : ni statuts d'une institution financière internationale existante, ni statuts d'une banque centrale, ni régime de continuité d'exploitation, ni conséquences d'une situation nette négative pour un actionnaire public.
+::etat:: **Il n'ouvre aucune règle prudentielle et n'établit aucun champ d'application.** C'est la pièce qui manque au registre prudentiel, et elle relève du Livre 21.
 
-::etat:: **Il n'établit pas que l'invisibilité produit un défaut de surveillance.** Le corpus ne tient aucun élément sur ce que les organisations internationales publient, ni sur qui les contrôle.
+::etat:: **Il nomme le registre statutaire et ne l'instruit pas** : ni statuts d'une banque centrale, ni régime de distribution, ni régime de continuité d'exploitation, ni conséquences d'une situation nette négative pour un actionnaire public.
 
-::etat:: **Il ne lit pas ce que les deux éditions de la norme disent des fonds propres d'une banque centrale**, ni les paragraphes 13.89 et suivants de l'édition de 2008 sur ce qui fait varier les fonds propres.
+::etat:: **Il ne lit pas ce que les deux éditions de la norme disent des fonds propres d'une banque centrale**, ni les paragraphes 13.89 et suivants de l'édition de 2008 sur ce qui fait varier les fonds propres, ni ce qu'elles disent de la dépréciation d'un actif qui n'est pas une créance.
 
-::etat:: **Il n'est pas repris sous la décision de conception du 21 septembre 2026**, qui déplace son objet d'une organisation internationale vers des banques centrales résidentes (§§ 2, 4 et 6).
+::etat:: **Il ne dit pas si les banques centrales participantes mettent l'écart en commun.** La norme lue donne un compte à chaque économie ; la décision ne dit rien d'un partage.
+
+::etat:: **Il ne chiffre rien.** Ni la part du reflux qui pourrait manquer, ni l'écart par pays : c'est un chiffrage, que la décision renvoie au Livre 13.
