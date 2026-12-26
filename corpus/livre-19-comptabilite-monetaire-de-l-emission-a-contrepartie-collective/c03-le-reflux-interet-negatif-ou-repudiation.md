@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-16
+revision_de_fond: 2026-12-26
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -22,12 +22,25 @@ sources_primaires:
     reference: "Nations unies et coauteurs institutionnels, System of National Accounts 2025, version for Statistical Commission endorsement. ENTRÉE CRÉÉE le 2026-12-16. OUVERTE le 2026-12-16 sur l'exemplaire du Codex, acquis le 2026-09-08 et identifié par L19.C10 [S2] (2026-09-08/acquisitions-claude/sna2025.pdf, 16 355 877 octets, SHA-256 47FA283670E5F85BFFC8DF7E44F41DB45E0BB2F00CEAD758DB6435E709999D1F). C'est la version pour endossement : les numéros de paragraphe permettent le contrôle, non la citation d'un texte arrêté. DROITS : aucune mention relevée dans les pages lues ; citations courtes avec attribution. LU le 2026-12-16, en entier : les paragraphes 11.173 (page PDF 378), 11.251 (pages PDF 391 et 392), 12.76 (page PDF 407), 13.6 (page PDF 421), 13.46 et 13.47 (page PDF 431). Le reste de la norme n'est pas lu pour ce chapitre. Extraction pdftotext -raw. Passages lus, au mot. « generally accepted as a means of payments, including paying taxes with such assets » (§ 11.173) ; « The unilateral repudiation of debt by a debtor is also not a transaction and is not recognized in the SNA sequence of economic accounts » (§ 11.251) ; « When the value of the principal is indexed to an indicator that moves in line with a broad-based measure of inflation, the issue price of the security is recorded as the principal and the index payment paid periodically and at maturity is treated as interest » (§ 12.76) ; « Financial assets are extinguished when the debtor has fulfilled the financial obligation under the terms of the agreement » (§ 13.6) ; « all other changes in claims resulting from write-offs and write-downs are excluded from the financial account because there is no mutual agreement between the parties » (§ 13.46) ; « Unilateral cancellation of a financial claim by a debtor (debt repudiation) is not recognized in the SNA sequence of economic accounts » (§ 13.47). CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : une chose. Elle garde la condition d'inflation de la règle des titres indexés (§ 12.76), que l'extension proposée par le chapitre ne remplit pas."
     etat_lecture: ouverte
     date_verification: 2026-12-16
-  - ref: S5
-    nature: theorie
-    reference: "J.-C. Duval, Cahier technique, épisode 6 « Les mécanismes bancaires du contrôle monétaire » et épisode 9 « De la gestion de la dette au reflux monétaire ». ENTRÉE CRÉÉE le 2026-12-16 : l'ancienne entrée S2, `a_requalifier`, donnait pour source « le corpus lui-même », qui n'est pas une pièce (règle 12) ; elle est retirée, aucun numéro n'est réattribué, et les chapitres qu'elle citait passent au corps en renvois. OUVERTE le 2026-12-16 sur l'extraction intégrale des douze épisodes, déjà ouverte en L1.C21, vérifié (2026-09-19/cahiers-techniques/duval-cahiers-techniques-12-episodes-extraction-2026-08-07.txt, 421 001 octets, SHA-256 17CA93B98D45E58B14919DAEAB9ADC982B1B5C6D2AD420BBE09C93F49503051D). NATURE DE L'EXEMPLAIRE : une extraction de texte datée du 2026-08-07, non le document d'origine ; les PDF des épisodes ne sont pas au dossier. C'est le texte et non un résumé. Le Cahier emploie les sigles NGDTS, pour les droits de tirage, et GES, pour le GAÏA Economic Symposium. LU le 2026-12-16, en entier : épisode 6, pages 40 et 41 de l'extraction ; épisode 9, pages 17 à 20. Le reste des douze épisodes n'est pas lu pour ce chapitre. Passages lus, au mot. « Au terme du cycle, la capacité d'émission du GES est reconstituée » (épisode 6, page 41) ; « renvoie proportionnellement les NGDTS transitoires détenus à son actif vers le GES » (épisode 9, page 19). CE QUE LA PIÈCE DIT CONTRE L'USAGE QUI EN EST FAIT : rien, pour l'usage borné qui en est fait ; le chapitre lui fait seulement dire que les droits reviennent à l'émetteur à mesure du reflux. Elle ne dit pas, dans les pages lues, si ce reflux est une extinction ou une recette au sens de la norme."
-    etat_lecture: ouverte
-    date_verification: 2026-12-16
 verifications_en_attente: []
+  # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
+  # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
+  # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept
+  # sections numérotées conservées, aux mêmes numéros ; les intitulés des §§ 1 et 6 sont accordés au
+  # corps. La version précédente est dans l'historique du dépôt.
+  # CE QUI CHANGE : le chapitre répondait à la question 5 de la grille précédente pour un émetteur
+  # distinct des banques centrales nationales ; il répond à la question 3 de la grille nouvelle. Le
+  # § 1 relit les deux lectures de L11.C01 au bilan de la banque centrale et pose l'écriture de
+  # départ. Le § 3 borne la règle proposée au demurrage. Le § 6 est récrit : il n'oppose plus deux
+  # branches selon que l'unité est ou non le passif de l'émetteur, il sépare les deux instruments,
+  # dit ce que la norme nouvelle déplace, et laisse ouverte l'écriture de la monnaie revenue. Les
+  # citations de la norme sont gardées au mot et retrouvées sur les pièces le même jour.
+  # ENTRÉE RETIRÉE : S5, le Cahier technique de l'auteur, sur sa décision du 2026-12-26 ; aucun
+  # numéro n'est réattribué.
+  # NON FAIT : aucun paragraphe de la norme sur les impôts sur les produits ni sur la monnaie qui
+  # revient à son émetteur n'est lu ; les écritures du § 6 sont posées, non vérifiées par un
+  # instrument ; le protocole de falsification n'est pas rouvert, et la phrase du § 4 sur F7 est
+  # gardée telle.
   # PASSE DE SOURCES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, C01 à C07 »).
   # Règles V2 et W2 de l'auteur (2026-09-28), règle 12, règle éditoriale du 2026-09-08. Passe
   # par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Sept sections numérotées conservées ;
@@ -133,22 +146,24 @@ verifications_en_attente: []
   #   chapitre à la norme n'ont pas été recontrôlés, et **la révision RENUMÉROTE** :
   #   un renvoi qui ne porte que le numéro, sans la formule citée, ne se retrouve
   #   pas."
-resume: "Ce chapitre répond à la cinquième question de la grille du livre, celle de savoir si le reflux est une extinction de passif ou une recette, en confrontant aux classements de la norme statistique mondiale les deux lectures qu'un chapitre du livre onze sépare, le reflux qui s'annule à l'arrivée et le reflux qui demeure chez l'émetteur. Ce chapitre du livre onze porte que l'auteur a retenu la seconde le cinq septembre deux mille vingt-six, ce que la première version du présent chapitre ne disait pas. La norme, lue dans son édition de deux mille huit, offre trois classements à un prélèvement, le transfert, l'extinction d'une créance et la disparition économique, qui n'ont ni les mêmes conditions ni les mêmes conséquences. Le chapitre propose ensuite une règle selon laquelle ce qui déciderait entre eux est le moment où la variation est écrite. Il l'appuie sur le traitement des titres dont le principal est indexé, enregistré comme un intérêt, et sur le refus de la norme de reconnaître une répudiation unilatérale. La première moitié de cette règle est une inférence, la norme ne visant que des titres de dette indexés sur l'inflation et non une unité de paiement dont la valeur décroît par règle. Sous cette réserve, le chapitre avance trois résultats. Un prélèvement discrétionnaire ne serait pas enregistrable comme transaction, ce qui ferait de la préférence pour la règle une condition de représentabilité. Une décote inscrite dans les termes serait un intérêt de signe négatif, de sorte que l'expression sans intérêt appellerait la même précision que l'expression sans dette. Et une alternative se paierait des deux côtés, l'émetteur dont l'unité est le passif pouvant prélever sur sa propre dette sans compétence fiscale mais portant l'écart entre passif et actif, celui dont elle ne l'est pas n'ayant pas cet écart mais devant disposer d'un pouvoir de prélever. La décision de conception du vingt et un septembre deux mille vingt-six a retenu la première branche pour les banques centrales participantes."
-concepts: [monnaie_fondante, demurrage, reflux_monetaire, reflux_transactionnel, regle_contre_discretion, contrepartie_comptable]
-renvois: [L1.C29, L10.C06, L11.C01, L11.C02, L11.C05, L11.C07, L11.C27, L19.C01, L19.C02, L19.C08, L19.C09, L21.C01]
+resume: "Ce chapitre répond à la troisième question de la grille du livre, ce qui s'écrit quand le reflux rentre, pour une banque centrale qui a inscrit le reflux collectif à son actif en émettant. Il lit dans la norme statistique mondiale trois classements d'un prélèvement, le transfert, l'extinction d'une créance et la disparition économique, et propose pour le demurrage une règle que la norme n'écrit pas pour une monnaie : écrit dans les termes de l'unité avant l'émission, il serait un intérêt de signe négatif ; décidé après coup, il serait une répudiation, que la norme ne reconnaît pas. Il en tire que les deux instruments du reflux ne s'écrivent pas de la même façon, le demurrage étant un prélèvement de la banque centrale sur sa propre dette et le reflux transactionnel un transfert qui suppose une compétence de prélever, que le registre des arbitrages dit non arrêtée. Il avance enfin que la norme nouvelle posée par l'auteur ne change pas le résultat final si tout ce qui est émis reflue, mais le moment où la situation nette de la banque centrale montre l'émission, et il laisse ouverte l'écriture de la monnaie revenue, que la règle du 5 septembre 2026 dit retenue et non annulée."
+concepts: [monnaie_fondante, demurrage, reflux_monetaire, reflux_transactionnel, reflux_collectif, regle_contre_discretion, contrepartie_comptable]
+renvois: [L1.C29, L11.C01, L11.C05, L11.C07, L11.C27, L19.C01, L19.C06, L19.C08]
 ---
 
 # Le reflux est un intérêt négatif, ou une répudiation — et c'est le moment qui décide
 
-::etat:: **La question 5 de la grille demandait si le reflux est une extinction de passif ou une recette.** Ce chapitre confronte les deux lectures que L11.C01 sépare aux classements du Système de comptes nationaux, norme statistique mondiale, lue dans son édition de 2008. Il en tire une règle qu'il propose, et que la norme n'écrit pas pour une unité de paiement.
+::etat:: **La question 3 de la grille du livre demande ce qui s'écrit quand le reflux rentre (L19.C01 § 7, en brouillon, sources ouvertes).** Sous l'architecture arrêtée par l'auteur, la banque centrale a inscrit le reflux collectif à son actif en émettant ; quand la monnaie revient, cet actif diminue, et il faut dire ce que la norme fait du prélèvement qui la ramène. Ce chapitre lit les classements du Système de comptes nationaux, norme statistique mondiale, dans son édition de 2008. Il en tire que les deux instruments du reflux ne s'écrivent pas de la même façon, une règle qu'il propose pour le prélèvement sur la détention, et ce qui sépare un compte tenu sous la norme lue d'un compte tenu sous la norme que le dispositif pose : le moment où la situation nette montre l'émission.
 
-## 1. Ce que le corpus avait séparé, et ce que l'auteur avait déjà retenu
+## 1. Ce que le corpus avait séparé, et ce que l'auteur a retenu
 
-::etat:: **L11.C01, en brouillon, sources non ouvertes, sépare deux lectures écriture par écriture.** Sous la première (§ 3), le reflux s'annule à l'arrivée : la monnaie revient à la banque centrale nationale, qui renvoie les droits à l'émetteur, et « Rien ne s'accumule nulle part » ; L11.C01 y voit une destruction, comme lorsqu'un crédit bancaire est remboursé. Sous la seconde (§ 4), le reflux arrive et demeure : l'émetteur inscrit la somme à son actif, et « le Symposium accumule ».
+::etat:: **L11.C01, en brouillon, sources non ouvertes, sépare deux lectures écriture par écriture.** Sous la première (§ 3), le reflux s'annule à l'arrivée, et « Rien ne s'accumule nulle part » ; L11.C01 y voit une destruction, comme lorsqu'un crédit bancaire est remboursé. Sous la seconde (§ 4), le reflux arrive et demeure : l'émetteur inscrit la somme à son actif, et « le Symposium accumule ».
 
-::etat:: **Le Cahier technique de l'auteur écrit la première.** À mesure du reflux, la banque centrale nationale « renvoie proportionnellement les NGDTS transitoires détenus à son actif vers le GES » [S5, épisode 9, page 19], et « Au terme du cycle, la capacité d'émission du GES est reconstituée » [S5, épisode 6, page 41]. NGDTS y désigne les droits de tirage du dispositif, GES le GAÏA Economic Symposium, émetteur dans le Cahier.
+::etat:: **L'auteur a retenu la seconde le 5 septembre 2026, et le vocabulaire du corpus la porte** : le reflux retire la monnaie de la circulation sans la détruire, elle est retenue par l'institution émettrice, non annulée. L11.C01 § 4 en donne le prix, qu'il intitule « L'abandon de la monnaie sans dette au sens fort », et il juge cette lecture « plus orthodoxe et plus lisible qu'il n'y paraît » (§ 7).
 
-::etat:: **La version du 2 octobre 2026 de ce chapitre écrivait que L11.C01 refusait de choisir et que le corpus avait laissé la bifurcation ouverte. L11.C01 § 4 porte que l'auteur a retenu la seconde lecture le 5 septembre 2026.** Il en donne aussi le prix, qu'il intitule « L'abandon de la monnaie sans dette au sens fort », et il juge cette lecture « plus orthodoxe et plus lisible qu'il n'y paraît » (§ 7). Depuis, la décision de conception du 21 septembre 2026 fait émettre et percevoir le reflux par les banques centrales participantes, le GAÏA Economic Symposium ne portant pas de bilan d'émission (L1.C29 § 1, vérifié).
+::etat:: **Deux décisions de conception ont changé depuis celui qui émet et ce qu'il inscrit.** Celle du 21 septembre 2026 fait émettre et percevoir le reflux par les banques centrales participantes, le GAÏA Economic Symposium (GES) ne portant pas de bilan d'émission (L1.C29 § 1, vérifié). Celle du 26 décembre 2026, que le registre des arbitrages porte à son entrée A48, fait inscrire à la banque centrale, dès l'émission, le reflux collectif à son actif, et tient ce traitement pour une norme nouvelle, à écrire. Les deux lectures de L11.C01 étaient écrites pour un émetteur distinct ; elles se relisent ici au bilan de la banque centrale.
+
+::hypothese:: **L'écriture de départ est donc celle-ci, par règle de conception.** À l'émission de cent, la banque centrale inscrit cent à son passif, la monnaie émise, et cent à son actif, le reflux collectif. Sous la norme lue, l'actif n'est pas reconnu (L19.C01 § 3), et la situation nette baisse de cent.
 
 ## 2. Les trois classements que la norme rend disponibles
 
@@ -162,7 +177,7 @@ renvois: [L1.C29, L10.C06, L11.C01, L11.C02, L11.C05, L11.C07, L11.C27, L19.C01,
 
 ::etat:: Les exemples que ce paragraphe donne sont des ressources naturelles qui gagnent ou perdent leur valeur, des objets de valeur, le fonds commercial acquis et l'or [S3, § 12.8]. Il ne vise pas une monnaie.
 
-::hypothese:: **Les trois ne sont pas interchangeables.** Le premier ferait une ressource pour qui reçoit. Le deuxième réduirait un passif sans rien apporter à personne. Le troisième ferait sortir un actif du bilan sans transaction. Le corpus emploie « reflux » sans dire lequel il vise.
+::hypothese:: **Les trois ne sont pas interchangeables.** Le premier fait une ressource pour qui reçoit. Le deuxième réduit une créance et le passif qui lui répond, sans rien apporter à personne. Le troisième fait sortir un actif du bilan sans transaction. Le deuxième est celui que la décision du 26 décembre vise : un actif inscrit à l'émission, que le reflux éteint en rentrant. La norme le réserve à une créance dont un débiteur exécute les termes, ce que le reflux collectif n'est pas dans la norme lue (L19.C01 § 3).
 
 ## 3. Ce qui déciderait entre eux : le moment où la variation est écrite
 
@@ -176,44 +191,48 @@ renvois: [L1.C29, L10.C06, L11.C01, L11.C02, L11.C05, L11.C07, L11.C27, L19.C01,
 
 ::etat:: La révision de 2025 garde ces énoncés : la répudiation unilatérale n'y est pas reconnue [S4, § 13.47], et les abandons sans accord y restent exclus du compte financier [S4, § 13.46].
 
-::hypothese:: **La règle que le chapitre propose.** Une fonte écrite dans les termes de l'unité avant son émission serait traitée comme un intérêt, par extension de la règle des titres indexés. Une fonte décidée par l'émetteur après coup serait une répudiation, que la norme ne reconnaît pas. **La première moitié est une inférence du chapitre : aucun énoncé lu ne vise une unité de paiement dont la valeur décroît par règle.** La seconde suppose que l'unité soit la dette de l'émetteur. La version du 2 octobre 2026 donnait cette règle pour établie.
+::hypothese:: **La règle que le chapitre propose vaut pour le demurrage, le prélèvement sur la détention.** Un demurrage écrit dans les termes de l'unité avant son émission serait traité comme un intérêt, par extension de la règle des titres indexés. Un demurrage décidé par l'émetteur après coup serait une répudiation, que la norme ne reconnaît pas. **La première moitié est une inférence du chapitre : aucun énoncé lu ne vise une unité de paiement dont la valeur décroît par règle.** La seconde suppose que l'unité soit la dette de l'émetteur, ce que la décision du 21 septembre 2026 pose pour la banque centrale. La version du 2 octobre 2026 donnait cette règle pour établie.
 
 ## 4. Premier résultat — F7 change de nature
 
 ::etat:: F7, septième condition du protocole de falsification du corpus, porte sur le mode de fixation des taux : barème automatique par formule publiée, ou pilotage discrétionnaire.
 
-::hypothese:: **Ce chapitre lui ajoute une raison d'un autre ordre que la crédibilité.** Si la règle du § 3 vaut, un prélèvement discrétionnaire n'est pas seulement peu crédible : il n'est pas enregistrable comme transaction. La seule voie que la norme lui laisse suppose que le détenteur accepte : « If the creditor accepts such a write off or default, it should be recorded in the other changes in the volume of assets account of the creditor and the debtor » [S3, § 10.211].
+::hypothese:: **Ce chapitre lui ajoute une raison d'un autre ordre que la crédibilité.** Si la règle du § 3 vaut, un demurrage discrétionnaire n'est pas seulement peu crédible : il n'est pas enregistrable comme transaction. La seule voie que la norme lui laisse suppose que le détenteur accepte : « If the creditor accepts such a write off or default, it should be recorded in the other changes in the volume of assets account of the creditor and the debtor » [S3, § 10.211].
 
-::hypothese:: La préférence pour la règle deviendrait alors une condition de représentabilité : le dispositif devrait inscrire le taux de fonte dans les termes de l'unité avant de l'émettre.
+::hypothese:: La préférence pour la règle deviendrait alors une condition de représentabilité : le dispositif devrait inscrire le taux du demurrage dans les termes de l'unité avant de l'émettre. La décision du 26 décembre règle le taux du reflux pour que ce qui est émis reflue ; elle ne dit pas si ce réglage suit une formule publiée d'avance ou une décision prise après coup, et ce chapitre ne le tranche pas.
 
 ## 5. Deuxième résultat — « sans intérêt » tombe, comme « sans dette » est tombé
 
 ::etat:: L11.C07 § 2, en brouillon, sources non ouvertes, tient en hypothèse l'énoncé économique : « Un prélèvement sur la détention est un rendement négatif sur la monnaie détenue ».
 
-::hypothese:: **Ce chapitre en propose la conséquence comptable.** Sous la règle du § 3, ce rendement négatif serait un intérêt de signe négatif, donc un revenu de la propriété. Une unité qui fond selon une règle écrite serait une unité portant intérêt, négatif, et le corpus ne pourrait plus dire « sans intérêt » sans préciser qu'il veut dire « sans intérêt positif versé au détenteur ».
+::hypothese:: **Ce chapitre en propose la conséquence comptable.** Sous la règle du § 3, ce rendement négatif serait un intérêt de signe négatif, donc un revenu de la propriété. Une unité soumise au demurrage selon une règle écrite serait une unité portant intérêt, négatif, et le corpus ne pourrait plus dire « sans intérêt » sans préciser qu'il veut dire « sans intérêt positif versé au détenteur ».
 
 ::hypothese:: C'est une correction de lexique de la même espèce que celle de L19.C01 § 6, en brouillon, sources ouvertes, qui tient en hypothèse que « sans dette » recouvrait deux propositions. Dans les deux cas, ce qui est en cause est le mot, non le mécanisme.
 
-## 6. Troisième résultat — l'alternative, et ses deux branches se paient
+## 6. Troisième résultat — les deux instruments ne s'écrivent pas de la même façon, et la norme nouvelle déplace un moment
 
-::hypothese:: **Branche A — l'unité est le passif de l'émetteur.** Alors, si aucun actif n'entre en regard, l'émetteur a des fonds propres négatifs du montant émis, et l'objection que L21.C01 § 1, en brouillon, tire d'un principe exigeant des fonds propres tient. Mais la fonte serait alors un intérêt négatif sur sa propre dette, et n'exigerait aucune compétence fiscale : c'est la branche que L10.C06 § 3, en brouillon, source ouverte, tient pour la plus favorable, en précisant qu'elle ne couvre que l'encours.
+::hypothese:: **Le demurrage est un prélèvement de l'émetteur sur sa propre dette.** La monnaie est le passif de la banque centrale ; un demurrage écrit d'avance réduit ce passif selon ses termes, et n'exige aucune compétence de prélever sur autrui. C'est la branche que la décision du 21 septembre 2026 a retenue en plaçant l'unité au passif de celui qui émet.
 
-::hypothese:: **Branche B — l'unité n'est pas le passif de l'émetteur**, comme dans le traitement que L19.C02 § 4, en brouillon, sources ouvertes, lit dans l'édition de 2008 pour les droits de tirage spéciaux. Alors l'émetteur n'a pas de fonds propres négatifs. Mais la fonte ne peut plus être l'intérêt de l'émetteur sur sa dette, puisqu'il n'est pas le débiteur : elle devient un transfert, et un transfert obligatoire sans contrepartie suppose une compétence de prélèvement que le dispositif n'a pas.
+::hypothese:: **Le reflux transactionnel n'est pas un prélèvement sur la dette de l'émetteur : il frappe un échange entre deux agents.** Dans les classements du § 2, c'est un transfert, et un transfert obligatoire sans contrepartie suppose une compétence de prélever que la banque centrale n'a pas d'elle-même. Le registre des arbitrages le dit à son entrée A36 : le demurrage est une règle monétaire, le prélèvement sur les transactions relève d'une contribution fiscale, parafiscale ou de réseau selon une architecture juridique qui n'est pas arrêtée. La décision du 26 décembre fait reposer le reflux sur les deux instruments : l'actif inscrit dépend donc, pour une part que rien ne chiffre, d'une compétence qui reste à donner.
 
-::hypothese:: **Le corpus ne peut pas prendre les deux avantages.** Ou l'unité est celle de l'émetteur, qui prélève sur sa propre dette en portant l'écart entre son passif et son actif ; ou elle ne l'est pas, et il lui faut un pouvoir de prélever.
+::hypothese:: **Sous la norme que le dispositif pose, le reflux qui rentre éteint l'actif et réduit le passif du même montant.** Quand dix reviennent à la banque centrale, la monnaie revenue cesse d'être due à un détenteur, et l'actif inscrit baisse de dix : la situation nette ne bouge pas, ni à l'émission ni au retour. Sous la norme lue, la même somme est un transfert reçu ou un intérêt : elle relève de dix une situation nette que l'émission avait abaissée de cent.
 
-::etat:: **La décision de conception du 21 septembre 2026 a retenu la première branche pour les banques centrales participantes** (L10.C06 § 5 ; L1.C29 § 1, vérifié). La version du 2 octobre 2026 de ce chapitre écrivait encore que l'arbitrage A37 n'était pas rendu, et en faisait la question la plus chère du corpus. Ce qui reste ouvert sous la décision est l'écart entre le passif et l'absence d'actif, que L1.C29 § 1 expose comme deux chemins.
+::hypothese:: **Si tout ce qui est émis reflue, les deux comptes finissent au même point.** Ce que la norme nouvelle change n'est pas le résultat final : c'est le moment où la situation nette le montre. Sous la norme lue, elle se creuse à l'émission et se referme à mesure du retour ; sous la norme nouvelle, elle reste plate, et l'actif porte l'attente. Les deux comptes ne se séparent durablement que si le reflux manque, ce que L19.C06, en brouillon, sources ouvertes, portera. Ces écritures sont posées, non vérifiées par un instrument, et aucun paragraphe lu ne les donne.
 
-::etat:: La révision de 2025 fait de l'acceptation en paiement de l'impôt l'une des conditions sous lesquelles un actif cryptographique sans passif correspondant pourrait être tenu pour une monnaie : « generally accepted as a means of payments, including paying taxes with such assets » [S4, § 11.173]. L19.C08, en brouillon, sources ouvertes, l'instruit. La compétence de prélever, que la branche B exige, y reparaît par un autre chemin.
+::etat:: **Une question reste ouverte, que la décision du 5 septembre laisse au bilan d'une banque centrale.** Le vocabulaire porte que la monnaie revenue est retenue par l'institution émettrice, non annulée, que cette institution peut accumuler au-delà de ce qu'elle a émis, et que le sort de ce qu'elle accumule relève d'une formule d'affectation. La règle a été écrite pour un émetteur distinct des banques centrales. Pour une banque centrale, la monnaie qu'elle a émise et qui lui revient n'est plus due à personne ; dire qu'elle est retenue demande de dire à quel compte, et au nom de qui. Ce chapitre ne le tranche pas.
+
+::etat:: La révision de 2025 fait de l'acceptation en paiement de l'impôt l'une des conditions sous lesquelles un actif cryptographique sans passif correspondant pourrait être tenu pour une monnaie : « generally accepted as a means of payments, including paying taxes with such assets » [S4, § 11.173]. L19.C08, en brouillon, sources ouvertes, l'instruit. La compétence de prélever, que le reflux transactionnel exige, y reparaît par un autre chemin.
 
 ## 7. Ce que ce chapitre ne fait pas
 
-::etat:: **Il n'instruit qu'un des deux ressorts du reflux.** Le demurrage porte sur la détention ; le reflux transactionnel porte sur l'échange. Ce chapitre rapproche le premier du revenu de la propriété et ne classe pas le second, dont L11.C05, en brouillon, source ouverte, établit l'assiette et que L11.C27, en brouillon, rapproche de celle de la taxe sur la valeur ajoutée.
+::etat:: **Il ne classe le reflux transactionnel que par défaut.** Il le range parmi les transferts faute d'un autre classement lu ; il ne lit pas ce que la norme dit des impôts sur les produits ni des redevances de réseau. L11.C05, en brouillon, sources ouvertes, établit l'assiette de cet instrument, et L11.C27, en brouillon, sources non ouvertes, la rapproche de celle de la taxe sur la valeur ajoutée.
 
 ::etat:: **Il étend à une unité monétaire une règle que la norme énonce pour des titres de dette indexés sur l'inflation.** Aucun énoncé lu ne vise une unité de paiement dont la valeur décroît par règle (§ 3).
 
 ::etat:: **Il n'instruit pas le cas où le détenteur accepte.** La norme enregistre un abandon que le créancier accepte [S3, § 10.211]. Un détenteur qui adhère au régime accepte-t-il par avance ? La question est juridique, le corpus ne l'a pas ouverte, et elle pourrait rouvrir la branche de la réduction décidée après coup.
 
-::etat:: **Il ne dit rien de la certification.** La norme statistique dit comment un flux est classé dans les comptes d'une économie ; elle ne dit pas comment l'émetteur l'inscrit dans ses propres états financiers.
+::etat:: **Il ne lit aucun paragraphe sur la monnaie qui revient à celui qui l'a émise.** Ce que le § 6 en dit est une lecture du chapitre.
 
-::etat:: **Il n'est pas repris à la lumière des décisions de l'auteur du 5 et du 21 septembre 2026** (§§ 1 et 6), et il ne lit de la révision de 2025 que les paragraphes qui répondent à ceux qu'il cite.
+::etat:: **Il ne dit rien des états financiers de la banque centrale.** La norme statistique dit comment un flux est classé dans les comptes d'une économie ; elle ne dit pas comment la banque l'inscrit dans ses propres comptes.
+
+::etat:: **Il ne lit de la révision de 2025 que les paragraphes qui répondent à ceux qu'il cite.**
