@@ -150,7 +150,7 @@ arbitrages:
     objet: "Nature, exigibilité, contrepartie et extinction du passif"
     statut: ouvert
     tranche_par: non-tranche
-    lie_a: [A35, TEST-APPORT-PROPRE]
+    lie_a: [A35, TEST-APPORT-PROPRE, A48]
     decision: >
       OUVERT. V3 : 14 branches, aucune tranchée. 2026-09-16 : CONTREPARTIE À
       L'ACTIF défavorable. 2026-09-20 : obligation du précédent NON TRANSPORTÉE,
@@ -158,10 +158,27 @@ arbitrages:
       L'AUTEUR, QU'AUCUNE SOURCE N'ÉTABLIT NI N'INTERDIT : la question porte
       désormais sur l'ÉCRITURE INITIALE D'UNE BANQUE CENTRALE PARTICIPANTE, le
       reflux étant une recette future et non une créance. MUTUALISATION DANS
-      L'EUROSYSTÈME RÉSERVÉE. JALON : comptable national.
+      L'EUROSYSTÈME RÉSERVÉE. JALON : comptable national. Voir A48.
     texte: protocoles/passe-2.md
     chapitres: [L10.C06, L19.C02, L19.C06, L19.C10, L1.C31]
-    maj: 2026-09-21
+    maj: 2026-12-26
+
+  - id: A48
+    objet: "La NGA et la contrepartie à l'actif de la banque centrale émettrice"
+    statut: oriente
+    tranche_par: auteur
+    lie_a: [A35b]
+    decision: >
+      2026-12-26, DÉCISION DE CONCEPTION DE L'AUTEUR, QU'AUCUNE SOURCE
+      N'ÉTABLIT : la NGA est un ordre administratif du GES à la banque
+      centrale, HORS DE TOUT BILAN. La banque centrale émet à son passif et
+      inscrit à son ACTIF, DÈS L'ÉMISSION, LE REFLUX COLLECTIF, ce qui remplace
+      « recette future et non créance » (A35b). NORME NOUVELLE, À ÉCRIRE.
+      ASSIETTE LARGE : toutes les transactions refluent, pondérées ; deux
+      instruments (A36). OUVERT : ce que la NGA mesure.
+    texte: protocoles/arbitrage-auteur-2026-12-26.md
+    chapitres: [L1.C29, L19.C04]
+    maj: 2026-12-26
 
   - id: A36
     objet: "La nature de la fonte"

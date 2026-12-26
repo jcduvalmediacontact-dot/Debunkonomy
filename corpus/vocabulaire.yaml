@@ -494,8 +494,25 @@
                s'éteint par le remboursement d'un débiteur identifié. La
                distinction est celle de la promesse P3 : ici le retrait ne
                dépend d'aucun débiteur nommé mais de l'ensemble des agents
-               dont les transactions restent dégradantes."
+               dont les transactions restent dégradantes. Depuis la décision
+               de conception du 2026-12-26, l'assiette est l'ensemble des
+               transactions, la pondération modulant le taux."
   premiere_occurrence: L1.C08
+
+- terme: nemo_green_allocation
+  libelle: "NEMO Green Allocation (NGA)"
+  definition: "Ordre administratif par lequel le GAÏA Economic Symposium ouvre
+               à une banque centrale participante le droit d'émettre de la
+               monnaie nationale pour rémunérer des prestataires régénératifs.
+               Ce n'est pas de la monnaie et ce n'est pas un poste de bilan :
+               la NGA n'est inscrite à l'actif ni au passif de personne. La
+               banque centrale la convertit à taux fixe, par le NEMO Exchange
+               Standard, en monnaie nationale, qu'elle émet à son passif ; elle
+               inscrit en face le reflux collectif. Le Symposium en arrête le
+               nombre par pays. Ce que la NGA mesure, enveloppe par pays ou
+               barème local, n'est pas arrêté. Décision de conception de
+               l'auteur du 2026-12-26."
+  premiere_occurrence: L1.C20
 
 - terme: bareme
   libelle: "Barème"
