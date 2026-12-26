@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-12-16
+revision_de_fond: 2026-12-26
 autorite: preparatoire
 citable: false
 regime: hybride
@@ -22,6 +22,22 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-12-16
 verifications_en_attente: []
+  # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
+  # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
+  # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Six
+  # sections numérotées conservées, aux mêmes numéros et sous les mêmes intitulés. La version
+  # précédente est dans l'historique du dépôt.
+  # CE QUI CHANGE : huit alinéas. L'introduction rattache le chapitre à la question 5 de la grille
+  # nouvelle. Les deux hypothèses du § 2, l'alinéa d'ouverture du § 3 et trois hypothèses du § 4
+  # sont accordés à l'architecture arrêtée et aux chapitres L19.C02 et L19.C05 repris le même jour ;
+  # une hypothèse est ajoutée à la fin du § 4, sur le sens du mouvement demandé à la norme. Les
+  # §§ 1, 5 et 6 et toutes les lectures comparées des deux éditions sont gardés tels. Le résumé est
+  # ramené à quatre phrases. Les citations de la norme sont retrouvées sur les pièces le même jour.
+  # Aucune entrée de source n'est retirée ni ajoutée.
+  # RELEVÉ, sans geste : le titre nomme « créancier collectif » ce que la formule de 2008 désigne
+  # comme ceux sur qui l'avoir est une créance, les participants pris collectivement ; il est gardé.
+  # NON FAIT : les notes des groupes qui ont préparé la révision ne sont pas lues ; l'annexe 4 de
+  # la révision n'est pas lue en entier.
   # RETOUCHES BORNÉES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, corrige »),
   # après confrontation du chapitre à ses deux pièces. Passe par Claude, non audit tiers.
   # STATUT ET TITRE INCHANGÉS. Six sections numérotées conservées. Chapitre d'avant gardé hors
@@ -90,16 +106,14 @@ verifications_en_attente: []
   #   motif déclaré.** **Acquisition à faire : la note de mise à jour portant sur
   #   le traitement des droits de tirage spéciaux et sur la définition de l'unité
   #   institutionnelle.**"
-resume: "Ce chapitre exécute la vérification que le chapitre précédent avait déclarée due, la tranche entière ayant été écrite sur l'édition de deux mille huit de la norme comptable alors que la révision de deux mille vingt-cinq existe, dans sa version soumise à l'endossement. Il compare l'appui principal de chacun des six chapitres dans les deux éditions lues l'une contre l'autre, et non contre la mémoire du corpus. Quatre appuis tiennent. Les actifs financiers sont toujours les créances plus l'or détenu comme avoir de réserve. L'annulation unilatérale d'une créance par un débiteur n'est toujours pas reconnue. L'actif est toujours un moyen de reporter de la valeur d'une période à une autre. Et la banque centrale reste l'exception unique à la règle qui interdit de classer parmi les sociétés une unité dont la production est non marchande, tandis que les organisations internationales restent résidentes d'un territoire qui leur est propre. Deux appuis ont en revanche bougé, et ils bougent en sens contraire. La définition de l'unité institutionnelle exigeait qu'elle soit capable de contracter des passifs et se contente désormais de la dire typiquement en mesure de le faire. Et la formule qui faisait des droits de tirage spéciaux une créance sur les participants pris collectivement a disparu ; la révision garde la description de ces droits comme droit d'obtenir des réserves auprès des autres membres du Fonds, que l'édition de deux mille huit portait déjà au même paragraphe, et elle énonce dans le corps du texte le passif de l'allocation avec son motif, obligation de rembourser et intérêt. Le chapitre en conclut que le seul précédent d'une émission supranationale devient plus ordinaire, un instrument de dette dont le débiteur est le membre qui reçoit l'allocation, et que le chapitre qui travaillait sur la formule collective a perdu sa matière. Il relève enfin que l'annexe où la révision recense ses changements ne dit rien des droits de tirage spéciaux, et qu'elle déclare un changement que cette comparaison ne couvrait pas, les passifs nés de la coutume n'étant en général plus reconnus."
-concepts: [contrepartie_comptable, reflux_collectif, creation_monetaire]
-renvois: [L11.C01, L14.C01, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C07, L19.C08]
+resume: "Ce chapitre contribue à la cinquième question de la grille du livre, le sens où la norme a bougé, en comparant paragraphe contre paragraphe l'édition de 2008 du Système de comptes nationaux et sa révision de 2025, lue dans sa version soumise à l'endossement, sur six appuis que les chapitres du livre en tirent. Quatre tiennent : l'or reste le seul actif financier sans passif en regard, l'annulation unilatérale d'une dette reste hors des comptes, l'actif reste un report de valeur, et la banque centrale reste classée parmi les sociétés tandis que les organisations internationales résident hors de toute économie. Deux ont bougé en sens contraire : la capacité de contracter des passifs n'est plus qu'un trait typique de l'unité institutionnelle, et les formules qui faisaient des droits de tirage spéciaux une créance sur les participants pris collectivement ne se retrouvent plus, la révision gardant la description par les membres et énonçant le passif de chacun avec son motif. Pour l'actif que la banque centrale inscrit par décision de l'auteur, la norme nouvelle demande ainsi un mouvement que la norme vient de faire en sens inverse, ce qui dit d'où elle part et non qu'elle ne changera pas."
+concepts: [contrepartie_comptable, reflux_collectif, creation_monetaire, nemo_green_allocation]
+renvois: [L1.C29, L14.C01, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06, L19.C08]
 ---
 
 # Le créancier collectif a disparu de la norme
 
-::etat:: **L19.C08 avait déclaré une dette** : dans sa première version, il vérifiait deux appuis contre la révision et laissait les autres. **Ce chapitre exécute la vérification** — et, les deux éditions étant l'une et l'autre ouvertes en texte, **il les compare directement plutôt que de comparer la révision à ce que le corpus se souvient d'avoir lu** [S3] [S4].
-
-::etat:: **Quatre appuis tiennent. Deux ont bougé. Et ils bougent en sens contraire.**
+::etat:: **La question 5 de la grille du livre demande dans quel sens la norme a bougé (L19.C01 § 7, en brouillon, sources ouvertes).** Ce chapitre compare, paragraphe contre paragraphe, l'édition de 2008 du Système de comptes nationaux, norme statistique mondiale, et sa révision de 2025, lue dans sa version soumise à l'endossement, sur six appuis que les chapitres du livre tirent de la norme [S3] [S4]. Quatre tiennent. Deux ont bougé, en sens contraire : la révision assouplit la définition de l'unité institutionnelle, et elle retire la formule qui faisait d'un avoir une créance sur un ensemble. Pour l'actif que la banque centrale inscrit par décision de l'auteur, le second mouvement va contre ce que la norme nouvelle demande.
 
 ## 1. Les quatre appuis qui tiennent
 
@@ -117,13 +131,13 @@ renvois: [L11.C01, L14.C01, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06
 
 ::norme:: **2025** [S4, § 5.2] : « An institutional unit is an economic unit that is capable, in its own right, of owning assets, typically able to incur liabilities, and engaging in economic activities and in transactions with other units ».
 
-::hypothese:: **L'édition 2008 faisait du passif un trait constitutif ; la révision en fait un trait typique.** **Cela joue en faveur du dispositif, et il faut le dire dans ce sens** : une entité qui ne contracterait aucun passif est moins nettement disqualifiée comme unité institutionnelle qu'elle ne l'était.
+::hypothese:: **L'édition 2008 faisait du passif un trait constitutif ; la révision en fait un trait typique.** Une entité qui ne contracterait aucun passif est moins nettement disqualifiée comme unité institutionnelle qu'elle ne l'était. Sous l'architecture arrêtée par l'auteur, ce mouvement ne sert plus le dispositif de ce côté : celui qui émet est une banque centrale, qui est une unité et qui porte un passif (L1.C29 § 1, vérifié).
 
-::hypothese:: **Mais cela ne renverse pas le résultat de L19.C05, et il faut le dire aussi.** Ce chapitre n'établissait pas qu'une unité doive porter des passifs : **il établissait qu'un collectif n'est pas une unité institutionnelle.** **Or la partie de la définition qui porte ce résultat est intacte** — être capable **en son propre nom** de posséder, d'agir et de transiger. **Un collectif ne l'est pas davantage en 2025 qu'en 2008.**
+::hypothese:: **Et cela ne renverse pas la lecture de L19.C05 § 2, en brouillon, sources ouvertes.** Ce chapitre ne tient pas qu'une unité doive porter des passifs : il tient qu'un ensemble pris comme totalité n'est pas une unité institutionnelle. La partie de la définition qui porte cette lecture est intacte — être capable en son propre nom de posséder, d'agir et de transiger. L'ensemble de ceux qui paieront le reflux ne l'est pas davantage en 2025 qu'en 2008.
 
 ## 3. Le second changement, et c'est le lourd : le créancier collectif n'est plus là
 
-::etat:: **L19.C02 est le chapitre du seul précédent.** Il établissait que la norme connaît un cas, et un seul, d'actif de réserve alloué sans opération préalable avec un passif reconnu — les droits de tirage spéciaux — **et que le créancier y est nommé d'une manière singulière.**
+::etat:: **L19.C02, en brouillon, sources ouvertes, est le chapitre du précédent** : les droits de tirage spéciaux du Fonds monétaire international, alloués à des banques centrales sans opération préalable, avec un passif reconnu. Son § 3 relève que l'édition de 2008 y désigne d'une manière singulière ceux sur qui l'avoir est une créance.
 
 ::norme:: **Ce que disait l'édition 2008** [S3, § 11.49] : « SDRs are assets with matching liabilities but the assets represent claims on the participants collectively and not on the IMF ». Et l'allocation se comptabilise chez l'autorité monétaire du participant d'une part, « and the rest of the world representing the participants collectively on the other » [S3, § 11.48].
 
@@ -139,11 +153,13 @@ renvois: [L11.C01, L14.C01, L19.C01, L19.C02, L19.C03, L19.C04, L19.C05, L19.C06
 
 ::hypothese:: **Le précédent est renforcé quant au passif et privé de sa formule collective.** **Ce n'est pas un solde nul, parce que les deux moitiés ne servaient pas au même argument.**
 
-::hypothese:: **Pour L19.C02, le renforcement est net.** Le chapitre établissait qu'une allocation sans contrepartie préalable **s'accompagne d'un passif reconnu** ; la révision le confirme et dit **pourquoi** : une obligation de rembourser dans certaines circonstances, et un intérêt qui court. **Les deux motifs sont des obligations envers d'autres unités.** **Le précédent ne devient donc pas plus accueillant au dispositif : il devient plus exigeant, en nommant ce qui fait le passif.**
+::hypothese:: **Pour ce que L19.C02 § 2 en tire, le mouvement est net.** Une allocation sans contrepartie préalable s'accompagne d'un passif reconnu ; la révision le confirme et dit pourquoi : une obligation de rembourser dans certaines circonstances, et un intérêt qui court. Les deux motifs sont des obligations envers d'autres unités. La norme a bougé vers plus d'obligation, et L19.C02 § 4 relève que ces deux motifs manquent à la NEMO Green Allocation (NGA), ordre administratif que l'auteur a placé hors de tout bilan.
 
-::hypothese:: **Pour L19.C05, le sort est plus singulier.** Son raisonnement — un collectif n'est pas une unité — n'est contredit par rien. **Mais sa matière a disparu** : le chapitre travaillait sur la formule collective de 2008, et cette formule n'est plus dans la révision. **Ce n'est pas que la norme ait résolu la formule comme le chapitre le demandait : elle a gardé la description par les membres, qui existait déjà, et laissé tomber l'autre.** **C'est une révision de fond à faire, non une correction.**
+::hypothese:: **Pour L19.C05, la matière du rapprochement a disparu de la révision.** Sa lecture — un ensemble n'est pas une unité — n'est contredite par rien. Mais la formule collective de 2008 n'est plus dans la révision. Ce n'est pas que la norme ait résolu cette formule en débiteurs identifiés : elle a gardé la description par les membres, qui existait déjà, et laissé tomber l'autre. L19.C05 § 3 est repris en ce sens.
 
-::hypothese:: **Et pour le dispositif, le résultat n'est pas favorable.** L19.C02 cherchait dans les droits de tirage spéciaux le précédent d'une émission supranationale à créancier collectif. **La révision retire précisément la formule qui rendait ce précédent analogue** — le collectif — **et conserve celle qui le rend exigeant** — le passif. **Le seul précédent devient plus ordinaire : un droit sur d'autres membres, avec obligation de remboursement conditionnelle et intérêt.** **Un instrument de dette dont le débiteur est une unité identifiée, le membre qui reçoit l'allocation.** Les paragraphes lus ne nomment pas son créancier : la révision écrit que l'intérêt est versé aux détenteurs et prélevé sur les allocations par le département des droits de tirage spéciaux du Fonds, « The IMF's SDR Department pays interest on SDR holdings to each member and levies interest charges on SDR allocations of each member at the same rate » [S4, § 25.142]. **La version du 1er octobre 2026 écrivait « entre unités identifiées ».**
+::hypothese:: **Pour l'actif que la banque centrale inscrit, le résultat n'est pas favorable.** La formule de 2008 était, dans les pièces lues, ce qui se rapprochait le plus d'un actif dont le répondant est un ensemble (L19.C02 § 3). La révision retire précisément cette formule et conserve celle qui nomme des membres obligés. Le précédent devient plus ordinaire : un droit sur d'autres membres, avec obligation de remboursement conditionnelle et intérêt, soit un instrument de dette dont le débiteur est une unité identifiée, le membre qui reçoit l'allocation. Les paragraphes lus ne nomment pas son créancier : la révision écrit que l'intérêt est versé aux détenteurs et prélevé sur les allocations par le département des droits de tirage spéciaux du Fonds, « The IMF's SDR Department pays interest on SDR holdings to each member and levies interest charges on SDR allocations of each member at the same rate » [S4, § 25.142].
+
+::hypothese:: **La norme nouvelle que le dispositif pose demande donc un mouvement que la norme vient de faire en sens inverse.** Elle demande de reconnaître un actif attendu d'un ensemble ; la révision vient de cesser d'écrire le seul avoir qu'elle décrivait ainsi. Cela ne dit pas que la norme ne changera pas : cela dit d'où elle part.
 
 ## 5. Ce que cet exercice établit sur le corpus lui-même
 
