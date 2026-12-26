@@ -148,12 +148,17 @@
                individuel du crédit qui l'a créée. Le corpus lui oppose un
                reflux collectif — reflux transactionnel ou prélèvement
                pondéré sur les transactions selon l'impact des activités —
-               qui permet une monnaie émise sans dette ; ce reflux retire la
-               monnaie de la circulation sans la détruire : elle est retenue
-               par l'institution émettrice, non annulée (arbitrage du
-               2026-09-05), et le sort de ce qu'elle accumule relève de la
-               formule d'affectation. Ses mécanismes sont établis au Livre 2
-               (Cahier technique)."
+               qui porte la monnaie régénérative à contrepartie collective.
+               DÉCISION DE CONCEPTION DE L'AUTEUR DU 2026-12-26 : la monnaie qui
+               revient à la banque centrale qui l'a émise s'éteint à son bilan ;
+               le reflux réduit du même montant la monnaie émise et l'actif
+               inscrit en face. L'arbitrage du 2026-09-05, écrit pour une
+               institution émettrice distincte, la disait retenue, non annulée :
+               il se lit désormais « sortie de la circulation ». La remettre en
+               circulation est une émission nouvelle, qui passe par une NEMO
+               Green Allocation. Le sort d'un surplus, si le reflux dépasse ce
+               qui a été émis, n'est pas arrêté sous cette décision. Ses
+               mécanismes sont établis au Livre 2 (Cahier technique)."
   premiere_occurrence: L1.C08
 
 - terme: malediction_monetaire
@@ -291,14 +296,21 @@
   libelle: "Reflux transactionnel"
   definition: "Prélèvement appliqué à une transaction et modulé selon
                l'empreinte écologique et sociale cumulée du bien ou de l'actif
-               acquis : nul pour les activités régénératives, léger pour les
-               activités neutres, lourd pour les activités dégénératives. Son
-               produit ne finance aucune dépense de celui qui le perçoit :
-               il reflue vers la banque centrale nationale puis vers
-               l'institution émettrice. ARBITRAGE DU 2026-09-05 : ce reflux
-               n'est PAS une annulation — l'institution peut accumuler des
-               avoirs au-delà de ce qu'elle a émis (L11.C01 § 4). La monnaie
-               quitte donc la circulation sans être détruite.
+               acquis : léger pour les activités qui pèsent peu, lourd pour les
+               activités dégénératives. DÉCISIONS DE CONCEPTION DE L'AUTEUR DU
+               2026-12-26 : toutes les transactions refluent et la pondération
+               module le taux, là où la définition antérieure le disait nul pour
+               les activités régénératives ; le taux suit une formule publiée
+               d'avance, que le GAÏA Economic Symposium arrête et que les
+               banques centrales appliquent. Son produit ne finance aucune
+               dépense de celui qui le perçoit : il reflue vers la banque
+               centrale qui a émis la monnaie, où il éteint du même montant la
+               monnaie émise et l'actif inscrit en face. L'arbitrage du
+               2026-09-05, écrit pour une institution émettrice distincte,
+               disait que ce reflux n'est pas une annulation et que
+               l'institution peut accumuler au-delà de ce qu'elle a émis
+               (L11.C01 § 4) : il se lit désormais « sortie de la circulation »,
+               et le sort d'un surplus n'est pas arrêté.
                À ne pas confondre avec la monnaie fondante de Gesell, qui
                frappe la détention et non l'échange : une taxe sur l'échange
                freine l'échange, une taxe sur la détention l'accélère. Le

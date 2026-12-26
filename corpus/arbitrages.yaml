@@ -194,7 +194,7 @@ arbitrages:
       réallouable par le GES. ÉCART : la banque centrale, puis un FONDS COMMUN
       au-delà d'un seuil. OUVERT : surplus, seuil, dépréciation.
     texte: protocoles/arbitrage-auteur-2026-12-26.md
-    chapitres: [L19.C03, L19.C04, L19.C06, L19.C07]
+    chapitres: [L19.C03, L19.C04, L19.C05, L19.C06, L19.C07, L19.C10]
     maj: 2026-12-26
 
   - id: A36
