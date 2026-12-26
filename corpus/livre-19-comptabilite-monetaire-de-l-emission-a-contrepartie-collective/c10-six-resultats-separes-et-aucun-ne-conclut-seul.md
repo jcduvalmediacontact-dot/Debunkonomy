@@ -6,7 +6,7 @@ langue: fr
 licence: CC-BY-SA-4.0
 type: chapitre
 statut: brouillon
-revision_de_fond: 2026-09-30
+revision_de_fond: 2026-12-26
 autorite: preparatoire
 citable: false
 regime: conception
@@ -29,6 +29,21 @@ sources_primaires:
     etat_lecture: ouverte
     date_verification: 2026-09-30
 verifications_en_attente: []
+  # REPRISE DU 2026-12-26 — sur le mot de l'auteur du même jour, sous ses décisions de conception
+  # du 2026-12-26, que le registre des arbitrages porte à son entrée A48, et sur la grille de
+  # L19.C01 § 7. Premier tour. Passe par Claude, non audit tiers. STATUT ET TITRE INCHANGÉS. Huit
+  # sections numérotées conservées, aux mêmes numéros et sous les mêmes intitulés. La version
+  # précédente est dans l'historique du dépôt.
+  # CE QUI CHANGE : cinq retouches. L'ouverture dit ce que le chapitre tient et ce qu'il fait sous
+  # la grille nouvelle. L'alinéa sur la date de la matrice porte les deux décisions de conception,
+  # et une hypothèse dit la branche qu'il faudrait lui ajouter. Une hypothèse est ajoutée à la fin
+  # du § 5, sur l'emploi des unités collectées quand celui qui collecte est celui qui a émis. Le
+  # dernier alinéa du § 6 et la dernière phrase du jalon du § 8 sont accordés. Tout le reste, dont
+  # les six résultats, les lectures des pièces et le récit des deux réfutations, est gardé tel. Le
+  # résumé est ramené à quatre phrases. Les citations sont retrouvées sur les pièces le même jour.
+  # Aucune entrée de source n'est retirée ni ajoutée.
+  # NON FAIT : la matrice n'est pas reprise et aucune branche ne lui est ajoutée ; ni le modèle ni
+  # ses tests ne sont touchés ; la revue comptable humaine n'a pas eu lieu.
   # RETOUCHES BORNÉES DU 2026-12-16 — sur le mot de l'auteur du même jour (« Oui, corrige »),
   # après confrontation du chapitre à ses trois pièces. Passe par Claude, non audit tiers.
   # STATUT, TITRE ET `revision_de_fond` INCHANGÉS : aucune de ces retouches ne change le sens.
@@ -149,20 +164,22 @@ verifications_en_attente: []
   #   transactionnel est fiscal, parafiscal ou de réseau. **La matrice montre que
   #   ce choix déplace les unités perçues, et que leur emploi ultérieur décide de
   #   l'encours final** ; elle ne peut trancher ni l'un ni l'autre."
-resume: "Ce chapitre livre la première pièce exécutable du corpus, une matrice comptable de l'arbre de qualification du passif, avec le récit de ses deux corrections le jour même de son écriture, et il la relit contre les pièces qu'elle invoque : la norme de comptabilité nationale de deux mille vingt-cinq, dans sa version pour endossement, l'article des statuts du Fonds monétaire international sur l'obligation de fournir des devises, et le rapport annuel du Fonds sur les échanges de droits de tirage spéciaux. La version corrigée de la matrice rend six résultats séparés, dont aucun ne conclut seul : la cohérence arithmétique est calculée, avec l'identité selon laquelle le passif total égale la somme des avoirs de tous les détenteurs ; la liquidité est calculée au pic, par scénarios séparés, le fonctionnement normal reposant sur des accords volontaires que le rapport du Fonds décrit et dont le corpus ne tient pas les clauses individuelles ; la qualification comptable est seulement proposée ; la solvabilité intertemporelle est déclarée non évaluable ; la conception juridique est à produire et la compatibilité juridique à évaluer. La relecture de la norme retire une crainte que le chapitre portait : les passifs nés de la coutume y sont admis, mais la norme écrit qu'ils ne sont généralement pas reconnus comme passifs dans la séquence des comptes, de sorte que le modèle, en exigeant un instrument explicite, suit sa règle générale. Le précédent des droits de tirage spéciaux place le passif chez le membre qui reçoit l'allocation, ce qui ne justifie pas un passif de l'émetteur. Et la matrice est antérieure à la décision de conception du vingt et un septembre deux mille vingt-six, par laquelle les banques centrales participantes émettent : ses résultats valent pour les écritures qu'elle porte, non pour la conception en vigueur, et la revue humaine qu'elle prépare devra porter sur une matrice reprise sous cette décision."
-concepts: [contrepartie_comptable, creation_monetaire, reflux_collectif, reflux_transactionnel, demurrage]
-renvois: [L1.C18, L1.C29, L1.C31, L10.C06, L19.C01, L19.C02, L19.C04, L19.C05, L19.C06, L19.C08, L19.C09]
+resume: "Ce chapitre tient l'instrument du livre, une matrice comptable de bilans écrite pour un émetteur distinct des banques centrales, avec le récit de ses deux corrections, et il la relit contre les pièces qu'elle invoque : la révision de 2025 de la norme de comptabilité nationale, l'article des statuts du Fonds monétaire international sur l'obligation de fournir des devises, et le rapport annuel du Fonds sur les échanges de droits de tirage spéciaux. La matrice rend six résultats séparés, dont aucun ne conclut seul : la cohérence arithmétique est calculée, la liquidité est calculée au pic et par scénarios, la qualification comptable est seulement proposée, la solvabilité intertemporelle est dite non évaluable, la conception juridique est à produire et la compatibilité juridique à évaluer. Elle n'est reprise ni sous la décision de conception du 21 septembre 2026, qui fait émettre les banques centrales participantes, ni sous celle du 26 décembre 2026, qui place la NEMO Green Allocation hors de tout bilan et inscrit le reflux collectif à l'actif dès l'émission : ses résultats valent pour ses propres écritures. Le chapitre dit la branche qu'il faudrait lui ajouter pour vérifier ce que deux autres chapitres du livre posent sans instrument, et relève que son résultat sur l'emploi des unités collectées est celui qui passe le mieux à la conception en vigueur."
+concepts: [contrepartie_comptable, creation_monetaire, reflux_collectif, reflux_transactionnel, demurrage, nemo_green_allocation]
+renvois: [L1.C18, L1.C29, L1.C31, L10.C06, L13.C01, L19.C01, L19.C02, L19.C03, L19.C06]
 ---
 
 # Six résultats séparés, et aucun ne conclut seul
 
-::etat:: **L'arbitrage A35b reste ouvert, et ce chapitre ne le referme pas.** Il livre un instrument pour l'instruire — `modeles/a35b_bilans.py` — et **le récit de ses deux réfutations, le jour même de son écriture.**
+::etat:: **Ce chapitre tient l'instrument du livre, `modeles/a35b_bilans.py`, une matrice de bilans qui rend six résultats séparés, avec le récit de ses deux réfutations le jour même de son écriture.** L'arbitrage A35b, qu'elle devait instruire, reste ouvert au registre des arbitrages, qui renvoie désormais à son entrée A48. La matrice a été écrite pour un émetteur distinct des banques centrales ; elle n'est reprise ni sous la décision de conception du 21 septembre 2026 ni sous celle du 26 décembre 2026. Ce chapitre dit ce que ses résultats apprennent encore, et ce qu'il faudrait lui ajouter pour qu'elle serve la grille du livre (L19.C01 § 7, en brouillon, sources ouvertes).
 
 ::etat:: **La première version rendait un verdict unique par branche, et deux de ses règles de rejet étaient fausses.** La plus grave **traitait une insuffisance d'actifs comme une inexistence de passif** : c'est faux, une dette reste une dette quand son débiteur ne peut pas l'honorer, et des banques centrales fonctionnent avec des fonds propres négatifs. La seconde **mesurait la couverture d'une promesse de conversion sur le bilan final**, alors qu'une obligation stipulée « à tout moment » se contrôle **au pic**.
 
 ::etat:: **La deuxième version corrigeait ces deux fautes et en laissait quatre.** Elle mêlait encore calcul et qualification. Elle écartait la structure collective au motif d'un débiteur « collectif ». Elle figeait un créancier unique. Et elle concluait que le collecteur décidait de l'extinction. **Ces quatre points sont corrigés ici, et le chapitre porte l'état corrigé.**
 
-::etat:: **La matrice date d'avant la décision de conception du 21 septembre 2026, et elle n'a pas été reprise depuis.** Elle représente l'émetteur comme une institution distincte des banques centrales, qui tient ses propres comptes. L1.C29 § 1, vérifié, rapporte les décisions de l'auteur sur le passif, dont celle du 21 septembre : les banques centrales participantes émettent et perçoivent le reflux, et le GAÏA Economic Symposium qualifie sans porter de bilan d'émission ; L1.C18 § 6, vérifié, en tire que « L'émetteur est la banque centrale participante ». **Les résultats qui suivent valent pour les écritures de la matrice telle qu'elle est écrite, non pour la conception en vigueur ; sa reprise sous cette décision n'est pas faite.**
+::etat:: **La matrice date d'avant les deux décisions de conception, et elle n'a pas été reprise.** Elle représente l'émetteur comme une institution distincte des banques centrales, qui tient ses propres comptes. L1.C29 § 1, vérifié, rapporte la décision du 21 septembre 2026 : les banques centrales participantes émettent et perçoivent le reflux, et le GAÏA Economic Symposium (GES) qualifie sans porter de bilan d'émission ; L1.C18 § 6, vérifié, en tire que « L'émetteur est la banque centrale participante ». La décision du 26 décembre 2026, que le registre porte à son entrée A48, ajoute que la NEMO Green Allocation (NGA) est un ordre administratif hors de tout bilan, et que la banque centrale inscrit à son actif, dès l'émission, le reflux collectif. **Les résultats qui suivent valent pour les écritures de la matrice telle qu'elle est écrite, non pour la conception en vigueur.**
+
+::hypothese:: **Ce qu'il faudrait lui ajouter tient en une branche.** Une banque centrale qui émet à son passif ; un actif inscrit à l'émission pour le même montant ; les deux instruments du reflux, le demurrage et le reflux transactionnel ; et deux lectures du même circuit, l'une sous la norme lue, où l'actif n'est pas reconnu, l'autre sous la norme nouvelle. L19.C03 § 6 et L19.C06 § 1, en brouillon, sources ouvertes, posent ces écritures sans instrument : ils tiennent que les deux lectures finissent au même point si tout ce qui est émis reflue, et ne se séparent que si le reflux manque. La matrice permettrait de le vérifier opération par opération. Cette branche n'est pas écrite.
 
 ::etat:: **Ce que le Livre 1 fait porter à ce chapitre.** L1.C31, vérifié, écrit qu'« A35 impose par règle de conception l'inscription de l'unité au passif de l'émetteur » et qu'A35b laisse ouverte la nature de l'obligation qui justifierait cette inscription : « L10.C06 et L19.C10 exposent cette séparation ». Il ajoute que « Les modèles de L13.C01 et L19.C10 ne remplacent ni l'enquête empirique ni la revue humaine ». Le § 1 et le § 8 portent cette séparation et cette limite.
 
@@ -230,6 +247,8 @@ renvois: [L1.C18, L1.C29, L1.C31, L10.C06, L19.C01, L19.C02, L19.C04, L19.C05, L
 
 ::etat:: **L'énoncé correct est donc celui-ci.** *À circuit ultérieur inchangé, le choix du collecteur modifie l'encours immédiatement après perception. L'encours final dépend ensuite de l'emploi des unités collectées.*
 
+::hypothese:: **C'est le résultat de la matrice qui passe le mieux à la conception en vigueur, où celui qui collecte est celui qui a émis.** Dans la matrice, une unité qui revient à son émetteur sort de l'encours : c'est le cas où l'émetteur perçoit lui-même. L19.C03 § 6 laisse ouverte l'écriture de la monnaie revenue à la banque centrale, que la règle du 5 septembre 2026 dit retenue et non annulée. Dans les écritures de la matrice, une unité détenue par son propre émetteur ne compte plus dans l'encours, qu'on la dise retenue ou éteinte ; la différence ne reparaît que si elle est remise en circulation, et c'est alors l'emploi qui décide. C'est une lecture du chapitre, sur des écritures faites pour un autre émetteur.
+
 ## 6. Deux architectures concurrentes, et le précédent en désigne une
 
 ::etat:: **La structure collective n'est pas comptablement méconnaissable, et la deuxième version avait tort de l'écarter.** Elle invoquait un débiteur « collectif ». **Or chaque membre est le débiteur déterminé de sa propre allocation.** Ce qui est collectif n'est pas le débiteur du passif : c'est le **dispositif qui sert le droit d'échange**, et cela relève de la liquidité, non de la reconnaissance.
@@ -238,7 +257,7 @@ renvois: [L1.C18, L1.C29, L1.C31, L10.C06, L19.C01, L19.C02, L19.C04, L19.C05, L
 
 ::etat:: **Ce que cela oppose à A35a, et il faut l'énoncer sans l'adoucir.** A35a pose que l'unité est inscrite **au passif de l'émetteur**. **Le précédent invoqué par le corpus place le passif chez celui qui reçoit.** **Ce sont deux architectures concurrentes, l'une et l'autre représentables.** **Le corpus ne peut donc pas se réclamer de ce précédent pour justifier un passif de l'émetteur : il en fait autre chose, et il doit le dire.**
 
-::etat:: **Sous la décision du 21 septembre, la comparaison est à refaire.** L'émetteur y est la banque centrale participante, qui inscrit l'unité à son passif ; la matrice, écrite avant, oppose un passif chez une institution émettrice à un passif chez le membre receveur d'une allocation, et ni l'une ni l'autre de ces écritures n'est plus exactement la conception en vigueur.
+::etat:: **Sous les deux décisions de conception, la comparaison change d'objet.** L'unité est au passif de la banque centrale qui l'émet, et la NGA, qui serait le pendant de l'allocation, ne crée ni avoir ni passif chez personne. L19.C02 § 4, en brouillon, sources ouvertes, relève que les deux motifs que la norme donne pour inscrire l'allocation du précédent manquent à la NGA. Les deux architectures que la matrice oppose, un passif chez une institution émettrice ou un passif chez le membre qui reçoit, ne sont ni l'une ni l'autre la conception en vigueur.
 
 ## 7. Une obligation d'acceptation ne vaut que si quelque chose est dû
 
@@ -254,6 +273,6 @@ renvois: [L1.C18, L1.C29, L1.C31, L10.C06, L19.C01, L19.C02, L19.C04, L19.C05, L
 
 ::etat:: **Il ne dit rien de la disponibilité des ressources réelles.** L'écriture de dépense est **un échange au coût**, et aucune situation nette n'y bouge : **la matrice refuse délibérément de trancher ce qu'elle ne sait pas.** La question est celle de L1.C31, et **la création monétaire produit du pouvoir d'achat, non des ressources réelles.**
 
-::etat:: **Le jalon suivant est humain, et il est nommé.** `protocoles/revue-comptable-a35b.md` pose ses questions à deux compétences : **la plupart relèvent d'un comptable national ou d'un spécialiste des bilans de banque centrale ; celle qui va du plafond statutaire individuel à une capacité de secours exigible et mobilisable demande un juriste en droit monétaire international ou un praticien des opérations de réserves.** **Aucun modèle macroéconomique ne doit être entrepris avant cette revue** : le corpus a atteint une frontière où une boucle supplémentaire entre modèles déplacerait des conventions sans les valider. **Et la revue devra porter sur une matrice reprise sous la décision du 21 septembre, non sur celle-ci.**
+::etat:: **Le jalon suivant est humain, et il est nommé.** `protocoles/revue-comptable-a35b.md` pose ses questions à deux compétences : **la plupart relèvent d'un comptable national ou d'un spécialiste des bilans de banque centrale ; celle qui va du plafond statutaire individuel à une capacité de secours exigible et mobilisable demande un juriste en droit monétaire international ou un praticien des opérations de réserves.** **Aucun modèle macroéconomique ne doit être entrepris avant cette revue** : le corpus a atteint une frontière où une boucle supplémentaire entre modèles déplacerait des conventions sans les valider. **Et la revue devra porter sur une matrice reprise sous les décisions du 21 septembre et du 26 décembre 2026, non sur celle-ci.**
 
 ::etat:: **Ce qui est acquis est modeste, et c'est le seul résultat revendiqué.** **Le corpus possède un instrument que l'on peut contredire** : écritures explicites, règles déclarées comme hypothèses, chronologie publiée opération par opération, et **deux réfutations subies en un jour, dont la trace est conservée.**
